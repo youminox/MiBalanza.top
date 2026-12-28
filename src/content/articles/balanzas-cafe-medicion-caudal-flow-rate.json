@@ -1,0 +1,265 @@
+{
+  "id": 221,
+  "slug": "balanzas-cafe-medicion-caudal-flow-rate",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Balanzas de Café con Medición de Caudal (Flow Rate g/s)",
+  "metaDescription": "Comparativa de las mejores balanzas que muestran gramos por segundo en pantalla para dominar la turbulencia y extracción en V60, Origami y Kalita.",
+  "primaryKeyword": "balanzas de cafe con medicion de caudal flow rate",
+  "secondaryKeywords": [
+    "bascula barista flujo gramos por segundo",
+    "balanza pour over flow rate",
+    "controlar vertido v60"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Acaia Pearl S",
+    "Acaia Lunar",
+    "Timemore Black Mirror Dual Sensor"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista con Flow Rate",
+    "maxCapacity": "2,000 g – 3,000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Caudal en tiempo real (g/s)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1586,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las balanzas de café con medición de caudal (flow rate) calculan en tiempo real cuántos gramos por segundo (g/s) caen sobre el filtro o la taza, permitiéndote replicar exactamente la turbulencia y el ritmo de vertido en V60, Kalita o espresso. La Timemore Black Mirror Basic 2 ofrece la mejor relación calidad-precio con lectura directa en pantalla, mientras que la Acaia Pearl S y la Acaia Lunar lideran el segmento profesional con gráficas Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comparativa de balanzas barista con medidor de caudal (g/s) en pantalla",
+    "headers": [
+      "Modelo",
+      "Uso principal",
+      "Capacidad / División",
+      "Muestra g/s en pantalla",
+      "Bluetooth / App"
+    ],
+    "rows": [
+      [
+        "Timemore Black Mirror Basic 2",
+        "Filtro (V60, Chemex, Kalita)",
+        "2,000 g / 0.1 g",
+        "Sí (LED dedicado g/s)",
+        "No"
+      ],
+      [
+        "Acaia Pearl S",
+        "Filtro profesional y barras",
+        "3,000 g / 0.1 g",
+        "Sí (barra + número g/s)",
+        "Sí (Brewguide / Beanconqueror)"
+      ],
+      [
+        "Acaia Lunar (USB-C)",
+        "Espresso y filtro compacto",
+        "2,000 g / 0.1 g",
+        "Sí (indicador de caudal LED)",
+        "Sí (Acaia / Beanconqueror)"
+      ],
+      [
+        "Timemore Black Mirror Dual Sensor",
+        "Filtro con lectura separada",
+        "2,000 g / 0.1 g",
+        "Sí + doble célula (total vs bebida)",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2 Balanza de Café",
+      "badge": "Mejor Calidad-Precio Flow Rate",
+      "bestFor": "Amantes del pour-over (V60, Origami, Chemex) que quieren caudal en g/s sin gastar 200 €",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "15.2 × 13 × 2.6 cm",
+      "powerOrConnectivity": "Sin Bluetooth · USB-C (batería 1,600 mAh)",
+      "priceRange": "55–72 €/$",
+      "keySpecs": [
+        "Indicador de tasa de flujo (g/s) integrado en el panel LED",
+        "Botón físico lateral de encendido para evitar drenaje de batería",
+        "Modo de temporizador automático al empezar el vertido",
+        "Incluye almohadilla de silicona impermeable"
+      ],
+      "pros": [
+        "Muestra peso, tiempo y g/s de un vistazo por una fracción del precio de Acaia",
+        "Respuesta muy rápida de la célula de carga en vertidos lentos de 3–5 g/s",
+        "Batería USB-C de altísima autonomía"
+      ],
+      "cons": [
+        "No tiene Bluetooth para guardar gráficas en el móvil",
+        "Demasiado ancha para bandejas de máquinas espresso pequeñas"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 democratizó la medición de caudal en café de filtro. Frente a la primera generación, esta versión 2 incorpora un sensor más ágil y una lectura directa de gramos por segundo en el lateral izquierdo del display LED oculto. En nuestras extracciones con V60, mantener un vertido estable a 5.0 g/s resulta infinitamente más fácil cuando ves la cifra en tiempo real en lugar de calcular mentalmente cuánto peso sube cada cinco segundos. Su superficie mate oculta muy bien las huellas y el interruptor físico lateral evita que se encienda sola en la mochila.",
+      "queryES": "Timemore Black Mirror Basic 2",
+      "queryUS": "Timemore Black Mirror Basic 2"
+    },
+    {
+      "name": "Acaia Pearl S Balanza Profesional con Brewguide",
+      "badge": "Referencia de Barra en Filtro",
+      "bestFor": "Cafeterías de especialidad, competidores y entusiastas de recetas guiadas",
+      "capacityMax": "3,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "16 × 16 × 3.2 cm",
+      "powerOrConnectivity": "Bluetooth · USB-C · Batería 16–40 h",
+      "priceRange": "210–245 €/$",
+      "keySpecs": [
+        "Capacidad ampliada de 3,000 g para jarras Chemex grandes",
+        "Modos de flujo en vivo y guía interactiva paso a paso",
+        "Pantalla LED matricial de altísima legibilidad",
+        "Compatible con Brewguide y Beanconqueror"
+      ],
+      "pros": [
+        "Muestra el caudal tanto numéricamente como mediante barra gráfica superior",
+        "Sensibilidad de laboratorio con latencia mínima",
+        "Permite cargar recetas guiadas directamente en la pantalla de la balanza"
+      ],
+      "cons": [
+        "Precio muy elevado para uso doméstico ocasional",
+        "No es sumergible (solo resistente a salpicaduras con tapete)"
+      ],
+      "analysis": "La Acaia Pearl S es la evolución profesional para baristas de filtro que quieren algo más que un número de caudal. Su pantalla de matriz de puntos puede guiarte por cada vertido de una receta de campeonato (bloom, primer pulso, segundo pulso) marcando el caudal objetivo en g/s y registrando toda la curva de extracción por Bluetooth.",
+      "queryES": "Acaia Pearl S balanza",
+      "queryUS": "Acaia Pearl S coffee scale"
+    },
+    {
+      "name": "Acaia Lunar (Edición USB-C)",
+      "badge": "Mejor Flow Rate para Espresso",
+      "bestFor": "Extracciones de espresso y control de perfilado de caudal en taza",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 10.5 × 1.5 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · USB-C · IP67",
+      "priceRange": "240–275 €/$",
+      "keySpecs": [
+        "Indicador de flujo en tiempo real integrado en pantalla",
+        "Chasis de aluminio anodizado resistente al agua IP67",
+        "Cabe en prácticamente cualquier bandeja de goteo",
+        "Auto-tara y auto-temporizador de espresso"
+      ],
+      "pros": [
+        "Única de su tamaño compacto con medidor de caudal integrado y IP67",
+        "Ideal para máquinas con control de flujo (paddle) o palanca manual"
+      ],
+      "cons": [
+        "Su coste supera los 240 €/$",
+        "Plataforma justa para jarras grandes de filtro"
+      ],
+      "analysis": "En máquinas espresso con control de flujo manual o de palanca (Flair, Cafelat Robot, Bianca), ver en directo si el espresso cae a 1.5 g/s o a 3.0 g/s permite corregir canalizaciones en el acto. La Acaia Lunar integra ese medidor en un cuerpo impermeable de aluminio de 10.5 cm.",
+      "queryES": "Acaia Lunar",
+      "queryUS": "Acaia Lunar coffee scale"
+    },
+    {
+      "name": "Timemore Black Mirror Dual Sensor",
+      "badge": "Doble Sensor para Ratio de Bebida",
+      "bestFor": "Baristas técnicos que miden agua vertida vs líquido extraído en jarra",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "15 × 15 cm + soporte integrado",
+      "powerOrConnectivity": "Sin Bluetooth · USB-C",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Dos células de carga independientes (superior para cono, inferior para jarra)",
+        "Calcula en tiempo real el ratio exacto de extracción y agua retenida",
+        "Medición de flujo de vertido y flujo de goteo por separado",
+        "Soporte metálico ajustable para distintos dripper"
+      ],
+      "pros": [
+        "Permite saber cuánta agua queda en la cama de café y cuánto cayó a la jarra",
+        "Elimina cálculos manuales en estudios avanzados de extracción"
+      ],
+      "cons": [
+        "Más aparatosa y pesada para guardar",
+        "Menor versatilidad si quieres usarla como balanza de cocina"
+      ],
+      "analysis": "La Timemore Black Mirror Dual Sensor va un paso más allá al incorporar dos sensores independientes: uno pesa el agua que viertes desde la tetera y otro mide el café que realmente llega al servidor. Es una herramienta didáctica brillante para entender cómo afecta tu caudal de vertido al tiempo de drenaje.",
+      "queryES": "Timemore Black Mirror Dual Sensor",
+      "queryUS": "Timemore Black Mirror Dual Sensor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-flow-rate-y-como-afecta-taza",
+      "heading": "Qué es el flow rate (g/s) y por qué cambia el sabor de tu café",
+      "level": 2,
+      "paragraphs": [
+        "Al preparar un V60, Origami o Kalita, la mayoría de recetas indican peso de café, peso total de agua y tiempo objetivo (por ejemplo, 15 g de café, 250 g de agua en 2 minutos 45 segundos). Sin embargo, dos baristas pueden verter 250 g en exactamente 2:45 y obtener tazas completamente distintas según la velocidad de su chorro.",
+        "El flow rate mide la velocidad instantánea de vertido en gramos por segundo (g/s). Verter de golpe a 12 g/s genera mucha agitación y turbulencia, arrastrando finos hacia el papel y aumentando la astringencia o el amargor; verter de forma suave y controlada a 4–6 g/s con una tetera de cuello de cisne produce una cama plana y extracciones más dulces y limpias."
+      ],
+      "bullets": [
+        "Vertido lento (3 – 5 g/s): baja turbulencia, ideal para cafés muy tostados o recetas de pulso continuo.",
+        "Vertido medio (5 – 8 g/s): estándar equilibrado para V60 y Kalita Wave en tuestes medios/claros.",
+        "Vertido rápido (> 10 g/s): alta agitación útil solo en el bloom inicial o para romper costras densas."
+      ]
+    },
+    {
+      "id": "caudal-en-espresso-vs-filtro",
+      "heading": "Flow rate en filtro vs flow rate en máquinas espresso",
+      "level": 2,
+      "paragraphs": [
+        "En café de filtro controlas el caudal directamente con tu muñeca y la tetera; la balanza actúa como un velocímetro en tiempo real para que mantengas constante tu ritmo de vertido. En espresso, en cambio, el medidor de flujo mide la velocidad a la que sale la bebida por el portafiltros hacia la taza.",
+        "Si un espresso arranca a 0.5 g/s durante la preinfusión y sube progresivamente a 1.5–2.0 g/s, indica una pastilla bien compactada. Si el caudal salta de repente a 4.5 g/s con un chorro rubio temprano, sabes al instante que hay canalización (channeling) y debes ajustar la molienda o distribución."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para que la lectura de g/s sea útil y no salte erráticamente, la balanza debe muestrear al menos 10 veces por segundo; evita balanzas genéricas de 0.1 g con retardo de pantalla de 1 segundo, ya que promedian demasiado lento para seguir el chorro."
+      }
+    },
+    {
+      "id": "integracion-apps-bluetooth-caudal",
+      "heading": "Cuándo basta la pantalla LED y cuándo merece la pena Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Para el 80 % de baristas domésticos, ver el número de g/s en la propia pantalla de la Timemore Black Mirror Basic 2 es suficiente para entrenar la mano y ganar consistencia diaria sin tener que abrir el móvil cada mañana.",
+        "La conectividad Bluetooth (como en Acaia Pearl S o Lunar conectadas a Beanconqueror) cobra sentido si te gusta guardar la gráfica completa de flujo segundo a segundo, comparar dos moliendas distintas del mismo lote o trabajar en barra siguiendo recetas estandarizadas."
+      ]
+    },
+    {
+      "id": "como-interpretar-gramos-por-segundo-en-filtro-y-espresso",
+      "heading": "Rangos óptimos de gramos por segundo (g/s) en filtro y espresso",
+      "level": 2,
+      "paragraphs": [
+        "En métodos de goteo como Hario V60 o Kalita Wave, mantener un caudal estable entre 4 g/s y 6 g/s con hervidor cuello de cisne proporciona una agitación suave de la cama de café sin compactar los finos en el fondo del filtro. Superar los 9–10 g/s suele provocar canalizaciones y extracciones desiguales.",
+        "En máquina espresso, en cambio, el caudal objetivo de salida en taza se mueve habitualmente entre 1,2 g/s y 2,0 g/s para extracciones clásicas (por ejemplo, 36 g en 24–28 segundos) o hasta 3,0 g/s en perfiles modernos de baja presión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu balanza con medidor de caudal",
+    "paragraphs": [
+      "Si preparas principalmente café de filtro (V60, Chemex, AeroPress) y buscas la mejor relación entre precio y precisión, la Timemore Black Mirror Basic 2 es la ganadora indiscutible.",
+      "Si además haces espresso en máquina con perfilado de presión/caudal y necesitas resistencia real al agua IP67 en un cuerpo compacto, da el salto a la Acaia Lunar; y si equipas una barra profesional de filtro con recetas guiadas, la Acaia Pearl S es el estándar del sector."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A cuántos gramos por segundo debo verter el agua en un V60?",
+      "answer": "En la mayoría de recetas estándar de 15 a 20 g de café, un caudal constante entre 4 g/s y 7 g/s ofrece un equilibrio excelente entre agitación y limpieza en taza, evitando levantar los finos hacia las paredes del filtro."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina normal de 0.1 g para medir el caudal?",
+      "answer": "No directamente. Aunque mida al 0.1 g, una balanza de cocina convencional no calcula ni muestra el diferencial por segundo (g/s) y suele tener una tasa de refresco demasiado lenta."
+    },
+    {
+      "question": "¿Necesito una tetera de cuello de cisne para aprovechar el medidor de flow rate?",
+      "answer": "Es muy recomendable. Una tetera eléctrica o manual de cuello de cisne te permite sostener con facilidad un hilo de agua estable de 4–5 g/s, algo casi imposible con un hervidor convencional de pico ancho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

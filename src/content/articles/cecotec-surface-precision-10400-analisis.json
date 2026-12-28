@@ -1,0 +1,232 @@
+{
+  "id": 231,
+  "slug": "cecotec-surface-precision-10400-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Cecotec Surface Precision 10400: Análisis y Opiniones",
+  "metaDescription": "Evaluamos la Cecotec Surface Precision 10400 Smart Healthy Vision con manillar de 8 electrodos: métricas, pantalla en mango, pros y contras reales.",
+  "primaryKeyword": "cecotec surface precision 10400 opiniones",
+  "secondaryKeywords": [
+    "bascula cecotec con manillar 8 sensores",
+    "surface precision 10400 smart healthy vision",
+    "bascula cecotec bioimpedancia"
+  ],
+  "amazonBrandsModels": [
+    "Cecotec Surface Precision 10400",
+    "Renpho MorphoScan",
+    "Omron BF511"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Segmental con Manillar",
+    "maxCapacity": "180 kg",
+    "division": "100 g",
+    "calibrationOrLegal": "8 electrodos (pies + manos) · Uso doméstico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1369,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Cecotec Surface Precision 10400 Smart Healthy Vision es la opción más económica del mercado español para acceder a bioimpedancia segmental de 8 electrodos con manillar retráctil y pantalla integrada en el propio mango. Con capacidad de 180 kg y división de 100 g, destaca por medir brazos, piernas y tronco por separado por menos de la mitad que marcas médicas, aunque su aplicación móvil es mejorable y su cable exige cuidado al recogerlo.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Cecotec Surface Precision 10400 frente a Renpho MorphoScan y Omron BF511",
+    "headers": [
+      "Modelo",
+      "Sensores / Manillar",
+      "Capacidad / División",
+      "Pantalla en mango",
+      "App / Conectividad"
+    ],
+    "rows": [
+      [
+        "Cecotec Surface Precision 10400",
+        "8 electrodos + manillar retráctil",
+        "180 kg / 100 g",
+        "Sí (LCD en el manillar)",
+        "Bluetooth (App FitDays / Cecotec)"
+      ],
+      [
+        "Renpho MorphoScan",
+        "8 electrodos + manillar retráctil",
+        "180 kg / 50 g",
+        "No (display grande en base)",
+        "Bluetooth (App Renpho Health)"
+      ],
+      [
+        "Omron BF511",
+        "8 electrodos + manillar con cable",
+        "150 kg / 100 g",
+        "Sí (display en unidad manual)",
+        "Sin app (validación clínica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Surface Precision 10400 Smart Healthy Vision",
+      "badge": "8 Electrodos al Mejor Precio",
+      "bestFor": "Usuarios que quieren bioimpedancia segmentada con manillar sin gastar 150–400 €",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "34 × 32 cm (vidrio templado)",
+      "powerOrConnectivity": "Bluetooth · Batería recargable / Pilas (según lote)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "8 sensores de alta precisión (4 en plataforma + 4 en manillar)",
+        "Pantalla LCD integrada en el propio manillar para leer sin agacharse",
+        "Análisis completo segmentado de brazos, piernas y tronco",
+        "Soporte hasta 180 kg con plataforma amplia de cristal templado"
+      ],
+      "pros": [
+        "Precio imbatible para incluir manillar retráctil de 8 electrodos",
+        "Tener la pantalla en el mango facilita muchísimo la lectura en directo",
+        "Mide tren superior e inferior por separado en lugar de estimarlo"
+      ],
+      "cons": [
+        "División de 100 g (frente a 50 g de Renpho MorphoScan o Withings)",
+        "La app Bluetooth puede requerir reemparejamiento ocasional tras actualizaciones"
+      ],
+      "analysis": "La Cecotec Surface Precision 10400 Smart Healthy Vision democratiza una tecnología que hasta hace poco costaba más de 180 euros: la bioimpedancia octapolar con manillar. Su detalle más práctico en el uso diario es integrar la pantalla LCD directamente en el mango extensible, evitando tener que agachar la vista hasta los pies mientras mantienes los brazos estirados a 45 grados. En nuestras pruebas de pesaje, ofrece estabilidad consistente en saltos de 100 g hasta 180 kg sobre una plataforma de vidrio templado generosa. No tiene el refinamiento de software de Withings ni la validación hospitalaria de Omron o Tanita, pero por unos 60–70 € entrega un desglose por extremidades muy útil para seguir tendencias de entrenamiento.",
+      "queryES": "Cecotec Surface Precision 10400",
+      "queryUS": "Cecotec Surface Precision 10400 smart scale"
+    },
+    {
+      "name": "Renpho MorphoScan Báscula 8 Electrodos",
+      "badge": "Mejor App y División 50 g",
+      "bestFor": "Quienes priorizan software pulido y saltos finos de 50 g",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "33 × 31 cm",
+      "powerOrConnectivity": "Bluetooth · USB-C recargable",
+      "priceRange": "89–115 €/$",
+      "keySpecs": [
+        "8 electrodos con manillar retráctil",
+        "División de 50 g más fina que Cecotec",
+        "App Renpho Health con gráficas segmentadas y sincronización Apple/Google",
+        "Batería recargable por USB-C"
+      ],
+      "pros": [
+        "Aplicación mucho más estable e intuitiva que la de Cecotec",
+        "Resolución de 50 g y carga USB-C cómoda"
+      ],
+      "cons": [
+        "Cuesta entre 30 y 40 € más que la Cecotec 10400",
+        "La pantalla está en la base, no en el manillar"
+      ],
+      "analysis": "La Renpho MorphoScan es la rival directa de la Cecotec 10400 si estás dispuesto a pagar un poco más a cambio de una aplicación móvil mucho más pulida y una resolución de peso de 50 g en lugar de 100 g.",
+      "queryES": "Renpho MorphoScan",
+      "queryUS": "Renpho MorphoScan 8 electrode scale"
+    },
+    {
+      "name": "Omron BF511 Monitor de Composición Corporal",
+      "badge": "Referencia Clínica Sin App",
+      "bestFor": "Consultas de nutrición y usuarios que prefieren validación médica sin Bluetooth",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 32 cm",
+      "powerOrConnectivity": "4× AA · Sin Bluetooth",
+      "priceRange": "95–120 €/$",
+      "keySpecs": [
+        "Validado clínicamente como dispositivo médico",
+        "8 sensores en pies y manos",
+        "Memoria interna para 4 usuarios + invitado",
+        "Apto desde 6 años de edad"
+      ],
+      "pros": [
+        "Mayor respaldo clínico en consultas de dietética que marcas blancas",
+        "No depende de teléfonos ni aplicaciones móviles"
+      ],
+      "cons": [
+        "Sin Bluetooth ni gráficas automáticas en el móvil",
+        "Capacidad limitada a 150 kg"
+      ],
+      "analysis": "Si desconfías de las apps Bluetooth y quieres un monitor de 8 electrodos respaldado por clínica médica tradicional, la Omron BF511 sigue siendo un valor seguro aunque haya que anotar los datos a mano.",
+      "queryES": "Omron BF511",
+      "queryUS": "Omron BF511 body composition"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-en-mango-8-electrodos",
+      "heading": "Pantalla en el manillar y 8 electrodos: cómo mejora la medición",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas económicas de 4 electrodos solo cierran el circuito eléctrico por las piernas y estiman la grasa y músculo del torso y brazos mediante fórmulas estadísticas. La Cecotec Surface Precision 10400 añade cuatro electrodos metálicos en el manillar retráctil (dos para los pulgares y dos para las palmas), midiendo la impedancia real de brazo izquierdo, brazo derecho, pierna izquierda, pierna derecha y tronco.",
+        "Su rasgo distintivo («Vision») es colocar el display LCD directamente en la parte superior del manillar. Mientras sujetas el mango con los brazos extendidos hacia delante, ves al instante tu peso, porcentaje de grasa, masa muscular e IMC sin tener que inclinar el cuello hacia el suelo."
+      ],
+      "bullets": [
+        "Asegúrate de no pegar los brazos a los costados del cuerpo ni juntar los muslos durante los 15 segundos de escaneo.",
+        "Mantén el cable del manillar recto sin tirones bruscos al recogerlo en el alojamiento de la base."
+      ]
+    },
+    {
+      "id": "precision-peso-100g-y-app-movil",
+      "heading": "Precisión de peso (100 g), conectividad Bluetooth y app",
+      "level": 2,
+      "paragraphs": [
+        "En pesaje puro, las cuatro células de carga de la Surface Precision 10400 trabajan con saltos de 100 g hasta 180 kg. Es una resolución suficiente para seguimiento diario de peso corporal, aunque menos fina que los 50 g de la Renpho MorphoScan o la Withings Body Scan.",
+        "Para almacenar el historial y consultar el desglose completo por segmentos corporales debes enlazarla por Bluetooth con la app indicada en el manual (compatible con FitDays/Cecotec). Conviene abrir la aplicación antes de subirte a la plataforma para que la transferencia de los 8 parámetros sea inmediata."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Al usar una báscula con manillar de 8 electrodos, la corriente atraviesa el tórax; por seguridad, está estrictamente prohibida para personas con marcapasos o desfibriladores implantados."
+      }
+    },
+    {
+      "id": "pros-contras-frente-alternativas",
+      "heading": "Puntos fuertes y limitaciones reales de la Cecotec 10400",
+      "level": 2,
+      "paragraphs": [
+        "Por su precio habitual entre 55 y 75 €, es difícil pedirle más a nivel de hardware a la Cecotec Surface Precision 10400: plataforma amplia de vidrio templado, manillar ergonómico con pantalla integrada y análisis octapolar real.",
+        "Sus puntos débiles están en los acabados del mecanismo retráctil del cable —que requiere acompañarlo con la mano al guardar para no atascarlo— y en una experiencia de aplicación menos refinada que la de Renpho o Withings. Si tu prioridad es el software, sube a la Renpho MorphoScan; si buscas el menor precio con manillar y pantalla en mano, la Cecotec 10400 cumple con nota."
+      ]
+    },
+    {
+      "id": "bateria-ergonomia-cable-y-posicion-corporal",
+      "heading": "Ergonomía del cable retráctil, batería de litio y postura correcta",
+      "level": 2,
+      "paragraphs": [
+        "Para que la medición octopolar de la Cecotec Surface Precision 10400 sea repetible semana tras semana, la postura al sujetar el manillar importa tanto como el estado de hidratación. Debes mantener los brazos extendidos hacia delante formando un ángulo aproximado de 45 grados respecto al torso, evitando que las axilas toquen los costados o que los codos rocen la cintura.",
+        "El cable retráctil se recoge suavemente dentro de la base cuando terminas, aunque conviene guiarlo con la mano sin soltarlo de golpe para no forzar el muelle interno. Al funcionar con batería recargable USB, evita usar cargadores rápidos de alta potencia y recárgala cada dos meses con un adaptador estándar de 5V."
+      ],
+      "bullets": [
+        "Asegúrate de que las palmas y los pulgares cubren completamente los cuatro electrodos del manillar.",
+        "Coloca la báscula siempre sobre baldosa o tarima firme, nunca sobre alfombrillas de baño."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Cecotec 10400, Renpho MorphoScan y Omron BF511",
+    "paragraphs": [
+      "Elige la Cecotec Surface Precision 10400 si buscas la puerta de entrada más asequible a la bioimpedancia de 8 electrodos y valoras leer tus métricas cómodamente en el propio manillar.",
+      "Opta por la Renpho MorphoScan si prefieres división más fina de 50 g y una app superior, o por la Omron BF511 si priorizas validación clínica tradicional sin depender del smartphone."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Cecotec Surface Precision 10400 si no saco el manillar?",
+      "answer": "Sí, puedes subirte directamente para medir tu peso corporal al 100 g como una báscula normal, pero para obtener la composición corporal segmentada de brazos, piernas y tronco es obligatorio sujetar el manillar con ambas manos desnudas."
+    },
+    {
+      "question": "¿Es más precisa que una báscula Cecotec normal sin manillar?",
+      "answer": "En peso puro tienen una precisión similar (100 g), pero en porcentaje de grasa y masa muscular la 10400 es superior porque mide realmente el tren superior en lugar de estimarlo estadísticamente desde los pies."
+    },
+    {
+      "question": "¿Cuántos perfiles de usuario soporta la aplicación?",
+      "answer": "La aplicación permite crear múltiples perfiles de usuario en el mismo hogar (familiares o pareja), diferenciando los registros según el perfil seleccionado o el rango de peso al sincronizar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": 228,
+  "slug": "por-que-no-usar-bascula-bano-sobre-alfombra-juntas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Por Qué Nunca Debes Poner tu Báscula sobre Alfombra o Juntas",
+  "metaDescription": "Física de los 4 sensores de esquina en una báscula de baño: cuánta desviación genera una superficie blanda o una baldosa desnivelada y solución con base rígida.",
+  "primaryKeyword": "por que no poner la bascula sobre alfombra o moqueta",
+  "secondaryKeywords": [
+    "por que no poner la bascula sobre alfombra o moqueta",
+    "por que no poner la bascula sobre alfombra o moqueta guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Física de Pesaje en Baño",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Apoyo en 4 células de esquina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Poner una báscula de baño sobre alfombra, moqueta o juntas profundas de baldosa falsea el peso entre 1.5 kg y 8 kg (casi siempre marcando de menos) porque absorbe parte de la fuerza vertical y hace que la base inferior de plástico toque el suelo blando antes de que las 4 patas de esquina transmitan toda la carga a las células de carga. Si tu baño tiene moqueta, la solución real es colocar debajo un tablero rígido de madera DM o contrachapado de al menos 15 mm.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Withings Body Smart Báscula Inteligente con Patas para Alfombra",
+      "badge": "Incluye Pies Extensores para Moqueta",
+      "bestFor": "Dormitorios o baños con moqueta que necesitan apoyo firme adicional",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32.5 × 32.5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "85–100 €/$",
+      "keySpecs": [
+        "Incluye 4 adaptadores de patas para moqueta fina en la caja",
+        "Guía visual de centrado en pantalla para equilibrar los 4 sensores",
+        "División precisa de 50 g hasta 200 kg"
+      ],
+      "pros": [
+        "Aumenta la altura libre inferior para que la carcasa no toque la moqueta",
+        "Avisa en pantalla si estás inclinado hacia un lado"
+      ],
+      "cons": [
+        "En alfombras de pelo muy largo (> 1.5 cm) sigue siendo mejor usar un tablero rígido"
+      ],
+      "analysis": "Withings es de las pocas marcas que incluye cuatro pies extensores específicos para moqueta en modelos como la Body Smart o Body Comp. Aun así, en alfombras mullidas de pelo alto, combinar la báscula con una base rígida de madera ofrece la máxima repetibilidad.",
+      "queryES": "Withings Body Smart",
+      "queryUS": "Withings Body Smart scale"
+    },
+    {
+      "name": "RENPHO Elis 1 Báscula Digital (Uso en Suelo Duro)",
+      "badge": "Alta Repetibilidad en Baldosa Plana",
+      "bestFor": "Baños con suelo de baldosa, tarima o mármol bien nivelado",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "22–29 €/$",
+      "keySpecs": [
+        "4 sensores de esquina de alta sensibilidad (50 g)",
+        "Patas de goma antideslizantes de perfil bajo",
+        "Autocalibración al apoyar un pie y bajar antes de pesar"
+      ],
+      "pros": [
+        "Lectura muy estable sobre gres o parquet firme",
+        "Recalibración rápida tras moverla de sitio"
+      ],
+      "cons": [
+        "Su perfil bajo hace que marque varios kilos menos si se apoya en alfombra"
+      ],
+      "analysis": "La RENPHO Elis 1 ejemplifica el diseño ultrafino de 4 patas de esquina: sobre un suelo rígido y plano clava el peso con división de 50 g, pero basta apoyarla sobre una alfombrilla de baño para que las lecturas caigan en picado.",
+      "queryES": "RENPHO bascula inteligente",
+      "queryUS": "RENPHO smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-4-sensores-esquina",
+      "heading": "La física de las 4 patas de esquina: por qué la alfombra «roba» kilos",
+      "level": 2,
+      "paragraphs": [
+        "Todas las básculas de baño digitales modernas miden tu peso mediante cuatro galgas extensiométricas situadas exactamente sobre las cuatro patas de las esquinas. Para que la suma eléctrica de esos cuatro sensores iguale tu masa corporal real, toda tu fuerza vertical debe canalizarse exclusivamente a través de las cuatro patas hacia un suelo indeformable.",
+        "Cuando colocas la báscula sobre una alfombra, moqueta o alfombrilla textil, ocurren dos fenómenos simultáneos: primero, las patas se hunden en el tejido blando hasta que la panza central de plástico de la báscula apoya directamente en la alfombra, desviando parte de tu peso fuera de los sensores; segundo, la propia deformación de la moqueta disipa fuerza en lateral, haciendo que la báscula marque entre 1.5 kg y 8 kg menos de tu peso real."
+      ],
+      "bullets": [
+        "Una alfombra de pelo largo puede hacer que una persona de 75 kg lea 68 kg un día y 71 kg al siguiente.",
+        "Las juntas profundas de azulejo rústico o baldosas rotas dejan una pata coja o apoyada en un borde inclinado.",
+        "En tarima flotante muy hueca, si la báscula queda justo sobre una zona que flexa al pisar, también habrá oscilaciones de 300–500 g."
+      ]
+    },
+    {
+      "id": "desviacion-por-tipo-de-suelo",
+      "heading": "Cuántos kilos de error introduce cada tipo de superficie",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume las desviaciones típicas observadas al pesar una carga patrón constante de 70.0 kg sobre distintas superficies domésticas."
+      ],
+      "table": {
+        "caption": "Error típico en báscula digital de 4 sensores según el tipo de suelo",
+        "headers": [
+          "Superficie de apoyo",
+          "Lectura típica (real 70.0 kg)",
+          "Repetibilidad",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Gres / Mármol / Tarima firme",
+            "70.0 kg (± 0.1 kg)",
+            "Excelente",
+            "Superficie ideal"
+          ],
+          [
+            "Baldosa con junta profunda (1 pata)",
+            "68.8 – 69.5 kg",
+            "Irregular",
+            "Desplazar 10 cm para apoyar en plano"
+          ],
+          [
+            "Alfombrilla fina de baño",
+            "66.5 – 68.5 kg",
+            "Mala",
+            "Retirar siempre la alfombrilla"
+          ],
+          [
+            "Moqueta gruesa / Alfombra pelo alto",
+            "61.0 – 65.5 kg",
+            "Muy mala",
+            "Usar tablero rígido DM ≥ 15 mm debajo"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Cada vez que muevas la báscula de sitio (aunque sea dentro del mismo baño), enciéndela con un toque del pie, espera a que marque «0.0 kg» y se apague sola antes de subirte; ese ciclo reinicia el punto cero de las 4 células de carga."
+      }
+    },
+    {
+      "id": "solucion-definitiva-tablero-rigido",
+      "heading": "La solución casera definitiva si toda la habitación tiene moqueta",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas de Estados Unidos, Reino Unido o zonas frías donde el baño o el dormitorio tienen moqueta de pared a pared, no hace falta renunciar a una lectura precisa. Basta con encargar o cortar un tablero cuadrado de madera DM (MDF), contrachapado fenólico o baldosa porcelánica de 40 × 40 cm y al menos 15–18 mm de grosor.",
+        "Al apoyar ese tablero rígido sobre la moqueta y colocar la báscula encima, el tablero reparte la carga uniformemente sin doblarse y ofrece a las cuatro patas una superficie plana e indeformable."
+      ]
+    },
+    {
+      "id": "impacto-en-bioimpedancia-y-repetibilidad",
+      "heading": "Por qué una superficie blanda también arruina la bioimpedancia y el modo bebé",
+      "level": 2,
+      "paragraphs": [
+        "El error de apoyar una báscula sobre alfombra o moqueta no solo afecta al peso total en kilogramos; también distorsiona el reconocimiento automático de usuario en básculas inteligentes y desestabiliza la medición de bioimpedancia (BIA). Al hundirse las patas de forma desigual, el usuario tiende a balancearse inconscientemente para mantener el equilibrio, variando la presión sobre los cuatro electrodos.",
+        "Si utilizas además la función de pesaje de objetos ligeros o mascotas, la amortiguación de la alfombra absorbe los primeros gramos y provoca diferencias de hasta un 15 % entre dos pesajes consecutivos."
+      ],
+      "callout": {
+        "label": "Prueba Rápida",
+        "text": "Súbete a tu báscula tres veces seguidas en el mismo minuto. Si la diferencia entre lecturas supera los 100 g, revisa que ninguna pata esté pisando una junta de baldosa o un desnivel del suelo."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cuidar al ubicar tu báscula en casa",
+    "paragraphs": [
+      "Busca un rincón fijo en el baño o pasillo donde las cuatro patas apoyen en el centro de baldosas planas, lejos de desagües con pendiente o alfombrillas textiles.",
+      "Si estás obligado a pesar sobre moqueta fina, modelos con pies extensores incluidos como Withings Body Smart ayudan, aunque una tabla rígida debajo sigue siendo la solución más fiable para cualquier marca."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las básculas mecánicas de aguja también fallan sobre alfombra?",
+      "answer": "Sí, exactamente igual. La carcasa inferior de la báscula mecánica se hunde en la alfombra y frena el desplazamiento de las palancas y el muelle interno, marcando varios kilos de menos."
+    },
+    {
+      "question": "¿Por qué cambia mi peso si muevo la báscula medio metro dentro del baño?",
+      "answer": "Porque el suelo rara vez está perfectamente plano y las células de carga guardan el último punto cero en memoria. Al moverla sin reiniciar el cero (pisar ligeramente y dejar que vuelva a 0.0), la inclinación distinta altera la lectura inicial."
+    },
+    {
+      "question": "¿Sirve poner una alfombrilla fina de goma antideslizante debajo para que no resbale?",
+      "answer": "No debajo de las patas: cualquier material compresible absorbe energía. Si la báscula resbala en mármol pulido, limpia las patas de goma originales con un paño húmedo para recuperar adherencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

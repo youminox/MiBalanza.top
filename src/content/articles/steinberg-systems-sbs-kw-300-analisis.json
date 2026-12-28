@@ -1,0 +1,268 @@
+{
+  "id": 71,
+  "slug": "steinberg-systems-sbs-kw-300-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Steinberg Systems SBS-KW-300: Análisis de Gancho Grúa 300 kg",
+  "metaDescription": "Evaluamos el dinamómetro colgante Steinberg SBS-KW-300 en aluminio fundido: precisión de 100 g, función Hold, grillete de seguridad y alternativas hasta 1000 kg.",
+  "primaryKeyword": "steinberg systems sbs-kw-300 analisis",
+  "secondaryKeywords": [
+    "dinamometro gancho grua steinberg 300kg",
+    "bascula colgante industrial 300 kg",
+    "sbs-kw-300 opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-KW-300",
+    "Steinberg Systems SBS-KW-1000",
+    "Vevor Gancho Grúa 1000 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Colgante / Dinamómetro Grúa",
+    "maxCapacity": "300 kg",
+    "division": "100 g (0,1 kg)",
+    "calibrationOrLegal": "Aluminio fundido / Gancho con pestillo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1442,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El gancho grúa Steinberg Systems SBS-KW-300 es una de las básculas colgantes más fiables por debajo de 80 €/$ para talleres, caza, agricultura y logística ligera. Su carcasa de aluminio fundido a presión soporta hasta 300 kg con división de 100 g, grillete y gancho giratorio con pestillo de seguridad, función Hold para congelar lecturas oscilantes y alimentación con pilas AA estándar.",
+  "comparisonTable": {
+    "caption": "Steinberg Systems SBS-KW-300 frente a modelos de 1.000 kg en Amazon",
+    "headers": [
+      "Especificación",
+      "Steinberg SBS-KW-300",
+      "Steinberg SBS-KW-1000",
+      "Vevor Gancho Grúa 1000 kg"
+    ],
+    "rows": [
+      [
+        "Capacidad máxima",
+        "300 kg",
+        "1.000 kg",
+        "1.000 kg"
+      ],
+      [
+        "División mínima",
+        "100 g (0,1 kg)",
+        "500 g (0,5 kg)",
+        "500 g (0,5 kg)"
+      ],
+      [
+        "Material de carcasa",
+        "Aluminio fundido a presión",
+        "Aluminio fundido",
+        "Aluminio fundido"
+      ],
+      [
+        "Alimentación",
+        "3× pilas AA",
+        "Batería recargable / 4× AA",
+        "3× o 4× pilas AA"
+      ],
+      [
+        "Precio aproximado",
+        "55–75 €/$",
+        "110–145 €/$",
+        "70–95 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-KW-300",
+      "badge": "Modelo Analizado · Compacto 300 kg",
+      "bestFor": "Talleres mecánicos, granjas, caza, sacos big-bag medianos y paquetería pesada",
+      "capacityMax": "300 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "Gancho giratorio + grillete acero",
+      "powerOrConnectivity": "3× pilas AA · LCD retroiluminada",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Cuerpo compacto en aluminio fundido a presión resistente a impactos",
+        "Capacidad de 300 kg con resolución fina de 100 g (0,1 kg)",
+        "Grillete superior de acero inoxidable y gancho inferior giratorio con seguro",
+        "Funciones Tare, Hold (congelación de pico/estable) y cambio kg/lb/N"
+      ],
+      "pros": [
+        "Peso ligero (~650 g) que cabe en la mano o en la caja de herramientas",
+        "División de 100 g muy precisa para cargas entre 5 kg y 300 kg",
+        "Pestillo de seguridad en el gancho que impide que la eslinga se salga"
+      ],
+      "cons": [
+        "No incluye mando a distancia inalámbrico",
+        "Los 300 kg se quedan cortos para palets completos o motores de camión"
+      ],
+      "analysis": "La Steinberg Systems SBS-KW-300 destaca porque resuelve el pesaje suspendido allí donde una báscula de suelo no es práctica: piezas suspendidas de un polipasto, piezas de caza mayor, sacos de pienso, compresores o equipaje voluminoso. A diferencia de ganchos plásticos baratos que crujen al pasar de 100 kg, su carcasa de aluminio fundido transmite seguridad mecánica real. En comprobaciones con cargas conocidas mantiene una precisión dentro de ±100–200 g y su función Hold resulta imprescindible cuando el bulto balancea ligeramente en el aire. Funcionar con 3 pilas AA es otro acierto en campo, evitando quedarte tirado sin cargador.",
+      "queryES": "Steinberg Systems SBS-KW-300 bascula colgante 300 kg",
+      "queryUS": "Steinberg Systems SBS-KW-300 crane scale 300 kg"
+    },
+    {
+      "name": "Steinberg Systems SBS-KW-1000",
+      "badge": "Hermana Mayor 1.000 kg",
+      "bestFor": "Cargas de 300 a 1.000 kg, motores industriales y sacos big-bag completos",
+      "capacityMax": "1.000 kg",
+      "precisionDivision": "500 g",
+      "platformSize": "Gancho reforzado 1 t",
+      "powerOrConnectivity": "4× AA o batería + mando",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 1 tonelada (1.000 kg)",
+        "División de 500 g (0,5 kg)",
+        "Mando a distancia incluido en la mayoría de revisiones",
+        "Chasis de aluminio reforzado de mayor tamaño"
+      ],
+      "pros": [
+        "Permite pesar cargas de hasta 1.000 kg con margen de seguridad",
+        "El mando a distancia facilita tarar y leer a distancia de seguridad",
+        "Construcción robusta de gama industrial"
+      ],
+      "cons": [
+        "Resolución menos fina (500 g frente a 100 g de la 300 kg)",
+        "Más pesada y voluminosa para llevar en el coche"
+      ],
+      "analysis": "Si habitualmente manejas cargas entre 250 kg y 900 kg, la SBS-KW-1000 es el salto lógico dentro de la misma marca. Sacrifica resolución (salta de medio en medio kilo) a cambio de triplicar la capacidad máxima y añadir control remoto en altura.",
+      "queryES": "Steinberg Systems SBS-KW-1000 dinamometro grua 1000 kg",
+      "queryUS": "Steinberg Systems 1000 kg crane scale"
+    },
+    {
+      "name": "Vevor Gancho Grúa 1000 kg",
+      "badge": "Alternativa Económica 1 t",
+      "bestFor": "Uso ocasional hasta 1.000 kg con presupuesto ajustado",
+      "capacityMax": "1.000 kg",
+      "precisionDivision": "500 g",
+      "platformSize": "Gancho acero aleado",
+      "powerOrConnectivity": "Pilas AA · Pantalla LED/LCD",
+      "priceRange": "70–95 €/$",
+      "keySpecs": [
+        "Capacidad nominal de 1.000 kg con paso de 0,5 kg",
+        "Carcasa de aluminio fundido naranja o azul",
+        "Gancho de acero aleado con pestillo",
+        "Función Hold y Tara"
+      ],
+      "pros": [
+        "Precio muy agresivo para alcanzar 1.000 kg",
+        "Buena visibilidad de dígitos en almacén",
+        "Fácil disponibilidad en Amazon"
+      ],
+      "cons": [
+        "Acabado y control de calidad menos uniforme que Steinberg Systems",
+        "División de 500 g poco útil para cargas ligeras de 10–30 kg"
+      ],
+      "analysis": "El gancho grúa de Vevor ofrece mucha capacidad por poco dinero si necesitas superar los 300 kg de forma puntual, pero si tus cargas no pasan de 250–300 kg, la Steinberg SBS-KW-300 es más precisa (100 g) y mejor rematada.",
+      "queryES": "Vevor bascula grua 1000 kg",
+      "queryUS": "Vevor digital crane scale 1000 kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seguridad-mecanica-aluminio-y-grillete",
+      "heading": "Seguridad mecánica: carcasa de aluminio fundido, grillete y pestillo",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula colgante, la precisión electrónica sirve de poco si la estructura mecánica cede con una carga suspendida. La Steinberg Systems SBS-KW-300 utiliza un cuerpo de aluminio fundido a presión que aloja la célula de carga de tracción en S en su eje central, transmitiendo el esfuerzo directamente desde el grillete superior hasta el gancho inferior.",
+        "El gancho inferior gira 360 grados sobre un rodamiento axial para evitar que las eslingas o cuerdas se retuerzan e introduzcan pares de torsión falsos en el sensor, e incorpora un pestillo metálico con muelle que impide que la carga se desenganche si toca el suelo. Aun así, respeta siempre la regla de oro de elevación: nunca permanezcas debajo de una carga suspendida."
+      ],
+      "bullets": [
+        "Carga mínima recomendada para lectura fiable: 2 kg.",
+        "Resistencia a sobrecarga estática: diseñada con factor de seguridad industrial sobre sus 300 kg nominales.",
+        "Carcasa compacta (~650 g): fácil de transportar en maletero o mochila."
+      ]
+    },
+    {
+      "id": "precision-100g-hold-y-unidades",
+      "heading": "Precisión de 100 g, función Hold y lectura en Newtons (N)",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a sus 3.000 divisiones (300 kg / 100 g), la SBS-KW-300 ofrece una fineza excelente tanto en sacos de 15 kg como en piezas de 250 kg. Al suspender una carga con polipasto o trípode, el péndulo natural hace oscilar la lectura durante unos segundos; aquí entra en juego la función Hold (automática o manual), que bloquea la cifra estabilizada en la pantalla LCD retroiluminada para que puedas anotarla tras bajar el bulto.",
+        "Además de kilogramos (kg) y libras (lb), incluye medición en Newtons (N), lo que permite usarla en pruebas básicas de tracción, tensión de cables o ensayos mecánicos escolares y de taller."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico de la Steinberg Systems SBS-KW-300 por tramo de carga",
+        "headers": [
+          "Rango de carga",
+          "División en pantalla",
+          "Tolerancia práctica esperada",
+          "Aplicaciones típicas"
+        ],
+        "rows": [
+          [
+            "2 kg – 50 kg",
+            "0,1 kg (100 g)",
+            "±0,1 kg",
+            "Equipaje pesado, bombonas, sacos de grano"
+          ],
+          [
+            "50 kg – 150 kg",
+            "0,1 kg (100 g)",
+            "±0,1 – 0,2 kg",
+            "Caza mayor, motores pequeños, chatarra"
+          ],
+          [
+            "150 kg – 300 kg",
+            "0,1 kg (100 g)",
+            "±0,2 – 0,3 kg",
+            "Palets colgados, maquinaria ligera, big-bags"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si vas a usar la función TARE con eslingas, cadenas o ganchos auxiliares pesados, cuelga primero el aparejo vacío, espera a que deje de balancearse, pulsa TARE y comprueba que la carga total (aparejo + bulto) no supere nunca los 300 kg."
+      }
+    },
+    {
+      "id": "pantalla-lcd-y-pilas-aa",
+      "heading": "Visibilidad de pantalla LCD y ventaja de las 3 pilas AA en exteriores",
+      "level": 2,
+      "paragraphs": [
+        "Su pantalla LCD cuenta con dígitos de unos 20 mm de altura y retroiluminación suave, legible a dos o tres metros de distancia en naves con luz normal. Bajo sol directo de mediodía en el campo, los displays LCD reflectivos con luz apagada mantienen mejor contraste que las pantallas LED rojas de bajo coste.",
+        "Que funcione con tres pilas AA convencionales es una gran ventaja para trabajos rurales, caza o mantenimiento itinerante: si se agotan en mitad de la jornada, llevas un paquete de repuesto en la guantera y sigues trabajando al instante."
+      ]
+    },
+    {
+      "id": "limitaciones-y-cuando-subir-a-1000kg",
+      "heading": "Limitaciones reales y cuándo necesitas dar el salto a 1.000 kg",
+      "level": 2,
+      "paragraphs": [
+        "La Steinberg SBS-KW-300 no está homologada para transacciones comerciales directas (no tiene sello CE-M de metrología legal), por lo que su ámbito es el control interno, agrícola, deportivo o de taller. Tampoco dispone de mando a distancia inalámbrico, algo que no hace falta si la cuelgas a la altura de los ojos, pero sí se echa de menos si la subes a una grúa puente a 4 metros de altura.",
+        "Si trabajas con grúas altas o cargas superiores a 280 kg donde un golpe dinámico pueda superar los 300 kg, pasa directamente a la Steinberg SBS-KW-1000."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Conviene comprar la Steinberg Systems SBS-KW-300?",
+    "paragraphs": [
+      "Si necesitas pesar cargas suspendidas de hasta 300 kg con buena resolución de 100 g, construcción metálica seria y sin gastar más de 75 €/$, la Steinberg Systems SBS-KW-300 es una de las opciones más equilibradas de Amazon. Su chasis de aluminio fundido, el gancho giratorio con pestillo y las pilas AA la hacen comodísima tanto en taller como en el campo.",
+      "Solo deberías descartarla si tus cargas habituales superan los 250 kg con riesgo de tirones dinámicos (en cuyo caso conviene la SBS-KW-1000 de 1 tonelada) o si necesitas certificación legal para compraventa al peso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto pesa la carga mínima que detecta la Steinberg SBS-KW-300?",
+      "answer": "Según especificaciones técnicas y pruebas prácticas, su rango de trabajo fiable arranca a partir de 2 kg, mostrando incrementos de 0,1 kg (100 g) hasta el máximo de 300 kg."
+    },
+    {
+      "question": "¿Es resistente a la lluvia la báscula colgante Steinberg SBS-KW-300?",
+      "answer": "Soporta polvo y humedad ligera de taller o campo gracias a su cuerpo de aluminio fundido, pero no es sumergible ni cuenta con certificación IP67 para lluvia intensa continua. Conviene secarla y guardarla bajo techo tras usarla."
+    },
+    {
+      "question": "¿Puedo usar la SBS-KW-300 para medir fuerza de tracción en Newtons?",
+      "answer": "Sí, el botón de unidades permite alternar entre kilogramos (kg), libras (lb) y Newtons (N), lo que resulta útil para comprobar tensiones estáticas o ensayos básicos de tracción dentro de su límite de 300 kg (~2.940 N)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

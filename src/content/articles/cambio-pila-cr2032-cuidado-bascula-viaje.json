@@ -1,0 +1,162 @@
+{
+  "id": 202,
+  "slug": "cambio-pila-cr2032-cuidado-bascula-viaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Cambio de Pila CR2032 y Mantenimiento de tu Báscula de Viaje",
+  "metaDescription": "Cómo evitar que el botón se pulse accidentalmente dentro de la maleta agotando la pila y consejos de almacenamiento entre viajes.",
+  "primaryKeyword": "como cambiar pila cr2032 bascula de equipaje",
+  "secondaryKeywords": [
+    "como cambiar pila cr2032 bascula de equipaje",
+    "como cambiar pila cr2032 bascula de equipaje guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Beurer LS 20 Eco"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Equipaje y Viaje",
+    "maxCapacity": "50 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Pila de litio 3V CR2032 · Aislamiento en transporte"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 873,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la pila CR2032 de una báscula de equipaje, retira el tornillo pequeño de la tapa trasera con un destornillador Phillips PH0, extrae la pila gastada e inserta la nueva con el polo positivo (+) hacia arriba. Para evitar que la pila se agote dentro de la maleta por pulsaciones accidentales del botón de encendido, coloca una tira fina de plástico aislante entre la pila y el contacto (o retira la pila) cuando no viajes.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11",
+      "badge": "Estándar CR2032",
+      "bestFor": "Viajeros que buscan una báscula ligera de 50 kg fácil de mantener con pilas de botón estándar",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 3 cm",
+      "powerOrConnectivity": "1× pila CR2032 (3V)",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Compartimento trasero seguro con tornillo pequeño",
+        "Auto-apagado tras 60 segundos para ahorrar batería",
+        "Indicador 'Lo' en pantalla cuando baja de 2.6V",
+        "Correa desmontable de nylon resistente"
+      ],
+      "pros": [
+        "Las pilas CR2032 se consiguen en cualquier supermercado o farmacia del mundo",
+        "Cambio rápido en menos de un minuto"
+      ],
+      "cons": [
+        "El botón frontal sobresale ligeramente y puede pulsarse si va apretada en un bolsillo",
+        "Requiere destornillador fino para abrir la tapa"
+      ],
+      "analysis": "La Etekcity EL11 utiliza una única pila de litio CR2032 que, en uso normal, dura más de un año. El único motivo por el que suele agotarse antes de tiempo es guardarla suelta en un bolsillo exterior donde la ropa o un cargador mantienen presionado el botón de encendido durante el vuelo.",
+      "queryES": "Etekcity EL11 bascula equipaje",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-cambio-pila-cr2032",
+      "heading": "Cómo cambiar la pila CR2032 sin dañar las pestañas de plástico",
+      "level": 2,
+      "paragraphs": [
+        "La gran mayoría de básculas de equipaje digitales funcionan con una pila botón de litio de 3 voltios modelo CR2032 (en raras ocasiones CR2025, algo más fina). Por normativa de seguridad infantil, casi todas llevan un tornillo diminuto en la tapa trasera para impedir que un niño abra el compartimento.",
+        "Utiliza un destornillador de precisión Phillips #0 o #00 (evita cuchillos o puntas gruesas que redondean la cabeza del tornillo). Al levantar la tapa, fíjate en la orientación: en el 95 % de los modelos la cara lisa con el signo '+' y el código CR2032 queda mirando hacia arriba. Desliza la pila antigua haciendo palanca suave con un palillo de madera o plástico (no metálico para no cortocircuitarla) y encaja la nueva bajo la pestaña metálica lateral."
+      ],
+      "bullets": [
+        "No toques ambas caras de la pila nueva a la vez con los dedos grasos; sujétala por el canto.",
+        "Si la báscula muestra 'Lo' o la pantalla parpadea al encender la luz azul, cambia la pila antes del viaje."
+      ]
+    },
+    {
+      "id": "por-que-se-agota-dentro-de-la-maleta",
+      "heading": "El problema oculto: pulsaciones accidentales dentro del equipaje",
+      "level": 2,
+      "paragraphs": [
+        "Es una situación clásica: pesas tu maleta perfectamente en casa, metes la báscula en el bolsillo delantero antes de salir al aeropuerto y, diez días después en el hotel, la báscula está completamente muerta. El culpable casi siempre es el botón físico de encendido (ON/TARE).",
+        "Al comprimirse la maleta en la bodega del avión o en el maletero, algún objeto presiona el botón de la báscula de forma continua o repetida, manteniéndola encendida con retroiluminación hasta drenar los 220 mAh de la CR2032."
+      ],
+      "callout": {
+        "label": "Truco de Viajero Frecuente",
+        "text": "Si viajas una vez cada varios meses, recorta una pequeña lengüeta de plástico rígido (como el de un blíster) e insértala entre la pila CR2032 y el contacto metálico superior tras pesar en casa, dejando una pestaña fuera para tirar de ella en el hotel. O guárdala dentro de una funda rígida de gafas."
+      }
+    },
+    {
+      "id": "tabla-solucion-fallos-bascula-viaje",
+      "heading": "Diagnóstico rápido de errores frecuentes en pesamaletas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dar por averiada tu báscula de viaje al volver de vacaciones, revisa estos síntomas habituales en pantalla."
+      ],
+      "table": {
+        "caption": "Códigos de pantalla y soluciones rápidas en básculas de equipaje",
+        "headers": [
+          "Síntoma / Código",
+          "Causa probable",
+          "Solución"
+        ],
+        "rows": [
+          [
+            "'Lo' o pantalla tenue",
+            "Pila CR2032 por debajo de 2.6 V",
+            "Sustituir por pila CR2032 nueva de marca fiable"
+          ],
+          [
+            "'Err' o 'O-Ld'",
+            "Sobrecarga (> 50 kg) o tirón brusco",
+            "Bajar la maleta y levantar suavemente sin golpes"
+          ],
+          [
+            "'Unst' o no fija el peso",
+            "Balanceo al sujetar en el aire",
+            "Sujetar con ambas manos pegadas al cuerpo sin oscilar"
+          ],
+          [
+            "Marca 0.2 kg en vacío",
+            "Correa enrollada tirando del gancho",
+            "Encender con el gancho libre colgando en vertical"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-correa-y-almacenamiento",
+      "heading": "Cuidado de la correa textil y almacenamiento entre viajes",
+      "level": 2,
+      "paragraphs": [
+        "Revisa periódicamente las costuras de la correa de nylon y la hebilla metálica. Aunque una pila CR2032 de litio tiene una vida en estantería de hasta 8-10 años sin sulfatarse como las pilas alcalinas, si vas a guardar la báscula más de un año sin usar, retirarla por completo es la garantía absoluta de que no se descargará."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila CR2025 en lugar de una CR2032 en mi báscula?",
+      "answer": "Tienen el mismo diámetro (20 mm) y voltaje (3V), pero la CR2025 es más fina (2.5 mm frente a 3.2 mm). Aunque puede hacer contacto temporalmente en una emergencia, suele quedar floja y apagarse al mover la báscula, además de durar menos."
+    },
+    {
+      "question": "¿Cuánto dura normalmente una pila CR2032 en una báscula de equipaje?",
+      "answer": "Con un uso de 4 a 6 viajes al año (unos pocos minutos de encendido total), una pila CR2032 de buena calidad dura entre 18 y 24 meses siempre que no sufra pulsaciones accidentales en la maleta."
+    },
+    {
+      "question": "¿Qué hago si el tornillo de la tapa de la pila está pasado o bloqueado?",
+      "answer": "Coloca una banda elástica ancha entre la punta del destornillador PH0 y la cabeza del tornillo y presiona firme mientras giras despacio para ganar tracción sin romper la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

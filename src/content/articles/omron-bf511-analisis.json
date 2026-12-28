@@ -1,0 +1,267 @@
+{
+  "id": 173,
+  "slug": "omron-bf511-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Omron BF511 (8 Sensores): Análisis Clínico con Manillar",
+  "metaDescription": "Revisión de la Omron BF511 de cuerpo completo (pies y manos): por qué sigue siendo la favorita de consultas y hogares sin depender de apps móviles.",
+  "primaryKeyword": "omron bf511 analisis",
+  "secondaryKeywords": [
+    "bascula omron bf511 8 sensores",
+    "omron bf511 opiniones nutricionistas",
+    "omron bf511 manillar"
+  ],
+  "amazonBrandsModels": [
+    "Omron BF511",
+    "Tanita BC-545N",
+    "Omron Viva (HBF-222T)"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia 8 Electrodos",
+    "maxCapacity": "150 kg",
+    "division": "100 g (0,1 kg)",
+    "calibrationOrLegal": "Producto Sanitario CE · Pies + Manos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1318,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Omron BF511 es una de las básculas domésticas más fiables del mercado gracias a sus 8 sensores (4 en los pies y 4 en el manillar extensible), que miden el cuerpo completo en lugar de extrapolar el tronco desde las piernas. Aunque carece de Bluetooth/Wi-Fi y divide el peso de 100 en 100 g, su certificación como producto sanitario y su consistencia la mantienen como favorita de nutricionistas y deportistas.",
+  "comparisonTable": {
+    "caption": "Omron BF511 frente a Tanita BC-545N y Omron Viva (HBF-222T)",
+    "headers": [
+      "Especificación",
+      "Omron BF511",
+      "Tanita BC-545N",
+      "Omron Viva (HBF-222T)"
+    ],
+    "rows": [
+      [
+        "Sensores BIA",
+        "8 electrodos (pies + manillar)",
+        "8 electrodos segmentarios",
+        "4 electrodos (solo pies)"
+      ],
+      [
+        "Capacidad / División",
+        "150 kg / 100 g",
+        "150 kg / 100 g",
+        "150 kg / 100 g"
+      ],
+      [
+        "Conectividad / App",
+        "No (4 memorias locales)",
+        "No (5 memorias locales)",
+        "Sí (Bluetooth Omron Connect)"
+      ],
+      [
+        "Lectura segmentaria",
+        "No (global cuerpo completo)",
+        "Sí (brazos, piernas, tronco)",
+        "No (global)"
+      ],
+      [
+        "Precio aproximado",
+        "75–105 €/$",
+        "160–210 €/$",
+        "65–85 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Omron BF511 (8 Sensores con Manillar)",
+      "badge": "Modelo Analizado · Favorita Clínica",
+      "bestFor": "Consultas de nutrición, familias sin ganas de apps y deportistas con tren superior desarrollado",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 32,7 cm (con manillar retráctil)",
+      "powerOrConnectivity": "4× AA · Sin Bluetooth (4 perfiles + invitado)",
+      "priceRange": "75–105 €/$",
+      "keySpecs": [
+        "Medición de cuerpo completo mediante 8 electrodos (pies + manos)",
+        "Validada clínicamente como producto sanitario (CE 0197)",
+        "Mide peso, grasa corporal (%), músculo esquelético (%), grasa visceral, IMC y metabolismo basal",
+        "Apta para niños y adolescentes desde los 6 años"
+      ],
+      "pros": [
+        "Evita el sesgo de las básculas de 4 electrodos en personas con piernas finas y torso musculado",
+        "No depende de apps, cuentas en la nube ni actualizaciones de móvil",
+        "Muy duradera: funciona años con 4 pilas AA estándar"
+      ],
+      "cons": [
+        "Sin Bluetooth ni Wi-Fi: hay que apuntar los datos a mano si quieres gráficas",
+        "División de peso de 100 g en lugar de 50 g y cable retráctil que exige cuidado"
+      ],
+      "analysis": "Mientras casi toda la industria se ha volcado en básculas de vidrio Wi-Fi de 4 electrodos, la Omron BF511 sigue siendo un éxito rotundo en consultas de dietética y hogares por una razón puramente metrológica: añade un manillar con cuatro electrodos manuales. Al pasar la corriente de manos a pies y cerrar todo el circuito corporal, la estimación de grasa corporal y músculo esquelético es mucho más estable y representativa en todo tipo de morfologías.",
+      "queryES": "Omron BF511 bascula 8 sensores",
+      "queryUS": "Omron HBF-514C BF511 body composition monitor"
+    },
+    {
+      "name": "Tanita BC-545N (Segmentaria 8 Electrodos)",
+      "badge": "Alternativa Segmentaria Pro",
+      "bestFor": "Atletas y rehabilitaciones que necesitan medir brazo derecho vs izquierdo por separado",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 34 cm",
+      "powerOrConnectivity": "4× AA · Sin Bluetooth",
+      "priceRange": "160–210 €/$",
+      "keySpecs": [
+        "8 electrodos con análisis segmentario independiente (5 segmentos)",
+        "Pantalla a color integrada en el manillar retráctil",
+        "Mide grasa y masa muscular por cada brazo, pierna y tronco",
+        "Edad metabólica y valoración física"
+      ],
+      "pros": [
+        "Desglose detallado por extremidades útil en fisioterapia y culturismo",
+        "Calidad japonesa Tanita de referencia"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que la Omron BF511",
+        "Tampoco incluye conectividad Bluetooth"
+      ],
+      "analysis": "La Tanita BC-545N lleva el concepto del manillar un paso más allá al desglosar cada extremidad por separado. Es una maravilla técnica para fisioterapeutas o atletas avanzados, pero para la mayoría de usuarios la Omron BF511 ofrece una precisión global similar por la mitad de precio.",
+      "queryES": "Tanita BC-545N bascula segmentaria",
+      "queryUS": "Tanita BC-545N segmental scale"
+    },
+    {
+      "name": "Omron Viva (HBF-222T)",
+      "badge": "Alternativa Omron con App",
+      "bestFor": "Quienes prefieren diseño plano sin cable y sincronización automática con Omron Connect",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "28,5 × 28 cm",
+      "powerOrConnectivity": "Bluetooth (Omron Connect) · 4× AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Producto sanitario validado de la misma marca Omron",
+        "Conectividad Bluetooth con la app Omron Connect (Apple Salud / Google Fit)",
+        "Diseño plano de vidrio sin manillar ni cables",
+        "Reconocimiento automático de 4 usuarios"
+      ],
+      "pros": [
+        "Registra automáticamente tus pesajes en el teléfono",
+        "Más fácil de guardar bajo un mueble del baño"
+      ],
+      "cons": [
+        "Solo 4 electrodos en los pies (menor cobertura corporal que la BF511)",
+        "Plataforma algo más estrecha (28 cm)"
+      ],
+      "analysis": "Si confías en la validación clínica de Omron pero sabes que no vas a apuntar tus pesos en una libreta, la Omron Viva sacrifica el manillar de 8 sensores a cambio de comodidad Bluetooth y diseño plano.",
+      "queryES": "Omron Viva HBF-222T bascula bluetooth",
+      "queryUS": "Omron Viva smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-8-sensores-superan-a-4-sensores",
+      "heading": "Por qué los 8 sensores (pies y manos) reducen el error frente a básculas normales",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula inteligente convencional de 4 electrodos en los pies mide únicamente la impedancia de una pierna a la otra pasando por la pelvis. A partir de ese dato, asume estadísticamente cómo es el resto de tu cuerpo.",
+        "La Omron BF511 incorpora un manillar retráctil conectado por cable con otros cuatro electrodos metálicos para las palmas y los dedos. Al sujetarlo con los brazos extendidos a 90 grados respecto al cuerpo, la medición atraviesa piernas, tronco y brazos. En personas con mucha masa muscular en espalda y hombros o acumulación adiposa localizada en abdomen, esta lectura de cuerpo completo es mucho más realista."
+      ],
+      "bullets": [
+        "Mide porcentaje de grasa corporal, músculo esquelético y grasa visceral (niveles 1–30).",
+        "Calcula metabolismo basal (kcal) e IMC.",
+        "Validada para uso en niños desde los 6 años de edad."
+      ]
+    },
+    {
+      "id": "postura-correcta-con-el-manillar",
+      "heading": "Cómo usar el manillar correctamente para no falsear la medición",
+      "level": 2,
+      "paragraphs": [
+        "Al usar una báscula de 8 sensores, la postura de los brazos influye directamente en la resistencia eléctrica medida. Si pegas los codos a los costados del torso, la corriente eléctrica toma un atajo por las axilas y altera el resultado.",
+        "Debes subir descalzo, colocar los talones y plantas centrados en las placas metálicas de la base y sujetar firmemente el manillar con los brazos estirados horizontalmente hacia adelante formando un ángulo de 90 grados con tu tronco, sin doblar las rodillas."
+      ],
+      "callout": {
+        "label": "Consejo Clínico",
+        "text": "Tira del manillar con suavidad sin dar tirones bruscos al cable retráctil y vuelve a enrollarlo acompañándolo con la mano al terminar. El desgaste del cable tras años de tirones es prácticamente la única avería común en este modelo."
+      }
+    },
+    {
+      "id": "sin-bluetooth-ni-apps-ventaja-o-desventaja",
+      "heading": "Sin Bluetooth ni Wi-Fi: por qué muchos nutricionistas lo prefieren así",
+      "level": 2,
+      "paragraphs": [
+        "Para un usuario acostumbrado a gráficas automáticas en el móvil, no tener Bluetooth puede parecer un paso atrás. De hecho, en la BF511 guardas tu altura, edad y sexo en uno de los 4 botones de memoria (1–4) y ves los resultados directamente en la pantalla del manillar.",
+        "Sin embargo, en consultas médicas o para personas mayores que no quieren emparejar teléfonos ni lidiar con apps que dejan de funcionar tras una actualización de iOS o Android, encender, pulsar tu número y leer el dato en 6 segundos resulta imbatible."
+      ]
+    },
+    {
+      "id": "precision-peso-100g-y-durabilidad",
+      "heading": "División de 100 g, 4 pilas AA y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "Como báscula de peso simple, la Omron BF511 trabaja con incrementos de 100 g (0,1 kg) hasta 150 kg, algo menos fina que los 50 g de Withings o Xiaomi S400, pero totalmente suficiente para seguimiento de salud y composición corporal.",
+        "Utiliza 4 pilas AA estándar alojadas en la base inferior que suelen durar más de un año con uso diario."
+      ],
+      "table": {
+        "caption": "Fortalezas y compromisos reales de la Omron BF511",
+        "headers": [
+          "Aspecto",
+          "Comportamiento",
+          "Impacto para el usuario"
+        ],
+        "rows": [
+          [
+            "Precisión BIA (8 sensores)",
+            "Sobresaliente",
+            "Captura tren superior e inferior sin atajos"
+          ],
+          [
+            "Conectividad móvil",
+            "Inexistente",
+            "Registro manual en papel o app externa"
+          ],
+          [
+            "División de peso",
+            "100 g",
+            "Menos fina que modelos de 50 g"
+          ],
+          [
+            "Certificación sanitaria",
+            "Sí (CE 0197)",
+            "Respaldo clínico para dietistas y familias"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿para quién es la Omron BF511?",
+    "paragraphs": [
+      "La Omron BF511 es la mejor compra por debajo de 100 euros si priorizas la fiabilidad de la bioimpedancia de cuerpo completo (8 sensores) por encima de la comodidad de sincronizar automáticamente con el teléfono.",
+      "Si prefieres una báscula que envíe tus datos por Wi-Fi o Bluetooth a Apple Salud y Google Fit sin tocar un botón, elige la Eufy Smart Scale P3 o la Xiaomi S400. Si en cambio buscas un instrumento de consulta sólido, validado como producto sanitario y libre de obsolescencia de software, la Omron BF511 sigue siendo una apuesta ganadora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Omron BF511 puede usarse con marcapasos?",
+      "answer": "No. Al igual que cualquier analizador de bioimpedancia, está contraindicada para personas con marcapasos u otros implantes médicos electrónicos debido a la microcorriente que recorre el cuerpo entre manos y pies."
+    },
+    {
+      "question": "¿Cómo se enciende la Omron BF511 antes de pesarse?",
+      "answer": "Pulsa el interruptor de encendido en el cuerpo del manillar (no es de encendido automático al pisar como las básculas de vidrio), selecciona tu botón de memoria (1–4) o modo invitado y espera a que muestre '0.0 kg' antes de subir."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre la Omron BF511 azul y la turquesa?",
+      "answer": "Ninguna a nivel técnico o de sensores; únicamente cambia el color de la carcasa plástica del conjunto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

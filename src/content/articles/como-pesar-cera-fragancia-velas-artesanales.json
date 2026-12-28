@@ -1,0 +1,188 @@
+{
+  "id": 274,
+  "slug": "como-pesar-cera-fragancia-velas-artesanales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Pesar Cera y Porcentaje de Fragancia en Velas Artesanales",
+  "metaDescription": "Fórmula exacta para calcular y pesar cera de soja y aceites aromáticos (6% a 10%) al gramo sobre balanza de cocina o 0.1 g sin desperdicio.",
+  "primaryKeyword": "como pesar cera y fragancia para velas artesanales",
+  "secondaryKeywords": [
+    "como pesar cera y fragancia para velas artesanales",
+    "como pesar cera y fragancia para velas artesanales guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Fuzion 500g x 0.01g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Artesanía y Velas",
+    "maxCapacity": "500 g – 2000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Cálculo de carga aromática 6–10 %"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1183,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar cera de soja y aceites aromáticos con exactitud en velas artesanales, nunca midas la fragancia por volumen ni añadas el porcentaje 'por encima' sin descontarlo de la capacidad del envase. Calcula primero el peso total neto (cera + fragancia = 100 %) según el volumen de tu vaso y pesa la esencia en una balanza de 0.1 g (o 0.01 g para lotes pequeños) para mantener cargas seguras entre el 6 % y el 10 %.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Balanza Digital de Precisión 2000 g × 0.1 g (Estilo Barista/Taller)",
+      "badge": "Resolución Ideal para Lotes de Velas",
+      "bestFor": "Pesar tanto el jarro con 400 g de cera fundida como los 12 o 24 g exactos de aceite aromático en el mismo plato",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "13 × 13 cm",
+      "powerOrConnectivity": "USB-C o pilas AAA",
+      "priceRange": "18–35 €/$",
+      "keySpecs": [
+        "Resolución de 0.1 g suficiente para fragancias y colorantes",
+        "Capacidad de 2 kg que soporta ollas o jarras de fundición medianas",
+        "Alfombrilla de silicona que protege el sensor del calor de la cera"
+      ],
+      "pros": [
+        "Evita tener que usar dos balanzas distintas para cera y esencia",
+        "Fácil de limpiar si caen gotas de cera o aceite"
+      ],
+      "cons": [
+        "Siempre requiere aislante térmico debajo de la jarra caliente"
+      ],
+      "analysis": "Una báscula de cocina estándar de 1 g pierde demasiada precisión al pesar 6 gramos de fragancia para una vela pequeña de 100 g. Una balanza de 2000 g × 0.1 g con alfombrilla térmica te resuelve todo el proceso en un solo equipo.",
+      "queryES": "balanza precision 2000g 0.1g cocina",
+      "queryUS": "digital scale 2000g 0.1g candle making"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-matematica-carga-fragancia",
+      "heading": "La fórmula correcta: porcentaje sobre el total frente a porcentaje añadido",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al empezar a hacer velas de soja o parafina es calcular la fragancia 'sobre la marcha'. Si tu vaso admite 200 gramos de mezcla total y quieres una carga aromática del 8 %, tienes dos maneras de calcularlo, y confundirlas cambia la textura final de la vela.",
+        "En formulación profesional, el peso total de la vela (cera + fragancia) representa el 100 %. Por tanto, para 200 g totales al 8 %: divides 200 entre 1.08 (si calculas como añadido) o multiplicas directamente 200 × 0.08 = 16 g de fragancia y 200 - 16 = 184 g de cera. Este segundo método (base total 100 %) garantiza que la vela nunca rebose del tarro."
+      ],
+      "table": {
+        "caption": "Tabla rápida de cera y fragancia al 8 % y 10 % según peso neto del vaso",
+        "headers": [
+          "Capacidad Neta del Vaso",
+          "Cera al 8 %",
+          "Fragancia al 8 %",
+          "Cera al 10 %",
+          "Fragancia al 10 %"
+        ],
+        "rows": [
+          [
+            "100 g",
+            "92.0 g",
+            "8.0 g",
+            "90.0 g",
+            "10.0 g"
+          ],
+          [
+            "150 g",
+            "138.0 g",
+            "12.0 g",
+            "135.0 g",
+            "15.0 g"
+          ],
+          [
+            "200 g",
+            "184.0 g",
+            "16.0 g",
+            "180.0 g",
+            "20.0 g"
+          ],
+          [
+            "300 g",
+            "276.0 g",
+            "24.0 g",
+            "270.0 g",
+            "30.0 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-pesar-en-gramos-y-no-mililitros",
+      "heading": "Por qué nunca debes medir la fragancia en mililitros o gotas",
+      "level": 2,
+      "paragraphs": [
+        "Cada aceite aromático tiene una densidad distinta según su composición química: los aceites cítricos suelen ser más ligeros (~0.85 g/ml) mientras que las notas amaderadas, de vainilla o especias superan fácilmente los 1.02 g/ml. Medir '10 ml' con una pipeta no equivale a 10 gramos.",
+        "Además, el agua y la cera también tienen densidades diferentes (la cera sólida de soja ocupa más volumen que el agua para el mismo peso). Trabajar 100 % en gramos sobre una balanza digital es la única forma de repetir lotes exactamente iguales y evitar exudación de aceite en la superficie."
+      ],
+      "callout": {
+        "label": "Consejo de Seguridad",
+        "text": "Respeta siempre el límite máximo de fragancia indicado por el fabricante de tu cera (normalmente 8–10 % en soja C3 o Kerasoy). Superar ese porcentaje por un error de pesaje provoca que el aceite no se ligue y sude sobre la vela, creando riesgo de inflamación en la superficie."
+      }
+    },
+    {
+      "id": "como-calcular-capacidad-real-de-tu-vaso",
+      "heading": "Truco del agua para saber cuántos gramos de cera caben en un tarro nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando estrenas un envase de vidrio o cerámica, coloca el vaso vacío sobre la balanza, pulsa TARE y llénalo de agua hasta la altura exacta donde quieres que llegue la cera (dejando 1–1.5 cm libres hasta el borde). Anota el peso del agua en gramos.",
+        "Como la cera fundida es menos densa que el agua (alrededor de 0.86 a 0.90 g/ml), multiplica ese peso de agua por 0.86. El resultado te dará el peso total aproximado de mezcla (cera + fragancia) que llenará el vaso a la altura perfecta."
+      ]
+    },
+    {
+      "id": "proteccion-termica-y-limpieza-balanza",
+      "heading": "Cómo proteger tu balanza del calor de la cera fundida y las esencias",
+      "level": 2,
+      "paragraphs": [
+        "Al añadir la fragancia a la cera fundida (habitualmente entre 65 °C y 80 °C según el tipo de cera), la jarra de acero o vidrio está caliente. Si apoyas esa jarra directamente sobre una balanza de plástico, el calor deformará la carcasa y provocará deriva térmica en la célula de carga.",
+        "Coloca siempre una alfombrilla de silicona o un posavasos de corcho encima del plato antes de encender o pulsar TARE. Por otro lado, los aceites aromáticos concentrados disuelven plásticos ABS y borran la pintura de los botones: pesa la fragancia en un vasito de vidrio pequeño (de chupito) y limpia cualquier gota derramada de inmediato."
+      ],
+      "bullets": [
+        "Pesa siempre las escamas de cera en sólido primero; si necesitas ajustar tras fundir, usa tapete térmico.",
+        "Para pigmentos en polvo o micas (0.1–0.5 g), emplea una miligramera auxiliar de 0.01 g.",
+        "Cubre la báscula con film transparente fino si trabajas con tintes líquidos difíciles de limpiar."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-pesar-velas",
+      "heading": "Errores habituales que arruinan la combustión por mal pesaje",
+      "level": 2,
+      "paragraphs": [
+        "Además de pasarse con la fragancia, un fallo común es olvidarse de tarar el peso del vaso de cristal antes de verter o confundir la escala de gramos con onzas (oz) al seguir recetas anglosajonas.",
+        "Verifica siempre que en pantalla aparezca la letra 'g' antes de empezar y anota tus fórmulas exactas en una libreta junto al diámetro de mecha utilizado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir según tu volumen de producción de velas",
+    "paragraphs": [
+      "Si haces velas de regalo en casa o lotes de 1 a 4 unidades, una balanza de 2000 g con resolución de 0.1 g (como muchas básculas de café con alfombrilla térmica incluida) es la herramienta más cómoda y versátil.",
+      "Si produces lotes grandes de varios kilos en ollas de 5 litros, necesitarás una báscula de cocina robusta de 5 a 10 kg (1 g) para la cera y una pequeña báscula auxiliar de 0.01 g o 0.1 g dedicada exclusivamente a las fragancias y colorantes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué precisión necesito en una balanza para hacer velas artesanales?",
+      "answer": "Lo ideal es una resolución de 0.1 gramos para poder pesar con exactitud cargas pequeñas de fragancia (5 a 30 g) y colorantes. Una balanza de cocina de 1 g sirve para lotes grandes de más de 500 g, pero redondea demasiado en velas individuales."
+    },
+    {
+      "question": "¿Cuánto aceite aromático debo pesar para 500 g de cera de soja?",
+      "answer": "Para una carga estándar del 8 % sobre 500 g de mezcla total, necesitas 460 g de cera y 40 g de fragancia. Si ya tienes 500 g de cera pesada y quieres añadir un 8 % proporcional, serían 500 × 0.08 = 40 g de fragancia (540 g totales, equivalente al 7.4 % real)."
+    },
+    {
+      "question": "¿Puedo pesar la cera caliente directamente sobre mi balanza digital?",
+      "answer": "Sí, siempre que coloques un aislante térmico (como una alfombrilla de silicona o corcho) entre el plato y la jarra caliente, y pulses TARE con el aislante ya puesto para no dañar el sensor por calor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

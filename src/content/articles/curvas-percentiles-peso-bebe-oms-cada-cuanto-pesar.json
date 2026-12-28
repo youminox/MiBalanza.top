@@ -1,0 +1,184 @@
+{
+  "id": 60,
+  "slug": "curvas-percentiles-peso-bebe-oms-cada-cuanto-pesar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Percentiles de Peso Infantil (OMS): Cada Cuánto Pesar a tu Bebé",
+  "metaDescription": "Frecuencia recomendada durante las primeras semanas y meses, recuperación del peso de nacimiento y cómo interpretar la curva sin obsesionarse con un día suelto.",
+  "primaryKeyword": "cada cuanto pesar a un bebe y como leer percentiles oms",
+  "secondaryKeywords": [
+    "cada cuanto pesar a un bebe y como leer percentiles oms",
+    "cada cuanto pesar a un bebe y como leer percentiles oms guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80"
+  ],
+  "scaleSpecBadge": {
+    "category": "Crecimiento Infantil (OMS)",
+    "maxCapacity": "20 kg",
+    "division": "5 g – 10 g",
+    "calibrationOrLegal": "Tablas OMS 0–24 meses"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1237,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un bebé sano a término, se recomienda pesar cada 3–7 días durante las dos primeras semanas hasta confirmar que recupera su peso de nacimiento; después basta con pesar cada 15 días hasta los 3 meses y una vez al mes hasta el año. Un percentil de la OMS (como P15 o P75) no es una nota escolar: indica la posición estadística frente a otros bebés sanos, y lo importante es que siga su propia curva de forma armónica.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 Báscula Digital para Bebés",
+      "badge": "Seguimiento Doméstico",
+      "bestFor": "Padres que desean llevar un registro semanal ordenado entre revisiones pediátricas",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 × 5,3 cm",
+      "powerOrConnectivity": "2× AA · Pantalla LCD",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Precisión de 5 g para detectar tendencias semanales con fiabilidad",
+        "Función Hold para congelar el peso mientras el niño se mueve",
+        "Capacidad hasta 20 kg (cubre aproximadamente hasta los 4–5 años de pie o sentado)",
+        "Tara fácil para pesar con toalla o muselina"
+      ],
+      "pros": [
+        "Evita desplazamientos innecesarios al centro de salud solo para pesar",
+        "Fácil de guardar bajo la cuna o en un armario",
+        "Lectura clara y directa en kilogramos o libras"
+      ],
+      "cons": [
+        "No dibuja automáticamente la gráfica OMS en el teléfono",
+        "Diseño plástico pensado para uso doméstico, no clínico intensivo"
+      ],
+      "analysis": "Contar con una báscula pediátrica en casa como la Beurer BY 80 resulta práctico durante el primer trimestre para espaciar visitas innecesarias a la farmacia o al ambulatorio, pero conviene usarla con criterio: una vez a la semana el mismo día es suficiente para trazar una curva limpia que luego puedas contrastar con los percentiles oficiales de la OMS en tu consulta.",
+      "queryES": "Beurer BY 80 bascula digital bebes",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "frecuencia-recomendada-pesaje-primer-ano",
+      "heading": "Cada cuánto pesar a un bebé según su edad (sin caer en la báscula diaria)",
+      "level": 2,
+      "paragraphs": [
+        "Pesar a un bebé todos los días genera una falsa sensación de control: las variaciones normales de hidratación, un pañal lleno o una toma reciente oscilan entre 50 y 150 gramos, enmascarando el crecimiento real. La frecuencia recomendada por los protocolos pediátricos evoluciona conforme el lactante gana estabilidad:"
+      ],
+      "table": {
+        "caption": "Frecuencia orientativa de pesaje y ganancia de peso esperada (OMS / AEP)",
+        "headers": [
+          "Edad del bebé",
+          "Frecuencia recomendada",
+          "Ganancia orientativa esperada"
+        ],
+        "rows": [
+          [
+            "Días 1 a 14",
+            "Cada 3–5 días (según alta hospitalaria)",
+            "Pérdida inicial hasta 7–10 % y recuperación hacia el día 10–14"
+          ],
+          [
+            "Semanas 2 a 12 (0–3 meses)",
+            "1 vez por semana o cada 15 días",
+            "150 a 220 g por semana (20–30 g/día)"
+          ],
+          [
+            "3 a 6 meses",
+            "Cada 2 a 4 semanas",
+            "100 a 150 g por semana"
+          ],
+          [
+            "6 a 12 meses",
+            "1 vez al mes (revisiones)",
+            "60 a 90 g por semana (desaceleración fisiológica)"
+          ],
+          [
+            "12 a 24 meses",
+            "Cada 2 o 3 meses",
+            "150 a 250 g al mes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perdida-fisiologica-y-recuperacion-peso-nacimiento",
+      "heading": "La pérdida fisiológica de los primeros días y la recuperación del peso",
+      "level": 2,
+      "paragraphs": [
+        "Todos los recién nacidos pierden peso durante los primeros 3 a 5 días de vida al eliminar líquidos acumulados en el útero y el meconio. Una pérdida de hasta el 7 % en lactancia materna (y hasta un 10 % bajo vigilancia) se considera fisiológica y esperable.",
+        "A partir del cuarto o quinto día, con la subida de la leche, la curva debe cambiar de dirección. El hito clave que vigila tu pediatra es que el bebé recupere su peso exacto de nacimiento entre los 10 y los 14 días de vida."
+      ]
+    },
+    {
+      "id": "como-interpretar-percentiles-oms-sin-errores",
+      "heading": "Cómo leer las curvas de percentiles de la OMS sin malinterpretarlas",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas de la Organización Mundial de la Salud (OMS) publicadas en 2006 se construyeron midiendo a miles de niños sanos alimentados con lactancia materna en distintos continentes, y se dividen por sexo (niños y niñas tienen curvas distintas). Un percentil simplemente ordena una población de 100 bebés sanos de menor a mayor peso para esa edad exacta.",
+        "Estar en el percentil 15 (P15) significa que 15 de cada 100 bebés sanos pesan menos que el tuyo y 85 pesan más. No significa que esté 'suspenso' ni desnutrido, igual que un percentil 90 tampoco garantiza mejor salud. Lo verdaderamente relevante en medicina es el carril longitudinal:"
+      ],
+      "bullets": [
+        "Un bebé que nace en el P15 y crece de forma constante paralelo al carril P15 está perfectamente sano (su genética es menuda).",
+        "El signo de alerta clínica aparece cuando un bebé cruza hacia abajo dos líneas principales de percentil (por ejemplo, cae del P50 al P10 en pocas semanas) o cuando su peso se estanca durante más de 2–3 semanas en el primer trimestre.",
+        "También es habitual observar un ligero reajuste de carril entre los 3 y 6 meses cuando el bebé adapta su crecimiento a su talla genética familiar."
+      ]
+    },
+    {
+      "id": "por-que-se-frena-la-curva-a-partir-de-los-4-meses",
+      "heading": "Por qué la ganancia de peso se frena a partir del cuarto mes",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres se alarman al comprobar en su báscula que su bebé engordaba 200 gramos por semana en el segundo mes y pasa a ganar apenas 90 o 100 gramos por semana al cumplir los cinco meses. Este frenazo es completamente normal y biológico.",
+        "Si un bebé mantuviera el ritmo de 200 gramos semanales durante todo el primer año, pesaría casi 14 kilos al cumplir 12 meses. Hacia los 4–6 meses aumenta el gasto calórico porque el bebé se voltea, sostiene la cabeza y mueve mucho más los músculos, mientras la curva de la OMS suaviza su pendiente."
+      ],
+      "callout": {
+        "label": "Usa Siempre el Mismo Patrón",
+        "text": "Si anotas pesos de la báscula de casa y también los de la consulta pediátrica, recuerda que pequeñas diferencias de 30–50 g entre dos equipos son normales. Para ver la tendencia real en el percentil, compara preferiblemente tus propias lecturas semanales entre sí."
+      }
+    },
+    {
+      "id": "relacion-peso-talla-y-perimetro-cefalico",
+      "heading": "El peso nunca se interpreta solo: talla y perímetro cefálico",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula doméstica solo te muestra uno de los tres pilares del crecimiento infantil. En las revisiones médicas, el pediatra cruza el peso con la longitud (talla) y el perímetro cefálico. Un bebé que estira 3 centímetros en un mes puede ganar algo menos de peso temporalmente manteniendo una relación peso/talla armónica.",
+        "Por ello, utiliza tu báscula de casa como una herramienta de tranquilidad entre visitas, anotando una lectura semanal limpia en condiciones constantes, y deja la valoración global de las tres curvas para tu profesional sanitario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir báscula si quieres hacer seguimiento en casa los primeros meses",
+    "paragraphs": [
+      "Busca una báscula digital específica de bebé con capacidad de 20 kg y graduación de 5 g. Aunque a partir de los 6 meses pesarás con menos frecuencia, la capacidad de 20 kg te permitirá seguir utilizándola cuando el niño se siente o incluso cuando se ponga de pie en básculas convertibles 2 en 1.",
+      "Asegúrate de que tenga pantalla grande legible a distancia y función Hold para estabilizar el peso aunque el bebé esté inquieto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el percentil ideal para un bebé?",
+      "answer": "No existe un percentil ideal único. Cualquier valor entre el percentil 3 y el percentil 97 entra dentro de la normalidad estadística de la OMS siempre que el bebé mantenga su propio carril de crecimiento de forma proporcional a su talla y tenga buen estado general."
+    },
+    {
+      "question": "¿Es malo que mi bebé esté por debajo del percentil 10?",
+      "answer": "No necesariamente. Si sus padres son de complexión delgada o el bebé nació pequeño y sigue paralelo a su línea (por ejemplo en P5 o P8) ganando peso de forma constante, suele ser su talla constitucional. Solo requiere valoración si cruza carriles hacia abajo."
+    },
+    {
+      "question": "¿A qué edad deja de usarse la báscula de bebé?",
+      "answer": "La bandeja tumbada suele quedarse pequeña entre los 9 y los 14 meses según la longitud del niño. Algunos modelos permiten retirar la bandeja superior para pesar al niño de pie hasta los 20 kg (alrededor de los 4 o 5 años)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": 294,
+  "slug": "basculas-bano-alta-capacidad-200-250-kg",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Básculas de Baño de Alta Capacidad (200 kg a 250 kg)",
+  "metaDescription": "Guía de básculas reforzadas con plataforma extra-ancha y capacidad de 200 a 250 kg en Amazon: estabilidad, precisión y seguridad antideslizante.",
+  "primaryKeyword": "basculas de bano hasta 200 kg y 250 kg",
+  "secondaryKeywords": [
+    "bascula bariatrica hogar plataforma ancha",
+    "bascula peso maximo 200 kg",
+    "bascula cristal reforzado alta capacidad"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart",
+    "Soehnle Style Sense Safe 300",
+    "Beurer PS 240",
+    "MyWeigh XL-550"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Reforzada Alta Capacidad",
+    "maxCapacity": "180 – 250 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Uso doméstico y bariátrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si necesitas una báscula de baño para pesos superiores a 150–180 kg o buscas una plataforma extra-ancha de máxima estabilidad, la MyWeigh XL-550 es la referencia doméstica con capacidad real de 250 kg (550 lb) y base amplia sin cristal frágil. En el rango de los 200 kg con conectividad Wi-Fi y cristal conductor ITO destaca la Withings Body Smart, mientras que la Soehnle Style Sense Safe 300 y la Beurer PS 240 sobresalen por su agarre antideslizante hasta 180 kg.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de baño reforzadas de alta capacidad y plataforma amplia",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "División (d)",
+      "Plataforma",
+      "Superficie"
+    ],
+    "rows": [
+      [
+        "MyWeigh XL-550",
+        "250 kg (550 lb)",
+        "100 g",
+        "38 × 30 cm (extra-ancha)",
+        "Polímero reforzado antideslizante"
+      ],
+      [
+        "Withings Body Smart",
+        "200 kg (440 lb)",
+        "50 g",
+        "32,5 × 32,5 cm",
+        "Cristal templado ITO"
+      ],
+      [
+        "Soehnle Style Sense Safe 300",
+        "180 kg",
+        "100 g",
+        "35 × 30 cm",
+        "Cristal seguridad 8 mm"
+      ],
+      [
+        "Beurer PS 240 Soft Grip",
+        "180 kg",
+        "100 g",
+        "30 × 30 cm",
+        "Goma antideslizante sin cristal"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh XL-550",
+      "badge": "Mejor Hasta 250 kg (Bariátrica)",
+      "bestFor": "Personas de más de 180 kg o quienes buscan la máxima amplitud física bajo los pies",
+      "capacityMax": "250 kg (550 lb)",
+      "precisionDivision": "100 g",
+      "platformSize": "38 × 30 cm",
+      "powerOrConnectivity": "Sin app · 4× AA (versión Talking disponible)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Capacidad real de 250 kg con celdas de carga de acero reforzado",
+        "Plataforma extragrande de 38 × 30 cm sin vidrio templado",
+        "Base muy baja y estable con pies anchos antideslizantes",
+        "Pantalla LCD retroiluminada de gran tamaño"
+      ],
+      "pros": [
+        "Soporta hasta 250 kg con total holgura estructural sin flexar",
+        "Sin riesgo de rotura por choque térmico o tensión puntual como en cristales finos",
+        "Muy cómoda para posturas anchas de piernas o problemas de equilibrio"
+      ],
+      "cons": [
+        "Estética más clínica y funcional que minimalista",
+        "No incluye Bluetooth ni app móvil"
+      ],
+      "analysis": "La MyWeigh XL-550 está diseñada específicamente para superar el techo estándar de 150–180 kg de las básculas domésticas convencionales. En lugar de apostar por cristal templado, emplea una estructura de polímero técnico de alta densidad y 38 cm de anchura que permite separar los pies con naturalidad y mantener el centro de gravedad estable. Sus cuatro galgas extensiométricas ofrecen división de 100 g hasta los 250 kg y la pantalla retroiluminada se lee sin esfuerzo.",
+      "queryES": "MyWeigh XL-550 bascula 250 kg",
+      "queryUS": "MyWeigh XL-550 550 lb scale"
+    },
+    {
+      "name": "Withings Body Smart",
+      "badge": "Mejor 200 kg Inteligente Wi-Fi",
+      "bestFor": "Usuarios de hasta 200 kg que desean seguimiento automático en app y bioimpedancia",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "89–105 €/$",
+      "keySpecs": [
+        "Capacidad ampliada de 200 kg con división fina de 50 gramos",
+        "Cristal templado ITO de 32,5 × 32,5 cm con sensor de posición en pantalla",
+        "Sincronización automática Wi-Fi con Apple Salud y Google Fit",
+        "Modo solo peso / Ojos Cerrados disponibles"
+      ],
+      "pros": [
+        "Excelente precisión de 50 g y guía visual para repartir el peso por igual",
+        "Plataforma más ancha que el típico cuadrado de 28 cm"
+      ],
+      "cons": [
+        "Precio elevado (~99 €/$) frente a básculas solo peso",
+        "Límite de 200 kg (insuficiente si se superan los 195 kg)"
+      ],
+      "analysis": "Entre las básculas inteligentes conectadas, la Withings Body Smart destaca por subir el listón de carga hasta los 200 kg (frente a los 150 kg de Xiaomi S400 o 180 kg de Renpho Elis 1) y ofrecer una base generosa de 32,5 cm con asistente de equilibrio en pantalla.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    },
+    {
+      "name": "Soehnle Style Sense Safe 300",
+      "badge": "Mejor Plataforma Ancha 180 kg",
+      "bestFor": "Usuarios de hasta 170–180 kg que prefieren cristal grueso de 8 mm sin apps",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "35 × 30 cm",
+      "powerOrConnectivity": "Sin app · 3× AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Cristal de seguridad extra grueso de 8 mm (frente a los 5–6 mm habituales)",
+        "Superficie ancha de 35 × 30 cm muy cómoda",
+        "Dígitos retroiluminados de 4,5 cm",
+        "Encendido inmediato Step-On"
+      ],
+      "pros": [
+        "Gran sensación de solidez bajo los pies por su vidrio de 8 mm",
+        "Fácil lectura y precio contenido"
+      ],
+      "cons": [
+        "Tope real de 180 kg (si pesas > 170 kg conviene margen hasta 200–250 kg)",
+        "Sin conectividad móvil"
+      ],
+      "analysis": "Si tu peso está por debajo de 170 kg pero buscas una plataforma amplia (35 cm) y robusta que no parezca frágil al subir, el cristal de seguridad de 8 mm de la Soehnle Style Sense Safe 300 transmite mucha más confianza que las básculas delgadas de 28 cm.",
+      "queryES": "Soehnle Style Sense Safe 300 bascula",
+      "queryUS": "Soehnle Style Sense Safe 300 scale"
+    },
+    {
+      "name": "Beurer PS 240",
+      "badge": "Mejor Tacto Antideslizante Sin Cristal",
+      "bestFor": "Quienes temen resbalar o romper el cristal en baños húmedos (hasta 180 kg)",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Sin app · 3× AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Superficie integral recubierta de goma blanda Soft Grip antideslizante",
+        "Estructura inferior robusta sin vidrio expuesto",
+        "Dígitos blancos LED grandes sobre fondo negro",
+        "Encendido Quick Start"
+      ],
+      "pros": [
+        "Tacto cálido y agarre seguro incluso con pies húmedos tras la ducha",
+        "Elimina la preocupación por golpes en los cantos del cristal"
+      ],
+      "cons": [
+        "Capacidad máxima de 180 kg",
+        "Plataforma estándar de 30 × 30 cm, menos ancha que la MyWeigh XL-550"
+      ],
+      "analysis": "La Beurer PS 240 Soft Grip sustituye el cristal frío por una superficie gomosa antideslizante muy agradable y segura. Aunque su techo es de 180 kg, es una gran opción si priorizas evitar resbalones.",
+      "queryES": "Beurer PS 240 Soft Grip bascula",
+      "queryUS": "Beurer PS 240 Soft Grip scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-margen-seguridad-celdas",
+      "heading": "Por qué no debes usar una báscula de 150 kg si pesas más de 135 kg",
+      "level": 2,
+      "paragraphs": [
+        "Todas las básculas digitales muestran un aviso de sobrecarga ('Err' o 'OL') cuando se supera su límite nominal, pero los problemas metrológicos empiezan antes. Al pisar dinámicamente una báscula para subirte, la inercia del movimiento aplica un pico de fuerza momentáneo un 15–20 % superior a tu peso estático.",
+        "Si pesas 145 kg y utilizas una báscula tarada a 150 kg, cada pesaje somete a las cuatro galgas extensiométricas al límite de su zona elástica, provocando fatiga prematura del metal y lecturas menos repetibles. Contar con un techo de 200 kg o 250 kg garantiza trabajar siempre en el tramo lineal óptimo del sensor."
+      ],
+      "bullets": [
+        "Deja al menos un 15 % de margen entre tu peso actual y la capacidad máxima de la báscula.",
+        "Asegúrate de apoyar las cuatro patas sobre baldosa dura; las altas cargas sobre tarima blanda aumentan el error.",
+        "Sube con suavidad apoyando primero un pie cerca del centro y luego el otro."
+      ]
+    },
+    {
+      "id": "plataforma-ancha-y-centro-de-gravedad",
+      "heading": "Anchura de plataforma (35–38 cm) y estabilidad lateral",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño estándar de 28 × 28 cm resulta incómodo para personas corpulentas o con tallas de pie grandes: obliga a juntar los tobillos, lo que reduce la base de sustentación y provoca balanceos que impiden estabilizar la lectura.",
+        "Modelos de 32,5 a 38 cm de ancho (como la Withings Body Smart, Soehnle Safe 300 o MyWeigh XL-550) permiten adoptar una postura natural con los pies separados a la altura de las caderas, repartiendo la carga de manera equilibrada sobre los cuatro sensores."
+      ]
+    },
+    {
+      "id": "cristal-8mm-vs-polimero-reforzado",
+      "heading": "Cristal templado grueso (8 mm) frente a plataformas sin vidrio",
+      "level": 2,
+      "paragraphs": [
+        "Un cristal templado de 8 mm de espesor soporta perfectamente 200 kg en carga estática, pero sigue siendo vulnerable si la báscula descansa sobre una piedrecita o si sufre un golpe seco en una esquina. Por eso, en básculas bariátricas de 250 kg como la MyWeigh XL-550 se prescinde del cristal en favor de plataformas de polímero reforzado o acero.",
+        "Además, las superficies texturizadas o recubiertas de goma aportan fricción adicional para evitar deslizamientos en el cuarto de baño."
+      ],
+      "table": {
+        "caption": "Recomendación de capacidad según peso del usuario",
+        "headers": [
+          "Peso del usuario",
+          "Capacidad mínima recomendada",
+          "Modelos destacados"
+        ],
+        "rows": [
+          [
+            "120 – 155 kg",
+            "180 – 200 kg",
+            "Soehnle Safe 300 / Beurer PS 240 / Withings"
+          ],
+          [
+            "155 – 180 kg",
+            "200 – 250 kg",
+            "Withings Body Smart / MyWeigh XL-550"
+          ],
+          [
+            "180 – 240 kg",
+            "250 kg",
+            "MyWeigh XL-550"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "visibilidad-y-lectura-sin-agacharse",
+      "heading": "Pantallas retroiluminadas, dígitos grandes y opción parlante",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no es cómodo inclinarse hacia delante para mirar los números —lo cual además desplaza el centro de gravedad y altera el pesaje—, conviene priorizar dígitos de al menos 4 cm retroiluminados, pantallas Wi-Fi que envían el dato directo al móvil (Withings Body Smart) o básculas con función de voz."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si utilizas una báscula sobre un suelo con juntas anchas de baldosa, verifica que ninguna de las cuatro patas caiga dentro de la junta; bajo cargas de 180–200 kg, un apoyo desigual genera errores de hasta 1,5 kg."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la báscula de alta capacidad más segura para tu hogar",
+    "paragraphs": [
+      "Si necesitas capacidad real por encima de los 185–200 kg o buscas la máxima tranquilidad estructural sin cristal, la MyWeigh XL-550 de 250 kg es la opción más sólida y amplia (38 × 30 cm) de Amazon. Si tu peso está por debajo de 180–185 kg y quieres seguimiento automático sin mirar hacia abajo ni anotar cifras en papel, la Withings Body Smart de 200 kg te envía cada lectura por Wi-Fi al teléfono con precisión de 50 gramos.",
+      "Por último, para presupuestos más ajustados por debajo de 160–170 kg, la Soehnle Style Sense Safe 300 (cristal de 8 mm y 35 cm de ancho) y la Beurer PS 240 (superficie de goma antideslizante sin vidrio) ofrecen una estabilidad excelente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso que se rompa una báscula de cristal templado con 180 kg?",
+      "answer": "El cristal templado de 6–8 mm de marcas reconocidas está probado por encima de su carga nominal en suelo plano. El riesgo de rotura suele ocurrir solo si se apoya sobre un suelo irregular con algo duro debajo, o si recibe un golpe lateral en un canto."
+    },
+    {
+      "question": "¿La Withings Body Smart mide bioimpedancia correctamente por encima de 150 kg?",
+      "answer": "Sí, soporta hasta 200 kg con división de 50 g. Aunque la bioimpedancia podal es orientativa para tendencias, su control visual de equilibrio en pantalla ayuda a mantener repetibilidad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una báscula de 250 kg doméstica y una clínica?",
+      "answer": "Una báscula clínica bariátrica suele incorporar barras de apoyo para las manos, plataforma de acero de 50 × 50 cm y verificación legal Clase III, con precios superiores a 400–800 €. Para uso doméstico en baño, la MyWeigh XL-550 cumple con creces."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

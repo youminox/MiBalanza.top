@@ -1,0 +1,173 @@
+{
+  "id": 232,
+  "slug": "como-ajustar-calibrar-bascula-cocina-mecanica-muelle",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Cómo Ajustar el Cero y Cuidar una Báscula Mecánica de Resorte",
+  "metaDescription": "Por qué los muelles pierden tensión por fatiga (Ley de Hooke), cómo usar la rueda de puesta a cero y comprobación rápida con paquetes de 1 kg.",
+  "primaryKeyword": "como ajustar una bascula mecanica de muelle tornillo cero",
+  "secondaryKeywords": [
+    "como ajustar una bascula mecanica de muelle tornillo cero",
+    "como ajustar una bascula mecanica de muelle tornillo cero guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Mecánica de Resorte",
+    "maxCapacity": "2 kg – 5 kg",
+    "division": "20 g – 50 g",
+    "calibrationOrLegal": "Rueda de tara / Ley de Hooke"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar una báscula mecánica de cocina, coloca el plato vacío sobre una superficie plana y gira la rueda moleteada o el tornillo superior/trasero hasta alinear la aguja exactamente con la marca del cero. Si tras ajustar el cero la aguja marca de menos o de más al pesar un paquete cerrado de 1 kg, el muelle helicoidal ha sufrido fatiga elástica permanente y no se puede corregir solo con el tornillo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015",
+      "badge": "Salto Digital Recomendado",
+      "bestFor": "Quienes buscan pasar de una báscula de aguja de 20 g a precisión real de 1 g",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm",
+      "powerOrConnectivity": "2× AAA · Acero inoxidable",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Resolución de 1 g frente a los 20–50 g de las mecánicas de resorte",
+        "Tara instantánea con un botón sin girar ruedas",
+        "Plataforma de acero inoxidable fácil de limpiar",
+        "Error máximo típico de ±1 g"
+      ],
+      "pros": [
+        "Multiplica por 20 la precisión en repostería y panadería",
+        "No sufre fatiga mecánica de muelle con el paso de los años",
+        "Ocupa mucho menos espacio en el cajón"
+      ],
+      "cons": [
+        "Depende de dos pilas AAA",
+        "No resiste salpicaduras intensas como una mecánica pura"
+      ],
+      "analysis": "Las básculas mecánicas de cocina tienen su encanto retro y no usan pilas, pero su salto habitual de 20 g a 50 g limita su uso en repostería moderna. Si tu báscula de aguja ya tiene el resorte fatigado, dar el salto a una digital económica como la Etekcity EK6015 mejora al instante la exactitud de tus recetas.",
+      "queryES": "Etekcity EK6015 bascula cocina",
+      "queryUS": "Etekcity EK6015 digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tornillo-puesta-a-cero",
+      "heading": "Cómo usar correctamente la rueda o tornillo de puesta a cero",
+      "level": 2,
+      "paragraphs": [
+        "Todas las básculas mecánicas de resorte (tanto las clásicas de cocina con bol metálico superior como las de baño de aguja) incorporan un pequeño mecanismo de compensación: suele ser una rueda dentada bajo el plato, un tornillo en la parte trasera del dial o un aro giratorio alrededor de la esfera.",
+        "Antes de tocarlo, apoya la báscula sobre una encimera totalmente horizontal y da un par de golpecitos suaves con el dedo sobre el plato para liberar cualquier rozamiento interno en la cremallera del piñón. Con el plato vacío (o ya con el bol que vayas a usar encima si quieres tarar), gira lentamente la rueda de ajuste hasta que la aguja quede perfectamente perpendicular sobre la raya del cero."
+      ],
+      "bullets": [
+        "Si ajustas con el bol puesto para tarar, recuerda volver a poner el cero tras retirarlo.",
+        "Evita girar la rueda forzándola hasta el tope: su recorrido está pensado para compensar apenas ±5 % de la escala.",
+        "Observa la aguja de frente, nunca en ángulo lateral, para evitar errores de paralaje."
+      ]
+    },
+    {
+      "id": "ley-de-hooke-y-fatiga-del-muelle",
+      "heading": "Por qué se desajustan: la Ley de Hooke y la fatiga del resorte",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de una báscula mecánica es un muelle helicoidal de acero templado sometido a tracción o compresión. Según la Ley de Hooke, el alargamiento del resorte es proporcional a la fuerza aplicada mientras no se supere el límite elástico del metal. Sin embargo, dejar peso olvidado encima durante semanas, sufrir una sobrecarga puntual o los cambios bruscos de temperatura provocan fatiga metálica y deformación plástica.",
+        "Cuando el acero pierde parte de su constante elástica, la rueda de puesta a cero solo desplaza el punto de partida (el offset), pero no cambia la pendiente de estiramiento. Por eso una báscula vieja puede marcar 0 g en vacío y, sin embargo, señalar 920 g o 1.080 g al colocar un kilo exacto."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de averías en básculas mecánicas de muelle",
+        "headers": [
+          "Síntoma observado",
+          "Causa probable",
+          "¿Tiene solución?"
+        ],
+        "rows": [
+          [
+            "La aguja no vuelve a 0 pero pesa bien la diferencia",
+            "Desajuste leve de la rueda de cero o bol distinto",
+            "Sí: girar la rueda o tornillo de puesta a cero"
+          ],
+          [
+            "La aguja se queda trabada a saltos al subir o bajar",
+            "Harina, óxido o grasa en la cremallera y piñón",
+            "Sí: limpiar y lubricar levemente el eje (sin exceso)"
+          ],
+          [
+            "Marca 0 g en vacío pero falla ±80 g al pesar 1 kg",
+            "Muelle estirado por fatiga o sobrecarga",
+            "No compensable con el tornillo; requiere cambiar muelle"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca dejes ollas, fruteros ni objetos pesados descansando sobre una báscula mecánica cuando no la estés usando: mantener el muelle comprimido de forma permanente acelera la pérdida de tensión elástica."
+      }
+    },
+    {
+      "id": "prueba-rapida-con-paquetes-de-1-kg",
+      "heading": "Comprobación rápida en casa con paquetes cerrados de 1 kg",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas pesas certificadas de laboratorio para comprobar si tu báscula de resorte sigue siendo fiable. Tras alinear el cero en vacío, coloca encima un paquete cerrado de 1 kg de azúcar, sal o arroz (cuyo envase pesa apenas 5–10 g, dentro del margen de lectura de una esfera de 20 g).",
+        "Repite la prueba añadiendo un segundo y tercer paquete hasta acercarte a la mitad de la escala (2–3 kg). Si en todos los puntos la aguja coincide dentro de medio escalón respecto al peso esperado, el muelle está sano y puedes seguir confiando en ella para cocina tradicional."
+      ]
+    },
+    {
+      "id": "limpieza-interna-y-cuidado-mecanismo",
+      "heading": "Limpieza del mecanismo interno y cuidado frente a humedad",
+      "level": 2,
+      "paragraphs": [
+        "En cocinas donde se hornea con frecuencia, el polvo de harina y la humedad ambiental terminan colándose por las ranuras del vástago central y adhiriéndose a los engranajes internos. Si notas que la aguja sube a tirones, nunca sumerjas la báscula en el fregadero.",
+        "Desmonta el plato superior (suele ir encajado o sujeto por un tornillo), sopla el polvo seco con aire o un pincel limpio y, si el modelo permite abrir la carcasa inferior, aplica una gota mínima de aceite fino en el pivote del piñón sin manchar las espiras del muelle."
+      ]
+    },
+    {
+      "id": "cuando-mantenerla-y-cuando-pasar-a-digital",
+      "heading": "Cuándo conservar una báscula mecánica y cuándo dar el salto digital",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula mecánica bien cuidada dura décadas sin gastar una sola pila y resulta comodísima para pesar fruta, legumbres o harina en recetas tradicionales poco sensibles al gramo. Sin embargo, para masa madre, repostería de precisión, café o control estricto de macronutrientes, sus divisiones de 20 a 50 g son insuficientes.",
+        "Si tu báscula antigua falla por más de 40 g por cada kilo tras ajustar el cero, su muelle ha cumplido su ciclo de vida y compensa sustituirla por una balanza digital de 1 g."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de mantenimiento para tu báscula de resorte",
+    "paragraphs": [
+      "Ajusta siempre el cero sobre una mesa nivelada antes de cada pesada importante, guarda la báscula con el plato totalmente vacío para no fatigar el acero del resorte y verifica su linealidad de vez en cuando con dos paquetes de 1 kg.",
+      "Si necesitas precisión de 1 gramo o tara instantánea sin perder la vista buscando rayitas en la esfera, una báscula digital económica como la Etekcity EK6015 resolverá el problema por menos de 20 €/$."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula mecánica marca bien en 500 g pero falla mucho en 3 kg?",
+      "answer": "Eso indica deformación o fatiga del muelle helicoidal, o bien rozamiento en la cremallera interna al comprimirse cerca del límite. La rueda de puesta a cero solo corrige el punto inicial, no la elasticidad perdida del acero."
+    },
+    {
+      "question": "¿Puedo ajustar la rueda del cero con un bol puesto para hacer tara?",
+      "answer": "Sí, siempre que el bol sea ligero (por ejemplo, de plástico o aluminio fino). Los boles muy pesados de cerámica pueden agotar el recorrido de la rueda de ajuste antes de llegar al cero."
+    },
+    {
+      "question": "¿Cada cuánto conviene revisar el cero de una báscula de cocina mecánica?",
+      "answer": "Conviene echar un vistazo rápido al cero cada vez que la vayas a usar, ya que cualquier vibración o cambio de temperatura ambiente puede desplazar ligeramente la aguja respecto a la marca inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

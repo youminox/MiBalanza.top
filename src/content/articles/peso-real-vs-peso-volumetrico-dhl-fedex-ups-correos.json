@@ -1,0 +1,177 @@
+{
+  "id": 52,
+  "slug": "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Peso Real vs Peso Volumétrico en DHL, FedEx, UPS y Correos",
+  "metaDescription": "Fórmula exacta (L×A×H / 5000 o 6000), ejemplos numéricos y cómo combinar tu báscula de paquetería con cajas ajustadas para evitar recargos de transporte.",
+  "primaryKeyword": "como calcular peso volumetrico vs peso real envios dhl ups correos",
+  "secondaryKeywords": [
+    "como calcular peso volumetrico vs peso real envios dhl ups correos",
+    "como calcular peso volumetrico vs peso real envios dhl ups correos guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-PF-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Logística y Paquetería",
+    "maxCapacity": "50 kg – 300 kg",
+    "division": "20 g – 50 g",
+    "calibrationOrLegal": "Control de peso tarificable"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las agencias de transporte facturan siempre por el mayor entre el peso real en báscula y el peso volumétrico. Para calcular el peso volumétrico en centímetros, multiplica Largo × Ancho × Alto y divide entre 5.000 (estándar aéreo internacional en DHL Express, UPS y FedEx) o entre 6.000 / 4.000 según el servicio terrestre de Correos o SEUR. Redondea siempre hacia arriba al siguiente kilogramo o tramo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300 (Báscula de Paquetería 300 kg)",
+      "badge": "Control de Envíos Ecommerce",
+      "bestFor": "Almacenes y tiendas online que validan el peso exacto antes de generar etiquetas",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g (100 g según modo)",
+      "platformSize": "40 × 50 cm (Acero inox)",
+      "powerOrConnectivity": "Red + Batería recargable · Visor separado",
+      "priceRange": "75–105 €/$",
+      "keySpecs": [
+        "Visor LCD con cable extensible para leer el peso con cajas grandes encima",
+        "Plataforma de acero inoxidable de 40 × 50 cm",
+        "Funciones TARE, HOLD (bloqueo de lectura) y conteo",
+        "Sobrecarga segura para bultos pesados de paletería ligera"
+      ],
+      "pros": [
+        "El indicador separado en pared o mesa evita que la caja tape la pantalla",
+        "Resolución de 50 g suficiente para detectar saltos de tramo en tarifas de 1 kg"
+      ],
+      "cons": [
+        "No incluye conexión USB directa al ERP sin adaptador",
+        "No está homologada CE+M para facturación pública directa"
+      ],
+      "analysis": "Un error de apenas 150 gramos al estimar el peso de un paquete hace que DHL o UPS apliquen un ajuste automático en factura a fin de mes con recargo administrativo incluido. Una báscula de plataforma con visor separado como la Steinberg Systems SBS-PF-300 permite pesar cajas voluminosas sin que tapen el display y fijar el peso real antes de imprimir la etiqueta.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula paqueteria",
+      "queryUS": "heavy duty shipping scale 660lb separate display"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cobran-peso-volumetrico",
+      "heading": "Por qué las mensajerías cobran por peso volumétrico y no solo por kilos",
+      "level": 2,
+      "paragraphs": [
+        "El espacio en la bodega de un avión de carga o en la caja de una furgoneta de reparto es limitado. Una caja enorme llena de almohadas, rollos de papel o zapatillas deportivas puede pesar solo 2 kg en la báscula, pero ocupa el mismo espacio que un paquete de 12 kg de tornillos.",
+        "Para compensar esa ocupación de volumen, las empresas de transporte aplican el concepto de peso facturable (o peso tasable): comparan el peso físico obtenido en báscula con el peso volumétrico calculado a partir de las dimensiones exteriores de la caja y facturan siempre el valor más alto de los dos."
+      ]
+    },
+    {
+      "id": "formula-exacta-y-ejemplo-numerico",
+      "heading": "Fórmula exacta del peso volumétrico con ejemplo paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula estándar en sistema métrico es muy sencilla: mide los tres lados exteriores más largos de la caja cerrada en centímetros (si sobresale un abultamiento, cuenta el punto máximo), multiplícalos entre sí para obtener los centímetros cúbicos y divide el resultado por el factor volumétrico del transportista (normalmente 5.000).",
+        "Por ejemplo, supón que envías una chaqueta acolchada que pesa 1,4 kg reales en tu báscula dentro de una caja de 50 × 40 × 30 cm. El cálculo es: (50 × 40 × 30) / 5.000 = 60.000 / 5.000 = 12 kg volumétricos. Aunque la báscula marque 1,4 kg, DHL o UPS te cobrarán la tarifa correspondiente a un envío de 12 kg."
+      ],
+      "callout": {
+        "label": "Consejo Logístico",
+        "text": "Los escáneres láser automáticos (cubiscan) de los centros de clasificación miden los bultos al milímetro en movimiento. Si abombas una caja de cartón por llenarla demasiado, el láser leerá 2 o 3 cm extra en cada cara y disparará el peso volumétrico."
+      }
+    },
+    {
+      "id": "divisores-dhl-fedex-ups-correos",
+      "heading": "Divisores habituales en DHL, FedEx, UPS y Correos",
+      "level": 2,
+      "paragraphs": [
+        "No todas las compañías ni todos los servicios (aéreo urgente frente a terrestre económico) usan el mismo divisor. Mientras que la aviación internacional estandarizó el factor 5.000 (166,6 kg/m³), varios servicios terrestres nacionales utilizan 6.000 o 4.000 (250 kg/m³), lo que cambia por completo la factura en paquetes ligeros."
+      ],
+      "table": {
+        "caption": "Factores de conversión volumétrica habituales por operador (en cm / kg)",
+        "headers": [
+          "Operador / Servicio",
+          "Divisor estándar",
+          "Equivalencia (kg por m³)",
+          "Regla de redondeo"
+        ],
+        "rows": [
+          [
+            "DHL Express (Aéreo / Internacional)",
+            "5.000",
+            "200 kg/m³",
+            "Al 0,5 kg o 1 kg superior según contrato"
+          ],
+          [
+            "UPS (Standard y Express)",
+            "5.000",
+            "200 kg/m³",
+            "Al kilogramo entero superior"
+          ],
+          [
+            "FedEx (International Priority / Economy)",
+            "5.000",
+            "200 kg/m³",
+            "Al 0,5 kg o 1 kg superior"
+          ],
+          [
+            "Correos / Correos Express (según tarifa)",
+            "6.000 (o 4.000 en algunos paq.)",
+            "167 kg/m³ (o 250 kg/m³)",
+            "Tramos de 1 kg / 2 kg / 5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reducir-recargos-con-bascula-y-embalaje",
+      "heading": "Cómo combinar tu báscula de paquetería con el embalaje para ahorrar",
+      "level": 2,
+      "paragraphs": [
+        "El primer paso para eliminar sorpresas en la factura mensual es pesar el paquete completamente cerrado (con relleno, cinta y etiqueta) sobre una báscula de plataforma con división mínima de 20 g a 50 g. Si ves 1,98 kg en pantalla, sabes que estás a 20 gramos del salto de tarifa de 2 kg y puedes aligerar un folleto o un exceso de papel kraft.",
+        "El segundo paso es ajustar el tamaño de la caja: disponer de 4 o 5 formatos de cajas automontables o cajas de altura variable (con hendidos cada 5 cm para recortar las esquinas) evita enviar aire y reduce drásticamente el peso volumétrico."
+      ],
+      "bullets": [
+        "Usa sobres acolchados o bolsas poliméricas opacas para textiles y prendas blandas: eliminan el volumen muerto de las esquinas rígidas.",
+        "No reutilices cajas deformadas que abomban los laterales bajo el escáner.",
+        "Comprueba las medidas límite de recargo por 'bulto irregular o largo excesivo' (habitualmente > 120 cm en el lado mayor)."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-declarar-peso",
+      "heading": "Errores frecuentes al declarar peso en plataformas ecommerce",
+      "level": 2,
+      "paragraphs": [
+        "Muchas tiendas online introducen únicamente el peso del producto sin sumar los 250–400 gramos que aportan la caja de cartón canal doble, el plástico de burbujas y los precintos. En envíos internacionales, esa diferencia hace que el transportista reetiquete el peso en tránsito y cobre una penalización por discrepancia.",
+        "Pesa siempre una muestra del embalaje completo en tu báscula y suma esa tara fija a la ficha de logística de tu tienda en Shopify o WooCommerce."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es la fórmula del peso volumétrico si mido en pulgadas y libras?",
+      "answer": "En Estados Unidos, UPS, FedEx y DHL utilizan el divisor 139 (o 166 en algunos servicios domésticos): multiplica Largo × Ancho × Alto en pulgadas y divide entre 139 para obtener las libras volumétricas."
+    },
+    {
+      "question": "¿Correos siempre aplica peso volumétrico en envíos nacionales?",
+      "answer": "Depende del producto contratado. En paquetería estándar y Paq Premium suele aplicarse el criterio volumétrico (habitualmente L×A×H / 6.000) cuando el volumen supera un umbral determinado respecto al peso real, mientras que las cartas certificadas pequeñas se tarifican solo por gramos."
+    },
+    {
+      "question": "¿Qué precisión necesita una báscula para envíos de paquetería?",
+      "answer": "Una división de 20 g o 50 g en una capacidad de 50 a 150 kg es ideal. No necesitas 1 gramo de precisión porque las agencias tarifican en saltos de 500 g o 1 kg, pero sí conviene que tenga visor separado para leer bien debajo de cajas anchas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "como-funciona-balanza-cuentapiezas-peso-unitario-apw"
+  ]
+}

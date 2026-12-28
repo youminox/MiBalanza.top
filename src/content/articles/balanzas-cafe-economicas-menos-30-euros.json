@@ -1,0 +1,289 @@
+{
+  "id": 207,
+  "slug": "balanzas-cafe-economicas-menos-30-euros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Mejores Balanzas de Café Económicas con Temporizador (< 30 €/$)",
+  "metaDescription": "No necesitas gastar 250 € para clavar tus recetas: comparamos las mejores balanzas de café de 0.1 g con cronómetro por debajo de 30 €/$ en Amazon.",
+  "primaryKeyword": "balanzas de cafe economicas con temporizador",
+  "secondaryKeywords": [
+    "bascula cafe barata 0.1g amazon",
+    "balanza barista menos de 30 euros",
+    "mejor balanza cafe iniciacion"
+  ],
+  "amazonBrandsModels": [
+    "SearchPean Tiny 2S",
+    "Maestri House Mini Coffee Scale",
+    "Bagail Coffee Scale",
+    "Greater Goods Coffee Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas Barista Económicas",
+    "maxCapacity": "2.000 – 3.000 g",
+    "division": "0,1 g + Temporizador",
+    "calibrationOrLegal": "Uso doméstico / V60 y Espresso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No hace falta gastar 250 euros para preparar café de especialidad con precisión: por menos de 30–35 €/$ puedes conseguir balanzas de 0,1 g con temporizador integrado y almohadilla térmica. Para jarras de filtro (V60, Chemex, prensa francesa), la Bagail Coffee Scale y la Greater Goods Coffee Scale ofrecen plataformas amplias muy estables; si buscas tamaño compacto para máquina de espresso, la Maestri House Mini y la SearchPean Tiny 2S (en oferta) son las mejores opciones.",
+  "comparisonTable": {
+    "caption": "Comparativa de balanzas de café económicas (< 30–35 €/USD) en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad y División",
+      "Dimensiones aprox.",
+      "Alimentación",
+      "Mejor Para"
+    ],
+    "rows": [
+      [
+        "SearchPean Tiny 2S",
+        "2.000 g / 0,1 g",
+        "9,5 × 9,0 × 1,9 cm",
+        "Batería USB-C",
+        "Bandejas estrechas de espresso (en oferta)"
+      ],
+      [
+        "Maestri House Mini Coffee Scale",
+        "2.000 g / 0,1 g",
+        "10,5 × 10,5 × 1,8 cm",
+        "Batería USB-C",
+        "Espresso y AeroPress con auto-timer barato"
+      ],
+      [
+        "Bagail Coffee Scale",
+        "3.000 g / 0,1 g",
+        "15 × 13 × 2,4 cm",
+        "2× o 3× AAA (según rev.)",
+        "Café de filtro (V60, Chemex, Moka)"
+      ],
+      [
+        "Greater Goods Coffee Scale",
+        "750–2.000 g / 0,1 g",
+        "14,5 × 12,5 cm",
+        "3× AAA",
+        "Iniciación sencilla con lectura clara"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Mejor Mini (Oferta)",
+      "bestFor": "Máquinas de espresso domésticas con bandeja de goteo estrecha",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9,0 × 1,9 cm",
+      "powerOrConnectivity": "Batería recargable USB-C",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Huella ultracompacta de 9,5 × 9,0 cm",
+        "Modo automático de cronómetro al caer la primera gota",
+        "Almohadilla térmica de silicona incluida",
+        "Pantalla LED oculta de alto contraste"
+      ],
+      "pros": [
+        "Cabe en cafeteras muy estrechas donde otras balanzas chocan o sobresalen",
+        "Carga por USB-C sin depender de pilas desechables"
+      ],
+      "cons": [
+        "Su precio habitual ronda los 30–38 €, aunque suele bajar de 30 en promociones",
+        "Pequeña para jarras Chemex grandes"
+      ],
+      "analysis": "La SearchPean Tiny 2S se sitúa justo en el límite superior de este presupuesto (frecuentemente por debajo de 30–35 € en ofertas de Amazon) y es la puerta de entrada más seria al mundo del espresso calibrado. Su base de 9,5 × 9,0 cm apoya íntegramente en bandejas estrechas como la de la De'Longhi Dedica o Sage Bambino, e incorpora auto-timer por primera gota para no tener que pulsar dos botones al mismo tiempo.",
+      "queryES": "SearchPean Tiny 2S bascula cafe",
+      "queryUS": "SearchPean Tiny 2S mini coffee scale"
+    },
+    {
+      "name": "Maestri House Mini Coffee Scale",
+      "badge": "Mejor Espresso Económica",
+      "bestFor": "Quienes buscan carga USB-C, auto-timer y buen tamaño por ~25–30 €",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,5 × 10,5 × 1,8 cm",
+      "powerOrConnectivity": "Batería USB-C (500 mAh) · Modo silencio",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g con detección automática de flujo",
+        "Tres unidades de medida (g, oz, ml) y cronómetro integrado",
+        "Alfombrilla de silicona antideslizante impermeable",
+        "Función de silenciar pitidos"
+      ],
+      "pros": [
+        "Excelente relación prestaciones-precio con USB-C y auto-timer",
+        "Tamaño cuadrado versátil tanto para taza de espresso como para V60 individual"
+      ],
+      "cons": [
+        "Algo más lenta en los primeros 0,3 g que una Timemore Nano",
+        "Panel táctil capacitivo sensible si cae agua encima"
+      ],
+      "analysis": "La Maestri House Mini Coffee Scale ofrece un paquete muy completo por debajo de los 30 euros: carga USB-C, pantalla LED limpia oculta bajo el acrílico negro, funda térmica de silicona y cronómetro automático que arranca cuando empieza a caer el café. Con 10,5 × 10,5 cm resulta muy equilibrada si preparas espresso por la mañana y un V60 individual por la tarde.",
+      "queryES": "Maestri House mini bascula cafe 0.1g",
+      "queryUS": "Maestri House mini coffee scale 0.1g"
+    },
+    {
+      "name": "Bagail Coffee Scale",
+      "badge": "Mejor para Filtro (V60 / Chemex)",
+      "bestFor": "Café filtrado en jarra, prensa francesa y cafetera italiana",
+      "capacityMax": "3.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15 × 13 × 2,4 cm",
+      "powerOrConnectivity": "2× o 3× pilas AAA (incluidas)",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 3.000 gramos (3 kg)",
+        "Plataforma ancha de 15 × 13 cm con base de goma térmica",
+        "Cronómetro manual integrado junto a la lectura de gramos",
+        "Unidades: g, oz, lb, ml"
+      ],
+      "pros": [
+        "Muy económica y con superficie amplia para jarras grandes de Chemex",
+        "Soporta hasta 3 kg sin entrar en sobrecarga"
+      ],
+      "cons": [
+        "Temporizador manual (no arranca automáticamente con el primer vertido)",
+        "Demasiado grande para bandejas de espresso compactas"
+      ],
+      "analysis": "Si tu método diario es el café de filtro (Hario V60, Chemex, Kalita o prensa francesa) y no necesitas encajar la balanza bajo un portafiltro, la Bagail Coffee Scale de menos de 20 euros cumple perfectamente. Su plataforma amplia de 15 × 13 cm sostiene jarras de 800 ml sin tapar la pantalla retroiluminada, incluye protector de silicona lavable y su sensor de 0,1 g responde con suavidad al verter agua caliente.",
+      "queryES": "Bagail bascula cafe digital 0.1g temporizador",
+      "queryUS": "Bagail digital coffee scale with timer"
+    },
+    {
+      "name": "Greater Goods Coffee Scale",
+      "badge": "Sencilla y Fiable",
+      "bestFor": "Principiantes en pour-over que buscan botones claros y buena garantía",
+      "capacityMax": "750 – 2.000 g (según versión)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "14,5 × 12,5 cm",
+      "powerOrConnectivity": "3× pilas AAA",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Lectura de 0,1 g con botón físico o táctil dedicado para cronómetro",
+        "Alfombrilla de silicona desmontable resistente al calor",
+        "Pantalla LCD retroiluminada de lectura directa"
+      ],
+      "pros": [
+        "Interfaz intuitiva sin menús ocultos ni combinaciones raras de botones",
+        "Buena precisión en dosis de 15 a 30 g de grano"
+      ],
+      "cons": [
+        "Funciona con pilas AAA en lugar de batería USB-C",
+        "Tamaño orientado a filtro, no a bandejas de espresso estrechas"
+      ],
+      "analysis": "La Greater Goods Coffee Scale es muy popular en Amazon EE. UU. por su enfoque directo: pantalla grande, botón de Tara, botón de Timer y resolución de 0,1 gramos. No tiene florituras como medidor de caudal en g/s ni Bluetooth, pero precisamente por eso es robusta, predecible y muy fácil de usar desde el primer día.",
+      "queryES": "Greater Goods bascula cafe temporizador",
+      "queryUS": "Greater Goods digital coffee scale timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-sacrificas-por-debajo-de-30-euros",
+      "heading": "Qué sacrificas (y qué no) al comprar una balanza de café de menos de 30 €",
+      "level": 2,
+      "paragraphs": [
+        "A nivel de precisión estática para pesar 18,0 g de café en grano o 250,0 g de agua, una balanza de 20 euros ofrece prácticamente la misma exactitud que una de 250 euros: ambas usan celdas de carga con resolución de 0,1 gramos.",
+        "Lo que cambia al bajar de 30 euros son tres aspectos prácticos: la velocidad de refresco de la pantalla (algunas económicas tienen 0,5–1 segundo de retardo al verter rápido), los materiales (plástico ABS con cubierta de silicona en lugar de aluminio sellado IP66) y la ausencia de funciones avanzadas como el caudal en g/s o gráficas por Bluetooth."
+      ],
+      "bullets": [
+        "Precisión estática de 0,1 g: prácticamente idéntica en gama económica y gama alta.",
+        "Latencia de lectura: ligeramente mayor en modelos de 15–20 €, obliga a cortar el espresso 2 g antes.",
+        "Impermeabilidad: resisten salpicaduras gracias a la silicona, pero no son sumergibles."
+      ]
+    },
+    {
+      "id": "filtro-vs-espresso-en-gama-economica",
+      "heading": "Cómo elegir entre plataforma ancha (filtro) o mini (espresso)",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al comprar una balanza barata de café es elegir un modelo grande de 15 × 13 cm (como la Bagail o la Greater Goods) y luego descubrir que no cabe sobre la bandeja de goteo de la máquina de espresso.",
+        "Si preparas V60, Chemex o prensa francesa, elige una base ancha para que la jarra apoye estable. Si haces espresso, mide primero tu bandeja y prioriza modelos de 9 a 10,5 cm de lado como la Maestri House Mini o la SearchPean Tiny 2S."
+      ],
+      "table": {
+        "caption": "Qué buscar en una balanza de café económica según tu método",
+        "headers": [
+          "Método principal",
+          "Tamaño máximo ideal",
+          "Auto-Timer necesario",
+          "Modelo recomendado <30 €"
+        ],
+        "rows": [
+          [
+            "Espresso en máquina doméstica",
+            "≤ 10,5 × 10,5 cm",
+            "Muy recomendable",
+            "Maestri House Mini / SearchPean Tiny 2S"
+          ],
+          [
+            "Hario V60 / Kalita / Chemex",
+            "13 × 15 cm",
+            "Opcional (manual sirve)",
+            "Bagail Coffee Scale / Greater Goods"
+          ],
+          [
+            "AeroPress / Moka / Prensa",
+            "10 a 14 cm",
+            "Opcional",
+            "Cualquiera de las cuatro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-de-la-almohadilla-termica",
+      "heading": "Por qué es obligatoria la almohadilla de silicona al verter agua hirviendo",
+      "level": 2,
+      "paragraphs": [
+        "Todas las balanzas de este listado incluyen una lámina de silicona negra desmontable sobre el plato de pesaje. No la quites ni la tires: además de evitar que la taza resbale cuando vibra la cafetera, actúa como aislante térmico.",
+        "Si apoyas una cafetera italiana Moka o una jarra recién salida del fuego directamente sobre el plástico del sensor, el calor dilata la galga extensiométrica interna y hace que el peso oscile o derive varios gramos durante la extracción."
+      ],
+      "callout": {
+        "label": "Truco Barista",
+        "text": "En modelos económicos con algo de retardo al cortar el espresso, detén la bomba cuando veas 33,5–34,0 g en pantalla para que el goteo final aterrice cerca de tus 36,0 g objetivo."
+      }
+    },
+    {
+      "id": "cuando-si-merece-la-pena-subir-a-timemore",
+      "heading": "Cuándo conviene ahorrar un poco más e ir a por una Timemore",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas dos o tres espressos diarios y buscas respuesta instantánea sin retardo, batería de larga duración y mejor resistencia frente a derrames, dar el salto de 25 euros a los 55–85 euros de una Timemore Black Mirror Basic 2 o Nano se nota desde la primera semana. Para iniciarse o regalar, cualquiera de estos cuatro modelos económicos cumple con nota."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra por menos de 30 €/$",
+    "paragraphs": [
+      "Para café de filtro con jarras grandes, elige la Bagail Coffee Scale (~18 €) por su capacidad de 3 kg y base amplia. Si tu prioridad es el espresso bajo el portafiltro con carga USB-C y cronómetro automático, apuesta por la Maestri House Mini o caza en oferta la SearchPean Tiny 2S."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto duran las pilas frente a las baterías USB-C en estas balanzas?",
+      "answer": "Las balanzas con 2 o 3 pilas AAA (Bagail, Greater Goods) suelen durar entre 4 y 6 meses con uso diario; las recargables por USB-C (Maestri House, SearchPean) ofrecen unas 2–4 semanas por carga pero evitan comprar pilas."
+    },
+    {
+      "question": "¿Se apagan solas a mitad de la preparación de un V60?",
+      "answer": "La mayoría de balanzas de café mantienen el equipo encendido mientras el cronómetro está corriendo o al detectar cambios de peso cada pocos segundos, evitando el autoapagado prematuro de las básculas de cocina normales."
+    },
+    {
+      "question": "¿Sirven también para pesar ingredientes de repostería como levadura o sal?",
+      "answer": "Sí. Con resolución de 0,1 g y capacidad de 2 a 3 kg, son excelentes para pesar microdosis de levadura seca, especias o sal en panadería."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

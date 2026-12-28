@@ -1,0 +1,227 @@
+{
+  "id": 269,
+  "slug": "balanzas-granatarias-mecanicas-triple-brazo",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Mejores Balanzas Granatarias Mecánicas de Triple Brazo",
+  "metaDescription": "Análisis de las balanzas granatarias clásicas de 2610 g × 0.1 g (Ohaus 750-S0, Adam TBB) para laboratorios escolares, universidades y talleres sin electricidad.",
+  "primaryKeyword": "balanzas granatarias mecanicas de triple brazo",
+  "secondaryKeywords": [
+    "ohaus triple beam 750-s0",
+    "balanza triple brazo colegio fisica",
+    "balanza mecanica laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Ohaus Triple Beam 750-S0",
+    "Adam Equipment TBB 2610S",
+    "Vevor Granataria Triple Brazo"
+  ],
+  "scaleSpecBadge": {
+    "category": "Granataria Mecánica Laboratorio",
+    "maxCapacity": "610 g (2.610 g con pesas)",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Sin electricidad · Amortiguación magnética"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1300,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las balanzas granatarias mecánicas de triple brazo (610 g base, ampliables a 2.610 g con contrapesos × 0,1 g) funcionan sin pilas ni electrónica mediante palancas y amortiguación magnética. Son insustituibles en laboratorios escolares, clases de física y talleres con polvo o humedad; la Ohaus Triple Beam 750-S0 es el estándar de oro histórico, seguida de la Adam Equipment TBB 2610S y opciones económicas como Vevor.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores balanzas granatarias de triple brazo en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad base / con pesas",
+      "División",
+      "Amortiguación",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Ohaus Triple Beam 750-S0",
+        "610 g / 2.610 g (kit aparte o incluido)",
+        "0,1 g",
+        "Magnética (freno rápido)",
+        "Laboratorios escolares, universidades e industria"
+      ],
+      [
+        "Adam Equipment TBB 2610S",
+        "610 g / 2.610 g (incluye pesas)",
+        "0,1 g",
+        "Magnética + bloqueo seguridad",
+        "Docencia y talleres con gran relación precio"
+      ],
+      [
+        "Vevor Granataria Triple Brazo",
+        "610 g / 2.610 g (incluye pesas)",
+        "0,1 g",
+        "Magnética básica",
+        "Uso doméstico, prácticas puntuales y bajo presupuesto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ohaus Triple Beam 750-S0",
+      "badge": "Estándar Histórico Mundial",
+      "bestFor": "Colegios, universidades, laboratorios de química/física y talleres que buscan un equipo para décadas",
+      "capacityMax": "610 g (2.610 g con set de pesas de contrapeso)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "Ø 152 mm (acero inoxidable)",
+      "powerOrConnectivity": "100 % mecánica (cero pilas/cables)",
+      "priceRange": "145–195 €/$",
+      "keySpecs": [
+        "Tres brazos escalonados con muescas positivas (0–10 g, 0–500 g, 0–100 g)",
+        "Amortiguación magnética que frena la oscilación en segundos",
+        "Cuchillas de acero endurecido y cojinetes de ágata autoalineables",
+        "Ajuste fino de cero mediante tuerca moleteada"
+      ],
+      "pros": [
+        "Prácticamente indestructible: dura 30 o 40 años en aulas de instituto",
+        "Cojinetes de ágata y muescas mecánicas sumamente precisas sin holguras",
+        "Lectura didáctica clara para enseñar masa vs fuerza"
+      ],
+      "cons": [
+        "Precio elevado frente a balanzas digitales de 0,1 g",
+        "En muchas tiendas el kit de contrapesos hasta 2.610 g se vende por separado"
+      ],
+      "analysis": "La Ohaus 750-S0 es el icono absoluto de las balanzas mecánicas de laboratorio. Su secreto mecánico está en los puntos de apoyo: utiliza cuchillas de acero endurecido descansando sobre cojinetes de ágata pulida, reduciendo la fricción casi a cero, junto con un imán permanente en el extremo del brazo que frena las oscilaciones por corrientes de Foucault sin rozamiento físico. Aunque hoy una balanza digital de 0,1 g cuesta 20 euros, ninguna sobrevive como la Ohaus a derrames ácidos, polvo de taller o manos de estudiantes sin pilas ni placas que sulfatar.",
+      "queryES": "Ohaus Triple Beam 750-S0 balanza granataria",
+      "queryUS": "Ohaus Triple Beam 750-S0 mechanical balance"
+    },
+    {
+      "name": "Adam Equipment TBB 2610S",
+      "badge": "Mejor Relación Equipamiento-Precio",
+      "bestFor": "Centros educativos y talleres que ya quieren los contrapesos de 2.610 g incluidos de serie",
+      "capacityMax": "2.610 g (610 g base + pesas incluidas)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "Ø 152 mm (acero inoxidable)",
+      "powerOrConnectivity": "100 % mecánica",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Incluye contrapesos de 500 g y 1.000 g con alojamiento en la base",
+        "Amortiguación magnética rápida",
+        "Ranura inferior para pesaje hidrostático (densidades)"
+      ],
+      "pros": [
+        "Viene lista hasta 2.610 g sin comprar pesas adicionales",
+        "Marca británica reconocida con excelente control de calidad"
+      ],
+      "cons": [
+        "Mecanismo de muescas ligeramente menos fino que el de la Ohaus original"
+      ],
+      "analysis": "La Adam TBB 2610S ofrece una construcción muy sólida en metal fundido e incluye de serie las pesas colgantes para alcanzar 2.610 g, resultando más económica que comprar una Ohaus más el kit de expansión.",
+      "queryES": "Adam Equipment TBB 2610S balanza granataria",
+      "queryUS": "Adam Equipment TBB 2610S triple beam balance"
+    },
+    {
+      "name": "Vevor Balanza Granataria de Triple Brazo",
+      "badge": "Opción Económica para Casa/Taller",
+      "bestFor": "Prácticas domésticas, recarga de munición, mezcla de arcillas o presupuesto ajustado",
+      "capacityMax": "2.610 g (incluye pesas)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "Ø 150 mm (acero inoxidable)",
+      "powerOrConnectivity": "100 % mecánica",
+      "priceRange": "48–70 €/$",
+      "keySpecs": [
+        "Copia funcional del diseño clásico de triple brazo",
+        "Incluye dos pesas de 1.000 g y una de 500 g",
+        "Amortiguación magnética y ajuste de cero"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una Ohaus o Adam",
+        "Cumple perfectamente para enseñanzas básicas o pesaje sin electricidad"
+      ],
+      "cons": [
+        "Tolerancias mecánicas y pintura menos cuidadas; conviene revisar el ajuste de cero al recibirla",
+        "Las muescas de los brazos centrales pueden tener algo más de juego"
+      ],
+      "analysis": "Para un taller personal, clases en casa o tareas donde no quieres arriesgar una balanza electrónica con polvo abrasivo, la Vevor de triple brazo ofrece una solución mecánica funcional a precio muy bajo.",
+      "queryES": "Vevor balanza granataria triple brazo",
+      "queryUS": "Vevor triple beam mechanical balance scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-lee-una-balanza-de-triple-brazo",
+      "heading": "Cómo funciona y cómo se lee una granataria de triple brazo",
+      "level": 2,
+      "paragraphs": [
+        "El nombre 'triple brazo' viene de sus tres barras graduadas paralelas, cada una con una pesa deslizante (cursor) de distinta escala: el brazo trasero suele medir de 0 a 100 g en saltos de 10 g, el brazo central (el más grande) mide de 0 a 500 g en saltos de 100 g, y el brazo frontal mide de 0 a 10 g con divisiones de 0,1 g.",
+        "La suma de los tres brazos da 610 g. Para llegar a los famosos 2.610 g, se cuelgan en los pivotes del extremo derecho dos pesas de 1.000 g y una de 500 g (610 + 2.000 = 2.610 g). Al desplazar los cursores hasta que el puntero coincida exactamente con la marca '0' de la derecha, sumas los valores de los tres brazos para obtener la masa exacta."
+      ],
+      "bullets": [
+        "Mueve siempre primero el cursor de 100 g hasta que el brazo caiga, y retrocede una muesca.",
+        "Repite el proceso con el cursor de 10 g y ajusta finalmente el cursor frontal de 0,1 g con suavidad."
+      ]
+    },
+    {
+      "id": "por-que-siguen-usandose-frente-a-las-digitales",
+      "heading": "Por qué siguen siendo insustituibles frente a una balanza digital",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una balanza digital moderna es más rápida para pesar en serie, las granatarias mecánicas mantienen ventajas claras en tres escenarios: primero, en entornos sin electricidad, húmedos o con polvo metálico/químico donde la electrónica muere rápido; segundo, en la enseñanza de física y química, porque muestran visualmente el principio de palanca y equilibrio de masas (no dependen de la gravedad local como una celda de carga); y tercero, en durabilidad extrema sin obsolescencia."
+      ],
+      "callout": {
+        "label": "Cuidado con las Cuchillas",
+        "text": "Nunca muevas ni traslades una balanza granataria con pesas encima ni dando golpes al plato: las cuchillas internas de apoyo son el corazón de su sensibilidad. Cuando la guardes, deja los tres cursores en cero."
+      }
+    },
+    {
+      "id": "ajuste-de-cero-y-mantenimiento",
+      "heading": "Ajuste de cero y mantenimiento mínimo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cada sesión, coloca la balanza sobre una mesa nivelada, vacía el platillo de acero inoxidable y sitúa los tres cursores exactamente en la posición cero. Si la aguja queda ligeramente por encima o por debajo de la línea de referencia, gira suavemente la perilla roscada de contrapeso situada debajo del platillo izquierdo hasta centrar el fiel."
+      ]
+    },
+    {
+      "id": "amortiguacion-magnetica-y-pesaje-diferencial",
+      "heading": "Amortiguación magnética y pesaje de sustancias reactivas en aula",
+      "level": 2,
+      "paragraphs": [
+        "Las granatarias modernas de triple brazo (como la Ohaus Triple Beam 750-S0 o la Kern 802) incorporan un sistema de amortiguación magnética en el extremo derecho del astil: un pequeño imán frena por corrientes de Foucault la oscilación de la viga sin añadir fricción mecánica, logrando estabilizar la lectura en pocos segundos.",
+        "En prácticas de química donde se pesan sales higroscópicas o reactivos suaves, coloca siempre un vidrio de reloj o papel de pesada tarado con las pesas auxiliares y limpia las cuchillas de ágata o acero si cae polvo sobre ellas."
+      ],
+      "callout": {
+        "label": "Regla de Transporte",
+        "text": "Antes de mover una balanza granataria de una mesa a otra, coloca todas las pesas correderas en su posición cero izquierda y fija el seguro de transporte bajo la plataforma para no mellar las cuchillas del fulcro."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu presupuesto y exigencia",
+    "paragraphs": [
+      "Si compras equipamiento para un instituto, universidad o laboratorio profesional donde la balanza va a pasar por cientos de manos durante años, la Ohaus Triple Beam 750-S0 sigue siendo la inversión más rentable a largo plazo.",
+      "Si quieres ya los contrapesos de 2.610 g incluidos en la caja con buena calidad constructiva, la Adam Equipment TBB 2610S es excelente; y para uso ocasional o taller de bricolaje con presupuesto ajustado, la Vevor cumple dignamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las balanzas granatarias de triple brazo necesitan calibración con pesa patrón?",
+      "answer": "No se calibran electrónicamente como una digital: basta con ajustar el cero mecánico con la tuerca de contrapeso bajo el plato. No obstante, puedes comprobar su exactitud colocando una pesa patrón OIML M1 de 100 g o 500 g."
+    },
+    {
+      "question": "¿Para qué sirve el gancho que traen algunas granatarias debajo del plato?",
+      "answer": "Permite realizar pesajes hidrostáticos (pesar un objeto sumergido en un vaso de agua situado en un soporte debajo de la mesa) para calcular su densidad y volumen por el principio de Arquímedes."
+    },
+    {
+      "question": "¿Cuánto tarda en estabilizarse la aguja?",
+      "answer": "Gracias a la amortiguación magnética incluida en modelos como Ohaus y Adam, el brazo deja de oscilar en apenas 2 a 4 segundos, mucho más rápido que las antiguas balanzas mecánicas sin freno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

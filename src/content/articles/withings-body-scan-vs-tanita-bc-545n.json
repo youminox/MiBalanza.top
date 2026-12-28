@@ -1,0 +1,203 @@
+{
+  "id": 297,
+  "slug": "withings-body-scan-vs-tanita-bc-545n",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Withings Body Scan vs Tanita BC-545N: 8 Electrodos Frente a Frente",
+  "metaDescription": "Comparamos los dos pesos pesados de la bioimpedancia segmentada doméstica: conectividad ECG de Withings Body Scan frente al rigor metrológico japonés de Tanita.",
+  "primaryKeyword": "withings body scan vs tanita bc-545n",
+  "secondaryKeywords": [
+    "mejor bascula 8 electrodos casa",
+    "tanita bc545n o withings body scan",
+    "comparativa bioimpedancia segmentada"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Scan",
+    "Tanita BC-545N"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa BIA Segmentada 8 Electrodos",
+    "maxCapacity": "200 kg vs 150 kg",
+    "division": "50 g vs 100 g",
+    "calibrationOrLegal": "Estación de salud vs rigor japonés"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Withings Body Scan y la Tanita BC-545N miden el cuerpo completo mediante 8 electrodos con maneral retráctil, pero apuntan a objetivos distintos. La Withings Body Scan (~399 €/$) es una estación de salud conectada por Wi-Fi que añade electrocardiograma de 6 derivaciones, edad vascular, salud nerviosa y división de 50 g. La Tanita BC-545N (~190 €/$) carece de Wi-Fi y Bluetooth, pero cuesta la mitad y ofrece algoritmos japoneses de bioimpedancia segmentada de gran prestigio en nutrición deportiva.",
+  "comparisonTable": {
+    "caption": "Withings Body Scan frente a Tanita BC-545N parámetro a parámetro",
+    "headers": [
+      "Parámetro técnico",
+      "Withings Body Scan",
+      "Tanita BC-545N"
+    ],
+    "rows": [
+      [
+        "Electrodos / Segmentación",
+        "8 electrodos (cristal ITO + maneral)",
+        "8 electrodos (acero inox + maneral)"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi + Bluetooth (App Withings)",
+        "Sin conectividad (solo memoria interna)"
+      ],
+      [
+        "División / Capacidad máx.",
+        "50 g / 200 kg",
+        "100 g / 150 kg"
+      ],
+      [
+        "Métricas médicas extra",
+        "ECG 6 derivaciones, Edad Vascular, Salud Nerviosa",
+        "Ninguna (solo composición corporal)"
+      ],
+      [
+        "Alimentación",
+        "Batería USB-C (hasta 12 meses)",
+        "4× AA estándar"
+      ],
+      [
+        "Precio aproximado",
+        "380–420 €/$",
+        "170–220 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Scan",
+      "badge": "Estación de Salud Conectada",
+      "bestFor": "Quienes buscan chequeo cardiovascular diario (ECG + edad vascular), Wi-Fi automático y composición segmentada",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "35,7 × 32,5 cm cristal ITO",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · Batería USB-C",
+      "priceRange": "380–420 €/$",
+      "keySpecs": [
+        "Electrocardiograma (ECG) de 6 derivaciones para detectar fibrilación auricular",
+        "Bioimpedancia multifrecuencia segmentada (brazos, piernas y torso)",
+        "Velocidad de onda de pulso (edad vascular) y salud nerviosa en pies",
+        "Pantalla LCD a color de alta resolución en la base y maneral retráctil"
+      ],
+      "pros": [
+        "Sincronización Wi-Fi sin esfuerzo hacia Apple Salud, Google Fit y PDF médicos",
+        "Resolución más fina de 50 gramos hasta 200 kg de capacidad",
+        "Biomarcadores cardiovasculares y nerviosos únicos en una báscula doméstica"
+      ],
+      "cons": [
+        "Precio muy elevado (~400 €/USD)",
+        "Algunas funciones avanzadas de seguimiento en la app empujan hacia la suscripción Withings+"
+      ],
+      "analysis": "La Withings Body Scan redefine lo que puede hacer una báscula doméstica. Al incorporar cuatro electrodos adicionales en un maneral retráctil magnético, no solo corrige el punto ciego de las básculas podales (que adivinan la masa muscular de brazos y torso), sino que cierra un circuito de electrocardiograma de 6 derivaciones para detectar arritmias como la fibrilación auricular en 30 segundos. Además, mide la velocidad de onda de pulso para estimar la edad arterial y evalúa la respuesta sudomotora de las plantas de los pies. Todo ello se sube automáticamente por Wi-Fi a tu historial en la nube con una precisión de peso de 50 gramos y capacidad de 200 kg.",
+      "queryES": "Withings Body Scan bascula ECG",
+      "queryUS": "Withings Body Scan smart scale"
+    },
+    {
+      "name": "Tanita BC-545N",
+      "badge": "Referencia Nutricional Offline",
+      "bestFor": "Deportistas, entrenadores y nutricionistas que priorizan precisión BIA japonesa sin apps ni suscripciones",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 34 cm",
+      "powerOrConnectivity": "Sin Wi-Fi ni Bluetooth · 4× AA",
+      "priceRange": "170–220 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 6,25 kHz) de grado clínico japonés",
+        "Análisis segmentado completo: brazo izq/der, pierna izq/der y tronco",
+        "Memoria interna para 5 usuarios + modo invitado y modo atleta",
+        "Pantalla a color integrada en el propio maneral de mano"
+      ],
+      "pros": [
+        "Cuesta la mitad que la Withings Body Scan con gran rigor metrológico en BIA",
+        "Al estar la pantalla en el maneral, lees los datos cómodamente a la altura de los ojos",
+        "Cero cuentas en la nube, cero suscripciones y funcionamiento con pilas AA"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni Wi-Fi: debes anotar los datos manualmente o fotografiar el maneral",
+        "Capacidad limitada a 150 kg y división de 100 g"
+      ],
+      "analysis": "Tanita es uno de los inventores históricos de la bioimpedancia médica y la BC-545N es su modelo segmentado doméstico más respetado. Aunque lleva años en el mercado y carece por completo de conectividad móvil, su enfoque sigue siendo intachable: emplea frecuencias calibradas (6,25 kHz y 50 kHz) sobre ocho electrodos de acero inoxidable para desglosar grasa y músculo en cada extremidad y en el tronco en apenas 15 segundos. Un detalle ergonómico genial es que la pantalla LCD a color va montada en el propio maneral que sujetas con las manos, evitando que tengas que mirar hacia el suelo mientras mantienes los brazos estirados.",
+      "queryES": "Tanita BC-545N bascula segmentada",
+      "queryUS": "Tanita BC-545N InnerScan segmental scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-8-electrodos-superan-a-4",
+      "heading": "Por qué 8 electrodos con maneral cambian por completo la bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula normal de 4 electrodos en los pies, la corriente sube por una pierna, cruza la pelvis y baja por la otra. Nunca atraviesa el pecho ni los brazos: el torso y el tren superior se calculan por pura estadística.",
+        "Tanto la Withings Body Scan como la Tanita BC-545N añaden cuatro electrodos en las manos, dividiendo el cuerpo en cinco cilindros independientes (dos brazos, dos piernas y tronco). Esto permite detectar desequilibrios musculares reales tras una lesión o evaluar la grasa abdominal con mucha mayor coherencia."
+      ]
+    },
+    {
+      "id": "conectividad-wifi-vs-registro-manual",
+      "heading": "Ecosistema Wi-Fi de Withings frente a la autonomía offline de Tanita",
+      "level": 2,
+      "paragraphs": [
+        "Aquí está la mayor brecha de uso diario. Con la Withings Body Scan, terminas de pesarte, sueltas el maneral magnético y todos los gráficos segmentados, ECG y tendencias ya esperan en tu iPhone o Android vía Wi-Fi.",
+        "Con la Tanita BC-545N, los resultados aparecen en la pantalla del maneral y se guardan en una memoria interna básica de 5 perfiles, pero si quieres gráficas anuales en Excel o en tu móvil tendrás que teclear los números a mano."
+      ]
+    },
+    {
+      "id": "ecg-salud-cardiovascular-vs-solo-composicion",
+      "heading": "Funciones médicas de Withings (ECG y edad vascular) frente al enfoque deportivo",
+      "level": 2,
+      "paragraphs": [
+        "La Tanita BC-545N está centrada al 100 % en composición corporal y rendimiento físico (grasa segmentada, masa muscular por extremidad, edad metabólica, complexión física). No mide el corazón ni el sistema nervioso.",
+        "La Withings Body Scan justifica sus ~400 euros añadiendo un electrocardiograma de 6 derivaciones, velocidad de onda de pulso y puntuación de salud nerviosa, convirtiéndose en un monitor preventivo cardiovascular doméstico."
+      ],
+      "callout": {
+        "label": "Advertencia Clínica",
+        "text": "Debido a que ambas básculas envían señales eléctricas por brazos y piernas (y en el caso de Withings realizan ECG), están contraindicadas si llevas marcapasos o desfibrilador implantado, salvo que uses Withings en modo solo peso sin maneral."
+      }
+    },
+    {
+      "id": "ergonomia-pantalla-y-capacidad",
+      "heading": "Ergonomía del maneral, resolución de peso (50 g vs 100 g) y capacidad",
+      "level": 2,
+      "paragraphs": [
+        "En hardware gravimétrico puro, la Withings Body Scan es superior: alcanza los 200 kg con división de 50 gramos, frente a los 150 kg y 100 gramos de la Tanita BC-545N. Sin embargo, la Tanita tiene un acierto ergonómico notable al integrar la pantalla en el propio mando de mano para leerla a la altura del pecho."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir: Withings Body Scan o Tanita BC-545N",
+    "paragraphs": [
+      "Elige la Withings Body Scan si el presupuesto (~400 €/$) no es un obstáculo, valoras la comodidad absoluta de la sincronización Wi-Fi automática, necesitas capacidad hasta 200 kg con pasos de 50 gramos y te interesan las métricas cardiovasculares avanzadas como el electrocardiograma de 6 derivaciones y la edad vascular.",
+      "Por el contrario, quédate con la Tanita BC-545N si buscas bioimpedancia segmentada seria respaldada por décadas de investigación japonesa para controlar tu evolución física o deportiva, prefieres no depender de apps ni cuentas en la nube y quieres ahorrar cerca de 200 euros en la compra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tanita BC-545N tiene alguna forma de conectar con el móvil?",
+      "answer": "No. La BC-545N es un modelo 100 % autónomo sin Bluetooth, Wi-Fi ni puerto USB. Almacena internamente datos básicos de 5 usuarios para consultar en la pantalla del maneral, pero no exporta al smartphone."
+    },
+    {
+      "question": "¿El ECG de la Withings Body Scan sustituye a un electrocardiógrafo médico?",
+      "answer": "No sustituye a un estudio cardiológico completo de 12 derivaciones, pero su ECG de 6 derivaciones validado está diseñado para detectar indicios de fibrilación auricular y generar un registro PDF que puedes compartir con tu médico."
+    },
+    {
+      "question": "¿Cuál de las dos es mejor para alguien que pesa 160 kg?",
+      "answer": "Obligatoriamente la Withings Body Scan (límite de 200 kg), ya que la Tanita BC-545N tiene una capacidad máxima de 150 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

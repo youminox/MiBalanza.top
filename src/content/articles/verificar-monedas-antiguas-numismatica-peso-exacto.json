@@ -1,0 +1,204 @@
+{
+  "id": 288,
+  "slug": "verificar-monedas-antiguas-numismatica-peso-exacto",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Verificar Monedas de Colección (Numismática) por Peso Exacto",
+  "metaDescription": "Protocolo numismático para detectar falsificaciones de monedas de plata y oro usando una balanza de 0.01 g, tolerancias de desgaste y prueba de peso específico.",
+  "primaryKeyword": "como verificar monedas antiguas con balanza de precision",
+  "secondaryKeywords": [
+    "como verificar monedas antiguas con balanza de precision",
+    "como verificar monedas antiguas con balanza de precision guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "Triton T3 0.01g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Numismática y Metales",
+    "maxCapacity": "20 – 400 g",
+    "division": "0,01 g / 0,001 g",
+    "calibrationOrLegal": "Control de masa y densidad (ρ)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1217,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para autenticar monedas antiguas o de inversión mediante su peso, utiliza una balanza calibrada con resolución mínima de 0,01 g (y preferiblemente 0,001 g para piezas de oro pequeñas). Compara la lectura frente al peso oficial de catálogo considerando el desgaste por circulación (habitualmente 1–3 % en plata circulante, pero casi 0 % en oro moderno) y combina siempre el pesaje en seco con las medidas de diámetro/grosor o la prueba de gravedad específica por desplazamiento de agua.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 (0,001 g)",
+      "badge": "Recomendada para Oro y Plata Fina",
+      "bestFor": "Coleccionistas que verifican monedas de oro, denarios pequeños o piezas de alto valor",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Ø 5 cm con cortavientos",
+      "powerOrConnectivity": "2× AAA · Incluye pesas de 10 g",
+      "priceRange": "22–32 €/$",
+      "keySpecs": [
+        "Resolución de milésima de gramo (0,001 g)",
+        "Incluye 2 pesas patrón de calibración de 10 g",
+        "Cubierta cortavientos abatible para evitar corrientes de aire",
+        "Unidades g, oz, ozt, dwt, ct y gn"
+      ],
+      "pros": [
+        "Permite detectar desviaciones de apenas 10–20 mg en monedas de oro",
+        "Incluye pinzas y pesas de calibración en el estuche"
+      ],
+      "cons": [
+        "Su tope de 20 g impide pesar onzas de plata de 1 oz (31,103 g)"
+      ],
+      "analysis": "Para monedas de oro fraccionarias, escudos o denarios romanos por debajo de 20 gramos, la resolución de 0,001 g con cortavientos de la Smart Weigh GEM20 ofrece la sensibilidad necesaria para detectar aleaciones fraudulentas.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    },
+    {
+      "name": "MyWeigh Triton T3 (400 g × 0,01 g)",
+      "badge": "Recomendada para Onzas y Duros de Plata",
+      "bestFor": "Verificación de monedas de plata de 1 oz (31,1 g), 8 Reales y pruebas de gravedad específica con vaso de agua",
+      "capacityMax": "400 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "8 × 6 cm acero inoxidable",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Capacidad amplia de 400 g para apoyar un vaso de agua en pruebas de densidad",
+        "División de 0,01 g estable",
+        "Carcasa reforzada con bordes de goma antigolpes",
+        "Calibración externa sencilla"
+      ],
+      "pros": [
+        "Ideal para pesar onzas troy (31,10 g) y realizar la prueba de Arquímedes",
+        "Muy resistente para llevar a ferias numismáticas"
+      ],
+      "cons": [
+        "Pesa calibración de 200 g no incluida"
+      ],
+      "analysis": "Si coleccionas duros de plata (25–27 g) u onzas de inversión (31,1 g), una balanza de 20 g se queda corta. La Triton T3 de 400 g × 0,01 g permite tanto pesar piezas grandes como hacer la prueba hidrostática de densidad.",
+      "queryES": "MyWeigh Triton T3 0.01g bascula",
+      "queryUS": "MyWeigh Triton T3 400g scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resolucion-necesaria-001g-vs-0001g",
+      "heading": "Qué resolución de balanza exige la numismática: 0,01 g frente a 0,001 g",
+      "level": 2,
+      "paragraphs": [
+        "Una balanza de cocina de 1 gramo es completamente inútil para autenticar monedas: una falsificación de cuproníquel plateado de un duro español de 25 g puede pesar 24,2 g y la báscula mostrará simplemente '24 g' o '25 g'. El mínimo absoluto en numismática es una balanza de 0,01 g (centésima de gramo).",
+        "Cuando trabajas con oro de inversión o piezas antiguas pequeñas (tremises visigodos, cuartos de escudo de 1,7 g o monedas de 1/10 oz de 3,11 g), una balanza de 0,001 g (1 mg) aporta un margen de seguridad muy superior y permite verificar pesas patrón antes de cada lote."
+      ],
+      "bullets": [
+        "Calibra siempre la balanza con su pesa patrón antes de revisar una compra importante.",
+        "Apoya la moneda en el centro exacto del platillo usando pinzas de punta blanda o guantes de algodón.",
+        "Configura la unidad en gramos (g) o en onzas troy (ozt) si verificas lingotes o monedas bullion."
+      ]
+    },
+    {
+      "id": "tolerancias-desgaste-y-acuñacion-historica",
+      "heading": "Tolerancias normales por desgaste y variaciones de ceca antigua",
+      "level": 2,
+      "paragraphs": [
+        "Que una moneda de hace 150 años pese 0,35 gramos menos que su peso teórico de catálogo no significa automáticamente que sea falsa. Las monedas de plata y cobre circuladas sufren pérdida de masa por roce continuo; un ejemplar en conservación BC (Bien Conservada) puede haber perdido entre un 1 % y un 3 % de su peso original.",
+        "Además, las acuñaciones anteriores al siglo XIX (macuquinas, reales a martillo o denarios romanos) presentaban variaciones de peso de fábrica más amplias que la moneda moderna industrial. Por el contrario, una falsificación moderna suele quedarse muy por debajo en peso debido a la menor densidad de metales base como el zinc, el latón o el acero."
+      ],
+      "table": {
+        "caption": "Pesos oficiales de referencia en monedas populares de colección e inversión",
+        "headers": [
+          "Moneda",
+          "Peso oficial teórico",
+          "Tolerancia aceptable habitual"
+        ],
+        "rows": [
+          [
+            "8 Reales / Duro español (Plata .900)",
+            "27,07 g (25,00 g desde 1869)",
+            "±0,20 g – 0,60 g según desgaste"
+          ],
+          [
+            "Onza de Plata pura (1 oz .999)",
+            "31,103 g (mín. 31,10 g)",
+            "+0,05 g / -0,00 g (sin circular)"
+          ],
+          [
+            "Soberano de Oro británico",
+            "7,988 g",
+            "±0,03 g (muy estricta)"
+          ],
+          [
+            "Krugerrand 1 oz Oro (.9167)",
+            "33,93 g",
+            "±0,05 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-gravedad-especifica-arquimedes",
+      "heading": "Cómo hacer la prueba de peso específico (densidad) con tu balanza",
+      "level": 2,
+      "paragraphs": [
+        "Un falsificador hábil puede fabricar una moneda de tungsteno bañado en oro o de aleación gruesa con el mismo peso exacto de 31,10 g, aumentando ligeramente el grosor o el diámetro para compensar. Por eso, si el peso en seco coincide pero las dimensiones o el sonido generan dudas, la prueba de gravedad específica (principio de Arquímedes) revela la densidad real del metal.",
+        "Solo necesitas tu balanza de 0,01 g con al menos 200 g de capacidad y un vaso de agua destilada:"
+      ],
+      "bullets": [
+        "Paso 1: Pesa la moneda en seco y anota el valor (Peso A, ej. 31,10 g).",
+        "Paso 2: Coloca un vaso con agua sobre la balanza y pulsa TARE hasta marcar 0,00 g.",
+        "Paso 3: Ata la moneda con un hilo fino o suspéndela con un clip ligero dentro del agua sin que toque el fondo ni las paredes; anota el peso marcado en pantalla (Peso B, equivalente al volumen desplazado).",
+        "Paso 4: Divide Peso A / Peso B. La plata pura (.999) arroja ~10,49 g/cm³; la plata .900 ~10,31 g/cm³; y el oro de 24k ~19,32 g/cm³."
+      ],
+      "callout": {
+        "label": "Precaución Numismática",
+        "text": "Nunca realices la prueba de inmersión en agua sobre monedas antiguas con pátina delicada, restos de tierra o estado Proof/Sin Circular sin encapsular si no quieres arriesgar manchas de secado. Úsala solo en lingotes o piezas comunes de inversión."
+      }
+    },
+    {
+      "id": "errores-frecuentes-al-pesar-monedas",
+      "heading": "Tres errores típicos al pesar monedas en casa",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es pesar la moneda dentro de su cápsula de plástico acrílico o cartón numismático: las cápsulas varían entre 2 y 5 gramos según fabricante. Pesa siempre la pieza desnuda sobre un papel limpio previamente tarado.",
+        "También es frecuente olvidar la prueba del imán de neodimio y el calibre pie de rey. El peso en balanza de 0,01 g, combinado con diámetro, grosor y ausencia de magnetismo, forma un filtro infalible frente al 99 % de las réplicas comerciales."
+      ]
+    },
+    {
+      "id": "resumen-flujo-verificacion",
+      "heading": "Orden recomendado de comprobación antes de cerrar una compra",
+      "level": 2,
+      "paragraphs": [
+        "Empieza por una inspección visual de canto y listel, pasa un imán de neodimio a un par de milímetros (ni el oro ni la plata son ferromagnéticos), mide diámetro y grosor con un calibre digital y confirma finalmente la masa exacta en tu balanza calibrada de 0,01 g o 0,001 g."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Una balanza de 0,1 g sirve para verificar monedas de plata u oro?",
+      "answer": "Es demasiado imprecisa. Un error de ±0,1 g o ±0,2 g puede ocultar una moneda bañada o una aleación falsa, especialmente en piezas de oro de menos de 10 gramos. Utiliza como mínimo 0,01 g."
+    },
+    {
+      "question": "¿Por qué una onza de plata de 31,10 g marca 31,14 g en mi balanza?",
+      "answer": "Las casas de moneda garantizan al menos 1 onza troy (31,103 g) de plata pura, por lo que suelen acuñar con un ligero exceso de tolerancia positiva (+0,03 a +0,08 g) para no quedar nunca por debajo del peso legal."
+    },
+    {
+      "question": "¿La pátina oscura añade peso apreciable a una moneda antigua?",
+      "answer": "No de forma significativa en una balanza de 0,01 g. La capa superficial de óxido o sulfuro de plata apenas representa unas pocas milésimas de gramo, mucho menos que el desgaste mecánico por circulación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

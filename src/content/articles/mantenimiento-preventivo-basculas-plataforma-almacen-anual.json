@@ -1,0 +1,239 @@
+{
+  "id": 248,
+  "slug": "mantenimiento-preventivo-basculas-plataforma-almacen-anual",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Checklist de Mantenimiento Preventivo para Básculas de Almacén",
+  "metaDescription": "Rutina mensual y anual de limpieza bajo plataforma, inspección de cables de celda, revisión de topes mecánicos y calibración con pesas patrón.",
+  "primaryKeyword": "mantenimiento preventivo basculas industriales de plataforma",
+  "secondaryKeywords": [
+    "mantenimiento preventivo basculas industriales de plataforma",
+    "mantenimiento preventivo basculas industriales de plataforma guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-PF-300",
+    "Kit Pesas Calibración OIML M1 Acero Inox"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mantenimiento Industrial · Almacén y Logística",
+    "maxCapacity": "100 kg – 1.500 kg",
+    "division": "50 g – 500 g",
+    "calibrationOrLegal": "Verificación periódica · Prueba de excentricidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1250,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento preventivo de una báscula industrial de plataforma exige cuatro rutinas básicas: limpieza semanal bajo el plato para retirar flejes de plástico, cartón y polvo que bloquean la célula de carga; comprobación mensual de nivelación en las cuatro patas; inspección visual de cables, prensaestopas y topes de sobrecarga; y una prueba trimestral o anual de excentricidad y span con pesas patrón certificadas.",
+  "comparisonTable": {
+    "caption": "Calendario de mantenimiento preventivo para básculas de plataforma en almacén",
+    "headers": [
+      "Frecuencia",
+      "Tarea de inspección",
+      "Qué problema previene",
+      "Responsable"
+    ],
+    "rows": [
+      [
+        "Semanal",
+        "Limpieza de superficie y perímetro inferior",
+        "Atascos de flejes, grava o maderas bajo el plato",
+        "Operario de almacén"
+      ],
+      [
+        "Mensual",
+        "Comprobación de patas niveladoras y burbuja",
+        "Oscilaciones y lecturas erráticas por suelo irregular",
+        "Encargado de logística"
+      ],
+      [
+        "Trimestral",
+        "Prueba de excentricidad (centro y 4 esquinas)",
+        "Detección temprana de célula de carga fatigada",
+        "Encargado / Calidad"
+      ],
+      [
+        "Semestral",
+        "Revisión de cableado, conectores y carga de batería",
+        "Sulfatación de batería de plomo y cortes de señal",
+        "Mantenimiento interno"
+      ],
+      [
+        "Anual",
+        "Calibración con pesas patrón M1 o verificación legal",
+        "Deriva metrológica acumulada y sanciones en inspecciones",
+        "Servicio técnico / Metrología"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300",
+      "badge": "Plataforma Fácil de Mantener",
+      "bestFor": "Almacenes de e-commerce y recepción de mercancía hasta 300 kg",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "40 × 50 cm",
+      "powerOrConnectivity": "Batería interna + Red eléctrica",
+      "priceRange": "135–175 €",
+      "keySpecs": [
+        "Plato superior desmontable en acero inoxidable",
+        "Patas niveladoras de goma accesibles",
+        "Columna abatible para guardar protegida"
+      ],
+      "pros": [
+        "Fácil acceso a la cruceta y célula de carga para limpiar polvo",
+        "Batería de larga duración con aviso de carga baja"
+      ],
+      "cons": [
+        "Requiere recarga periódica si pasa meses sin usarse"
+      ],
+      "analysis": "Mantener limpia la Steinberg SBS-PF-300 lleva menos de cinco minutos al mes: su bandeja superior de acero inoxidable se levanta fácilmente para soplar restos de embalaje y comprobar que los topes de goma están libres.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma",
+      "queryUS": "Steinberg Systems platform scale 300kg"
+    },
+    {
+      "name": "Kit Pesas Calibración OIML M1 Acero Inox",
+      "badge": "Imprescindible para Verificación",
+      "bestFor": "Pruebas internas de linealidad y ajuste de básculas de almacén",
+      "capacityMax": "Pesas individuales de 500 g a 20 kg",
+      "precisionDivision": "Clase M1",
+      "platformSize": "Bloque o pesa cilíndrica con asa",
+      "powerOrConnectivity": "Mecánica (acero / hierro fundido)",
+      "priceRange": "25–120 €/$ según masa",
+      "keySpecs": [
+        "Tolerancia OIML Clase M1 adecuada para básculas Clase III",
+        "Acabado resistente a corrosión en acero inoxidable o fundición lacada"
+      ],
+      "pros": [
+        "Permite detectar desviaciones antes de enviar bultos con tarifas erróneas"
+      ],
+      "cons": [
+        "Las pesas de 10–20 kg requieren almacenamiento seco"
+      ],
+      "analysis": "Sin una masa patrón conocida (como una pesa de 10 kg o 20 kg Clase M1), es imposible saber si una báscula de 300 kg marca de menos tras un golpe con la transpaleta.",
+      "queryES": "pesa patron calibracion 10 kg 20 kg M1",
+      "queryUS": "calibration weight 10kg 20kg M1 class"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-bajo-plataforma-y-flejes",
+      "heading": "1. Limpieza bajo el plato: el enemigo silencioso de los flejes y el cartón",
+      "level": 2,
+      "paragraphs": [
+        "El 70 % de las averías aparentes en básculas de almacén que 'marcan de menos' no se deben a la electrónica, sino a un objeto atascado entre la plataforma móvil y el chasis inferior. Un trozo de fleje de plástico, una astilla de palé o gravilla acumulada hace puente mecánico y absorbe parte del peso antes de que llegue a la célula de carga.",
+        "Una vez por semana (o a diario en zonas de embalaje intensivo), levanta el plato superior o pasa aire comprimido por la rendija perimetral. Si trabajas con polvo fino (harina, cemento, pienso), aspira la zona de la célula de carga en lugar de mojarla a presión."
+      ],
+      "bullets": [
+        "Nunca uses mangueras de agua a presión sobre básculas sin certificación IP67.",
+        "Comprueba que el cable que sube por la columna plegable no quede pellizcado al abatir el mástil."
+      ]
+    },
+    {
+      "id": "inspeccion-patas-niveladoras-y-topes",
+      "heading": "2. Patas niveladoras y topes mecánicos de sobrecarga",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los meses, las vibraciones de carretillas y el arrastre de cajas aflojan las contratuercas de las cuatro patas roscadas. Si una esquina queda 2 milímetros más alta que las demás, el chasis bascula y genera lecturas distintas según dónde apoyes el bulto.",
+        "Revisa mensualmente que las cuatro patas apoyen con firmeza y vuelve a apretar sus tuercas de bloqueo. Asimismo, en básculas monocélula existen unos tornillos tope bajo las esquinas cuya función es frenar el plato si alguien deja caer un peso excesivo; asegúrate de que en vacío no tocan el plato (debe haber una holgura de ~1–2 mm)."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si una báscula industrial marca un peso normal en el centro pero marca un 15 % menos en una esquina concreta, revisa inmediatamente si el tope de sobrecarga de esa esquina está doblado o tocando."
+      }
+    },
+    {
+      "id": "prueba-de-excentricidad-trimestral",
+      "heading": "3. Cómo hacer una prueba de excentricidad y repetibilidad en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta esperar a la inspección anual para saber si tu báscula sigue sana. Toma una carga estable de al menos el 10–20 % de la capacidad máxima (por ejemplo, una pesa patrón de 20 kg o dos garrafas de agua selladas verificadas). Pésala en el centro exacto del plato y anota el valor.",
+        "A continuación, repite la pesada colocando la misma carga en cada uno de los cuatro cuadrantes (delantero izquierdo, delantero derecho, trasero izquierdo y trasero derecho). En una báscula bien ajustada de 300 kg (división 50–100 g), la diferencia entre el centro y cualquier esquina no debería superar una o dos divisiones."
+      ],
+      "table": {
+        "caption": "Criterios rápidos de diagnóstico en la prueba de esquinas",
+        "headers": [
+          "Resultado de la prueba",
+          "Diagnóstico probable",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Todas las esquinas igual (±1 división)",
+            "Célula y mecánica en buen estado",
+            "Continuar uso normal"
+          ],
+          [
+            "Desviación en 1 esquina concreta",
+            "Tope mecánico tocando o basura debajo",
+            "Limpiar y ajustar holgura de tornillo tope"
+          ],
+          [
+            "Error proporcional en todo el plato (ej. -2 %)",
+            "Desajuste de span / calibración",
+            "Recalibrar con pesa patrón"
+          ],
+          [
+            "Lectura baila sin estabilizarse",
+            "Humedad en cable/caja sumadora o fallo de celda",
+            "Revisar conectores y secar con aire templado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-de-cables-y-baterias",
+      "heading": "4. Cableado apantallado y salud de la batería interna",
+      "level": 2,
+      "paragraphs": [
+        "El cable que conecta la plataforma con el visor transporta señales analógicas de apenas unos milivoltios. Si un roedor lo muerde o una transpaleta lo aplasta, la báscula mostrará códigos de error ('Err', 'OL' o cifras locas). Protege los tramos que cruzan el suelo con canaletas pasacables de goma.",
+        "Respecto a la batería recargable interna (habitualmente de plomo-ácido de 6V/4Ah), evita dejarla agotada durante meses en básculas de reserva: prográmate una recarga completa cada 60 días para evitar que pierda capacidad."
+      ]
+    },
+    {
+      "id": "cuando-llamar-al-servicio-metrologico",
+      "heading": "5. Calibración interna vs. verificación legal periódica",
+      "level": 2,
+      "paragraphs": [
+        "Si tu báscula es de uso interno (paquetería, inventario, mezcla de materiales), puedes realizar tú mismo el ajuste de calibración desde el menú técnico utilizando pesas patrón M1. En cambio, si la báscula está homologada (CE-M / NOM / INTI) y la usas para vender al peso, está precintada por ley: cualquier ajuste o reparación debe realizarlo un servicio técnico autorizado que vuelva a colocar el precinto oficial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramientas tener en almacén para alargar la vida de tus básculas",
+    "paragraphs": [
+      "Un kit básico de mantenimiento preventivo cuesta muy poco y evita recargos de transportistas por pesos mal declarados: ten a mano una pesa patrón de 10 kg o 20 kg Clase M1, una brocha larga o soplador de aire para limpiar bajo el plato y una llave fija para bloquear las patas niveladoras.",
+      "Si vas a renovar equipos de almacén, prioriza plataformas con plato superior desmontable en acero inoxidable (como la Steinberg SBS-PF-300) para facilitar la limpieza periódica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar una báscula industrial de almacén?",
+      "answer": "Para uso logístico intenso se recomienda comprobar la lectura cada 3 meses con una carga conocida y realizar una calibración completa al menos una vez al año, o inmediatamente después de cualquier golpe fuerte o traslado."
+    },
+    {
+      "question": "¿Por qué mi báscula de plataforma marca valores distintos si la muevo de sitio?",
+      "answer": "Al cambiarla de lugar cambia la planitud del suelo. Si las cuatro patas de goma no quedan perfectamente niveladas y apoyadas sin cojear, la torsión en la base altera la lectura hasta varios cientos de gramos."
+    },
+    {
+      "question": "¿Puedo lavar una báscula de plataforma de acero con agua a presión?",
+      "answer": "Solo si el fabricante certifica protección IP67 o IP68 tanto en la célula de carga como en el indicador. Las plataformas estándar de almacén (IP54) deben limpiarse en seco o con un paño ligeramente húmedo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

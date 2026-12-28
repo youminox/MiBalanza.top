@@ -1,0 +1,173 @@
+{
+  "id": 216,
+  "slug": "proteger-transportar-balanza-tope-sobrecarga-bloqueo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Transportar una Balanza sin Dañar la Celda de Carga",
+  "metaDescription": "Uso del tornillo o bloqueo de transporte, embalaje sin presión sobre el platillo y recalibración obligatoria al instalarla en su nuevo destino.",
+  "primaryKeyword": "como transportar una balanza digital sin descalibrarla",
+  "secondaryKeywords": [
+    "como transportar una balanza digital sin descalibrarla",
+    "como transportar una balanza digital sin descalibrarla guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Transporte y Protección Mecánica",
+    "maxCapacity": "100 g – 500 kg",
+    "division": "0,001 g – 100 g",
+    "calibrationOrLegal": "Bloqueo de celda y recalibración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1028,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para transportar una balanza digital sin dañar ni descalibrar su celda de carga debes retirar primero el plato desmontable para que no golpee el eje durante el viaje, activar el tornillo o pestillo de bloqueo de transporte si el equipo lo incluye, embalarla sin ningún peso apoyado sobre la zona del sensor y recalibrarla con pesas patrón al instalarla en su nuevo destino para compensar vibraciones y cambios de gravedad local.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Ohaus Scout STX",
+      "badge": "Con Bloqueo de Transporte Integrado",
+      "bestFor": "Profesionales que trasladan su balanza de precisión entre laboratorio, obra y clientes",
+      "capacityMax": "120 g – 8.200 g",
+      "precisionDivision": "0,001 g – 0,1 g",
+      "platformSize": "12 cm / 17 × 14 cm",
+      "powerOrConnectivity": "AC + 4× AA · Pestillo de bloqueo mecánico",
+      "priceRange": "320–680 €/$",
+      "keySpecs": [
+        "Interruptor físico de bloqueo de transporte bajo la carcasa",
+        "Protección contra sobrecargas de hasta 10× la capacidad nominal",
+        "Plato de acero inoxidable desmontable"
+      ],
+      "pros": [
+        "Inmoviliza la celda de carga en segundos antes de meterla en la mochila",
+        "Resiste vibraciones de coche o furgoneta mucho mejor que balanzas sin bloqueo"
+      ],
+      "cons": [
+        "Si olvidas desbloquear el pestillo al llegar, la pantalla marcará error de carga"
+      ],
+      "analysis": "La Ohaus Scout STX está pensada precisamente para sobrevivir a traslados frecuentes: incluye un pestillo rojo de transporte que desacopla mecánicamente la celda de carga de los golpes del plato y topes de seguridad contra sobrecargas accidentales.",
+      "queryES": "Ohaus Scout STX balanza portatil",
+      "queryUS": "Ohaus Scout STX portable balance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-danan-las-celdas-al-transportarlas",
+      "heading": "Por qué los baches y golpes en vacío rompen una celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que una báscula solo puede romperse si le pones demasiado peso encima. En realidad, una de las causas más frecuentes de avería ocurre durante mudanzas o envíos por mensajería cuando la caja está vacía de carga útil, pero el plato metálico rebota libremente contra el eje de la celda de carga en cada bache.",
+        "Esos microimpactos repetidos (cargas de choque) multiplican la fuerza instantánea muy por encima del límite elástico de una celda de 200 g o 5 kg, provocando pérdida de linealidad o despegando las galgas extensiométricas."
+      ]
+    },
+    {
+      "id": "uso-del-tornillo-o-pestillo-de-bloqueo",
+      "heading": "El bloqueo de transporte y los topes de sobrecarga: cómo usarlos bien",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas de laboratorio, las analíticas y muchas plataformas comerciales de calidad incorporan un mecanismo de bloqueo de transporte (puede ser un tornillo rojo bajo la base, un pasador lateral o una pestaña giratoria marcada con un candado). Al activarlo, un tope rígido levanta ligeramente o inmoviliza el soporte del plato para que las vibraciones del viaje no lleguen al sensor.",
+        "Es igual de importante recordar desbloquearlo al llegar a destino. Si enciendes una balanza con el bloqueo puesto, el sensor no detecta variación y suele mostrar un código de error como 'Err 1', 'Load' o '----'."
+      ],
+      "table": {
+        "caption": "Protocolo de preparación para transporte según el tipo de balanza",
+        "headers": [
+          "Tipo de balanza",
+          "Acción antes de embalar",
+          "Al llegar al nuevo destino"
+        ],
+        "rows": [
+          [
+            "Laboratorio / Precisión (0,001–0,1 g)",
+            "Retirar plato, cerrar paravientos, activar bloqueo de transporte",
+            "Desbloquear, nivelar burbuja, warm-up y calibrar"
+          ],
+          [
+            "Bolsillo (AWS-100, miligramera)",
+            "Cerrar tapa protectora rígida, retirar pilas si viaja meses",
+            "Poner en mesa plana y verificar con pesa patrón"
+          ],
+          [
+            "Comercial / Plataforma plegable",
+            "Quitar plato inox, plegar mástil cuidando el cable, proteger cabezal",
+            "Nivelar 4 patas roscadas y comprobar cero"
+          ],
+          [
+            "Báscula de baño de cristal",
+            "Transportar de canto o plana en caja rígida sin presión sobre patas",
+            "Encender en vacío hasta 0.0 kg antes de subir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "embalaje-correcto-sin-presion-en-plato",
+      "heading": "Cómo embalar una balanza en caja o mudanza sin aplastar el sensor",
+      "level": 2,
+      "paragraphs": [
+        "Si guardas o envías una balanza sin su corcho moldeado original, nunca la envuelvas apretando cinta de embalar directamente sobre el plato de pesaje ni apiles libros o herramientas encima de la caja.",
+        "Retira siempre el plato desmontable de acero inoxidable y envuélvelo aparte con papel burbuja en el fondo de la caja. Rellena los laterales de la carcasa con espuma firme para que los apoyos descansen sobre el chasis exterior y nunca sobre el vástago central de la celda de carga."
+      ],
+      "bullets": [
+        "Desmonta el plato superior y embálalo separado del cuerpo.",
+        "Retira las pilas si el equipo va a viajar en avión o permanecer guardado semanas.",
+        "Marca la caja con 'FRÁGIL - INSTRUMENTO DE PRECISIÓN' y no apiles peso encima."
+      ]
+    },
+    {
+      "id": "por-que-recalibrar-al-cambiar-de-ciudad",
+      "heading": "Por qué es obligatorio recalibrar al instalarla en un nuevo destino",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si el traslado ha sido perfecto y sin golpes, una balanza de precisión trasladada de una ciudad a otra (por ejemplo, de Madrid a Bogotá o de nivel del mar a 2.600 metros de altitud) necesita recalibrarse.",
+        "Esto se debe a la variación de la aceleración de la gravedad (g) con la latitud y la altitud. Una diferencia del 0,2 % en gravedad supone un error de 2 gramos por cada kilo en una balanza que no se recalibre in situ."
+      ],
+      "callout": {
+        "label": "Nota de Seguridad",
+        "text": "En básculas de baño y cocina domésticas no existe tornillo de bloqueo, pero aplica la misma regla básica: nunca las guardes en vertical apoyadas sobre una pata ni con objetos encima en el armario."
+      }
+    },
+    {
+      "id": "revision-tras-el-viaje",
+      "heading": "Comprobación rápida de 3 pasos al desembalar",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar a destino, nivela primero las patas regulables mirando la burbuja de nivel, enciende la balanza en vacío para comprobar que estabiliza en cero sin oscilar y realiza una prueba en las cuatro esquinas del plato con un peso conocido (prueba de excentricidad) antes de darla por operativa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar si vas a mover tu balanza con frecuencia",
+    "paragraphs": [
+      "Si tu trabajo implica llevar la balanza en coche o maleta cada semana (tasadores de joyería, técnicos agrícolas, control de calidad en campo), prioriza modelos con tapa rígida apoyada en el chasis (como la AWS-100) o bloqueo mecánico de transporte (como la Ohaus Scout STX) junto a un estuche rígido de espuma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo transportar una báscula de baño en la maleta facturada del avión?",
+      "answer": "Sí, siempre que vaya protegida entre ropa blanda para que los golpes de las cintas no rompan el cristal templado ni presionen las cuatro patas sensoras. Al llegar al hotel, recuerda hacer una puesta a cero en vacío sobre suelo duro."
+    },
+    {
+      "question": "¿Qué pasa si pierdo el tornillo rojo de bloqueo de transporte?",
+      "answer": "No afecta al funcionamiento normal de pesaje (de hecho, la balanza debe operar sin el bloqueo puesto). Sin embargo, para futuros traslados deberás extremar el embalaje alrededor del soporte del plato."
+    },
+    {
+      "question": "¿Es malo guardar una balanza de cocina de pie apoyada contra la pared de la despensa?",
+      "answer": "En modelos ligeros de cocina no suele dañar el sensor si no hay nada apoyado encima, pero siempre es preferible guardarlas tumbadas en plano sobre una balda o en su cajón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

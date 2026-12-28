@@ -1,0 +1,178 @@
+{
+  "id": 210,
+  "slug": "diferencia-balanza-barista-vs-balanza-cocina-01g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Balanza Barista vs Balanza de Cocina de 0.1 g: ¿Cuál Vale la Pena?",
+  "metaDescription": "Analizamos velocidad de refresco, resistencia térmica al agua hirviendo, temporizador integrado y apagado automático prolongado para decidir sin gastar de más.",
+  "primaryKeyword": "diferencia entre balanza de cafe y balanza de cocina 0.1g",
+  "secondaryKeywords": [
+    "diferencia entre balanza de cafe y balanza de cocina 0.1g",
+    "diferencia entre balanza de cafe y balanza de cocina 0.1g guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Comparativa Técnica 0,1 g",
+    "maxCapacity": "2.000 – 3.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Latencia, calor y cronómetro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque una balanza de cocina de 0,1 g y una balanza barista comparten la misma resolución decimal sobre el papel, una balanza barista aporta cuatro ventajas prácticas decisivas: menor latencia al verter líquidos en tiempo real, temporizador integrado (a menudo automático), almohadilla térmica que aísla la celda del agua a 93 °C y un autoapagado prolongado que no se desconecta a mitad de un V60 o espresso.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Balanza Barista de Referencia",
+      "bestFor": "Quienes desean comprobar el salto en velocidad y comodidad frente a una de cocina",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 × 2,6 cm",
+      "powerOrConnectivity": "Batería USB-C · Auto-timer + Flow rate",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Refresco rápido en tiempo real al verter agua",
+        "Cronómetro automático y lectura de caudal en g/s",
+        "Almohadilla térmica de silicona y carga USB-C"
+      ],
+      "pros": [
+        "No se apaga sola durante una extracción de 3 minutos",
+        "Resistente a salpicaduras y al calor de la jarra"
+      ],
+      "cons": [
+        "Más cara que una balanza de cocina genérica de 15 €"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 ilustra perfectamente por qué los aficionados al café abandonan las balanzas de cocina genéricas: su respuesta fluida en pantalla permite clavar los 250 g de un V60 sin pasarse por el retardo, y su temporizador automático elimina la necesidad de usar el cronómetro del móvil con las manos ocupadas.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula cafe",
+      "queryUS": "TIMEMORE Black Mirror Basic 2 coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-de-refresco-y-latencia",
+      "heading": "1. Velocidad de refresco (latencia): el fallo oculto de las balanzas de cocina",
+      "level": 2,
+      "paragraphs": [
+        "En cocina normal pesas ingredientes sólidos o añades harina poco a poco; no pasa nada si la pantalla tarda un segundo en actualizar el dato. En café, en cambio, estás vertiendo un chorro continuo de agua caliente en un V60 o controlando la caída de espresso a presión en una taza.",
+        "Las balanzas de cocina de 0,1 g económicas usan algoritmos de promediado lentos pensados para estabilizar objetos estáticos. Al verter líquido, muestran el peso con 1 o 2 segundos de retraso: cuando ves 36,0 g en pantalla, en realidad ya han caído 39 g en la taza. Las balanzas baristas actualizan el ADC a mucha mayor frecuencia para reducir ese desfase."
+      ]
+    },
+    {
+      "id": "resistencia-termica-y-deriva-por-calor",
+      "heading": "2. Deriva térmica: qué pasa cuando apoyas agua a 93 °C sobre una celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de balanzas de cocina de acero inoxidable o cristal fino carecen de aislamiento térmico. Si apoyas encima una jarra de cristal o cafetera caliente durante tres minutos mientras preparas un pour-over, el calor se transmite directamente al bloque de aluminio de la celda de carga.",
+        "Al calentarse el metal, se dilata ligeramente y provoca una deriva térmica (el peso empieza a subir o bajar 0,5–1,5 g aunque no estés echando agua). Las balanzas de café incluyen de serie una alfombrilla de silicona gruesa que frena esa transferencia de calor y protege la electrónica de salpicaduras."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas reales entre balanza de cocina 0,1 g y balanza barista",
+        "headers": [
+          "Parámetro",
+          "Balanza de Cocina (0,1 g)",
+          "Balanza Barista (0,1 g)"
+        ],
+        "rows": [
+          [
+            "Velocidad de refresco",
+            "Lenta (0,8 – 1,5 s de retardo)",
+            "Rápida (0,1 – 0,3 s en tiempo real)"
+          ],
+          [
+            "Temporizador integrado",
+            "Ausente (exige usar el móvil)",
+            "Integrado (a menudo auto-timer)"
+          ],
+          [
+            "Protección térmica",
+            "Ninguna (plato metálico/cristal directo)",
+            "Almohadilla de silicona aislante"
+          ],
+          [
+            "Autoapagado",
+            "Corto (60–120 segundos)",
+            "Prolongado o desactivable con timer"
+          ],
+          [
+            "Tamaño para espresso",
+            "Suele ser grande (>14 × 18 cm)",
+            "Versiones mini ≤10,5 cm disponibles"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "temporizador-y-autoapagado",
+      "heading": "3. Temporizador integrado y el drama del autoapagado a los 60 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Pocas cosas frustran tanto en una mañana de café como estar a mitad de una preinfusión de 45 segundos en tu Chemex y ver cómo la balanza de cocina se apaga sola para ahorrar pilas, borrando la tara y los gramos que ya habías vertido.",
+        "Las balanzas baristas están programadas para mantenerse activas durante 3 a 5 minutos en reposo, y nunca se apagan mientras el cronómetro esté en marcha. Además, tener el reloj y los gramos juntos en la misma pantalla evita tener que desbloquear el teléfono con los dedos mojados."
+      ],
+      "bullets": [
+        "El cronómetro integrado unifica peso y tiempo de extracción en un solo vistazo.",
+        "Los modos Auto-Timer arrancan el reloj automáticamente al caer la primera gota de espresso o agua.",
+        "La carga por USB-C evita quedarse sin pilas AAA a mitad de un café."
+      ]
+    },
+    {
+      "id": "cuando-si-te-sirve-una-de-cocina-01g",
+      "heading": "Cuándo SÍ te basta una balanza de cocina de 0,1 g (y cuándo no)",
+      "level": 2,
+      "paragraphs": [
+        "Si solo usas la balanza para pesar 18,0 g de café en grano seco antes de meterlo en una cafetera italiana Moka o una prensa francesa sin cronometrar el vertido, una balanza de cocina o bolsillo de 0,1 g de 15 euros te sirve perfectamente.",
+        "En cambio, en cuanto empiezas a calibrar espresso en máquina de brazo o a practicar recetas de V60/AeroPress por tiempo y caudal, la inversión en una balanza barista específica (incluso económica, de 20–30 €) transforma la comodidad diaria."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si ya tienes una balanza de cocina de 0,1 g y quieres probar en filtro antes de gastar dinero, pon encima un posavasos de corcho o silicona, pulsa Tara y usa el cronómetro de un reloj de muñeca o del móvil."
+      }
+    },
+    {
+      "id": "la-cuestion-del-tamano-en-bandeja",
+      "heading": "El factor tamaño en máquinas de espresso",
+      "level": 2,
+      "paragraphs": [
+        "Por último, casi todas las balanzas de cocina de 500 g o 3 kg miden entre 14 y 20 cm de fondo, por lo que no caben en la bandeja de goteo de una cafetera espresso sin quedar apoyadas en falso sobre el borde. Las balanzas baristas tipo mini (9 a 10,5 cm) están diseñadas específicamente para esa cota."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido para no gastar de más",
+    "paragraphs": [
+      "Si haces café ocasional en Moka o prensa francesa, aprovecha tu balanza de cocina de 0,1 g con un salvamanteles fino. Si preparas espresso o V60 a diario, elige una balanza barista real con cronómetro y almohadilla térmica: por 25–60 € ganarás rapidez, silencio y cero apagones a mitad de receta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una balanza barista sirve también para pesar ingredientes de cocina y repostería?",
+      "answer": "Sí, perfectamente. Su capacidad habitual de 2.000 g (2 kg) y resolución de 0,1 g la hacen ideal para pesar levadura, sal, especias, chocolates o porciones de repostería fina."
+    },
+    {
+      "question": "¿Por qué algunas balanzas de café muestran el caudal en g/s?",
+      "answer": "El medidor de caudal (flow rate) calcula cuántos gramos de agua por segundo estás vertiendo con la tetera cuello de cisne, ayudando a mantener un flujo constante (por ejemplo, 5–6 g/s) en métodos de filtro como el V60."
+    },
+    {
+      "question": "¿Es obligatorio que tenga Bluetooth?",
+      "answer": "No. Para el 95 % de los usuarios domésticos el Bluetooth no es necesario; resulta mucho más útil tener carga USB-C, buena velocidad de lectura y auto-timer."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

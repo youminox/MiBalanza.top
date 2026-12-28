@@ -1,0 +1,222 @@
+{
+  "id": 112,
+  "slug": "grasa-visceral-bascula-inteligente-rangos-saludables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Grasa Visceral en tu Báscula Inteligente: Tabla de Niveles",
+  "metaDescription": "Qué significa la escala de 1 a 59 de grasa visceral en Renpho, Tanita, Omron y Xiaomi, rangos saludables (1–12) y hábitos probados para reducirla.",
+  "primaryKeyword": "que es la grasa visceral en la bascula inteligente",
+  "secondaryKeywords": [
+    "que es la grasa visceral en la bascula inteligente",
+    "que es la grasa visceral en la bascula inteligente guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia BIA",
+    "maxCapacity": "180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Uso doméstico / Seguimiento de tendencias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1532,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El índice de grasa visceral en una báscula inteligente estima la grasa acumulada alrededor de los órganos internos del abdomen en una escala numérica (habitualmente de 1 a 59). Un valor entre 1 y 12 se considera saludable en marcas como Tanita, Omron o Renpho, mientras que cifras a partir de 13 indican exceso de adiposidad abdominal y mayor riesgo cardiometabólico.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Mejor Seguimiento en App",
+      "bestFor": "Usuarios que buscan controlar tendencias de grasa visceral y composición corporal a diario",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth 4.0 · 3× AAA",
+      "priceRange": "22–29 €/$",
+      "keySpecs": [
+        "13 métricas corporales incluida grasa visceral",
+        "4 electrodos ITO / acero inoxidable",
+        "Sincronización con Apple Health, Google Fit y Fitbit",
+        "Auto-calibración por pisada"
+      ],
+      "pros": [
+        "Escala clara de grasa visceral en la app Renpho Health con alertas por rango",
+        "Repetitividad fiable si te pesas en condiciones constantes",
+        "Excelente relación coste-prestaciones"
+      ],
+      "cons": [
+        "Solo mide impedancia de pie a pie (tren inferior) y estima el torso",
+        "Sensible a variaciones fuertes de hidratación"
+      ],
+      "analysis": "La Renpho Elis 1 utiliza bioimpedancia eléctrica de frecuencia única (50 kHz) combinada con tus datos de edad, sexo y estatura para estimar el nivel visceral. Aunque no sustituye una prueba médica de imagen, ofrece una consistencia notable semana a semana cuando se usa en ayunas y descalzo.",
+      "queryES": "Renpho bascula inteligente es-cs20m",
+      "queryUS": "Renpho smart scale Elis 1 body fat"
+    },
+    {
+      "name": "Tanita BC-730",
+      "badge": "Referencia Clínica Compacta",
+      "bestFor": "Personas que priorizan algoritmos validados frente a DEXA en formato ligero",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "21,6 × 26 cm",
+      "powerOrConnectivity": "Pantalla LCD · 4× AA (sin app)",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Algoritmo Tanita validado en estudios clínicos",
+        "Escala visceral directa de 1 a 59 en pantalla",
+        "Reconocimiento automático de hasta 5 usuarios",
+        "Modo invitado y modo atleta"
+      ],
+      "pros": [
+        "Lectura inmediata en pantalla sin depender del móvil",
+        "Cálculo de grasa visceral muy estable frente a básculas genéricas"
+      ],
+      "cons": [
+        "Plataforma estrecha para pies grandes (talla > 44 EU)",
+        "Sin Bluetooth ni exportación automática"
+      ],
+      "analysis": "Tanita fue pionera en estandarizar la escala visceral de 1 a 59. Su modelo BC-730 resulta ideal si quieres un dato serio de grasa visceral sin distracciones de aplicaciones, aunque su superficie reducida exige colocar bien los talones sobre los electrodos.",
+      "queryES": "Tanita BC-730 bascula bioimpedancia",
+      "queryUS": "Tanita BC-730 body composition scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-grasa-visceral-y-como-la-estima-bia",
+      "heading": "Qué es la grasa visceral y cómo la estima tu báscula",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la grasa subcutánea —la que puedes pellizcar bajo la piel—, la grasa visceral se aloja en la cavidad abdominal profunda, rodeando el hígado, el páncreas y los intestinos. Es un tejido metabólicamente activo que libera citoquinas inflamatorias y ácidos grasos libres directamente hacia el sistema porta hepático, elevando la resistencia a la insulina y la presión arterial.",
+        "Las básculas inteligentes no ven tus órganos directamente. Emplean análisis de bioimpedancia eléctrica (BIA): envían una microcorriente alterna imperceptible (generalmente entre 50 kHz y 250 kHz en modelos de doble frecuencia) a través de los electrodos metálicos o recubiertos de óxido de indio y estaño (ITO). Como el músculo contiene abundante agua y electrolitos, conduce la corriente con facilidad, mientras que el tejido adiposo ofrece mayor resistencia.",
+        "A partir de esa impedancia medida, el peso total, la altura, la edad y el sexo biológico introducidos en la aplicación, un algoritmo de regresión estima el área de grasa visceral aproximada y la traduce a una puntuación sencilla."
+      ],
+      "bullets": [
+        "Las básculas de 4 electrodos (solo pies) miden el circuito pierna-pierna y extrapolan el tronco mediante modelos estadísticos.",
+        "Las básculas de 8 electrodos (con manillar retráctil como Omron VIVA o Tanita RD-545) cierran el circuito por brazos y tronco, reduciendo el margen de error en la zona abdominal.",
+        "La hidratación altera la lectura: deshidratarse tras entrenar o beber mucha agua justo antes distorsiona la conductividad eléctrica."
+      ],
+      "callout": {
+        "label": "Dato Técnico BIA",
+        "text": "Un índice de grasa visceral de 10 en una báscula Tanita equivale aproximadamente a un área de grasa visceral cercana a 100 cm² medida por tomografía computarizada (TAC), umbral clínico utilizado para definir obesidad visceral."
+      }
+    },
+    {
+      "id": "tabla-niveles-grasa-visceral-por-marca",
+      "heading": "Tabla de niveles de grasa visceral: escala 1–59 y equivalencias",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al cambiar de báscula es comparar el número bruto sin revisar qué escala usa el fabricante. Mientras Tanita, Omron, Renpho y Withings adoptan casi universalmente la escala de 1 a 59 (o 1 a 30 en algunos modelos Omron antiguos), Xiaomi y Zepp Life agrupan el índice entre 1 y 30 o muestran umbrales propios en su app.",
+        "La siguiente tabla resume los rangos estándar de interpretación que utilizan las principales marcas de bioimpedancia doméstica:"
+      ],
+      "table": {
+        "caption": "Rangos de grasa visceral en básculas inteligentes comerciales",
+        "headers": [
+          "Rango numérico",
+          "Clasificación",
+          "Riesgo metabólico asociado",
+          "Marcas que aplican esta escala"
+        ],
+        "rows": [
+          [
+            "1 – 9",
+            "Óptimo / Saludable",
+            "Bajo riesgo cardiometabólico; nivel habitual en adultos activos",
+            "Renpho, Xiaomi, Fitdays, Eufy"
+          ],
+          [
+            "1 – 12",
+            "Normal / Saludable",
+            "Rango de referencia estándar sin exceso visceral significativo",
+            "Tanita (1–59), Omron (1–30)"
+          ],
+          [
+            "10 – 14 (o 13 – 15)",
+            "Alto / Alerta temprana",
+            "Acumulación abdominal moderada; conviene revisar dieta y perímetro",
+            "Renpho / Xiaomi (10–14) · Tanita (13–15)"
+          ],
+          [
+            "15 o superior",
+            "Muy alto / Excesivo",
+            "Mayor probabilidad de resistencia a la insulina, hígado graso e hipertensión",
+            "Todas las marcas (consulta médica recomendada)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-cambia-lectura-de-un-dia-a-otro",
+      "heading": "Por qué varía la grasa visceral de un día para otro",
+      "level": 2,
+      "paragraphs": [
+        "La grasa visceral real no aumenta ni disminuye en 24 horas. Si tu aplicación pasa de un nivel 8 el lunes a un 10 el martes, el cambio se debe casi siempre a fluctuaciones en el agua corporal total o en el contenido estomacal, no a tejido adiposo nuevo.",
+        "Cuando tienes menos agua extracelular (por ejemplo, al levantarte tras cenar poca sal o después de sudar), la resistencia eléctrica sube y la ecuación de la báscula interpreta ese aumento de impedancia como un ligero incremento de grasa. A la inversa, pesarte tras beber medio litro de agua reduce artificialmente la impedancia."
+      ],
+      "bullets": [
+        "Pésate siempre a la misma hora, preferiblemente recién levantado, en ayunas y tras ir al baño.",
+        "Coloca la báscula sobre suelo duro y plano (baldosa o madera firme, nunca alfombra) para que las cuatro celdas de carga distribuyan la presión por igual.",
+        "Evalúa medias móviles de 7 o 14 días en lugar de obsesionarte con lecturas aisladas."
+      ]
+    },
+    {
+      "id": "limites-de-precision-frente-a-dexa-y-cinta",
+      "heading": "Limitaciones reales frente a DEXA y perímetro abdominal",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas domésticas son excelentes para detectar tendencias a medio plazo, pero tienen un margen de error absoluto frente a métodos clínicos como la absorciometría de rayos X de energía dual (DEXA) o la resonancia magnética. En personas con mucha masa muscular o retención de líquidos, la bioimpedancia de pie a pie puede sobreestimar o subestimar el componente visceral.",
+        "Para validar si tu puntuación de grasa visceral refleja la realidad, combina la lectura de la báscula con una simple cinta métrica. Medir el perímetro de la cintura (justo por encima del ombligo, tras exhalar suavemente) aporta un control cruzado muy fiable: en adultos, mantener la cintura por debajo de la mitad de la estatura (índice cintura-altura < 0,50) suele correlacionarse con niveles viscerales saludables."
+      ]
+    },
+    {
+      "id": "como-reducir-indice-grasa-visceral",
+      "heading": "Hábitos probados para bajar un nivel alto de grasa visceral",
+      "level": 2,
+      "paragraphs": [
+        "La buena noticia fisiológica es que el tejido adiposo visceral responde más rápido al déficit calórico y al ejercicio que la grasa subcutánea rebelde de caderas o muslos, debido a su mayor flujo sanguíneo y sensibilidad a las catecolaminas.",
+        "No existen ejercicios localizados para quemar grasa del abdomen, pero sí estrategias metabólicas con respaldo clínico claro:"
+      ],
+      "bullets": [
+        "Déficit calórico moderado (300–500 kcal/día) priorizando proteína suficiente (1,4–1,8 g/kg) para preservar masa muscular.",
+        "Combinación de entrenamiento de fuerza (2–3 sesiones semanales) y ejercicio aeróbico de intensidad moderada o intervalos HIIT.",
+        "Reducción drástica de azúcares líquidos, alcohol y ultraprocesados ricos en fructosa añadida, que favorecen la lipogénesis hepática y visceral.",
+        "Descanso nocturno de 7–8 horas: la privación crónica de sueño eleva el cortisol, hormona directamente ligada al depósito visceral."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en una báscula si te preocupa la grasa visceral",
+    "paragraphs": [
+      "Si tu objetivo principal es vigilar la salud metabólica y no solo el peso en kilos, elige una báscula con plataforma amplia (mínimo 28 × 28 cm) y división de 50 g para evitar saltos bruscos en el cálculo BIA. Los modelos con 8 electrodos (con asa manual) ofrecen mayor sensibilidad en el tronco que los de 4 electrodos, aunque exigen mantener los brazos estirados en ángulo de 90 grados durante cada medición.",
+      "Más importante que el precio del equipo es que la aplicación permita ver gráficas históricas semanales y mensuales. Si la app sincroniza con Apple Health o Google Fit, podrás cruzar la evolución de tu grasa visceral con pasos diarios, horas de sueño y peso corporal en un mismo panel."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el nivel normal de grasa visceral en una báscula inteligente?",
+      "answer": "En la escala estándar de 1 a 59 usada por Tanita, Renpho y la mayoría de básculas inteligentes, un valor entre 1 y 12 (o 1 a 9 en apps más conservadoras como Xiaomi) se considera saludable. Entre 10 y 14 se interpreta como límite alto, y a partir de 13–15 conviene revisar hábitos con un profesional."
+    },
+    {
+      "question": "¿Por qué tengo un peso normal pero la báscula marca grasa visceral alta?",
+      "answer": "Es el perfil conocido como delgado metabólicamente obeso (TOFI). Puedes tener un IMC normal por baja masa muscular y, sin embargo, acumular grasa interna alrededor de los órganos debido al sedentarismo, estrés crónico o exceso de azúcares simples. El entrenamiento de fuerza suele corregir este desequilibrio."
+    },
+    {
+      "question": "¿Pueden usar el modo de grasa visceral personas con marcapasos?",
+      "answer": "No. Las básculas de bioimpedancia envían una pequeña corriente eléctrica por el cuerpo que puede interferir con marcapasos u otros implantes médicos electrónicos activos. En esos casos, utiliza únicamente una báscula de peso estándar o desactiva la función BIA (modo solo peso)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

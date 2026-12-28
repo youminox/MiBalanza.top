@@ -1,0 +1,260 @@
+{
+  "id": 36,
+  "slug": "beurer-by-80-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Beurer BY 80: Análisis de la Báscula Pediátrica Superventas",
+  "metaDescription": "Review completa de la Beurer BY 80 (20 kg × 5 g): eficacia real de su función Hold automática con bebés inquietos, bandeja curva, tara de mantita y rivales.",
+  "primaryKeyword": "beurer by 80 analisis",
+  "secondaryKeywords": [
+    "bascula bebes beurer by 80 opiniones",
+    "beurer by 80 funcion hold",
+    "pesar bebe 5 gramos"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80",
+    "Beurer BY 90 Bluetooth",
+    "Momcozy Baby Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Pediátrica y Lactancia",
+    "maxCapacity": "20 kg",
+    "division": "5 g",
+    "calibrationOrLegal": "Función Auto-Hold + Tara · Uso doméstico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1650,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Beurer BY 80 (20 kg × 5 g) es la báscula pediátrica superventas más fiable de Amazon para controlar el peso del recién nacido en casa y realizar dobles pesadas de lactancia. Su punto fuerte es la combinación de función Hold automática y manual —capaz de fijar la cifra incluso cuando el bebé patalea—, su bandeja curva ergonómica y la función tara para descontar el peso de la muselina. Solo prescinde de Bluetooth y luz en pantalla frente a la Beurer BY 90.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas pediátricas: Beurer BY 80 frente a BY 90 y Momcozy",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Función Hold",
+      "Conectividad / Extras",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "Beurer BY 80",
+        "20 kg / 5 g",
+        "Automática + Manual",
+        "Sin app · Bandeja fija curva",
+        "45–60 € / $"
+      ],
+      [
+        "Beurer BY 90",
+        "20 kg / 5 g",
+        "Automática + Manual",
+        "Bluetooth + App Beurer BabyCare",
+        "75–95 € / $"
+      ],
+      [
+        "Momcozy Baby Scale",
+        "20 kg / 5 g",
+        "Automática",
+        "Bandeja desmontable + Metro",
+        "45–65 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer BY 80",
+      "badge": "Modelo Analizado · Superventas Clásica",
+      "bestFor": "Padres primerizos que buscan precisión de 5 g sin complicaciones de aplicaciones móviles ni emparejamientos",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 × 5.3 cm",
+      "powerOrConnectivity": "2× pilas AA (incluidas)",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Resolución fija de 5 gramos desde 50 g hasta 20 kg",
+        "Doble modo Hold (automático y manual) para bebés en movimiento",
+        "Función TARE para descontar mantas o pañales limpios",
+        "Bandeja anatómica cóncava con bordes elevados de seguridad"
+      ],
+      "pros": [
+        "Muy rápida al estabilizar y fijar el peso real sin saltos absurdos",
+        "No requiere móvil ni Bluetooth: encender, tarar la mantita y pesar",
+        "Fácil de limpiar y muy ligera para guardar bajo la cuna o en un armario"
+      ],
+      "cons": [
+        "Pantalla LCD sin retroiluminación (necesita luz ambiental para leer bien)",
+        "Bandeja fija de una pieza: cuando el niño camina no se desmonta como báscula de pie"
+      ],
+      "analysis": "La Beurer BY 80 lleva años liderando las ventas en Amazon España y Europa porque resuelve exactamente lo que importa en los primeros meses de vida: rapidez, estabilidad y sencillez. Con un recién nacido nunca hay tiempo para peleas con Bluetooth ni calibraciones complejas. Su bandeja curvada recoge al bebé de forma natural y el sistema Hold automático calcula el promedio en cuanto detecta un instante de estabilidad, pitando suavemente y dejando el peso fijo en los dígitos grandes de 23 mm. Si el bebé está especialmente inquieto, el botón Hold manual fuerza la captura del promedio en pocos segundos.",
+      "queryES": "Beurer BY 80 bascula bebes",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    },
+    {
+      "name": "Beurer BY 90",
+      "badge": "Alternativa Conectada con App",
+      "bestFor": "Padres que desean registrar automáticamente cada pesada en gráficas de percentiles en el smartphone",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "56 × 33 × 4.7 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth Smart",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Sincronización Bluetooth con la app gratuita Beurer BabyCare",
+        "Incluye cinta métrica integrada en el cuerpo",
+        "Función Hold automática y manual idéntica a la BY 80",
+        "Pantalla LCD clara de gran formato"
+      ],
+      "pros": [
+        "Historial automático en el móvil ideal para enseñar al pediatra",
+        "Incluye cinta métrica para medir talla y perímetro cefálico",
+        "Misma precisión de 5 g que la BY 80"
+      ],
+      "cons": [
+        "Cuesta alrededor de un 40 % más que la BY 80 por añadir Bluetooth",
+        "Tampoco tiene retroiluminación nocturna en el display"
+      ],
+      "analysis": "La Beurer BY 90 es prácticamente la hermana conectada de la BY 80. Si te gusta llevar gráficas automáticas en el teléfono sin anotar nada a mano en una libreta, compensa la diferencia de precio; si prefieres simplicidad y anotar el peso semanal en la cartilla pediátrica, la BY 80 te da exactamente el mismo rendimiento metrológico ahorrando 30 euros.",
+      "queryES": "Beurer BY 90 bascula bebes bluetooth",
+      "queryUS": "Beurer BY 90 baby scale"
+    },
+    {
+      "name": "Momcozy Baby Scale",
+      "badge": "Alternativa Evolutiva Desmontable",
+      "bestFor": "Familias que quieren aprovechar la báscula más allá del primer año convirtiéndola en báscula plana",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 32 cm",
+      "powerOrConnectivity": "3× pilas AAA",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Bandeja curva desmontable que deja una plataforma plana inferior",
+        "Pantalla retroiluminada giratoria en 180 grados",
+        "División de 5 gramos con función tara y Hold",
+        "Cinta métrica incluida en la caja"
+      ],
+      "pros": [
+        "Retroiluminación LED muy cómoda para pesadas nocturnas",
+        "Uso evolutivo al poder retirar la bandeja cuando el bebé se pone de pie",
+        "Precio muy similar al de la Beurer BY 80"
+      ],
+      "cons": [
+        "El encaje de la bandeja requiere comprobar que esté bien fijada antes de apoyar al bebé",
+        "Acabado algo más plástico que el chasis sólido de Beurer"
+      ],
+      "analysis": "La Momcozy compite directamente en precio con la Beurer BY 80 aportando dos ventajas prácticas: pantalla retroiluminada y bandeja desmontable para niños pequeños que ya se mantienen de pie. Sin embargo, la Beurer BY 80 ofrece una estructura monocasco más rígida y un algoritmo Hold ligeramente más refinado en lactantes muy movidos.",
+      "queryES": "Momcozy bascula bebes digital",
+      "queryUS": "Momcozy digital baby scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-ergonomia-beurer-by80",
+      "heading": "Construcción, bandeja anatómica y seguridad de la Beurer BY 80",
+      "level": 2,
+      "paragraphs": [
+        "La Beurer BY 80 está construida en plástico ABS higiénico de bordes redondeados con una superficie de pesaje de 55 × 31 cm. Su concavidad suave acuna al recién nacido de forma segura, evitando que ruede hacia los laterales si gira la cabeza o estira los brazos. Con apenas 5.3 cm de altura total y patas de goma antideslizantes, se mantiene firme sobre un cambiador ancho o sobre una mesa estable.",
+        "Al ser una pieza continua sin ranuras ni juntas desmontables en la zona de apoyo, resulta muy rápida de limpiar tras un escape de pañal o regurgitación. Sus dígitos LCD de 23 mm en la parte frontal permiten leer el peso de un vistazo desde arriba."
+      ],
+      "bullets": [
+        "Peso ligero de aproximadamente 1.5 kg que facilita guardarla verticalmente u horizontalmente.",
+        "Superficie sin bordes cortantes ni piezas pequeñas desmontables al alcance del bebé.",
+        "Alimentación segura mediante 2 pilas AA de bajo consumo con apagado automático."
+      ]
+    },
+    {
+      "id": "eficacia-real-funcion-hold-bebes-inquietos",
+      "heading": "Eficacia real de la función Hold automática y manual",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier padre sabe que un bebé despierto rara vez permanece inmóvil cinco segundos seguidos. En una báscula estándar sin promediado, los números bailan continuamente ±50 gramos imposibilitando saber el peso exacto. La Beurer BY 80 resuelve esto con dos niveles de retención: Hold automático y Hold manual.",
+        "En modo automático, el microprocesador espera a que las oscilaciones entren dentro de una ventana razonable y fija la lectura en pantalla con la palabra 'HOLD'. Si el bebé está llorando o pataleando con fuerza, puedes pulsar el botón HOLD manualmente: la báscula toma múltiples muestras durante unos segundos, calcula la media matemática y congela el resultado con bastante fidelidad."
+      ],
+      "table": {
+        "caption": "Guía práctica de uso de la Beurer BY 80 según la etapa del bebé",
+        "headers": [
+          "Etapa / Uso",
+          "Preparación Recomendada",
+          "Modo Hold Sugerido",
+          "Precisión Esperada"
+        ],
+        "rows": [
+          [
+            "Recién nacido (0–3 meses)",
+            "Muselina tibia encima + botón TARE",
+            "Hold Automático",
+            "±5 a 10 g"
+          ],
+          [
+            "Doble pesada lactancia",
+            "Misma ropa y pañal antes y después de mamar",
+            "Hold Automático / Manual",
+            "±10 a 15 g"
+          ],
+          [
+            "Bebé inquieto (4–12 meses)",
+            "Colocar sobre cambiador firme y distraer con juguete",
+            "Hold Manual",
+            "±15 a 20 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tara-de-mantita-y-doble-pesada-lactancia",
+      "heading": "Cómo usar la tara de mantita y la doble pesada en lactancia",
+      "level": 2,
+      "paragraphs": [
+        "El plástico frío de cualquier báscula suele sobresaltar al recién nacido y provocar llanto inmediato. Gracias a la función TARE de la Beurer BY 80, puedes colocar una muselina o toalla doblada sobre la bandeja, encender la báscula o pulsar el botón TARE para poner el contador a 0.000 kg y acostar después al bebé desnudo encima.",
+        "En asesorías de lactancia, algunas madres realizan la 'doble pesada' (pesar al bebé justo antes de mamar y justo después con exactamente el mismo pañal y ropa, sin cambiarlo entre medias) para estimar cuántos mililitros de leche ha ingerido. Con su división de 5 gramos, la BY 80 permite hacer este seguimiento puntual, aunque los pediatras recuerdan que el control más sano suele ser semanal para evitar ansiedad innecesaria."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Apoya la Beurer BY 80 siempre sobre una superficie dura y completamente plana (una mesa o el suelo), nunca encima de un colchón blando o cambiador acolchado. Si las patas se hunden en espuma, las células de carga miden de menos y las lecturas variarán en cada pesada."
+      }
+    },
+    {
+      "id": "pros-contras-y-cuando-elegir-alternativa",
+      "heading": "Ventajas, limitaciones honestas y alternativas a considerar",
+      "level": 2,
+      "paragraphs": [
+        "La Beurer BY 80 destaca por su fiabilidad alemana, su rapidez y su precio contenido por debajo de los 60 euros. Es la herramienta perfecta si quieres una báscula que funcione desde el día uno sin configurar aplicaciones ni crear cuentas en la nube.",
+        "Sus dos únicas renuncias son la falta de luz en el display LCD —algo molesto si pesas al bebé en una habitación en penumbra— y que su bandeja no se desmonta cuando el niño empieza a caminar, limitando su uso práctico a la etapa en la que aún cabe tumbado o sentado (generalmente hasta los 12–15 kg). Si necesitas luz nocturna o plataforma plana evolutiva, la Momcozy Baby Scale cubre ambos puntos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar la Beurer BY 80",
+    "paragraphs": [
+      "Antes de decidirte por la Beurer BY 80, piensa dónde vas a colocarla habitualmente. Con 55 cm de ancho, cabe bien sobre la mayoría de cómodas-cambiador, pero asegúrate de tener una zona firme y despejada cerca de una fuente de luz, ya que su pantalla LCD no está retroiluminada.",
+      "Valora también si realmente vas a usar una aplicación móvil. Muchos padres compran modelos Bluetooth más caros como la Beurer BY 90 y terminan anotando el peso semanal en las notas del teléfono o en la cartilla del pediatra. Si buscas máxima precisión de 5 gramos, función Hold eficaz con bebés movidos y cero complicaciones técnicas, la Beurer BY 80 sigue siendo la compra más equilibrada de su categoría."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Beurer BY 80 sirve para hacer doble pesada de lactancia?",
+      "answer": "Sí, gracias a su resolución de 5 gramos permite estimar la toma pesando al bebé justo antes y justo después de mamar con exactamente la misma ropa y pañal. No obstante, conviene realizar la doble pesada solo bajo recomendación de tu pediatra o asesora de lactancia."
+    },
+    {
+      "question": "¿Hasta qué edad o peso se puede usar la Beurer BY 80?",
+      "answer": "Soporta hasta 20 kg de capacidad máxima, lo que equivale aproximadamente a un niño de 4 o 5 años. En la práctica, por el tamaño de la bandeja curva (55 × 31 cm), resulta muy cómoda durante todo el primer año y hasta los 18–24 meses con el niño sentado."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Beurer BY 80 y la Beurer BY 90?",
+      "answer": "Ambas comparten la misma capacidad (20 kg) y precisión (5 g), pero la Beurer BY 90 añade conectividad Bluetooth para enviar los datos a la aplicación Beurer BabyCare e incluye una cinta métrica integrada, a cambio de un precio unos 30 euros superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso",
+    "doble-pesada-lactancia-pre-post-toma-cuando-hacerla"
+  ]
+}

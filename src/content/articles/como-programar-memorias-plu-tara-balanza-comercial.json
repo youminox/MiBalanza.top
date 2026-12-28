@@ -1,0 +1,169 @@
+{
+  "id": 51,
+  "slug": "como-programar-memorias-plu-tara-balanza-comercial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Cómo Programar Memorias PLU y Tara de Envases en tu Balanza",
+  "metaDescription": "Organiza teclas directas de precios por producto, fija taras preestablecidas para bandejas de cartón o tápers y atiende el doble de rápido en hora punta.",
+  "primaryKeyword": "como programar memorias plu en una balanza comercial",
+  "secondaryKeywords": [
+    "como programar memorias plu en una balanza comercial",
+    "como programar memorias plu en una balanza comercial guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Comercial Homologada"
+  ],
+  "scaleSpecBadge": {
+    "category": "Operativa Comercial y PLU",
+    "maxCapacity": "15 kg – 30 kg",
+    "division": "5 g / 10 g",
+    "calibrationOrLegal": "Memorias PLU + Tara Preestablecida"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar una memoria PLU (Price Look-Up) en una balanza comercial, entra en modo programación (tecla 'M' o 'PLU' mantenida, o llave en posición 'P'), escribe el precio por kilo, pulsa 'M' y asigna el número de tecla directa (M1–M10 o código numérico). Para fijar la tara de envases, apoya la bandeja vacía, pulsa 'TARE' antes de añadir el producto o guarda el peso fijo en la ficha del PLU.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Comercial Homologada (con teclas directas PLU)",
+      "badge": "Rápida en Mostrador",
+      "bestFor": "Comercios con alta rotación de artículos que necesitan teclas directas y tara ágil",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "Red + Batería 60 h",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Memorias directas de precio (PLU) configurables en segundos",
+        "Tecla TARE y fijación de tara para envases repetitivos",
+        "Acumulación de múltiples pesadas (M+) en un mismo ticket mental",
+        "Función de cálculo de cambio en efectivo"
+      ],
+      "pros": [
+        "Teclado físico protegido con membrana impermeable fácil de limpiar",
+        "Evita teclear precios a mano en horas punta de mercado"
+      ],
+      "cons": [
+        "Sin impresión de nombre de artículo (solo precio e importe en display)",
+        "Requiere anotar en una plantilla de papel qué producto va en cada memoria M"
+      ],
+      "analysis": "En horas punta de frutería o charcutería, teclear 3,45 €/kg, 1,89 €/kg y 6,20 €/kg cliente tras cliente multiplica los errores humanos. Las memorias PLU de equipos como la Baxtran BFN permiten llamar al instante a los 10 o 20 productos estrella con un solo toque, manteniendo la homologación CE + M y facilitando el descuento de tara de bandejas.",
+      "queryES": "Baxtran BFN balanza comercial memorias PLU",
+      "queryUS": "commercial price computing scale PLU memory keys"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-un-plu-y-por-que-acelera-la-caja",
+      "heading": "Qué es una memoria PLU y cuánto tiempo ahorra en mostrador",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas PLU significan Price Look-Up (búsqueda rápida de precio). En una balanza comercial básica se traduce en teclas directas numeradas (M1, M2, M3...) o códigos de dos dígitos que almacenan el precio por kilogramo de tus productos más vendidos.",
+        "En balanzas con impresora de tickets o etiquetas, el PLU guarda además el nombre del artículo, el tipo de IVA, la fecha de caducidad, el código de barras EAN-13 y la tara automática del envase. Pasar de teclear cuatro dígitos por cada pesada a pulsar una sola tecla reduce el tiempo de despacho por cliente a menos de la mitad."
+      ]
+    },
+    {
+      "id": "como-programar-teclas-directas-paso-a-paso",
+      "heading": "Cómo programar memorias PLU directas paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la etiqueta exacta de los botones varía entre marcas (Baxtran, Epelsa, Dibal, Torrey o Gram), casi todas las balanzas comerciales peso-precio-importe comparten la misma secuencia lógica para grabar precios en las teclas M1 a M10:"
+      ],
+      "bullets": [
+        "1. Enciende la balanza con el plato vacío y asegúrate de que marca '0.000'.",
+        "2. Introduce el precio por kilogramo en el teclado numérico (por ejemplo, '295' para 2,95 €/kg).",
+        "3. Pulsa la tecla de guardar memoria (normalmente rotulada como 'M', 'SAVE' o 'STORE').",
+        "4. Pulsa inmediatamente la tecla directa donde quieres almacenarlo (por ejemplo, 'M1' para naranjas).",
+        "5. Repite la operación para cada producto y comprueba pulsando 'M1' en reposo para verificar que muestra 2,95 en el visor de precio."
+      ],
+      "callout": {
+        "label": "Consejo Operativo",
+        "text": "Organiza tus teclas directas por rotación y no por orden alfabético: coloca los 5 productos que representan el 70 % de tus ventas en M1–M5 e imprime una pequeña tarjeta plastificada bajo el teclado para que cualquier empleado nuevo los identifique al instante."
+      }
+    },
+    {
+      "id": "tara-manual-tara-sucesiva-y-tara-preestablecida",
+      "heading": "Tipos de tara en balanza comercial: manual, sucesiva y preestablecida",
+      "level": 2,
+      "paragraphs": [
+        "Descontar el peso del envase es obligatorio por ley y fundamental para tu margen. Las balanzas comerciales ofrecen tres modos distintos de trabajar con la tara según el tipo de envase que uses en tienda:",
+        "La tara normal descuenta una sola bandeja vacía antes de pesar. La tara sucesiva (o acumulativa) permite poner un bol, pulsar TARE, echar aceitunas, volver a pulsar TARE y añadir alcaparras en el mismo recipiente sin mezclar pesos. Por último, la tara preestablecida (Pre-Tare) guarda un peso fijo (por ejemplo, 15 g de una tarrina estándar) asociado a un PLU para ni siquiera tener que pesar el envase vacío cada vez."
+      ],
+      "table": {
+        "caption": "Cuándo usar cada función de tara en tu negocio",
+        "headers": [
+          "Modo de tara",
+          "Cómo se activa",
+          "Mejor caso de uso en tienda"
+        ],
+        "rows": [
+          [
+            "Tara simple (TARE)",
+            "Colocar envase vacío → pulsar TARE → añadir producto",
+            "Bolsas de papel grueso, cestas de mimbre o envases que trae el cliente"
+          ],
+          [
+            "Tara fijada (FIX / TARE HOLD)",
+            "Mantener TARE 2 seg o pulsar FIX tras tarar envase",
+            "Despachar diez raciones seguidas en el mismo tipo de bandeja"
+          ],
+          [
+            "Tara preestablecida (Pre-Tare)",
+            "Programada dentro del código PLU (ej. -0,015 kg)",
+            "Tarrinas de plástico o cajas de cartón idénticas en peso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "buenas-practicas-con-impresoras-de-tickets",
+      "heading": "Organización de códigos PLU en balanzas con impresora o PC",
+      "level": 2,
+      "paragraphs": [
+        "Si tu negocio utiliza una balanza con impresora térmica (como modelos de 40 o 70 teclas directas en barra o torre), la programación suele hacerse mediante código numérico o conectando la balanza por Ethernet/USB a un ordenador con el software del fabricante.",
+        "Agrupa los códigos por familias lógicas: del 01 al 20 para frutas, del 21 al 40 para verduras, del 41 al 60 para frutos secos o charcutería. Así evitas colisiones cuando incorpores productos de temporada y mantienes los informes de cierre diario Z ordenados por categoría."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-programar-plu",
+      "heading": "Errores frecuentes al programar precios y cómo evitar pérdidas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en balanzas básicas es olvidar comprobar si el punto decimal del precio está configurado en dos decimales (céntimos/centavos) o sin decimales, lo que provoca que un precio de 3,50 se guarde como 35,00 o 0,35.",
+        "Asimismo, si activas la tara fijada (FIX) durante una tanda de envasado, recuerda desactivarla al terminar (pulsando TARE con el plato vacío o 'C') antes de atender al siguiente cliente con un producto a granel sin bandeja."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se borran las memorias PLU si se va la luz o se agota la batería?",
+      "answer": "No. Las memorias PLU se almacenan en una memoria interna no volátil (EEPROM). Aunque desconectes la balanza de la corriente durante semanas, los precios programados en M1–M10 permanecen intactos al volver a encenderla."
+    },
+    {
+      "question": "¿Cómo borro o sobrescribo un precio guardado en una tecla PLU?",
+      "answer": "No hace falta resetear la balanza. Basta con repetir el proceso de grabación introduciendo el nuevo precio por kilo, pulsando 'M' (guardar) y presionando la misma tecla directa M1 que deseas actualizar; el valor nuevo sustituye al anterior."
+    },
+    {
+      "question": "¿Puedo usar tara negativa si el cliente trae su propio táper reutilizable?",
+      "answer": "Sí. Coloca el táper vacío del cliente sobre el plato, pulsa TARE hasta ver '0.000' (en el visor aparecerá el indicador NET) y pesa el alimento dentro. Al retirar el táper lleno, la balanza marcará el peso negativo del envase; pulsa TARE de nuevo con el plato vacío para volver a cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

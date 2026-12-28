@@ -1,0 +1,173 @@
+{
+  "id": 286,
+  "slug": "privacidad-datos-biometricos-basculas-inteligentes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Privacidad de Datos en Básculas Inteligentes y Modo Invitado",
+  "metaDescription": "Qué datos biométricos suben a la nube las apps de básculas, cómo usar perfiles locales o modo invitado y qué opciones funcionan 100% sin cuenta online.",
+  "primaryKeyword": "privacidad datos en basculas inteligentes modo invitado",
+  "secondaryKeywords": [
+    "privacidad datos en basculas inteligentes modo invitado",
+    "privacidad datos en basculas inteligentes modo invitado guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BF 720 (Uso sin App)",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Privacidad y Salud Digital",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Cumplimiento RGPD · Modo Local / Invitado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas inteligentes Bluetooth y Wi-Fi recopilan datos sensibles de salud (peso, edad, sexo, altura, porcentaje de grasa y horarios de presencia en casa) y suelen sincronizarlos con servidores en la nube de EE. UU., Europa o Asia. Si te preocupa tu privacidad, puedes usar el modo invitado sin guardar historial, emplear básculas con memoria local en pantalla sin obligar a crear cuenta (como Beurer o Tanita clásicas) o utilizar aplicaciones abiertas como openScale en Android.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BF 720 / BF 700 (Uso Autónomo con Memoria Local)",
+      "badge": "Opción Privacidad (Sin Obligación de Nube)",
+      "bestFor": "Quienes desean medición de peso y grasa corporal sin subir obligatoriamente sus datos biométricos a servidores externos",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth opcional",
+      "priceRange": "35–50 €/$",
+      "keySpecs": [
+        "Permite configurar hasta 8 usuarios directamente en la memoria interna de la báscula",
+        "Muestra peso, grasa, agua y músculo en la propia pantalla sin abrir el móvil",
+        "Normativa europea de protección de datos (RGPD) si decides usar la app"
+      ],
+      "pros": [
+        "Funciona al 100 % sin crear ninguna cuenta online si solo usas la memoria local",
+        "Cumplimiento estricto europeo en privacidad"
+      ],
+      "cons": [
+        "Si no usas la app, pierdes gráficas de tendencia a largo plazo"
+      ],
+      "analysis": "Muchas básculas baratas ni siquiera muestran la grasa corporal en su pantalla, obligándote a abrir una app con cuenta registrada en la nube para ver tus propios datos. Modelos europeos como la Beurer BF 720 almacenan perfiles locales y muestran todo en el display, dándote control total sobre si conectas el móvil o no.",
+      "queryES": "Beurer BF 720 bascula diagnostico",
+      "queryUS": "Beurer BF 720 diagnostic bathroom scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-datos-recopilan-las-apps-de-basculas",
+      "heading": "Qué datos biométricos recopila realmente una báscula inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar la aplicación de una báscula inteligente económica, solemos aceptar los términos de servicio sin leerlos. Para calcular la bioimpedancia, la app te pide fecha de nacimiento, sexo, estatura y correo electrónico, y a partir de ahí registra cada pesaje con fecha, hora exacta, peso, grasa corporal, masa muscular y dirección IP.",
+        "Más allá de tu peso, ese historial revela tus rutinas diarias (a qué hora te levantas, qué días estás fuera de casa) y, en el caso de marcas sin políticas estrictas de RGPD, puede compartirse con terceros para perfilado publicitario o aseguradoras."
+      ],
+      "table": {
+        "caption": "Niveles de exposición de privacidad según el tipo de báscula",
+        "headers": [
+          "Tipo de Báscula / App",
+          "Dónde se Guardan los Datos",
+          "Cuenta Obligatoria",
+          "Nivel de Privacidad"
+        ],
+        "rows": [
+          [
+            "Báscula solo peso / BIA local (ej. Tanita / Beurer sin app)",
+            "Solo en pantalla o memoria interna",
+            "No",
+            "Máximo (100 % offline)"
+          ],
+          [
+            "Báscula Bluetooth + openScale (Android)",
+            "Localmente en tu teléfono",
+            "No",
+            "Muy Alto (código abierto)"
+          ],
+          [
+            "Marcas europeas/EE. UU. (Withings, Garmin, Beurer App)",
+            "Servidores bajo RGPD / Políticas claras",
+            "Sí (para sincronizar)",
+            "Medio-Alto (control de exportación)"
+          ],
+          [
+            "Apps genéricas económicas sin marca clara",
+            "Servidores en la nube externos",
+            "Sí",
+            "Bajo (permisos excesivos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-funciona-el-modo-invitado",
+      "heading": "Cómo usar el modo invitado o perfiles locales sin dejar rastro",
+      "level": 2,
+      "paragraphs": [
+        "Si compartes baño con visitas, familiares o compañeros de piso, casi todas las básculas Bluetooth ofrecen un 'Modo Invitado' dentro de la aplicación, o bien reconocimiento automático que descarta pesos que se alejan más de 3 kg de los perfiles guardados.",
+        "Al usar el modo invitado, puedes introducir altura, edad y sexo temporalmente para ver la estimación de grasa corporal de otra persona sin que ese pesaje contamine tu gráfica histórica ni quede vinculado a tu cuenta."
+      ]
+    },
+    {
+      "id": "alternativa-openscale-android-sin-nube",
+      "heading": "openScale: la alternativa de código abierto 100 % sin nube en Android",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una báscula Bluetooth popular (como modelos clásicos de Xiaomi Mi Scale, Beurer, Sanitas o algunas Renpho compatibles) y no quieres subir tus datos de salud a ningún servidor externo, existe una solución excelente llamada openScale.",
+        "Es una aplicación gratuita y de código abierto disponible en Google Play y F-Droid que se comunica directamente por Bluetooth con la báscula y guarda todo tu historial únicamente en la memoria interna de tu teléfono (o en tu propia copia cifrada), sin cuentas, sin anuncios y sin conexión a internet."
+      ],
+      "callout": {
+        "label": "Consejo de Privacidad",
+        "text": "Revisa siempre los permisos que solicita la app de tu báscula al instalarla: una báscula Bluetooth solo necesita permiso de Bluetooth (y ubicación en versiones antiguas de Android para escanear BLE), nunca necesita acceso a tus contactos, cámara ni llamadas."
+      }
+    },
+    {
+      "id": "como-usar-bascula-wifi-sin-comprometer-red",
+      "heading": "Seguridad básica si eliges una báscula con conexión Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas Wi-Fi son comodísimas porque suben el peso automáticamente sin llevar el móvil al baño, pero permanecen conectadas a tu router doméstico. Para mantener una buena higiene digital, utiliza marcas consolidadas con actualizaciones de firmware activas (Withings, Garmin) y, si tu router lo permite, conéctala a la red Wi-Fi de invitados aislada del resto de tus ordenadores."
+      ],
+      "bullets": [
+        "Usa un correo electrónico alias o secundario si no quieres asociar tu identidad real.",
+        "Desactiva la sincronización con redes sociales o tablas de clasificación públicas en la app.",
+        "Si vendes o regalas tu báscula inteligente, desvincúlala primero de tu cuenta y haz un reset de fábrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir báscula si la privacidad es tu prioridad",
+    "paragraphs": [
+      "Si quieres cero rastreo online pero deseas medir grasa corporal, busca una báscula diagnóstica con memoria local y pantalla completa (como Beurer BF 720 o Tanita) o comprueba la lista de modelos compatibles con openScale en Android.",
+      "Si prefieres la comodidad de la nube y las integraciones con Apple Salud o Garmin, quédate con fabricantes que publiquen políticas claras bajo RGPD europeo como Withings o Garmin, evitando aplicaciones genéricas de dudosa procedencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una báscula inteligente funciona si no la conecto al Wi-Fi ni al móvil?",
+      "answer": "Sí, todas funcionan perfectamente como básculas digitales estándar mostrando el peso en pantalla sin internet. Sin embargo, muchos modelos baratos solo muestran el peso y no calculan el porcentaje de grasa corporal si no abres su aplicación."
+    },
+    {
+      "question": "¿Qué ocurre si otra persona se sube a mi báscula inteligente?",
+      "answer": "Si su peso difiere en más de 2 o 3 kg del tuyo, la báscula detectará que es otro usuario y no contaminará tu historial (o te preguntará en la app a quién asignar esa medición)."
+    },
+    {
+      "question": "¿Existe alguna app sin cuenta en la nube para básculas Bluetooth?",
+      "answer": "Sí, en Android la aplicación gratuita de código abierto openScale es compatible con decenas de básculas Bluetooth del mercado y almacena todos tus datos exclusivamente en tu dispositivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

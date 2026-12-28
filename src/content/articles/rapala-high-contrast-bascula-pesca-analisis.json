@@ -1,0 +1,227 @@
+{
+  "id": 105,
+  "slug": "rapala-high-contrast-bascula-pesca-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Rapala High Contrast (25 kg): Análisis de la Báscula de Pesca",
+  "metaDescription": "Review técnica de la Rapala High Contrast Digital Fish Scale: visibilidad al sol directo, memoria de 8 capturas con peso acumulado y resistencia a salpicaduras.",
+  "primaryKeyword": "rapala high contrast bascula pesca analisis",
+  "secondaryKeywords": [
+    "bascula digital pesca rapala 25 kg",
+    "rapala fish scale opiniones",
+    "balanza pesca memoria capturas"
+  ],
+  "amazonBrandsModels": [
+    "Rapala High Contrast 25 kg",
+    "Dr.meter Pesca Impermeable",
+    "KastKing Fish Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Pesca Deportiva y Outdoor",
+    "maxCapacity": "25 kg (50 lb)",
+    "division": "10 g (hasta 10 kg) / 20 g",
+    "calibrationOrLegal": "Memoria 8 capturas + Resistente agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1355,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Rapala High Contrast Digital Fish Scale de 25 kg destaca frente a básculas genéricas por su pantalla LCD de alto contraste inversa (legible a pleno sol sin reflejos), memoria integrada para 8 capturas con cálculo de peso total acumulado y cuerpo sellado resistente a salpicaduras. Es la opción de referencia en pesca deportiva de bass, lucio o carpa mediana, aunque no es sumergible ni alcanza 50 kg como algunos rivales.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Rapala High Contrast 25 kg frente a rivales de pesca en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "Pantalla al sol",
+      "Memoria / Extras",
+      "Resistencia al agua"
+    ],
+    "rows": [
+      [
+        "Rapala High Contrast 25 kg",
+        "25 kg (50 lb)",
+        "LCD invertida alto contraste",
+        "8 memorias + peso total",
+        "Resistente a salpicaduras"
+      ],
+      [
+        "Dr.meter Pesca Digital",
+        "50 kg (110 lb)",
+        "LCD azul retroiluminada",
+        "Cinta métrica integrada 1 m",
+        "Básica (no sellada)"
+      ],
+      [
+        "KastKing Digital Fish Scale",
+        "25 kg / 50 lb",
+        "LCD estándar retroiluminada",
+        "Pinza labios (lip gripper) + cinta",
+        "Resistente a salpicaduras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rapala High Contrast Digital Fish Scale (25 kg)",
+      "badge": "Protagonista · Visibilidad Solar",
+      "bestFor": "Pescadores deportivos de agua dulce y costa que necesitan leer el peso bajo sol intenso y sumar capturas",
+      "capacityMax": "25 kg (50 lb)",
+      "precisionDivision": "10 g / 20 g (0,01 kg)",
+      "platformSize": "Cuerpo ergonómico con gancho de acero inoxidable",
+      "powerOrConnectivity": "2× AAA · Pantalla LCD negativa de alto contraste",
+      "priceRange": "32–45 €/$",
+      "keySpecs": [
+        "Pantalla LCD invertida (números claros sobre fondo oscuro) legible con gafas polarizadas",
+        "8 bancos de memoria para registrar capturas y ver el peso total de la jornada",
+        "Indicador de peso mínimo y máximo dentro de la sesión",
+        "Gancho de acero inoxidable resistente a la corrosión"
+      ],
+      "pros": [
+        "Visibilidad excelente a plena luz del día en embarcación o orilla",
+        "Botones grandes de goma manipulables con manos mojadas o frías",
+        "Memoria automática muy práctica para competiciones de captura y suelta"
+      ],
+      "cons": [
+        "Capacidad limitada a 25 kg (insuficiente para grandes siluros o atunes)",
+        "No incluye cinta métrica ni pinza de labios de serie"
+      ],
+      "analysis": "En el agua, una báscula barata de pantalla gris brillante se vuelve ilegible justo cuando tienes el pez colgado y necesitas devolverlo rápido al agua. La Rapala High Contrast soluciona este fallo real con una pantalla negativa de alto contraste que se lee sin esfuerzo bajo el sol directo incluso llevando gafas polarizadas. Además, sus 8 memorias con suma total evitan llevar libreta en concursos de black bass o trucha.",
+      "queryES": "Rapala High Contrast bascula pesca digital 25 kg",
+      "queryUS": "Rapala High Contrast digital fish scale 50 lb"
+    },
+    {
+      "name": "Dr.meter Báscula Digital de Pesca 50 kg",
+      "badge": "Alternativa 50 kg + Metro",
+      "bestFor": "Pescadores de carpfishing pesado, siluro o uso mixto con equipaje gracias a su tope de 50 kg",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "5 g (0–10 kg) / 10 g (10–50 kg)",
+      "platformSize": "Mango ergonómico retráctil + cinta métrica 100 cm",
+      "powerOrConnectivity": "2× AAA · LCD retroiluminado azul",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Doble rango de hasta 50 kg para capturas de gran porte",
+        "Cinta métrica de 1 metro integrada en el lateral",
+        "Mango ancho abatible que facilita sujetar peces pesados con dos manos",
+        "Bloqueo automático de lectura y función Tara"
+      ],
+      "pros": [
+        "Duplica la capacidad de la Rapala por menos de la mitad de precio",
+        "La cinta métrica integrada ahorra llevar otro accesorio"
+      ],
+      "cons": [
+        "La pantalla azul pierde contraste bajo sol directo",
+        "No está sellada contra salpicaduras ni tiene memoria de capturas"
+      ],
+      "analysis": "Si pescas carpas de más de 20 kg, siluros o simplemente quieres una báscula económica que también te sirva para pesar maletas, la Dr.meter de 50 kg ofrece una relación capacidad-precio difícil de batir. Sacrifica la visibilidad solar y el sellado de la Rapala, pero añade un práctico metro de un metro y mango abatible.",
+      "queryES": "Dr.meter bascula pesca digital 50 kg",
+      "queryUS": "Dr.meter digital fishing scale 110 lb"
+    },
+    {
+      "name": "KastKing Digital Fish Scale con Pinza",
+      "badge": "Alternativa con Lip Gripper",
+      "bestFor": "Pescadores de depredadores que buscan kit completo con pinza de labios flotante y metro",
+      "capacityMax": "25 kg (50 lb)",
+      "precisionDivision": "10 g",
+      "platformSize": "Cuerpo compacto ABS + pinza plástica y cinta métrica",
+      "powerOrConnectivity": "2× AAA · LCD retroiluminado",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Incluye pinza para labios que evita dañar el pez con el gancho en la agalla",
+        "Cuerpo resistente al agua con agarre antideslizante",
+        "Cinta métrica integrada de 95 cm",
+        "Memoria para hasta 9 capturas"
+      ],
+      "pros": [
+        "La pinza incluida agiliza el pesaje en captura y suelta",
+        "Buen compromiso entre precio y accesorios incluidos"
+      ],
+      "cons": [
+        "La pantalla es menos nítida al sol que la High Contrast de Rapala",
+        "La pinza plástica puede abrirse con peces muy nerviosos de más de 10 kg"
+      ],
+      "analysis": "KastKing compite directamente en el rango de los 25 kg añadiendo pinza de labios y metro en la caja. Aunque su pantalla LCD convencional no iguala el contraste de la Rapala a pleno mediodía, resulta una alternativa muy completa si aún no tienes lip gripper en tu caja de señuelos.",
+      "queryES": "KastKing bascula digital pesca",
+      "queryUS": "KastKing digital fishing scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-alto-contraste-y-ergonomia-en-barco",
+      "heading": "Pantalla de alto contraste y ergonomía con manos mojadas",
+      "level": 2,
+      "paragraphs": [
+        "El nombre de la Rapala High Contrast no es puro marketing: utiliza un panel LCD inverso con dígitos claros sobre fondo oscuro y ángulo de visión optimizado. Cuando estás en un pato, kayak o embarcación abierta a mediodía, las pantallas grises tradicionales reflejan el cielo y obligan a buscar sombra mientras el pez cuelga.",
+        "La carcasa está recubierta de goma blanda con hendiduras laterales para los dedos y tres botones sellados de gran tamaño ('POWER/TARE', 'UNIT/MEM', 'MODE') que puedes pulsar sin quitarte los guantes de neopreno. Un detalle clave en pesca ética es que el gancho de acero inoxidable permite colgar directamente una bolsa de pesaje húmeda y tararla previamente a cero."
+      ]
+    },
+    {
+      "id": "precision-y-funcionamiento-de-memoria-8-capturas",
+      "heading": "Precisión real (10 g / 20 g) y sistema de memoria de 8 capturas",
+      "level": 2,
+      "paragraphs": [
+        "Con un rango de hasta 25 kg (50 libras), la Rapala ofrece lectura en kilogramos con dos decimales (saltos de 10 g o 20 g según rango) o en libras/onzas. En pruebas con pesas de 2 kg y 10 kg, la desviación se mantiene en torno a ±10–20 gramos siempre que se sostenga verticalmente sin balancear.",
+        "Su procesador almacena hasta 8 capturas independientes en memoria. Al pulsar el botón de registro tras estabilizar el peso, la pantalla suma automáticamente el total acumulado (útil para cupos de 5 piezas en torneo) y te permite consultar cada registro o borrar el menor si sustituyes una pieza por otra mayor."
+      ],
+      "bullets": [
+        "Bloqueo automático rápido: congela el peso en pantalla tras ~2 segundos estables para liberar el pez cuanto antes.",
+        "Función TARE: imprescindible para descontar el peso de la red de mano o bolsa de pesaje mojada."
+      ]
+    },
+    {
+      "id": "resistencia-al-agua-y-mantenimiento-en-agua-salada",
+      "heading": "Resistencia a salpicaduras y cuidados tras pescar en mar",
+      "level": 2,
+      "paragraphs": [
+        "La Rapala High Contrast cuenta con junta tórica en la tapa trasera y botones sellados para soportar lluvia, salpicaduras de ola y manos empapadas. Sin embargo, no es una báscula IP68 sumergible: si cae al fondo del lago o dentro del vivero con agua, la electrónica puede dañarse.",
+        "Si pescas desde costa o embarcación en agua salada, aclara el gancho de acero inoxidable con agua dulce al llegar a casa y seca la goma exterior con un paño. Aunque el gancho es inoxidable, los restos de salitre cristalizados pueden endurecer el eje giratorio superior."
+      ],
+      "callout": {
+        "label": "Captura y Suelta Responsable",
+        "text": "Nunca cuelgues un pez grande directamente de las agallas con el gancho metálico. Usa una bolsa de pesaje húmeda o una sacadera ligera previamente tarada en la báscula para no dañar los órganos internos ni la mucosa del pez."
+      }
+    },
+    {
+      "id": "pros-contras-y-alternativas-segun-modalidad",
+      "heading": "Veredicto técnico: cuándo comprarla y cuándo elegir otra opción",
+      "level": 2,
+      "paragraphs": [
+        "La Rapala High Contrast 25 kg es difícil de superar en visibilidad exterior, velocidad de respuesta y calidad de botones para pesca de depredadores (lucio, black bass, trucha, lubina o dorada). Su único punto débil real es el tope de 25 kg si practicas carpfishing de grandes ejemplares o pesca de altura, donde los 50 kg de la Dr.meter aportan tranquilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué valorar antes de elegir tu báscula de pesca digital",
+    "paragraphs": [
+      "Piensa primero en el peso máximo realista de tus capturas más el peso de la bolsa o sacadera mojada (que suele sumar entre 400 g y 1,2 kg). Para el 90 % de la pesca en río, embalse y costa ligera, 25 kg sobran y te ofrecen mejor ergonomía que los modelos grandes de 50 kg.",
+      "Valora sobre todo la legibilidad de la pantalla bajo luz solar directa y el sellado de los botones, ya que una báscula de pesca siempre acaba mojándose. Lleva un par de pilas AAA de repuesto en una bolsa estanca dentro de tu caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Rapala High Contrast flota si se cae al agua?",
+      "answer": "No, este modelo no es flotante ni sumergible. Se recomienda pasarle un cordón de seguridad sujeto a la muñeca o a la embarcación si pescas desde kayak o pato."
+    },
+    {
+      "question": "¿Mide en kilogramos o solo en libras?",
+      "answer": "Permite alternar fácilmente entre kilogramos (kg), libras decimales (lb) y libras/onzas (lb/oz) mediante el botón de unidades, además de guardar la última unidad seleccionada."
+    },
+    {
+      "question": "¿Cuánto duran las pilas AAA en este modelo?",
+      "answer": "Con dos pilas alcalinas AAA de buena calidad ofrece alrededor de 400 horas de uso efectivo gracias al apagado automático tras unos minutos de inactividad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 115,
+  "slug": "kern-pcb-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Kern PCB: Análisis de la Balanza de Precisión Alemana",
+  "metaDescription": "Análisis técnico de la serie Kern PCB de laboratorio y control de calidad: función de fórmulas PRE-TARE, conteo de piezas, salida RS-232 GLP y variantes de rango.",
+  "primaryKeyword": "kern pcb analisis",
+  "secondaryKeywords": [
+    "balanza laboratorio kern pcb opiniones",
+    "kern pcb 0.01g rs232",
+    "balanza precision alemana kern"
+  ],
+  "amazonBrandsModels": [
+    "Kern PCB",
+    "Ohaus Scout STX",
+    "Kern EMB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Laboratorio / Joyería Profesional",
+    "maxCapacity": "100 g – 10.000 g (según variante)",
+    "division": "0,001 g / 0,01 g / 0,1 g",
+    "calibrationOrLegal": "Calibración externa · Opción certificado DAkkS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La serie Kern PCB es una familia de balanzas de precisión alemanas de gama media-profesional (disponible en resoluciones de 0,001 g, 0,01 g y 0,1 g) pensada para laboratorios, farmacias y control de calidad. Destaca por su función PRE-TARE en memoria, interfaz RS-232 estándar para impresora o PC, anillo paravientos en modelos finos y opción de calibración acreditada DAkkS.",
+  "comparisonTable": {
+    "caption": "Kern PCB frente a sus rivales directos de laboratorio en Amazon",
+    "headers": [
+      "Modelo",
+      "Resoluciones disponibles",
+      "Conectividad",
+      "Alimentación",
+      "Perfil de uso"
+    ],
+    "rows": [
+      [
+        "Kern PCB (ej. PCB 200-2 / PCB 1000-2)",
+        "0,001 g · 0,01 g · 0,1 g",
+        "RS-232 estándar (KUP)",
+        "Adaptador AC + pilas/batería opcional",
+        "Laboratorio, formulación y conteo de piezas"
+      ],
+      [
+        "Ohaus Scout STX / SPX",
+        "0,001 g · 0,01 g · 0,1 g",
+        "USB / RS-232 / Ethernet opcional",
+        "Adaptador AC o 4× AA",
+        "Docencia, I+D y pesaje con protección sobrecarga"
+      ],
+      [
+        "Kern EMB (ej. EMB 200-2)",
+        "0,01 g · 0,1 g · 1 g",
+        "Sin interfaz de datos",
+        "Pilas 9V / 2× AA o AC",
+        "Escolar y laboratorio básico de bajo coste"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kern PCB (ej. PCB 250-3 / PCB 1000-2)",
+      "badge": "Protagonista · Estándar Alemán en Laboratorio",
+      "bestFor": "Laboratorios de control de calidad, farmacias de formulación magistral, escuelas técnicas y joyería",
+      "capacityMax": "250 g (0,001 g) / 1.000 g (0,01 g) / hasta 10 kg",
+      "precisionDivision": "0,001 g / 0,01 g / 0,1 g",
+      "platformSize": "Ø 81 mm / 105 mm / 130×130 mm / 150×170 mm",
+      "powerOrConnectivity": "Red 230V · RS-232 · Ranura pila 9V / batería opcional",
+      "priceRange": "195–340 €/$",
+      "keySpecs": [
+        "Memoria PRE-TARE para descontar automáticamente recipientes conocidos",
+        "Función de pesaje porcentual, conteo de piezas y formulación de recetas",
+        "Interfaz de datos RS-232 bidireccional (protocolo Kern KUP)",
+        "Paravientos circular de serie en modelos de 0,001 g"
+      ],
+      "pros": [
+        "Excelente repetibilidad y linealidad certificable con protocolo DAkkS de fábrica",
+        "Teclado claro con botones dedicados para receta, porcentaje y conteo",
+        "Funda protectora transparente de trabajo incluida para evitar derrames sobre el teclado"
+      ],
+      "cons": [
+        "No incluye calibración interna motorizada (requiere pesa externa)",
+        "El puerto RS-232 necesita adaptador USB-Serie si se conecta a portátiles modernos",
+        "No está homologada CE M para venta directa al público (uso interno/técnico)"
+      ],
+      "analysis": "La serie Kern PCB ocupa el punto exacto entre las balanzas escolares básicas (como la Kern EMB) y las analíticas de laboratorio de más de 1.000 euros. Su punto fuerte es la versatilidad metrológica en el puesto de trabajo: el modo de formulación permite pesar varios ingredientes en un mismo vaso tarando de forma acumulativa, mientras que la memoria PRE-TARE guarda el peso de un matraz o cubeta estándar para restarlo al instante. En las versiones de 0,001 g (como la PCB 250-3 o PCB 100-3) incluye un paravientos circular con tapa que estabiliza la lectura frente a corrientes de aire, y su puerto RS-232 permite volcar pesadas directamente a Excel mediante el software Kern BalanceConnection.",
+      "queryES": "Kern PCB balanza precision laboratorio",
+      "queryUS": "Kern PCB precision balance scale"
+    },
+    {
+      "name": "Ohaus Scout SPX / STX",
+      "badge": "Rival Directo en Resistencia",
+      "bestFor": "Entornos educativos e industriales ligeros con riesgo de golpes en el plato",
+      "capacityMax": "120 g – 8.200 g",
+      "precisionDivision": "0,001 g / 0,01 g / 0,1 g",
+      "platformSize": "Ø 93 mm / 120 mm / 170×140 mm",
+      "powerOrConnectivity": "AC o 4× AA · Kit USB/RS-232 opcional",
+      "priceRange": "280–490 €/$",
+      "keySpecs": [
+        "Protección mecánica contra sobrecarga de hasta 10 veces la capacidad",
+        "Estabilización muy rápida (~1 segundo)",
+        "Pantalla táctil a color en la serie STX"
+      ],
+      "pros": [
+        "Casi indestructible frente a sobrecargas accidentales en el platillo",
+        "Tiempo de estabilización ligeramente más rápido que la Kern PCB"
+      ],
+      "cons": [
+        "Precio notablemente más alto a igualdad de resolución",
+        "Las interfaces USB o RS-232 se venden como módulos accesorios aparte"
+      ],
+      "analysis": "La Ohaus Scout es la competidora histórica de la Kern PCB. Gana en resistencia mecánica pura gracias a su sistema de bloqueo de transporte y protección contra sobrecargas extremas, pero sale más cara y exige comprar el módulo de comunicación aparte si necesitas enviar datos al ordenador.",
+      "queryES": "Ohaus Scout SPX balanza precision",
+      "queryUS": "Ohaus Scout SPX precision balance"
+    },
+    {
+      "name": "Kern EMB (ej. EMB 200-2 / EMB 600-2)",
+      "badge": "Alternativa Económica de Entrada",
+      "bestFor": "Uso escolar, talleres o pesaje básico donde no se necesita RS-232 ni recetas",
+      "capacityMax": "200 g – 5.200 g",
+      "precisionDivision": "0,01 g / 0,1 g / 1 g",
+      "platformSize": "Ø 105 mm / 150 mm",
+      "powerOrConnectivity": "Pila 9V o 2× AA (adaptador AC opcional)",
+      "priceRange": "95–155 €/$",
+      "keySpecs": [
+        "Manejo simplificado con solo 2 botones",
+        "Diseño plano apilable para aulas",
+        "Gancho inferior para pesaje suspendido"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que una Kern PCB",
+        "Muy sencilla de usar para personal sin formación metrológica"
+      ],
+      "cons": [
+        "Sin puerto RS-232, sin PRE-TARE y sin conteo de piezas",
+        "No disponible en resolución de 0,001 g"
+      ],
+      "analysis": "Si te atrae la fiabilidad alemana de Kern pero solo necesitas encender, tarar y pesar con precisión de 0,01 g o 0,1 g sin exportar datos a PC, la serie EMB ahorra más de 100 euros sacrificando las funciones avanzadas de laboratorio de la PCB.",
+      "queryES": "Kern EMB balanza precision",
+      "queryUS": "Kern EMB school laboratory balance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "gama-modelos-y-construccion-kern-pcb",
+      "heading": "Arquitectura de la serie Kern PCB: elegir la variante correcta",
+      "level": 2,
+      "paragraphs": [
+        "Kern & Sohn fabrica instrumentos de pesaje en Alemania desde 1844, y su serie PCB es una de las más extendidas en laboratorios europeos por ofrecer prestaciones de balanza técnica en un formato compacto de sobremesa (163 × 245 × 79 mm). El nombre del modelo indica directamente su capacidad y división: por ejemplo, la PCB 250-3 llega a 250 g con resolución de 0,001 g (3 decimales), mientras que la PCB 1000-2 ofrece 1.000 g × 0,01 g (2 decimales) y la PCB 6000-1 alcanza 6.000 g × 0,1 g.",
+        "Todas comparten una carcasa robusta en ABS de grado laboratorio, platillo de acero inoxidable desmontable para limpieza y una funda protectora transparente que cubre el teclado y la pantalla retroiluminada. Un detalle técnico muy práctico es el anillo paravientos incluido de serie en las versiones de 0,001 g y en los modelos de platillo pequeño (Ø 81 mm y 105 mm)."
+      ],
+      "bullets": [
+        "Modelos de 0,001 g (PCB 100-3, PCB 250-3): platillo de 81 mm o 105 mm con anillo paravientos obligatorio.",
+        "Modelos de 0,01 g (PCB 350-2, PCB 1000-2, PCB 2500-2): equilibrio ideal para formulación cosmética, resinas y joyería.",
+        "Modelos de 0,1 g (PCB 6000-1, PCB 10000-1): platillo cuadrado de 150 × 170 mm para muestras voluminosas."
+      ]
+    },
+    {
+      "id": "funciones-metrologicas-pre-tare-y-recetas",
+      "heading": "Funciones clave: PRE-TARE, formulación y conteo de piezas",
+      "level": 2,
+      "paragraphs": [
+        "Lo que separa a la Kern PCB de una balanza digital genérica de 30 euros no es solo la estabilidad de su galga extensiométrica compensada en temperatura, sino su firmware orientado al trabajo real:",
+        "La función PRE-TARE permite memorizar el peso conocido de un recipiente (por ejemplo, un vaso de precipitados de 48,25 g) y restarlo de forma permanente al iniciar una serie de pesadas, evitando tener que tarar un vaso vacío cada vez. Además, el modo de formulación (Recipe) facilita añadir múltiples componentes consecutivos acumulando el peso total, y la función de porcentaje muestra las desviaciones frente a una muestra patrón de referencia."
+      ],
+      "callout": {
+        "label": "Calibración Externa CAL",
+        "text": "La Kern PCB no dispone de pesa motorizada interna. Para mantener su precisión de fábrica, adquiere una pesa patrón externa OIML clase F1 (para modelos de 0,001 g y 0,01 g) o clase M1 (para modelos de 0,1 g) acorde al valor que indique el manual."
+      }
+    },
+    {
+      "id": "conectividad-rs232-y-portabilidad",
+      "heading": "Interfaz RS-232 para trazabilidad y opciones de batería",
+      "level": 2,
+      "paragraphs": [
+        "En entornos ISO 9001 o laboratorios con registro documental, anotar pesos a mano introduce errores humanos. La Kern PCB incorpora de serie un puerto RS-232 en la parte trasera compatible con impresoras térmicas Kern y con el protocolo KUP (Kern Universal Port), que permite enviar cada pesada estable directamente a un PC o hoja de cálculo.",
+        "Respecto a la alimentación, viene con su adaptador de red universal (Euro/UK/US según versión), pero también admite funcionar de forma autónoma mediante una pila de 9V (en versiones anteriores) o un paquete de batería recargable opcional (PCB-A01) que proporciona hasta 20–48 horas de autonomía sin enchufes."
+      ]
+    },
+    {
+      "id": "pros-contras-y-cuando-elegir-kern-pcb",
+      "heading": "Valoración honesta: cuándo comprarla y cuándo mirar otra opción",
+      "level": 2,
+      "paragraphs": [
+        "La Kern PCB brilla por su fiabilidad a largo plazo, disponibilidad de repuestos en Europa y posibilidad de solicitarla con certificado de calibración DAkkS oficial. Es una herramienta de trabajo seria que rara vez decepciona en formulación farmacéutica, mezcla de pigmentos, laboratorio escolar avanzado o joyería.",
+        "Sin embargo, no es la mejor opción si necesitas pesar muestras por debajo de 10 mg con exactitud absoluta (para eso necesitas una balanza analítica con celda electromagnética de 0,0001 g como la serie Kern ABJ/ABS) ni si buscas usarla en mostrador comercial frente al cliente, ya que carece de homologación metrológica legal CE M."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la variante exacta de Kern PCB para tu laboratorio",
+    "paragraphs": [
+      "Antes de añadir al carrito una Kern PCB, define dos cifras: el peso mínimo de tus muestras y el peso máximo incluyendo el recipiente. Si vas a pesar habitualmente dosis pequeñas de 0,2 g a 5 g, elige una variante de 0,001 g (como la PCB 250-3) para trabajar con suficiente margen de resolución. Si tus muestras rondan los 10 g a 500 g, la PCB 1000-2 (1.000 g × 0,01 g) ofrece un platillo más cómodo y menor sensibilidad a las corrientes de aire.",
+      "Si planeas conectarla a un ordenador portátil moderno que no tiene puerto serie DB9, recuerda añadir al pedido un cable conversor RS-232 a USB con chip FTDI fiable para evitar problemas de controladores en Windows o macOS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Kern PCB incluye pesa de calibración en la caja?",
+      "answer": "Por norma general, la Kern PCB se suministra con la balanza, el platillo de acero, la funda protectora de teclado y el adaptador de corriente, pero sin la pesa patrón de calibración, que debe adquirirse por separado según la clase OIML (F1 o M1) y la masa nominal que requiera tu submodelo."
+    },
+    {
+      "question": "¿Puedo usar la Kern PCB para vender oro o productos al público?",
+      "answer": "No. La serie Kern PCB está diseñada para uso interno, laboratorio, docencia e industria no regulada. Para transacciones comerciales directas al público donde la ley exige balanza verificada, debes optar por modelos homologados CE Clase II/III como las series Kern EWJ-M o PNJ-M."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la Kern PCB y la Kern EMB?",
+      "answer": "La Kern PCB es una gama superior: ofrece resolución hasta 0,001 g, puerto de datos RS-232 para PC/impresora, memoria PRE-TARE, pesaje porcentual, conteo de piezas y pantalla retroiluminada más completa. La Kern EMB es un equipo básico de dos botones sin conectividad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

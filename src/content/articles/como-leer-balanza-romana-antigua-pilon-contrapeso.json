@@ -1,0 +1,172 @@
+{
+  "id": 238,
+  "slug": "como-leer-balanza-romana-antigua-pilon-contrapeso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Leer e Interpretar una Balanza Romana de Gancho y Pilón",
+  "metaDescription": "Guía ilustrada de las dos escalas (alta y baja carga), el fiel de equilibrio y cómo comprobar si una romana tradicional conserva su precisión original.",
+  "primaryKeyword": "como leer y usar una balanza romana de gancho y pilon",
+  "secondaryKeywords": [
+    "como leer y usar una balanza romana de gancho y pilon",
+    "como leer y usar una balanza romana de gancho y pilon guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Metrológica Histórica y Rural",
+    "maxCapacity": "10 kg – 150 kg",
+    "division": "50 g – 500 g",
+    "calibrationOrLegal": "Palanca asimétrica de brazos desiguales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1218,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para leer una balanza romana tradicional, cuelga el bulto del gancho inferior, sujeta la barra por la anilla de suspensión correspondiente a su peso aproximado y desliza el pilón (contrapeso móvil) a lo largo de la barra graduada hasta que el fiel quede vertical y la barra totalmente horizontal. La muesca donde descansa el asa del pilón indica el peso en la escala que apunta hacia arriba.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-KW-300",
+      "badge": "Alternativa Digital Moderna",
+      "bestFor": "Quienes buscan la comodidad del gancho colgante con lectura digital de 100 g",
+      "capacityMax": "300 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "Gancho giratorio + grillete",
+      "powerOrConnectivity": "3× pilas AA · Función Hold",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Cuerpo de aluminio fundido resistente a trabajo en campo o granja",
+        "Lectura digital directa de 0,1 kg hasta 300 kg sin deslizar contrapesos",
+        "Función Hold para congelar el peso aunque la carga oscile",
+        "Gancho de acero con pestillo de seguridad"
+      ],
+      "pros": [
+        "Elimina errores de lectura al instante y permite tarar sacos o cestas",
+        "Mucho más rápida para pesar decenas de bultos seguidos",
+        "Precisión constante independiente de la inclinación del operario"
+      ],
+      "cons": [
+        "Requiere pilas AA frente a la eternidad mecánica de una romana",
+        "No tiene valor decorativo o tradicional"
+      ],
+      "analysis": "La balanza romana de hierro forjado sigue funcionando sin pilas tras un siglo, pero si necesitas pesar sacos, piezas o cargas pesadas con agilidad en granja o taller, un dinamómetro digital como el Steinberg SBS-KW-300 ofrece lectura inmediata y tara con un botón.",
+      "queryES": "Steinberg Systems SBS-KW-300 bascula colgante",
+      "queryUS": "Steinberg Systems SBS-KW-300 digital crane scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-balanza-romana",
+      "heading": "Anatomía de la romana: brazo corto, brazo largo, fiel y las dos anillas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la balanza clásica de dos platillos iguales, la romana (en uso desde la Antigüedad clásica) funciona mediante la ley de la palanca con brazos desiguales. El brazo corto sostiene el gancho o plato donde cuelga la mercancía, mientras que el brazo largo (la barra o astil graduada) lleva un contrapeso fijo llamado pilón que se desliza por muescas numeradas.",
+        "La mayoría de romanas tradicionales de hierro o latón incorporan dos puntos de apoyo (dos anillas o asas de suspensión en el brazo corto) y dos caras graduadas en la barra: una escala de baja carga (mayor precisión) y una escala de alta carga (mayor capacidad). En el centro del fulcro sobresale una aguja vertical llamada fiel que indica cuándo ambos momentos de fuerza están equilibrados."
+      ],
+      "bullets": [
+        "Cara de baja carga (ej. 0 a 25 kg): se suspende por la anilla más alejada del gancho de carga.",
+        "Cara de alta carga (ej. 20 a 100 kg): se voltea la barra 180° y se suspende por la anilla más cercana al gancho.",
+        "Pilón o contrapeso: su peso exacto está calibrado de fábrica para esa barra concreta; nunca lo intercambies con otra romana."
+      ]
+    },
+    {
+      "id": "paso-a-paso-leer-dos-escalas",
+      "heading": "Cómo leer correctamente las dos escalas (baja y alta carga) sin confundirse",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al usar una romana antigua por primera vez es colgarla por la anilla equivocada o leer los números de la cara que mira hacia abajo. La regla física es infalible: siempre se lee la escala grabada en el canto superior de la barra mientras el pilón cuelga por debajo."
+      ],
+      "table": {
+        "caption": "Guía rápida de uso según el peso estimado del bulto en una romana doble",
+        "headers": [
+          "Paso",
+          "Escala baja carga (ej. 1–20 kg)",
+          "Escala alta carga (ej. 20–100 kg)"
+        ],
+        "rows": [
+          [
+            "1. Anilla de sujeción",
+            "Suspender por la anilla MÁS LEJANA al gancho de carga",
+            "Voltear la barra 180° y colgar por la anilla MÁS CERCANA al gancho"
+          ],
+          [
+            "2. Escala visible",
+            "Los números pequeños quedan arriba; las muescas son más finas",
+            "Los números grandes quedan arriba; las muescas marcan saltos mayores"
+          ],
+          [
+            "3. Equilibrio del fiel",
+            "Deslizar el pilón hasta que el fiel quede centrado en la horquilla",
+            "Si el brazo cae hacia la carga incluso al final, necesitas la escala alta"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si el peso es muy grande (50–100 kg), nunca intentes sostener la romana a pulso con una mano porque el temblor falsea el equilibrio del fiel. Cuélgala de un gancho fijo en viga, trípode o argolla firme."
+      }
+    },
+    {
+      "id": "interpretacion-muescas-y-subdivisiones",
+      "heading": "Cómo interpretar las muescas, rayas largas y medias libras o cuartos",
+      "level": 2,
+      "paragraphs": [
+        "En romanas métricas modernas (kilogramos), las muescas profundas suelen marcar los kilos enteros y las marcas intermedias señalan medios kilos (500 g) o cuartos (250 g), dependiendo de la longitud del astil. En romanas antiguas rurales españolas o latinoamericanas es común encontrar escalas grabadas en arrobas (11,5 kg) y libras castellanas (460 g), o en libras inglesas.",
+        "Fíjate en el filo o argolla superior del pilón: debe encajar limpiamente en la muesca correspondiente sin quedar inclinado. Cuando el brazo largo queda perfectamente horizontal y el fiel oscila suavemente alrededor del centro de la horquilla (sin chocar con los topes), lees el número situado justo sobre la muesca del pilón."
+      ]
+    },
+    {
+      "id": "comprobar-si-conserva-precision-original",
+      "heading": "Cómo comprobar si una romana antigua sigue pesando bien",
+      "level": 2,
+      "paragraphs": [
+        "Las romanas no tienen muelles que se fatiguen, por lo que pueden mantener su exactitud durante un siglo entero si nadie ha doblado el astil ni limado el pilón. Sin embargo, el desgaste de las cuchillas triangulares de acero en el punto de apoyo (fulcro) aumenta el rozamiento y vuelve 'perezoso' al fiel.",
+        "Para verificarla en casa, coloca el pilón en la marca cero (si la tiene) con el gancho vacío para ver si queda equilibrada, y luego cuelga un peso conocido (por ejemplo, una garrafa cerrada de 5 litros de agua o un paquete de 10 kg de arroz). Si la barra queda horizontal justo en la marca de 5 kg o 10 kg y responde moviendo ligeramente el pilón un milímetro a cada lado, tu romana conserva su precisión original."
+      ]
+    },
+    {
+      "id": "cuidado-y-limpieza-del-fulcro",
+      "heading": "Cuidado del fulcro y conservación frente al óxido",
+      "level": 2,
+      "paragraphs": [
+        "Nunca lijes ni pulas agresivamente las muescas numeradas ni el pilón de hierro, ya que arrancar masa del contrapeso altera el centro de gravedad y descalibra permanentemente toda la escala. Limpia únicamente el polvo superficial con un cepillo de cerdas suaves y aplica una fina capa de aceite mineral o cera microcristalina para frenar la oxidación.",
+        "Vigila que las cuchillas de apoyo de las anillas giren libres sin óxido agarrado, pues un punto de giro seco y oxidado es la principal causa de error por histéresis en romanas antiguas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Romana tradicional vs gancho digital en el uso actual",
+    "paragraphs": [
+      "Saber leer una romana de gancho y pilón te permite aprovechar una herramienta mecánica prácticamente indestructible que no depende de baterías ni circuitos electrónicos en el campo.",
+      "No obstante, si buscas rapidez operativa, función de tara para descontar cestas o cajas, y lectura directa con resolución de 100 g sin interpretar muescas, una báscula colgante digital como la Steinberg Systems SBS-KW-300 te facilitará enormemente el trabajo diario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi balanza romana tiene dos ganchos arriba y números en dos lados?",
+      "answer": "Es una romana de doble escala. Un lado mide pesos ligeros con mayor detalle (se cuelga por la anilla más alejada del gancho de carga) y el lado opuesto mide pesos pesados hasta el límite máximo (se voltea la barra y se cuelga por la anilla más cercana al gancho)."
+    },
+    {
+      "question": "¿Qué hago si perdí el pilón original de una romana antigua?",
+      "answer": "Cada pilón está calibrado en masa específica para la longitud y geometría de su barra. Si usas un contrapeso distinto, la escala ya no coincidirá; tendrías que ajustar un nuevo contrapeso exactamente a la masa calculada mediante una pesa patrón conocida."
+    },
+    {
+      "question": "¿Qué precisión tiene una balanza romana bien conservada?",
+      "answer": "Depende de su capacidad máxima: una romana doméstica de 10–15 kg suele apreciar entre 100 g y 250 g, mientras que una romana agrícola de 100 kg tiene saltos de 500 g o 1 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

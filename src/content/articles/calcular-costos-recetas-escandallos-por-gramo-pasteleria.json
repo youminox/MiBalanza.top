@@ -1,0 +1,214 @@
+{
+  "id": 158,
+  "slug": "calcular-costos-recetas-escandallos-por-gramo-pasteleria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Cómo Calcular Escandallos y Costos por Gramo en Pastelería",
+  "metaDescription": "Plantilla práctica para emprendedores gastronómicos: mermas reales, peso bruto vs peso neto y cómo fijar precios rentables desde tu balanza.",
+  "primaryKeyword": "como hacer escandallo y costos de recetas por gramo",
+  "secondaryKeywords": [
+    "como hacer escandallo y costos de recetas por gramo",
+    "como hacer escandallo y costos de recetas por gramo guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "MyWeigh KD-8000",
+    "Etekcity EK6015"
+  ],
+  "scaleSpecBadge": {
+    "category": "Escandallos y Pastelería",
+    "maxCapacity": "5 – 8 kg",
+    "division": "0,1 g / 1 g",
+    "calibrationOrLegal": "Control de mermas y rentabilidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el escandallo real de una receta de pastelería o panadería, pesa cada ingrediente en gramos exactos sobre tu balanza (incluyendo huevos sin cáscara, fruta pelada y mermas de horneado) y divide el precio del envase entre su peso neto en gramos. Multiplica ese costo por gramo por la cantidad bruta necesaria antes de limpiar o reducir el producto, suma empaque y porcentaje de gastos fijos, y fija el precio de venta respetando un margen objetivo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Recomendada para Obrador y Pastelería",
+      "bestFor": "Emprendedores de repostería creativa, panadería artesanal y cálculo porcentual de recetas",
+      "capacityMax": "8,000 g (8 kg)",
+      "precisionDivision": "1 g",
+      "platformSize": "17,5 × 17,5 cm acero inoxidable",
+      "powerOrConnectivity": "Red AC + 3× AA · Sin Bluetooth",
+      "priceRange": "48–65 €/$",
+      "keySpecs": [
+        "Función exclusiva de porcentaje de panadero (%) directa en pantalla",
+        "Capacidad de 8 kg ideal para boles pesados de batidora KitchenAid",
+        "Cubierta protectora transparente para teclado y pantalla frente a harina y azúcar",
+        "Respuesta instantánea sin latencia"
+      ],
+      "pros": [
+        "Resiste uso intensivo diario en obrador con alimentador de corriente",
+        "Escala recetas por porcentaje sin calculadora"
+      ],
+      "cons": [
+        "División de 1 g: para levadura seca o sal en lotes pequeños conviene complementar con balanza de 0,1 g"
+      ],
+      "analysis": "La MyWeigh KD-8000 es la favorita en obradores de pastelería porque soporta hasta 8 kilos (permitiendo tarar un bol grande de acero lleno de masa) e incorpora protector antisalpicaduras y cálculo porcentual directo.",
+      "queryES": "MyWeigh KD-8000 bascula panaderia",
+      "queryUS": "MyWeigh KD-8000 baker scale"
+    },
+    {
+      "name": "Etekcity EK6015 (5 kg / 1 g)",
+      "badge": "Opción Económica para Empezar",
+      "bestFor": "Reposteros caseros que están validando sus primeros escandallos y pedidos por encargo",
+      "capacityMax": "5,000 g",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm acero inoxidable",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Plato de acero inoxidable fácil de limpiar",
+        "Conversión rápida g / ml / oz / lb",
+        "Función Tara instantánea",
+        "Compacta para guardar en cualquier cajón"
+      ],
+      "pros": [
+        "Muy económica y con buena precisión de 1 gramo para recetas domésticas",
+        "Ligera y sencilla"
+      ],
+      "cons": [
+        "Autoapagado rápido a los 2 minutos si tardas en preparar ingredientes"
+      ],
+      "analysis": "Si estás empezando desde casa con tartas por encargo y aún no justificas una balanza de obrador de 60 euros, la Etekcity EK6015 te permite pesar con rigor todos tus ingredientes en gramos por una inversión mínima.",
+      "queryES": "Etekcity EK6015 bascula cocina",
+      "queryUS": "Etekcity EK6015 food kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pesar-en-gramos-y-no-en-tazas",
+      "heading": "Por qué medir en gramos elimina fugas silenciosas de dinero en pastelería",
+      "level": 2,
+      "paragraphs": [
+        "Trabajar con cucharadas, tazas o unidades ('3 huevos', '1 pizca de vainilla', '1 vaso de nata') hace imposible saber cuánto cuesta realmente fabricar una tarta. Un huevo talla M pesa unos 50 g sin cáscara y uno XL puede superar los 68 g; en 50 bizcochos al mes, esa variación altera tanto la textura como el costo real de materia prima.",
+        "Al convertir absolutamente todas tus fichas técnicas a gramos (incluidos líquidos como leche, aceite, claras pasteurizadas o esencia de vainilla), tu balanza de cocina se convierte en la herramienta financiera más rentable del obrador."
+      ]
+    },
+    {
+      "id": "peso-bruto-peso-neto-y-mermas-reales",
+      "heading": "Peso bruto frente a peso neto: el error clásico con las mermas",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al hacer escandallos en repostería es calcular el precio de la fruta, los frutos secos o la mantequilla clarificada usando el peso neto ya limpio, olvidando lo que se quedó en la basura o se evaporó en el cazo.",
+        "Si compras 1,000 g de fresas a 4,00 € y tras quitar el pedúnculo y desechar piezas golpeadas te quedan 850 g útiles (peso neto), tu merma es del 15 %. Eso significa que cada gramo útil de fresa no cuesta 0,0040 €, sino 0,0047 € (4,00 € / 850 g). Pesar siempre el desperdicio en tu balanza una vez por ingrediente te da el factor de rendimiento real."
+      ],
+      "bullets": [
+        "Peso bruto (PB): lo que pesa el ingrediente tal como llega del proveedor.",
+        "Peso neto (PN): lo que entra realmente en la receta tras pelar, deshuesar o tamizar.",
+        "Merma de horneado o cocción: fundamental en cremas reducidas, caramelo o ganache para saber cuántas raciones finales rinde el lote."
+      ]
+    },
+    {
+      "id": "plantilla-ejemplo-escandallo-por-gramo",
+      "heading": "Ejemplo práctico de escandallo por gramo para una tarta de queso (1,2 kg)",
+      "level": 2,
+      "paragraphs": [
+        "La forma más limpia de estructurar tu hoja de cálculo es crear cinco columnas por ingrediente: Precio de compra del envase, Peso útil del envase en gramos, Costo por gramo, Gramos usados en la receta y Costo total en la receta. A continuación tienes un ejemplo simplificado de cómo se traduce en números reales."
+      ],
+      "table": {
+        "caption": "Ejemplo de escandallo por gramo (tarta base de 1,200 g)",
+        "headers": [
+          "Ingrediente",
+          "Costo envase / Peso neto",
+          "Costo / gramo",
+          "Gramos receta",
+          "Costo en receta"
+        ],
+        "rows": [
+          [
+            "Queso crema",
+            "8,50 € / 1,500 g",
+            "0,00567 €",
+            "600 g",
+            "3,40 €"
+          ],
+          [
+            "Nata 35 % MG",
+            "4,20 € / 1,000 g",
+            "0,00420 €",
+            "300 g",
+            "1,26 €"
+          ],
+          [
+            "Huevo líquido (sin cáscara)",
+            "3,60 € / 1,000 g",
+            "0,00360 €",
+            "200 g",
+            "0,72 €"
+          ],
+          [
+            "Azúcar blanco",
+            "1,40 € / 1,000 g",
+            "0,00140 €",
+            "180 g",
+            "0,25 €"
+          ],
+          [
+            "Base galleta + mantequilla",
+            "Calculado por lote",
+            "0,00450 €",
+            "220 g",
+            "0,99 €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "empaque-mano-de-obra-y-fijacion-precio",
+      "heading": "Del costo de ingredientes al precio de venta rentable",
+      "level": 2,
+      "paragraphs": [
+        "En el ejemplo anterior, la materia prima suma 6,62 €, pero ese no es el costo de tu tarta. Debes sumar el empaque (caja de cartón, blonda, etiqueta, cinta: aprox. 1,20–1,80 €), un porcentaje de energía (horno, cámara fría) y el tiempo real de mano de obra.",
+        "En pastelería artesanal, un objetivo habitual es que el costo de materia prima + empaque (Food Cost) represente entre el 25 % y el 35 % del precio final antes de impuestos, dejando el resto para cubrir mano de obra, alquiler, mermas imprevistas y beneficio neto."
+      ],
+      "callout": {
+        "label": "Consejo de Rentabilidad",
+        "text": "Usa una balanza de 0,1 g para ingredientes caros como vainilla en pasta, azafrán, colorantes liposolubles o coberturas especiales: un exceso de 5 gramos por descuido en cada tarta se convierte en cientos de euros perdidos al año."
+      }
+    },
+    {
+      "id": "precision-balanza-y-porcentaje-panadero",
+      "heading": "Cómo usar el porcentaje de panadero para escalar pedidos sin rehacer cuentas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un cliente te pide una tarta un 30 % más grande o quieres producir 15 bandejas de cookies en lugar de 2, trabajar con porcentajes respecto al ingrediente base (en panadería la harina = 100 %) te ahorra recalcular desde cero. Balanzas como la MyWeigh KD-8000 muestran ese porcentaje directamente en pantalla mientras añades cada ingrediente al bol."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Debo pesar también los líquidos como leche, aceite o huevos en gramos?",
+      "answer": "Sí. Aunque el agua tiene una densidad de 1 g/ml, el aceite pesa unos 0,92 g/ml y la miel o la leche condensada superan los 1,35 g/ml. Pesar todos los ingredientes en gramos sobre la balanza garantiza exactitud financiera y repetibilidad en la textura."
+    },
+    {
+      "question": "¿Qué precisión de balanza necesito para hacer escandallos en pastelería?",
+      "answer": "Para masas y rellenos generales (harina, azúcar, mantequilla, crema) basta una balanza de 1 g con capacidad de 5 a 8 kg. Para aditivos, gelificantes (agar-agar, pectina), levadura seca o aromas caros conviene tener una segunda mini balanza de 0,1 g."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que actualizar los escandallos?",
+      "answer": "Siempre que cambies de proveedor o suba el precio de ingredientes clave como la mantequilla, el chocolate de cobertura o los huevos. Revisar los costos cada trimestre evita vender productos estrella por debajo del margen rentable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 90,
+  "slug": "control-peso-perros-gatos-esterilizados-sobrepeso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Control de Peso en Perros y Gatos: Por Qué Importa un 5% de Cambio",
+  "metaDescription": "Cómo un aumento de solo 300 g en un gato equivale a 5 kg en un humano, frecuencia ideal de pesaje y detección precoz de problemas metabólicos.",
+  "primaryKeyword": "control de peso en perros y gatos con sobrepeso",
+  "secondaryKeywords": [
+    "control de peso en perros y gatos con sobrepeso",
+    "control de peso en perros y gatos con sobrepeso guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Salud Veterinaria en Casa",
+    "maxCapacity": "20 – 150 kg",
+    "division": "5 – 50 g",
+    "calibrationOrLegal": "Detección precoz de cambios ±5%"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En gatos y perros pequeños, una variación de apenas 250 a 400 gramos representa entre el 5 % y el 10 % de su peso corporal total, equivalente a que una persona adulta engorde o adelgace 5 kg de golpe. Controlar el peso en casa cada 2 o 4 semanas con una báscula de resolución fina (5 a 20 g) permite ajustar la ración tras la esterilización y detectar precozmente enfermedades renales, hipertiroidismo o diabetes.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Momcozy Baby Scale",
+      "badge": "Multifunción Bebés y Mascotas",
+      "bestFor": "Pesar gatos, cachorros y perros pequeños con resolución de 5 g gracias a su función Hold",
+      "capacityMax": "150 kg (con bandeja desmontable)",
+      "precisionDivision": "5 g (hasta 20 kg) / 50 g (hasta 150 kg)",
+      "platformSize": "65 × 32 cm (bandeja) / 30 × 27 cm (base)",
+      "powerOrConnectivity": "3× pilas AAA · Pantalla LED giratoria",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "División de 5 gramos ideal para gatos y perros toy",
+        "Modo Hold que fija el peso aunque el animal se mueva",
+        "Bandeja desmontable para pasar a plataforma plana hasta 150 kg"
+      ],
+      "pros": [
+        "Mide cambios mínimos de 50 g en gatos sin depender de básculas de baño de 100 g",
+        "Sirve tanto para un gatito de 800 g como para un perro mediano"
+      ],
+      "cons": [
+        "Perros grandes de >25 kg requieren plataforma veterinaria más ancha"
+      ],
+      "analysis": "Una báscula de baño convencional de 100 g de resolución no sirve para controlar a un gato de 4 kg, porque redondea cambios que suponen el 2,5 % de su peso. La Momcozy ofrece pasos de 5 gramos y botón Hold para capturar la lectura exacta aunque tu mascota se mueva.",
+      "queryES": "Momcozy bascula bebes mascotas",
+      "queryUS": "Momcozy baby scale pets 150kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-escala-proporcional-en-mascotas",
+      "heading": "Por qué 300 gramos en un gato equivalen a 5 kilos en una persona",
+      "level": 2,
+      "paragraphs": [
+        "Los humanos solemos evaluar los gramos con nuestra propia escala corporal de 70 u 80 kilogramos: subir 300 gramos nos parece irrelevante. Sin embargo, en un gato doméstico adulto de 4,2 kg o en un perro Yorkshire de 3,5 kg, esos mismos 300 gramos suponen un incremento del 7 % al 8,5 % de su masa total.",
+        "Extrapolado a un adulto de 70 kg, equivaldría a ganar 5 o 6 kilogramos en pocas semanas. Cuando un propietario nota a simple vista que su gato está 'un poco relleno' o que le cuesta saltar al sofá, el animal suele arrastrar ya un 15–20 % de sobrepeso acumulado."
+      ]
+    },
+    {
+      "id": "esterilizacion-y-metabolismo-basal",
+      "heading": "El impacto de la esterilización en el gasto calórico diario",
+      "level": 2,
+      "paragraphs": [
+        "Tras la esterilización o castración, los cambios hormonales reducen las necesidades energéticas basales de perros y gatos entre un 20 % y un 30 %, al tiempo que aumenta su apetito. Si mantienes exactamente la misma dosis de pienso que antes de la cirugía, el aumento de peso es casi inevitable en los tres meses siguientes.",
+        "Pesar a tu mascota cada dos semanas durante el primer semestre tras la esterilización —y pesar su ración diaria en balanza de cocina en lugar de usar vasos medidores a ojo— evita la obesidad articular y la diabetes felina."
+      ],
+      "table": {
+        "caption": "Equivalencia real del cambio de peso según el tamaño del animal",
+        "headers": [
+          "Animal y peso base",
+          "Cambio de +5 % (alerta temprana)",
+          "Cambio de +15 % (sobrepeso claro)",
+          "Equivalente en humano de 70 kg"
+        ],
+        "rows": [
+          [
+            "Gato adulto (4,0 kg)",
+            "+200 g (4,2 kg)",
+            "+600 g (4,6 kg)",
+            "+3,5 kg / +10,5 kg"
+          ],
+          [
+            "Perro pequeño (8,0 kg)",
+            "+400 g (8,4 kg)",
+            "+1,2 kg (9,2 kg)",
+            "+3,5 kg / +10,5 kg"
+          ],
+          [
+            "Perro mediano (20,0 kg)",
+            "+1,0 kg (21,0 kg)",
+            "+3,0 kg (23,0 kg)",
+            "+3,5 kg / +10,5 kg"
+          ],
+          [
+            "Perro grande (35,0 kg)",
+            "+1,75 kg (36,75 kg)",
+            "+5,25 kg (40,25 kg)",
+            "+3,5 kg / +10,5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perdida-involuntaria-alerta-veterinaria",
+      "heading": "La otra cara: por qué una bajada del 5–10 % es señal de alerta veterinaria",
+      "level": 2,
+      "paragraphs": [
+        "El control regular en báscula no solo previene el sobrepeso; también es el sistema de alarma temprana más barato para detectar patologías graves en animales senior (a partir de 7–8 años). Los gatos y muchos perros ocultan el dolor y siguen comiendo con aparente normalidad incluso en fases iniciales de insuficiencia renal crónica, hipertiroidismo o diabetes.",
+        "Una pérdida involuntaria superior al 5 % del peso corporal en un mes —o del 10 % en seis meses— sin haber reducido la comida es motivo inmediato de consulta veterinaria y analítica sanguínea."
+      ],
+      "callout": {
+        "label": "Regla Veterinaria",
+        "text": "Si tu gato de 4,5 kg baja a 4,1 kg sin estar a dieta, no esperes a que deje de comer: esos 400 g de pérdida representan casi un 9 % de su masa corporal."
+      }
+    },
+    {
+      "id": "frecuencia-y-trucos-para-pesar-sin-estres",
+      "heading": "Frecuencia ideal y cómo pesar a un animal nervioso sin usar el truco en brazos",
+      "level": 2,
+      "paragraphs": [
+        "El método clásico de 'pesarte tú en la báscula del baño y luego pesarte con el perro en brazos' tiene un margen de error enorme para animales de menos de 10 kg, porque las básculas de baño redondean cada 100 g y suman tu propia oscilación al cargar peso.",
+        "Para gatos, cachorros y perros pequeños, utiliza una báscula pediátrica o veterinaria de 5–20 g de división en un lugar tranquilo, siempre a la misma hora (idealmente antes de la comida de la mañana). Premia con una pequeña golosina sobre la bandeja para que asocie la báscula con algo positivo y utiliza la función Hold para fijar el número."
+      ],
+      "bullets": [
+        "Cachorros en crecimiento: pesar 1 vez por semana para ajustar raciones.",
+        "Adultos sanos o en dieta: pesar cada 15 días o 1 vez al mes.",
+        "Animales senior (+8 años) o con patología crónica: pesar cada 2 semanas."
+      ]
+    },
+    {
+      "id": "pesar-la-racion-diaria-en-gramos",
+      "heading": "El complemento indispensable: pesar el pienso en balanza de cocina",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve controlar el peso del animal si luego llenas el comedero con un vaso medidor de plástico. Los vasos de pienso acumulan errores de hasta un 20 % según el tamaño de la croqueta, lo que en un gato esterilizado supone darle 12 gramos extra cada día (más de 4 kilos de exceso al año).",
+        "Pesa la ración diaria exacta en una balanza de cocina de 1 gramo y réstale el peso de los premios que des durante el día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula necesitas según el tamaño de tu mascota",
+    "paragraphs": [
+      "Para gatos y perros de hasta 15–20 kg, una báscula tipo bebé/mascota con bandeja desmontable y resolución de 5 a 10 g (como la Momcozy o la Beurer BY 80) es la herramienta ideal. Para perros medianos y grandes de 25 a 60 kg, conviene una plataforma veterinaria antideslizante de base ancha o una báscula de suelo plana con división de 50 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una báscula de cocina de 5 kg para pesar a mi gato?",
+      "answer": "Si tu gato pesa menos de 4,5 kg y cabe sentado dentro de un cuenco o caja tarada, una balanza de cocina de 5 kg × 1 g es muy precisa. Sin embargo, para gatos grandes (5–8 kg) o nerviosos, una báscula con bandeja amplia y modo Hold es mucho más cómoda y segura."
+    },
+    {
+      "question": "¿Cuánto peso debe perder un perro o gato obeso por semana?",
+      "answer": "El ritmo seguro bajo supervisión veterinaria es del 1 % al 2 % del peso corporal por semana (unos 40–80 g semanales en un gato). Bajar más rápido en gatos conlleva riesgo grave de lipidosis hepática."
+    },
+    {
+      "question": "¿Por qué cambia tanto el peso si lo peso antes o después de beber y comer?",
+      "answer": "Una comida húmeda de 85 g más un trago de agua añade al instante más de 100–150 g en un gato. Pésalo siempre en las mismas condiciones, preferiblemente antes de su primera comida del día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "id": 11,
+  "slug": "mejores-balanzas-cafe-especialidad-baristas",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Mejores Balanzas para Café de Especialidad y Baristas (0.1 g)",
+  "metaDescription": "Ranking experto de balanzas de café con temporizador en Amazon: comparamos Timemore Black Mirror Basic 2, Acaia Pearl, Hario V60, Fellow Tally Pro y Wacaco.",
+  "primaryKeyword": "mejores balanzas para cafe de especialidad",
+  "secondaryKeywords": [
+    "balanza cafe con temporizador 0.1g",
+    "bascula barista pour over v60",
+    "mejor balanza cafe amazon"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Acaia Pearl",
+    "Hario V60 Drip Scale",
+    "Fellow Tally Pro",
+    "Wacaco Exagram"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista 0,1 g",
+    "maxCapacity": "2.000 g – 3.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Temporizador integrado + lectura de caudal"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "11 min de lectura",
+  "wordCount": 2171,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-balanzas-cafe-especialidad-baristas.webp",
+  "imageAlt": "Balanza digital negra mate para café de especialidad sosteniendo una jarra de vidrio con V60 cerámico mientras se vierte agua caliente desde una tetera de cuello de cisne sobre barra de nogal",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Timemore Black Mirror Basic 2 es la mejor balanza para café de especialidad calidad-precio gracias a su resolución de 0,1 g, respuesta rápida al vertido, medidor de caudal en g/s y batería recargable USB-C. Para barras profesionales o quienes exigen conectividad Bluetooth, destaca la Acaia Pearl; si prefieres cálculo automático de ratios en V60 o Chemex, la Fellow Tally Pro es la más intuitiva.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 5 mejores balanzas de café con temporizador de 0,1 g en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Funciones barista clave",
+      "Alimentación",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Timemore Black Mirror Basic 2",
+        "2.000 g / 0,1 g",
+        "Auto-timer + flujo en g/s",
+        "Batería USB-C (1.600 mAh)",
+        "55–70 €/$"
+      ],
+      [
+        "Acaia Pearl (2021)",
+        "2.000 g / 0,1 g",
+        "Bluetooth + respuesta instantánea",
+        "Batería USB-C",
+        "160–185 €/$"
+      ],
+      [
+        "Hario V60 Drip Scale",
+        "2.000 g / 0,1 g (tramos)",
+        "Temporizador manual clásico",
+        "2× pilas AAA",
+        "45–60 €/$"
+      ],
+      [
+        "Fellow Tally Pro",
+        "2.500 g / 0,1 g",
+        "Modo Brew Assist (ratios)",
+        "Batería USB-C",
+        "185–210 €/$"
+      ],
+      [
+        "Wacaco Exagram",
+        "2.000 g / 0,1 g",
+        "Formato ultracompacto espresso",
+        "2× pilas AAA",
+        "35–45 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Mejor Calidad-Precio Barista",
+      "bestFor": "Métodos de filtrado V60, Chemex, AeroPress y máquinas de espresso con bandeja amplia",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "USB-C · Batería 1.600 mAh",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución constante de 0,1 g desde 0,5 g hasta 2 kg",
+        "Indicador de velocidad de vertido en tiempo real (g/s)",
+        "Modo de temporizador automático al detectar la primera gota",
+        "Almohadilla de silicona térmica e impermeable incluida"
+      ],
+      "pros": [
+        "Latencia muy baja al verter agua con tetera de cuello de cisne",
+        "Batería USB-C de larga duración con interruptor físico lateral de corte total",
+        "Precio muy inferior al de balanzas de gama alta con prestaciones similares"
+      ],
+      "cons": [
+        "Su tamaño de 15,2 cm puede sobresalir en bandejas de espresso muy estrechas",
+        "La superficie acrílica negra mate requiere pasar paño para evitar marcas de agua"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 ha democratizado funciones que hasta hace poco solo existían en balanzas de casi doscientos euros. Su evolución respecto a la primera generación aporta un medidor de flujo en gramos por segundo (g/s) en pantalla LED oculta, clave para mantener una turbulencia constante en V60 o Kalita. La respuesta del sensor es ágil y sin saltos bruscos, mientras que el interruptor físico lateral evita que se encienda accidentalmente al guardarla o limpiarla. Incluye tapete de silicona para aislar el calor de jarras recién hervidas.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Acaia Pearl",
+      "badge": "Estándar de Competición",
+      "bestFor": "Cafeterías de especialidad, competidores y entusiastas con apps de perfilado",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "16 × 16 cm",
+      "powerOrConnectivity": "USB-C · Bluetooth (Brewguide)",
+      "priceRange": "160–185 €/$",
+      "keySpecs": [
+        "Respuesta de célula de carga de grado laboratorio (~20 ms)",
+        "Conectividad Bluetooth compatible con apps Brewguide y Beanconqueror",
+        "Indicador dinámico de caudal de vertido integrado en el display",
+        "Construcción sellada resistente a salpicaduras con protector térmico"
+      ],
+      "pros": [
+        "Velocidad de actualización prácticamente instantánea sin retraso perceptible",
+        "Calibración guiada con pesa de 100 g o 500 g",
+        "Estabilidad extrema frente a vibraciones y cambios térmicos"
+      ],
+      "cons": [
+        "Precio elevado orientado a usuarios muy avanzados o barras comerciales",
+        "Su anchura de 16 cm la enfoca a filtrado más que a espresso compacto"
+      ],
+      "analysis": "La Acaia Pearl es el estándar dorado en campeonatos mundiales de baristas y cafeterías de especialidad por una razón técnica clara: su velocidad de lectura. Mientras otras balanzas tardan medio segundo en estabilizar los gramos al detener el chorro, la Pearl refleja cada décima de gramo en tiempo real, evitando sobreextracciones por pasarse de agua. Su ecosistema Bluetooth permite registrar curvas de vertido en el móvil y repetir recetas exactas lote tras lote, aunque su coste la sitúa en un segmento claramente prémium.",
+      "queryES": "Acaia Pearl balanza cafe",
+      "queryUS": "Acaia Pearl coffee scale"
+    },
+    {
+      "name": "Hario V60 Drip Scale",
+      "badge": "Clásica de Confianza",
+      "bestFor": "Amantes del pour-over tradicional que buscan sencillez con pilas AAA",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g (2–200 g)",
+      "platformSize": "12 × 12 cm (cuerpo 19 × 12 cm)",
+      "powerOrConnectivity": "2× pilas AAA · Temporizador manual",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g entre 2 g y 200 g (0,5 g hasta 500 g; 1 g hasta 2 kg)",
+        "Temporizador manual independiente hasta 99 min 59 s",
+        "Superficie mate antideslizante fácil de limpiar",
+        "Funciona con dos pilas AAA estándar"
+      ],
+      "pros": [
+        "Muy fiable en durabilidad a largo plazo y fácil de usar sin menús ocultos",
+        "Ideal para pesar dosis de café en grano a 0,1 g antes de moler",
+        "No depende de puertos USB ni baterías internas que se degraden con los años"
+      ],
+      "cons": [
+        "Cambia de resolución a 0,5 g al superar los 200 g (donde ya estás virtiendo agua)",
+        "Sensor más lento que el de Timemore o Acaia y sin luz de fondo"
+      ],
+      "analysis": "La Hario V60 Drip Scale fue durante años la balanza de referencia en barras de filtrado. Conviene conocer su particularidad técnica: ofrece 0,1 g de división solo entre 2 g y 200 g (perfecto para pesar 15,0 g o 18,5 g de café en grano), pasando a saltos de 0,5 g hasta 500 g y de 1 g hasta 2.000 g. Además, el cronómetro se inicia manualmente y no tiene retroiluminación. Sigue siendo una gran opción si prefieres pilas AAA reemplazables y cero electrónica compleja, aunque la Timemore Basic 2 la supera en rapidez y pantalla.",
+      "queryES": "Hario V60 Drip Scale bascula cafe",
+      "queryUS": "Hario V60 Drip Scale VST-2000B"
+    },
+    {
+      "name": "Fellow Tally Pro",
+      "badge": "Mejor Asistente de Ratios",
+      "bestFor": "Quienes preparan distintas cantidades de café cada día y odian calcular",
+      "capacityMax": "2.500 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15 × 15 cm",
+      "powerOrConnectivity": "USB-C · Pantalla OLED",
+      "priceRange": "185–210 €/$",
+      "keySpecs": [
+        "Modo Brew Assist: calcula automáticamente el agua necesaria según el peso del café",
+        "Selector giratorio físico de precisión para elegir ratio (1:15, 1:16, 1:17...)",
+        "Pantalla OLED de altísimo contraste legible desde cualquier ángulo",
+        "Bandeja metálica desmontable para limpieza integral"
+      ],
+      "pros": [
+        "Elimina cálculos mentales al cambiar de una taza individual a una jarra para tres personas",
+        "Acabado de aluminio y vidrio de nivel superior sobre la encimera",
+        "Capacidad ampliada hasta 2.500 g con resolución constante de 0,1 g"
+      ],
+      "cons": [
+        "Precio muy alto para uso doméstico ocasional",
+        "Demasiado grande para la mayoría de bandejas de máquinas de espresso"
+      ],
+      "analysis": "Fellow diseñó la Tally Pro pensando en simplificar la vida al amante del café de filtro. Gracias a su modo Brew Assist, colocas tu dosis de café molido (por ejemplo, 22,4 g), giras la rueda al ratio 1:16 y la pantalla OLED te indica directamente el objetivo exacto de agua (358 g) junto con una barra de progreso mientras viertes. Su sensor de carga es rápido y preciso en todo el rango hasta 2,5 kg, posicionándola como un capricho de lujo para barras domésticas de diseño.",
+      "queryES": "Fellow Tally Pro balanza cafe",
+      "queryUS": "Fellow Tally Pro Precision Studio Scale"
+    },
+    {
+      "name": "Wacaco Exagram",
+      "badge": "Mejor Compacta para Espresso",
+      "bestFor": "Máquinas de espresso domésticas con bandeja pequeña y viajes",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "12,4 × 7,7 cm",
+      "powerOrConnectivity": "2× pilas AAA · Funda rígida opcional",
+      "priceRange": "35–45 €/$",
+      "keySpecs": [
+        "Dimensiones ultracompactas (12,4 × 7,7 × 2,4 cm) aptas para bandejas estrechas",
+        "Temporizador integrado y resolución de 0,1 g hasta 2 kg",
+        "Almohadilla de silicona antideslizante resistente al calor",
+        "Construcción sólida ideal para transportar en mochila o kit de viaje"
+      ],
+      "pros": [
+        "Cabe sin problemas bajo el portafiltro de cafeteras compactas como Breville/Sage o Gaggia",
+        "Precio muy accesible frente a minibásculas como la Acaia Lunar",
+        "Pantalla retroiluminada clara a pesar de su tamaño reducido"
+      ],
+      "cons": [
+        "No incluye inicio automático del temporizador por primera gota",
+        "Superficie algo justa para jarras grandes de Chemex"
+      ],
+      "analysis": "Si tu prioridad es controlar la extracción de espresso (por ejemplo, 18 g de café molido para obtener 36 g en taza en 28 segundos), una balanza grande de filtrado no cabrá en la bandeja de goteo de tu cafetera. La Wacaco Exagram resuelve ese cuello de botella con un cuerpo estrecho de apenas 7,7 cm de fondo y 2,4 cm de altura, manteniendo la división de 0,1 g y cronómetro en pantalla. Es también la compañera natural para viajar con una AeroPress o una Picopresso.",
+      "queryES": "Wacaco Exagram bascula cafe espresso",
+      "queryUS": "Wacaco Exagram coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-01g-y-baja-latencia",
+      "heading": "Por qué el café de especialidad exige 0,1 g y baja latencia",
+      "level": 2,
+      "paragraphs": [
+        "En cocina general un gramo arriba o abajo apenas se nota, pero en una receta de espresso de 18 gramos, un error de 1,5 g supone casi un 10 % de variación en la dosis, suficiente para cambiar el tiempo de extracción, la acidez y el cuerpo en taza. Por eso la resolución de 0,1 g es el punto de partida obligatorio para cualquier barista doméstico o profesional.",
+        "Igual de importante que la décima de gramo es la latencia del sensor. Una báscula de joyería barata de 0,01 g puede ser precisa en estático, pero tarda dos segundos en actualizarse cuando cae un chorro de agua o espresso. En una extracción de 25 segundos, ese retardo te hace cortar el tiro 4 o 5 gramos tarde, arruinando el ratio objetivo."
+      ],
+      "bullets": [
+        "Espresso: trabaja con ratios típicos de 1:2 (18 g dentro → 36 g fuera en 25–30 s).",
+        "Filtrado V60 / Kalita: exige seguir el caudal en g/s y controlar floraciones (blooming) de 30–45 s.",
+        "Pérdida de retención en molino: pesar los granos antes y después permite detectar desvíos de 0,2 g."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca dejes una jarra hirviendo directamente sobre el acrílico o la célula de carga sin el tapete de silicona. El calor radiante dilata el aluminio interno de la galga y provoca que la lectura derive varios gramos hacia arriba o abajo en mitad del vertido."
+      }
+    },
+    {
+      "id": "comparativa-espresso-vs-pour-over",
+      "heading": "Balanza para espresso frente a balanza para filtrado (V60, Chemex, AeroPress)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir modelo conviene tener claro en qué método preparas café el 80 % de los días. Para café de filtro (V60, Chemex, prensa francesa), necesitas una plataforma estable de unos 14–16 cm de lado donde apoye bien la jarra servidora sin tapar los dígitos ni el temporizador.",
+        "En cambio, si tu rutina gira en torno a una máquina de espresso con bandeja de goteo reducida, el tamaño manda: una balanza de 15 cm sobresaldrá por delante, inclinará la taza o chocará contra el portafiltro. En ese caso, una minibalanza estrecha como la Wacaco Exagram (o la Acaia Lunar en gama alta) encaja bajo la taza sin tensiones."
+      ],
+      "table": {
+        "caption": "Requisitos recomendados según método de preparación",
+        "headers": [
+          "Método",
+          "Tamaño ideal de plataforma",
+          "División mínima",
+          "Función más útil"
+        ],
+        "rows": [
+          [
+            "Espresso (en bandeja)",
+            "≤ 13 × 10 cm (perfil fino)",
+            "0,1 g",
+            "Auto-timer por primera gota e impermeabilidad"
+          ],
+          [
+            "V60 / Kalita / Origami",
+            "13 × 13 cm a 16 × 16 cm",
+            "0,1 g",
+            "Medidor de caudal (g/s) y baja latencia"
+          ],
+          [
+            "Chemex / Prensa francesa",
+            "≥ 15 × 15 cm",
+            "0,1 g",
+            "Capacidad ≥ 2.000 g y asistente de ratios"
+          ],
+          [
+            "AeroPress / Viaje",
+            "≤ 13 × 9 cm",
+            "0,1 g",
+            "Resistencia a presión moderada y funda rígida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "temporizador-automatico-y-flujo",
+      "heading": "Temporizador automático, medidor de caudal y protección térmica",
+      "level": 2,
+      "paragraphs": [
+        "El temporizador integrado evita tener que manipular el móvil con una tetera caliente en la mano. Los modelos más recientes, como la Timemore Black Mirror Basic 2 y la Acaia Pearl, incorporan modo de inicio automático: activas la función, viertes el primer chorro de agua (o cae la primera gota de espresso) y el reloj arranca solo.",
+        "Asimismo, el indicador de flujo en gramos por segundo (g/s) se ha convertido en una ayuda estupenda para mejorar la consistencia en pour-over. Mantener un vertido estable entre 4 g/s y 6 g/s evita agitar en exceso la cama de café y previene canalizaciones que amargan la taza."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-y-calibracion",
+      "heading": "Cuidado de la batería USB-C, resistencia al agua y calibración",
+      "level": 2,
+      "paragraphs": [
+        "Las salpicaduras de café son inevitables en barra. Aunque la mayoría de balanzas modernas llevan junta de silicona o recubrimiento hidrofóbico en la placa electrónica, ninguna balanza de cocina debe sumergirse bajo el grifo. Limpia los restos inmediatamente con un paño de microfibra húmedo y protege siempre el puerto USB-C con su tapón de goma cuando no la estés cargando.",
+        "Por último, recuerda utilizar un cargador estándar de 5V (evita cargadores rápidos de portátil de alto voltaje en balanzas económicas) y verifica la calibración cada pocos meses con una pesa patrón de 100 g o 500 g si mueves el equipo con frecuencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la balanza de café perfecta para tu barra",
+    "paragraphs": [
+      "Para la gran mayoría de aficionados al café de especialidad que preparan V60, AeroPress o espresso en bandejas medianas, la Timemore Black Mirror Basic 2 ofrece la mejor relación prestaciones-precio de Amazon. Por menos de la mitad que las marcas de competición, te da resolución constante de 0,1 g, auto-timer, lectura de caudal en g/s y batería USB-C con interruptor de corte.",
+      "Si tienes una cafetera de espresso con espacio muy ajustado entre la bandeja y las salidas del portafiltro, apuesta directamente por la Wacaco Exagram para evitar malabares con la taza. Por el contrario, quienes buscan el máximo nivel técnico en barra de filtrado tienen dos opciones sobresalientes según su prioridad: la Acaia Pearl si valoras velocidad pura de sensor y apps Bluetooth, o la Fellow Tally Pro si prefieres su pantalla OLED con asistente automático de ratios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia real entre la Timemore Black Mirror Basic+ y la Basic 2?",
+      "answer": "La versión Basic 2 añade un medidor de velocidad de vertido en tiempo real (g/s) en el lado izquierdo de la pantalla, mejora ligeramente el tiempo de respuesta del sensor y mantiene el interruptor físico lateral de encendido total junto al puerto USB-C."
+    },
+    {
+      "question": "¿Puedo apoyar el portafiltro o prensar café encima de una balanza de 0,1 g?",
+      "answer": "Apoyar el portafiltro para tarar y dosificar café molido es totalmente seguro siempre que no superes los 2.000 g de capacidad máxima. Sin embargo, nunca debes hacer fuerza ni prensar (tampear) el café encima de la balanza, ya que aplicar 15 kg de presión dañará de forma irreversible la célula de carga."
+    },
+    {
+      "question": "¿Por qué cambia la resolución de la Hario V60 Drip Scale después de 200 gramos?",
+      "answer": "Es una característica de diseño de su sensor de rango múltiple: mide de 0,1 en 0,1 g entre 2 y 200 g (pensado para pesar los granos secos), pasa a intervalos de 0,5 g entre 200 y 500 g, y a saltos de 1 g desde 500 g hasta 2.000 g."
+    }
+  ],
+  "relatedSlugs": [
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso",
+    "hario-v60-drip-scale-analisis"
+  ]
+}

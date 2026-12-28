@@ -1,0 +1,194 @@
+{
+  "id": 62,
+  "slug": "pesar-alimentos-crudo-vs-cocinado-calorias-macros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Pesar Alimentos en Crudo vs Cocinado: Guía Exacta de Macros",
+  "metaDescription": "Factores de rendimiento reales de arroz, pasta, legumbres, pollo y carne al cocinarse para no duplicar ni subestimar tus calorías diarias.",
+  "primaryKeyword": "pesar alimentos en crudo o cocinado para contar calorias",
+  "secondaryKeywords": [
+    "pesar alimentos en crudo o cocinado para contar calorias",
+    "pesar alimentos en crudo o cocinado para contar calorias guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Metrológica y Nutricional",
+    "maxCapacity": "5 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Control de mermas y absorción de agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1286,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pesar los alimentos en crudo es siempre el método más exacto para contar calorías y macronutrientes, porque el agua que absorben el arroz o la pasta —o que pierden la carne y el pescado al cocinarse— no aporta energía pero altera drásticamente el peso final. Si cocinas por lotes y solo puedes pesar en cocido, debes aplicar el factor de rendimiento específico de cada alimento.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015",
+      "badge": "Recomendada para Macros",
+      "bestFor": "Pesar raciones diarias en crudo o en táper con tara rápida de 1 g",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm",
+      "powerOrConnectivity": "2× AAA · Acero inoxidable 304",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Plataforma de acero inoxidable fácil de limpiar tras pesar carnes crudas",
+        "Resolución de 1 g ideal para controlar raciones de arroz, avena y proteína",
+        "Botón de tara ágil para pesar varios ingredientes en un mismo plato",
+        "Pantalla retroiluminada de lectura inmediata"
+      ],
+      "pros": [
+        "Exactitud de ±1 g suficiente para cualquier protocolo de nutrición",
+        "Tamaño compacto para dejarla fija junto a la zona de emplatado",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "No incluye cálculo automático de calorías integrado en pantalla",
+        "Umbral de arranque en torno a 3 g en vacío"
+      ],
+      "analysis": "Para llevar un registro nutricional sin frustraciones, necesitas una báscula que responda rápido y cuyo plato de pesaje se desinfecte en segundos tras apoyar pollo o pescado crudo. La Etekcity EK6015 cumple ambos requisitos con nota gracias a su acero inoxidable 304 y su tara instantánea.",
+      "queryES": "Etekcity EK6015 bascula cocina",
+      "queryUS": "Etekcity EK6015 digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-peso-al-cocinar",
+      "heading": "Por qué cambia el peso al cocinar y qué ocurre con las calorías",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas calor a un alimento ocurren dos fenómenos físicos opuestos según su estructura: los alimentos secos (arroz, pasta, legumbres, cuscús, avena) absorben agua y multiplican su peso entre 2 y 3 veces; en cambio, los alimentos ricos en agua libre (pechuga de pollo, ternera, salmón, verduras) pierden humedad por evaporación y reducen su peso entre un 15 % y un 35 %.",
+        "La regla fundamental de la termodinámica culinaria es que el agua pura tiene 0 calorías. Si 100 g de arroz blanco crudo contienen unas 350 kcal y tras hervirlos pesan 280 g, siguen teniendo exactamente las mismas 350 kcal (más el aceite si lo añadiste). El error clásico al usar aplicaciones de conteo ocurre cuando pesas 200 g de arroz ya cocido pero seleccionas por descuido la entrada de 'arroz crudo', duplicando o triplicando tus calorías registradas."
+      ],
+      "bullets": [
+        "Hidratación (ganan peso): cereales secos, pastas y legumbres.",
+        "Deshidratación (pierden peso): carnes, aves, pescados y setas.",
+        "Grasas añadidas: el aceite de la sartén sí suma calorías reales y debe pesarse aparte en crudo."
+      ]
+    },
+    {
+      "id": "tabla-factores-rendimiento-reales",
+      "heading": "Tabla de factores de rendimiento: de crudo a cocinado y viceversa",
+      "level": 2,
+      "paragraphs": [
+        "El factor de rendimiento (yield factor) es el número por el que se multiplica el peso en crudo para obtener el peso cocinado aproximado. Aunque varía ligeramente según el punto de cocción —una pasta al dente retiene menos agua que una muy pasada, y una pechuga hecha a la plancha hasta quedar seca pierde más jugo que una al vapor—, estos valores medios te permiten convertir datos con gran fiabilidad."
+      ],
+      "table": {
+        "caption": "Factores de conversión habituales entre peso en crudo y peso cocinado",
+        "headers": [
+          "Alimento",
+          "100 g en crudo equivalen a...",
+          "Factor crudo → cocido",
+          "Cómo pasar de cocido → crudo"
+        ],
+        "rows": [
+          [
+            "Arroz blanco / basmati hervido",
+            "260 – 300 g",
+            "× 2,8",
+            "Dividir peso cocido entre 2,8"
+          ],
+          [
+            "Pasta de trigo hervida (al dente)",
+            "210 – 240 g",
+            "× 2,25",
+            "Dividir peso cocido entre 2,25"
+          ],
+          [
+            "Lentejas / garbanzos secos cocidos",
+            "230 – 260 g",
+            "× 2,45",
+            "Dividir peso cocido entre 2,45"
+          ],
+          [
+            "Pechuga de pollo / pavo a la plancha",
+            "72 – 78 g",
+            "× 0,75",
+            "Dividir peso cocido entre 0,75"
+          ],
+          [
+            "Ternera magra / filete a la plancha",
+            "70 – 75 g",
+            "× 0,72",
+            "Dividir peso cocido entre 0,72"
+          ],
+          [
+            "Salmón / merluza al horno o plancha",
+            "78 – 84 g",
+            "× 0,80",
+            "Dividir peso cocido entre 0,80"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para pesar el aceite de oliva con exactitud sin ensuciar cucharas, coloca la botella de aceite sobre la báscula, pulsa TARE (0 g), vierte en la sartén y vuelve a apoyar la botella: la lectura negativa (ej. -10 g) indica los gramos exactos añadidos."
+      }
+    },
+    {
+      "id": "como-hacer-batch-cooking-sin-errores",
+      "heading": "El método exacto para repartir comida preparada para varios días (batch cooking)",
+      "level": 2,
+      "paragraphs": [
+        "Si cocinas una olla grande de arroz con pollo para cuatro táperes de la semana, no necesitas usar factores aproximados de internet: puedes calcular tu propio factor exacto en diez segundos. Pesa los ingredientes en crudo antes de cocinarlos (por ejemplo, 400 g de arroz seco y 800 g de pechuga cruda).",
+        "Una vez terminado el guiso, pesa la olla entera (restando el peso de la olla vacía que anotaste antes) o reparte en partes iguales. Si los 400 g de arroz crudo se han convertido en 1.120 g cocidos en tu olla, sabes con precisión matemática que cada táper de 280 g cocidos contiene exactamente 100 g de arroz crudo."
+      ]
+    },
+    {
+      "id": "alimentos-con-hueso-piel-o-lata",
+      "heading": "Qué hacer con alimentos con hueso, piel, cáscara o líquidos de conserva",
+      "level": 2,
+      "paragraphs": [
+        "Otro foco frecuente de error al contar macros son las partes no comestibles. Las tablas nutricionales oficiales suelen referirse a la porción comestible neta. Si pesas un muslo de pollo entero con hueso de 250 g, entre 55 g y 70 g corresponden al hueso y cartílago que dejarás en el plato.",
+        "La solución más limpia es pesar el plato con los huesos antes y después de comer mediante tara inversa, o bien usar valores específicos de 'muslo con hueso'. En conservas como atún al natural o garbanzos de bote, escurre bien el líquido antes de pesar salvo que utilices una entrada etiquetada explícitamente como peso bruto."
+      ]
+    },
+    {
+      "id": "etiquetas-nutricionales-y-errores-app",
+      "heading": "Cómo leer la etiqueta nutricional para no duplicar registros en tu app",
+      "level": 2,
+      "paragraphs": [
+        "Por normativa de etiquetado, los fabricantes declaran los valores por cada 100 g de producto tal como se vende (es decir, en crudo o seco), salvo que indiquen expresamente 'producto preparado según instrucciones'. En bases de datos colaborativas de aplicaciones móviles conviven entradas verificadas en crudo con entradas subidas por usuarios en cocido sin aclararlo.",
+        "Adopta una regla fija: busca siempre entradas oficiales del Ministerio o USDA especificando 'raw' / 'crudo' / 'seco', pesa antes de cocinar siempre que puedas y deja el peso en cocido únicamente para repartir raciones ya cocinadas de un lote cuyo peso inicial conoces."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para pesar tus comidas sin obsesionarte",
+    "paragraphs": [
+      "Pesar en crudo ofrece la máxima exactitud porque elimina la variable impredecible del agua evaporada o absorbida durante la cocción. Basta una báscula digital fiable de 1 g de división con plataforma lavable, como la Etekcity EK6015, para controlar tus macros en menos de un minuto por comida.",
+      "Cuando cocines para varios días o comas fuera de casa, apóyate en los factores de rendimiento de la tabla (× 2,8 en arroz, × 2,25 en pasta, × 0,75 en pollo) y recuerda contabilizar el aceite mediante tara negativa sobre la botella."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El arroz y la pasta pesan el doble o el triple después de cocerse?",
+      "answer": "El arroz suele multiplicar su peso por 2,6 a 3,0 veces según la variedad y el tiempo de cocción, mientras que la pasta al dente lo multiplica por 2,1 a 2,4 veces. Por ejemplo, 100 g de pasta seca pasan a pesar unos 225 g cocidos con las mismas calorías."
+    },
+    {
+      "question": "¿Si la etiqueta de la pechuga de pollo dice 22 g de proteína por 100 g, es en crudo o cocido?",
+      "answer": "Es en crudo, tal como viene en la bandeja. Al cocinar 100 g de pechuga cruda a la plancha se quedan en unos 75 g cocidos, pero esos 75 g siguen manteniendo los mismos ~22 g de proteína."
+    },
+    {
+      "question": "¿Es mejor pesar el aceite en cucharadas o en gramos con la báscula?",
+      "answer": "Siempre en gramos con la báscula. Una 'cucharada' doméstica puede contener entre 8 g y 15 g según la profundidad de la cuchara (una diferencia de hasta 63 kcal por cucharada). La tara negativa apoyando la aceitera en la balanza es exacta al gramo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

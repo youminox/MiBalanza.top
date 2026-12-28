@@ -1,0 +1,267 @@
+{
+  "id": 93,
+  "slug": "xiaomi-mi-body-composition-scale-2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Xiaomi Mi Body Composition Scale 2: ¿Sigue Valiendo la Pena?",
+  "metaDescription": "Revisión completa de la clásica Xiaomi Mi Body Composition Scale 2: precisión de sensores en G, compatibilidad con Zepp Life y diferencias frente a la S400.",
+  "primaryKeyword": "xiaomi mi body composition scale 2 opiniones",
+  "secondaryKeywords": [
+    "bascula xiaomi 2 zepp life",
+    "xiaomi scale 2 sigue valiendo la pena",
+    "xiaomi mi scale 2 caracteristicas"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Mi Body Composition Scale 2",
+    "Xiaomi Body Composition Scale S400",
+    "Renpho Elis 1 (ES-CS20M)"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia BIA Clásica",
+    "maxCapacity": "150 kg",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "Sensor en G · Zepp Life (Bluetooth)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Xiaomi Mi Body Composition Scale 2 sigue siendo una opción fiable únicamente si la encuentras por debajo de 25 €/$ y ya usas Zepp Life. Su sensor en forma de G mantiene una buena repetibilidad de 50 g hasta 150 kg, pero su bioimpedancia monofrecuencia y su dependencia de Zepp Life (en lugar de Xiaomi Home) la dejan por detrás de la nueva Xiaomi S400 y de la Renpho Elis 1.",
+  "comparisonTable": {
+    "caption": "Xiaomi Mi Body Composition Scale 2 frente a su sucesora S400 y Renpho Elis 1",
+    "headers": [
+      "Especificación",
+      "Xiaomi Mi Scale 2",
+      "Xiaomi Scale S400",
+      "Renpho Elis 1 (ES-CS20M)"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "150 kg / 50 g",
+        "150 kg / 50 g",
+        "180 kg / 50 g"
+      ],
+      [
+        "Tecnología BIA",
+        "Monofrecuencia (50 kHz)",
+        "Doble frecuencia (50/250 kHz)",
+        "Monofrecuencia (50 kHz)"
+      ],
+      [
+        "Aplicación oficial",
+        "Zepp Life (antigua Mi Fit)",
+        "Xiaomi Home (Mi Home)",
+        "Renpho Health"
+      ],
+      [
+        "Alimentación",
+        "4× pilas AAA",
+        "3× pilas AAA",
+        "3× pilas AAA"
+      ],
+      [
+        "Precio habitual",
+        "24–32 €/$",
+        "30–40 €/$",
+        "22–28 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Mi Body Composition Scale 2",
+      "badge": "Modelo Analizado · Clásico",
+      "bestFor": "Usuarios veteranos de Zepp Life o quienes buscan diseño minimalista blanco",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 4× AAA",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Sensores de acero manganeso en forma de G con sensibilidad desde 100 g",
+        "13 métricas corporales + test de equilibrio a una pierna",
+        "Pantalla LED oculta bajo el vidrio templado blanco",
+        "Modo de pesaje de objetos pequeños desde 100 g"
+      ],
+      "pros": [
+        "Estética minimalista muy cuidada con pantalla invisible cuando está apagada",
+        "Buena estabilidad de pesaje en suelo rígido gracias a sus 30 × 30 cm",
+        "Modo específico para pesar paquetes o alimentos desde 0,1 kg"
+      ],
+      "cons": [
+        "Usa la app Zepp Life y no es compatible con la app moderna Xiaomi Home",
+        "Capacidad limitada a 150 kg y bioimpedancia monofrecuencia más sensible a hidratación"
+      ],
+      "analysis": "La Xiaomi Mi Body Composition Scale 2 fue durante años la báscula inteligente más vendida de Amazon por una combinación difícil de batir en su momento: vidrio templado blanco con LED oculto, cuatro electrodos metálicos integrados a ras y un sensor en forma de G capaz de leer incrementos de 50 gramos desde apenas 100 gramos de carga. Sin embargo, el tiempo no pasa en balde. Al quedarse anclada en la aplicación Zepp Life (antigua Mi Fit) y utilizar bioimpedancia de una sola frecuencia, hoy compite en desventaja frente a su propia hermana moderna, la Xiaomi S400, salvo que la encuentres en oferta clara por debajo de 25 euros.",
+      "queryES": "Xiaomi Mi Body Composition Scale 2",
+      "queryUS": "Xiaomi Mi Body Composition Scale 2"
+    },
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Sucesora Recomendada",
+      "bestFor": "Quienes quieren la experiencia Xiaomi actual con doble frecuencia BIA",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "25 indicadores corporales integrados en Xiaomi Home",
+        "Consumo optimizado con 3 pilas AAA en lugar de 4",
+        "Medición de frecuencia cardíaca estática"
+      ],
+      "pros": [
+        "Mayor consistencia en grasa visceral y masa muscular frente a la Scale 2",
+        "Integración nativa con el ecosistema actual Xiaomi Home"
+      ],
+      "cons": [
+        "Cuesta entre 8 y 12 euros más que la Scale 2 en liquidación",
+        "Mantiene el límite de 150 kg"
+      ],
+      "analysis": "Por apenas diez euros más, la Xiaomi S400 resuelve las dos principales limitaciones de la Mi Scale 2: sustituye la bioimpedancia monofrecuencia por doble frecuencia y se integra directamente en Xiaomi Home junto al resto de dispositivos de la marca.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Mejor Alternativa Económica",
+      "bestFor": "Usuarios de Apple Salud o Google Fit que buscan mayor capacidad (180 kg)",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 180 kg",
+        "Sincronización directa con Apple Salud, Google Fit y Samsung Health",
+        "App Renpho Health muy ligera y sin publicidad invasiva",
+        "Disponible en blanco y negro"
+      ],
+      "pros": [
+        "Soporta 30 kg más de carga máxima que la Xiaomi Scale 2",
+        "Aplicación más universal y rápida fuera del ecosistema Xiaomi"
+      ],
+      "cons": [
+        "Plataforma ligeramente más estrecha (28 cm frente a 30 cm)",
+        "No incluye modo de pesaje de objetos desde 100 g tan fino"
+      ],
+      "analysis": "Si no utilizas relojes ni pulseras de Xiaomi, la Renpho Elis 1 ofrece una experiencia de software más directa con Apple Salud y Google Fit, soporta hasta 180 kg y suele costar incluso menos que la Mi Scale 2.",
+      "queryES": "Renpho Elis 1 bascula inteligente",
+      "queryUS": "Renpho Elis 1 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-sensor-en-g",
+      "heading": "Diseño minimalista, vidrio templado y sensor de acero en forma de G",
+      "level": 2,
+      "paragraphs": [
+        "A nivel estético, la Xiaomi Mi Body Composition Scale 2 sigue luciendo actual en cualquier baño: una losa blanca de 30 × 30 cm con bordes redondeados, cuatro discos metálicos cepillados que actúan como electrodos BIA y una matriz de LED blancos oculta bajo el vidrio que solo se ilumina al subir.",
+        "Bajo las cuatro esquinas monta células de carga con muelle en forma de G fabricadas en acero al manganeso. Esta arquitectura permite detectar variaciones desde apenas 100 gramos (algo poco habitual en básculas de baño que suelen arrancar en 3–5 kg) y mantener una división de 50 g hasta los 150 kg de carga máxima."
+      ],
+      "bullets": [
+        "Dimensiones: 300 × 300 × 25 mm, muy cómoda para tallas de pie hasta el 45–46 EU.",
+        "Peso propio de 1,7 kg con patas de goma adherentes.",
+        "Pantalla con sensor de brillo automático según la luz del baño."
+      ]
+    },
+    {
+      "id": "precision-peso-y-bioimpedancia-monofrecuencia",
+      "heading": "Precisión real en pesaje, modo objetos y bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "Como balanza de peso puro, la Mi Scale 2 cumple con nota: en pesajes consecutivos sobre baldosa nivelada repite la cifra dentro de ±50 g y su modo de objetos ligeros resulta sorprendentemente práctico para pesar paquetes postales o mochilas entre 0,5 kg y 10 kg.",
+        "Donde acusa el paso del tiempo es en la bioimpedancia. Trabaja a una única frecuencia de 50 kHz, por lo que sus cálculos de grasa corporal, masa muscular y agua fluctúan más si te pesas tras entrenar o con distinta hidratación que en básculas modernas de doble frecuencia."
+      ],
+      "callout": {
+        "label": "Nota de Uso",
+        "text": "La Mi Scale 2 requiere 4 pilas AAA (no siempre incluidas en todas las regiones) y no debe colocarse nunca sobre alfombras, ya que sus patas cortas quedan hundidas y falsean el peso hasta en 3 kg."
+      }
+    },
+    {
+      "id": "el-problema-zepp-life-vs-xiaomi-home",
+      "heading": "Zepp Life frente a Xiaomi Home: el punto clave antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El motivo principal por el que muchos compradores devuelven hoy la Mi Scale 2 es la confusión de aplicaciones. Aunque lleva la marca Xiaomi, esta báscula fue fabricada en colaboración con Huami/Zepp y solo se empareja con la app Zepp Life (antes llamada Mi Fit), no con Xiaomi Home.",
+        "Si utilizas una Xiaomi Smart Band 8 o 9 o un reloj Xiaomi Watch reciente que funciona con Mi Fitness o Xiaomi Home, tendrás que mantener instalada Zepp Life por separado únicamente para la báscula (aunque puedes vincular ambas a través de Google Fit o Apple Salud)."
+      ]
+    },
+    {
+      "id": "mi-scale-2-vs-xiaomi-s400-diferencias",
+      "heading": "Xiaomi Mi Scale 2 vs Xiaomi S400: qué cambia realmente",
+      "level": 2,
+      "paragraphs": [
+        "Exteriormente son casi idénticas, pero por dentro pertenecen a generaciones distintas. La S400 abandona Zepp Life para integrarse en Xiaomi Home, reduce el consumo de 4 a 3 pilas AAA, amplía las métricas de 13 a 25 e introduce bioimpedancia de doble frecuencia.",
+        "Si la diferencia de precio en tienda es de apenas 6 a 10 euros, la S400 es una compra claramente superior a largo plazo."
+      ],
+      "table": {
+        "caption": "Diferencias técnicas clave entre Xiaomi Mi Scale 2 y Xiaomi S400",
+        "headers": [
+          "Apartado",
+          "Xiaomi Mi Scale 2",
+          "Xiaomi Scale S400"
+        ],
+        "rows": [
+          [
+            "Frecuencias BIA",
+            "1 frecuencia (50 kHz)",
+            "2 frecuencias (50 y 250 kHz)"
+          ],
+          [
+            "App compatible",
+            "Zepp Life",
+            "Xiaomi Home"
+          ],
+          [
+            "Pilas",
+            "4× AAA",
+            "3× AAA"
+          ],
+          [
+            "Métricas corporales",
+            "13 métricas",
+            "25 métricas + pulso"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿sigue valiendo la pena comprar la Xiaomi Mi Scale 2?",
+    "paragraphs": [
+      "La Xiaomi Mi Body Composition Scale 2 solo vale la pena en dos escenarios muy concretos: si ya utilizas la aplicación Zepp Life con una pulsera antigua y quieres mantener todo en la misma app, o si la encuentras en oferta por debajo de 22–24 euros y buscas una báscula bonita, estable y capaz de pesar también paquetes ligeros desde 100 gramos.",
+      "Para cualquier otro comprador nuevo, la recomendación lógica es dar el salto a la Xiaomi Body Composition Scale S400 si prefieres el ecosistema Xiaomi Home y mejor bioimpedancia, o elegir la Renpho Elis 1 si buscas mayor capacidad (180 kg) y una app universal más sencilla para iOS y Android."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Xiaomi Mi Body Composition Scale 2 con la app Xiaomi Home o Mi Fitness?",
+      "answer": "No de forma directa. Esta báscula utiliza exclusivamente la aplicación Zepp Life (antigua Mi Fit) vía Bluetooth. Para ver sus datos en Apple Salud o Google Fit debes activar la sincronización dentro de Zepp Life."
+    },
+    {
+      "question": "¿Por qué aparece 'OL' o no mide la grasa corporal en la Xiaomi Scale 2?",
+      "answer": "'OL' indica sobrecarga por encima de 150 kg. Si no mide la grasa corporal pero sí el peso, comprueba que estás descalzo, con las plantas limpias y tocando los cuatro discos metálicos; también verifica que en Zepp Life no esté activado el modo solo peso."
+    },
+    {
+      "question": "¿Cuánto duran las 4 pilas AAA en la Xiaomi Mi Scale 2?",
+      "answer": "Con un uso diario de una o dos personas, un juego de 4 pilas alcalinas AAA suele durar entre 8 y 12 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

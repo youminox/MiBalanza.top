@@ -1,0 +1,175 @@
+{
+  "id": 42,
+  "slug": "por-que-varia-peso-1-a-3-kg-de-un-dia-para-otro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Por Qué Varía tu Peso 1 a 3 kg de un Día para Otro",
+  "metaDescription": "Glucógeno muscular, cenas saladas, tránsito digestivo, entrenamiento de fuerza y ciclo menstrual: entiende por qué subir 1.5 kg en 24 h NO es grasa corporal.",
+  "primaryKeyword": "por que varia mi peso de un dia para otro",
+  "secondaryKeywords": [
+    "por que varia mi peso de un dia para otro",
+    "por que varia mi peso de un dia para otro guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Fisiología y Composición Corporal",
+    "maxCapacity": "150 – 180 kg",
+    "division": "50 – 100 g",
+    "calibrationOrLegal": "Variación hídrica vs grasa real"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Subir o bajar entre 1 y 3 kg en 24 horas no se debe a ganancia o pérdida de grasa corporal, sino casi siempre a fluctuaciones de agua, glucógeno muscular, contenido intestinal y sodio. Para ganar 1 kg de grasa real necesitarías un superávit aproximado de 7.700 kcal en un solo día, por lo que esos saltos bruscos en la báscula reflejan hidratación y digestión.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Doble Frecuencia BIA",
+      "bestFor": "Quienes desean diferenciar mejor la retención de agua frente a cambios reales de grasa",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA · App Xiaomi Home",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz + 250 kHz)",
+        "Estimación separada de agua corporal y grasa",
+        "Plataforma amplia de 30 × 30 cm",
+        "25 indicadores corporales"
+      ],
+      "pros": [
+        "La doble frecuencia reduce el sesgo por hidratación puntual frente a básculas básicas",
+        "Permite observar la evolución del porcentaje de agua corporal"
+      ],
+      "cons": [
+        "Resolución de peso de 100 g frente a 50 g de otros modelos"
+      ],
+      "analysis": "Cuando notas saltos de 1,5 kg tras una cena rica en carbohidratos, contar con una báscula de doble frecuencia como la Xiaomi S400 ayuda a poner contexto al dato. Al medir tanto el agua extracelular como la intracelular, ofrece una referencia más estable de tu masa muscular y grasa que las básculas antiguas de frecuencia única.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-matematica-de-la-grasa-corporal",
+      "heading": "La matemática básica: por qué es imposible ganar 1,5 kg de grasa en una noche",
+      "level": 2,
+      "paragraphs": [
+        "Un kilogramo de tejido adiposo humano almacena alrededor de 7.700 kilocalorías de energía. Esto significa que, para acumular un kilo real de grasa de un lunes a un martes, tendrías que comer 7.700 calorías por encima de tu gasto energético diario total (alrededor de 9.500 a 10.000 kcal en un solo día).",
+        "Incluso tras una comida copiosa de fin de semana, el superávit calórico real rara vez supera las 1.000 o 1.500 kcal, lo que equivaldría a apenas 130–190 gramos de grasa teórica. El resto del aumento que marca la báscula al día siguiente es agua retenida y masa alimentaria todavía en tránsito."
+      ]
+    },
+    {
+      "id": "glucogeno-y-agua-intracelular",
+      "heading": "Carbohidratos y glucógeno: el efecto esponja de 3 gramos de agua por gramo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando comes pasta, arroz, pan o dulces después de varios días de dieta baja en carbohidratos, tu organismo recarga los depósitos de glucógeno en los músculos y el hígado. Cada gramo de glucógeno almacenado retiene químicamente entre 3 y 4 gramos de agua asociada.",
+        "Si tus depósitos musculares absorben 350 gramos de glucógeno, arrastrarán automáticamente más de 1 kilogramo de agua hacia el interior del músculo. De hecho, es una señal de buena recuperación energética, no de retroceso estético."
+      ]
+    },
+    {
+      "id": "sodio-inflamacion-y-entreno",
+      "heading": "Cenas saladas, entrenamiento de fuerza y retención por cortisol",
+      "level": 2,
+      "paragraphs": [
+        "El exceso de sodio en comidas procesadas, sushi con salsa de soja o embutidos obliga a los riñones a retener agua en el espacio extracelular para mantener el equilibrio osmótico de la sangre. Ese líquido extra suele desaparecer en 48 horas en cuanto vuelves a tu ingesta normal de agua y potasio.",
+        "Del mismo modo, una sesión intensa de entrenamiento de fuerza (especialmente piernas o espalda) produce microrroturas musculares benignas seguidas de una respuesta inflamatoria local. El cuerpo envía fluido y nutrientes para reparar el tejido, sumando temporalmente entre 500 g y 1,2 kg en la báscula durante uno o dos días."
+      ],
+      "table": {
+        "caption": "Causas fisiológicas habituales de fluctuación diaria en la báscula",
+        "headers": [
+          "Factor desencadenante",
+          "Variación típica en 24 h",
+          "Duración habitual hasta normalizar"
+        ],
+        "rows": [
+          [
+            "Cena alta en sodio / restaurante",
+            "+0,8 kg a +1,8 kg",
+            "24 – 48 horas"
+          ],
+          [
+            "Recarga de glucógeno (carbohidratos)",
+            "+1,0 kg a +2,0 kg",
+            "48 – 72 horas si vuelves a déficit"
+          ],
+          [
+            "Entrenamiento intenso de fuerza",
+            "+0,5 kg a +1,2 kg",
+            "24 – 48 horas"
+          ],
+          [
+            "Tránsito intestinal lento / fibra",
+            "+0,4 kg a +1,0 kg",
+            "Hasta evacuación normal"
+          ],
+          [
+            "Fase lútea / ciclo menstrual",
+            "+1,0 kg a +2,5 kg",
+            "3 – 5 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ciclo-hormonal-y-sueno",
+      "heading": "Ciclo menstrual, estrés y falta de sueño",
+      "level": 2,
+      "paragraphs": [
+        "En mujeres, los cambios hormonales entre estrógenos y progesterona durante la semana previa a la menstruación provocan una retención hídrica fisiológica que puede superar fácilmente los 2 kilogramos. Comparar el peso de la semana de regla con la semana posterior a la ovulación suele generar falsas alarmas; lo correcto es comparar cada fase del ciclo con la misma fase del mes anterior.",
+        "Además, dormir mal eleva los niveles matutinos de cortisol, una hormona que favorece la retención de líquidos y altera el vaciado intestinal, añadiendo ruido pasajero a la lectura de la mañana."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si pesas 1 kg más tras cenar tarde, no te saltes comidas ni hagas cardio extremo para compensar. Mantén tu hidratación habitual y observa cómo el peso vuelve a su línea base en dos días."
+      }
+    },
+    {
+      "id": "como-evaluar-progreso-real",
+      "heading": "Cómo saber si realmente estás perdiendo o ganando grasa",
+      "level": 2,
+      "paragraphs": [
+        "Para ignorar el ruido diario de la hidratación, utiliza siempre promedios semanales: suma tus pesajes matutinos de lunes a domingo y divide entre siete. Si la media de esta semana es 300 gramos inferior a la de la semana pasada, estás perdiendo tejido graso de forma constante aunque el viernes hayas tenido un pico de +1 kg.",
+        "Combina ese promedio con una cinta métrica en la cintura cada dos semanas. Muchas veces el peso se estanca temporalmente por retención hídrica mientras el perímetro abdominal sigue bajando."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué esperar de tu báscula ante cambios de 24 horas",
+    "paragraphs": [
+      "Ninguna báscula doméstica —ni siquiera las clínicas de miles de euros— puede evitar que tu cuerpo retenga agua tras una comida salada o un entreno duro. Lo que sí puedes exigirle a tu equipo es repetibilidad: si te subes dos veces seguidas en diez segundos, debe marcar exactamente el mismo número. Si cumple eso, las variaciones de un día a otro son fisiología normal y no un fallo del sensor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué peso menos después de beber alcohol una noche?",
+      "answer": "El alcohol inhibe la hormona antidiurética (vasopresina), provocando deshidratación aguda durante la madrugada. Aunque la báscula marque 1 kg menos por la mañana, esa bajada es pérdida temporal de agua que recuperarás en cuanto te rehidrates."
+    },
+    {
+      "question": "¿Cuántos gramos es normal perder por semana de forma saludable?",
+      "answer": "Un ritmo sostenible de pérdida de grasa oscila entre el 0,5 % y el 1 % del peso corporal por semana (aproximadamente 350 a 800 gramos semanales en la mayoría de adultos), preservando la masa muscular."
+    },
+    {
+      "question": "¿Las básculas de bioimpedancia también cambian su porcentaje de grasa si retengo agua?",
+      "answer": "Sí. Como la bioimpedancia mide la resistencia eléctrica del agua corporal para deducir el resto de tejidos, una retención puntual o deshidratación puede hacer oscilar el porcentaje de grasa estimado entre un 0,5 % y un 1,5 % en un mismo día."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

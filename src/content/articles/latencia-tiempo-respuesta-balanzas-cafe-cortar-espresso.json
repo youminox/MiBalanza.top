@@ -1,0 +1,171 @@
+{
+  "id": 100,
+  "slug": "latencia-tiempo-respuesta-balanzas-cafe-cortar-espresso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Latencia en Balanzas de Café: Cuándo Cortar el Shot de Espresso",
+  "metaDescription": "Por qué 200 ms de retardo y las gotas residuales del portafiltro suman 2 g extra en taza, y cómo anticipar el corte según la rapidez de tu balanza.",
+  "primaryKeyword": "tiempo de respuesta latencia balanza cafe espresso",
+  "secondaryKeywords": [
+    "tiempo de respuesta latencia balanza cafe espresso",
+    "tiempo de respuesta latencia balanza cafe espresso guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Lunar / SearchPean Tiny 2S"
+  ],
+  "scaleSpecBadge": {
+    "category": "Barista Espresso · Baja Latencia",
+    "maxCapacity": "2 kg",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Refresco < 100 ms – 250 ms"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La latencia de una balanza de café es el retardo entre la caída de la gota en la taza y su actualización en pantalla (desde ~50 ms en una Acaia Lunar hasta 600 ms en balanzas de cocina baratas). En espresso, a un flujo típico de 1,5–2 g/s, sumar esa latencia a las gotas residuales tras cerrar la bomba añade entre 1,5 g y 3 g extra: corta la extracción 1,5 a 2 gramos antes de tu peso objetivo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "SearchPean Tiny 2S (Mini Balanza Espresso Baja Latencia)",
+      "badge": "Rápida y Económica",
+      "bestFor": "Bandejas de máquinas espresso que necesitan respuesta rápida de 0,1 g sin gastar 250 €",
+      "capacityMax": "2 kg",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9 cm",
+      "powerOrConnectivity": "USB-C recargable",
+      "priceRange": "32–45 €/$",
+      "keySpecs": [
+        "Tamaño ultra compacto de 9,5 × 9 cm apto para Gaggia, Lelit o Breville",
+        "Modo automático de espresso (inicia cronómetro con la primera gota)",
+        "Refresco rápido de pantalla en décimas de gramo",
+        "Almohadilla de silicona impermeable incluida"
+      ],
+      "pros": [
+        "Cabe sin problemas bajo portafiltros con doble salida",
+        "Latencia muy reducida frente a balanzas de joyería o cocina genéricas"
+      ],
+      "cons": [
+        "Superficie demasiado pequeña para jarras Chemex grandes",
+        "Batería más pequeña que la de modelos de tamaño completo"
+      ],
+      "analysis": "En espresso, una extracción de 18 g en seco a 36 g en taza dura apenas 26–30 segundos. Si usas una balanza lenta con 500 ms de retardo, cuando ves 36,0 g en pantalla ya han caído 37,5 g en la taza y seguirán cayendo otros 1,5 g tras apagar la bomba. Una mini balanza dedicada como la SearchPean Tiny 2S reduce drásticamente ese retardo y cabe cómodamente sobre la bandeja de goteo.",
+      "queryES": "SearchPean Tiny 2S bascula espresso",
+      "queryUS": "SearchPean Tiny 2S espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-latencia-en-una-balanza-de-cafe",
+      "heading": "Qué es la latencia en una balanza de espresso y por qué arruina tu ratio",
+      "level": 2,
+      "paragraphs": [
+        "El tiempo de respuesta o latencia es el intervalo que transcurre desde que una masa cambia sobre el platillo hasta que el microprocesador filtra la señal de la galga extensiométrica y actualiza los dígitos en la pantalla.",
+        "En una balanza de cocina de 15 euros, el procesador aplica filtros lentos para estabilizar la lectura, generando retardos de 400 a 800 milisegundos. En espresso, donde el café fluye a una media de 1,5 a 2,5 gramos por segundo en el tramo final, medio segundo de retraso equivale a 1 gramo de café que ya está en tu taza antes de que tus ojos lo vean en el display."
+      ]
+    },
+    {
+      "id": "las-dos-fuentes-de-sobrepeso-al-cortar-un-shot",
+      "heading": "Las dos fuentes de sobrepeso al cortar un shot: retardo electrónico y goteo residual",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si tuvieras una balanza de latencia cero, el espresso nunca se detiene al instante cuando pulsas el botón o bajas la leva. Entre la electroválvula de tres vías, la presión residual en el grupo y la columna de café que ya está cayendo desde las boquillas del portafiltro, siguen cayendo entre 0,8 g y 2,0 g adicionales tras el corte.",
+        "Si sumas el retardo de la balanza + tu tiempo de reacción humana (~200 ms) + el goteo residual de la máquina, es muy fácil acabar con un shot de 40 g cuando buscabas 36 g (cambiando un ratio 1:2 equilibrado por un 1:2,2 más diluido y amargo)."
+      ]
+    },
+    {
+      "id": "tabla-anticipacion-de-corte-segun-balanza",
+      "heading": "Cuántos gramos antes debes cortar según la rapidez de tu balanza",
+      "level": 2,
+      "paragraphs": [
+        "Cada combinación de máquina de espresso y balanza tiene su propia inercia. Esta tabla ofrece un punto de partida realista para ajustar tu corte objetivo de 36,0 g:"
+      ],
+      "table": {
+        "caption": "Guía de anticipación del corte de espresso según latencia de balanza (objetivo 36,0 g)",
+        "headers": [
+          "Gama de balanza",
+          "Latencia típica",
+          "Momento recomendado de corte",
+          "Peso final estabilizado en taza"
+        ],
+        "rows": [
+          [
+            "Gama alta (Acaia Lunar / Felicita Arc)",
+            "50 – 100 ms",
+            "Cortar a 34,5 – 35,0 g",
+            "~36,0 g"
+          ],
+          [
+            "Balanza barista media (Timemore / SearchPean)",
+            "150 – 250 ms",
+            "Cortar a 34,0 – 34,5 g",
+            "~36,0 g"
+          ],
+          [
+            "Balanza genérica de 0,1 g / cocina lenta",
+            "400 – 700 ms",
+            "Cortar a 32,5 – 33,5 g",
+            "~36,0 g (con menos repetibilidad)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-la-inercia-de-tu-propia-maquina",
+      "heading": "Cómo calibrar tu propio punto de corte en tres extracciones",
+      "level": 2,
+      "paragraphs": [
+        "Para clavar tus recetas sin adivinar, realiza esta prueba sencilla durante tus próximos tres cafés: anota exactamente qué cifra mostraba la balanza en el segundo en que apagaste la bomba, espera 5 segundos a que caigan las últimas gotas sin retirar la taza y anota el peso final estabilizado.",
+        "La diferencia entre ambos números (por ejemplo, cortaste a 34,0 g y terminó en 35,8 g → inercia total de +1,8 g) es tu constante personal de anticipación para esa máquina y esa balanza."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si tu máquina no tiene electroválvula solenoide de tres vías (habitual en modelos de entrada), al apagar la bomba la presión del portafiltro tarda más en caer y el goteo residual puede superar los 3 gramos. En ese caso, retira la taza con cuidado justo tras cortar."
+      }
+    },
+    {
+      "id": "filtros-de-vibracion-y-bomba-rotativa",
+      "heading": "Vibración de la bomba y modo auto-tara en bandeja de goteo",
+      "level": 2,
+      "paragraphs": [
+        "Las bombas vibratorias de muchas máquinas domésticas transmiten vibraciones a la bandeja metálica de goteo. Si la balanza apoya parcialmente sobre la rejilla suelta o toca el cuerpo de la máquina, esa vibración confunde el algoritmo de lectura y dispara el cronómetro automático antes de que caiga la primera gota.",
+        "Asegúrate de que la balanza descanse plana sobre la rejilla sin rozar las paredes laterales del chasis y utiliza siempre la alfombrilla de silicona para amortiguar parte de la vibración mecánica."
+      ],
+      "bullets": [
+        "Usa modos de temporizador automático solo si tu bandeja es estable.",
+        "En extracciones tipo 'turbo shot' (flujo muy rápido de 3–4 g/s), anticipa el corte hasta 3 gramos.",
+        "No apoyes cables USB cargando mientras pesas un espresso, ya que tiran del plato."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué una balanza de joyería de 0,01 g suele ir mal para cortar un espresso?",
+      "answer": "Porque las balanzas de joyería están diseñadas para estabilizar objetos estáticos, no flujos líquidos continuos. Su tasa de refresco es lenta y, además, suelen carecer de protección contra el vapor y las salpicaduras calientes del espresso."
+    },
+    {
+      "question": "¿Importa tanto la latencia al preparar café de filtro (V60 o Chemex)?",
+      "answer": "En filtro es menos crítico que en espresso, porque viertes 240 g o 480 g en dos minutos y medio y no existe presión de bomba. Aun así, una balanza con baja latencia hace mucho más cómodo clavar el bloom de 40 g sin pasarte."
+    },
+    {
+      "question": "¿Cómo sé qué latencia tiene mi balanza actual?",
+      "answer": "Graba un vídeo en cámara lenta con el móvil enfocando la pantalla mientras dejas caer una moneda o viertes un chorro fino de agua: podrás ver visualmente cuántas décimas de segundo tarda el display en reaccionar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

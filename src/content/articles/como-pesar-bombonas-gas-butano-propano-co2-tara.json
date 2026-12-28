@@ -1,0 +1,197 @@
+{
+  "id": 182,
+  "slug": "como-pesar-bombonas-gas-butano-propano-co2-tara",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Pesar Bombonas de Gas Butano, Propano o CO2 (Bruto − Tara)",
+  "metaDescription": "Dónde encontrar la tara grabada en el asa de tu bombona o cilindro de CO2 y cálculo exacto del gas restante usando una báscula de equipaje o plataforma.",
+  "primaryKeyword": "como saber cuanto gas queda en una bombona pesandola",
+  "secondaryKeywords": [
+    "como saber cuanto gas queda en una bombona pesandola",
+    "como saber cuanto gas queda en una bombona pesandola guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Rhino BAP-100"
+  ],
+  "scaleSpecBadge": {
+    "category": "Control de Gas y Cilindros",
+    "maxCapacity": "50 kg (colgante) / 100 kg (plataforma)",
+    "division": "20 g – 50 g",
+    "calibrationOrLegal": "Gas Neto = Peso Bruto − Tara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1228,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber exactamente cuánto gas queda en una bombona de butano, propano o cilindro de CO2, busca la cifra de 'TARA' troquelada en el collarín metálico o en el asa superior (por ejemplo 13,2 kg) y pesa la bombona completa en una báscula de equipaje (hasta 50 kg) o plataforma. Resta la tara al peso bruto medido: el resultado es la cantidad exacta de gas líquido restante en kilogramos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Digital Colgante 50 kg",
+      "badge": "Para Bombonas Domésticas",
+      "bestFor": "Comprobar bombonas de butano, camping gas, propano de barbacoa o botellas de CO2 de hasta 35 kg",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "Correa de nailon con hebilla metálica (13 × 3 cm)",
+      "powerOrConnectivity": "1× CR2032 · Pantalla LCD retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Capacidad de 50 kg sobrada para bombonas domésticas llenas (~25–28 kg brutos)",
+        "Correa resistente que se pasa por el asa superior de la bombona sin rayarla",
+        "Bloqueo automático Hold para leer el peso tras bajar la bombona",
+        "División de 50 g suficiente para estimar el % de carga restante"
+      ],
+      "pros": [
+        "Cabe en un cajón de la cocina, caravana o autocaravana",
+        "No requiere apoyar cilindros metálicos pesados sobre una báscula de cristal",
+        "Precio muy económico"
+      ],
+      "cons": [
+        "Levantar una bombona de acero llena (26 kg) requiere cierta fuerza o hacerlo entre dos",
+        "No sirve para botellas industriales grandes de más de 50 kg brutos"
+      ],
+      "analysis": "Los manómetros de presión de las bombonas de butano y propano no indican cuánto gas queda: mientras haya una sola gota de gas líquido en el fondo, la presión de vapor se mantiene casi constante y la aguja marca 'lleno' hasta el último minuto. Pesarla con una báscula colgante de 50 kg como la Etekcity EL11 es el único método físico fiable al 100 %.",
+      "queryES": "Etekcity EL11 bascula colgante 50 kg",
+      "queryUS": "Etekcity EL11 digital hanging scale 110 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-manometro-engana-y-el-peso-no",
+      "heading": "Por qué el manómetro no mide el nivel de gas y la báscula sí",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el butano como el propano, el GLP de autocaravanas y el CO₂ para tiradores de cerveza o acuarios se almacenan en estado líquido bajo presión dentro del cilindro. Mientras exista líquido en equilibrio con gas en el interior, la presión en la válvula depende únicamente de la temperatura ambiente, no de si la botella está al 90 % o al 5 %.",
+        "Por eso un manómetro cae de golpe a cero justo cuando te quedas sin fuego a mitad de la ducha o de la barbacoa. En cambio, la masa de gas líquido sí disminuye linealmente a medida que se consume, y pesar el envase te da el porcentaje exacto disponible."
+      ]
+    },
+    {
+      "id": "donde-encontrar-la-tara-troquelada",
+      "heading": "Dónde encontrar la TARA grabada en tu bombona o cilindro de CO2",
+      "level": 2,
+      "paragraphs": [
+        "Cada cilindro metálico o de composite lleva troquelado de fábrica su peso en vacío (TARA) en el collarín superior, en una de las asas o en la placa soldada junto a la válvula. Suele aparecer precedido de la letra 'T' o 'TARA' (por ejemplo: 'TARA 13,4 kg' o 'T 13.4').",
+        "La fórmula es inmediata: Gas restante (kg) = Peso Bruto en báscula (kg) − TARA grabada (kg). Si tu bombona de butano tradicional marca 18,7 kg en la báscula y tiene una tara grabada de 13,2 kg, te quedan exactamente 5,5 kg de gas (un 44 % de su carga nominal de 12,5 kg)."
+      ],
+      "table": {
+        "caption": "Pesos de tara y carga nominal orientativos en bombonas habituales (España y Latam)",
+        "headers": [
+          "Tipo de bombona / cilindro",
+          "Tara vacía aprox.",
+          "Carga útil de gas",
+          "Peso bruto llena"
+        ],
+        "rows": [
+          [
+            "Butano clásico acero (12,5 kg - España)",
+            "12,5 – 14,0 kg",
+            "12,5 kg",
+            "25,0 – 26,5 kg"
+          ],
+          [
+            "Butano ligero aluminio/composite (12,5 kg)",
+            "6,5 – 8,0 kg",
+            "12,5 kg",
+            "19,0 – 20,5 kg"
+          ],
+          [
+            "Propano doméstico (11 kg)",
+            "11,5 – 13,5 kg",
+            "11,0 kg",
+            "22,5 – 24,5 kg"
+          ],
+          [
+            "Cilindro LP 20 kg (México / Latam)",
+            "17,0 – 19,5 kg",
+            "20,0 kg",
+            "37,0 – 39,5 kg"
+          ],
+          [
+            "Campingaz R907 (azul clásica)",
+            "3,3 – 3,7 kg",
+            "2,75 kg",
+            "6,05 – 6,45 kg"
+          ],
+          [
+            "Botella CO₂ acero (2 kg - cerveza/acuario)",
+            "4,5 – 5,5 kg",
+            "2,0 kg",
+            "6,5 – 7,5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pesar-sin-danar-la-bascula",
+      "heading": "Cómo pesar la bombona de forma segura según la báscula que tengas",
+      "level": 2,
+      "paragraphs": [
+        "1. Con báscula colgante de equipaje (hasta 50 kg): pasa la correa por una de las asas superiores (nunca enganches directamente al grifo o regulador de latón) y levántala apenas 3 cm del suelo con las piernas flexionadas hasta que pite el Hold.",
+        "2. Con plataforma industrial (como Rhino BAP-100): apoya la bombona en el centro de la chapa metálica. Es el método más cómodo y seguro si revisas varias bombonas en un bar, restaurante o camping.",
+        "3. Con báscula de baño (emergencia): nunca apoyes una bombona de acero sucia directamente sobre el cristal templado; pésate tú primero, súbete con la bombona en brazos y resta tu peso (método diferencial)."
+      ],
+      "callout": {
+        "label": "Seguridad con Válvulas",
+        "text": "Desconecta siempre el regulador ('alcachofa') y la goma antes de levantar o mover la bombona para pesarla. Jamás suspendas el peso del cilindro desde el vástago de la válvula."
+      }
+    },
+    {
+      "id": "control-de-recargas-y-deteccion-de-fraude",
+      "heading": "Comprobar si una bombona recién entregada viene llena al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "El pesaje también es la herramienta definitiva cuando recibes un cilindro de recambio (especialmente en cilindros recargables de 10 o 20 kg en talleres, food trucks o viviendas). Pesarlo antes de conectarlo te confirma en diez segundos que el peso bruto coincide con la suma de su tara troquelada más la carga nominal pagada.",
+        "En botellas pequeñas de CO₂ (como las de 425 g de máquinas de agua con gas o 2 kg de tiradores), una balanza de cocina de 5 kg × 1 g es aún más exacta que la colgante."
+      ],
+      "bullets": [
+        "En bombonas usadas en exteriores, retira barro o agua acumulada en la base inferior antes de pesar para no sumar gramos falsos."
+      ]
+    },
+    {
+      "id": "cuando-quedan-ultimos-gramos-residuo-pesado",
+      "heading": "Por qué a veces marca 300 g restantes y ya no sale llama",
+      "level": 2,
+      "paragraphs": [
+        "En bombonas de butano viejas que han pasado por muchas recargas, puede acumularse una pequeña cantidad de agua o fracciones pesadas de hidrocarburo en el fondo que no gasifican bien a temperaturas frías (por debajo de 4 °C, el butano líquido deja de hervir).",
+        "Si tu cálculo Bruto − Tara marca menos de 300–400 gramos y la llama pierde fuerza, considera la bombona prácticamente agotada y ten lista la de repuesto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula elegir para controlar bombonas en casa, caravana o negocio",
+    "paragraphs": [
+      "Para uso doméstico o en autocaravana, una báscula colgante de 50 kg con correa de nailon (12–16 €) ocupa el tamaño de un móvil y resuelve la comprobación en segundos.",
+      "Si gestionas un restaurante, bar con tiradores, taller de soldadura o flota de bombonas de 20–30 kg, una plataforma de suelo de 100 kg (como la Rhino BAP-100) evita levantar pesos a pulso y agiliza la recepción de repartos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pesar la bombona conectada a la manguera de la cocina o estufa?",
+      "answer": "No es recomendable ni preciso: la rigidez de la manguera y el regulador tiran ligeramente hacia arriba o hacia un lado, falseando varios cientos de gramos, y podrías forzar la junta de goma al levantarla."
+    },
+    {
+      "question": "¿Qué hago si la tara grabada en la bombona está borrada por la pintura?",
+      "answer": "Muchas compañías pintan encima del troquelado en las revisiones. Si no logras leer la cifra con una linterna de lado, limpia suavemente la zona del collarín o consulta la tara estándar de ese envase concreto (en España Repsol/Cepsa de 12,5 kg suelen rondar los 13,0–13,5 kg en acero)."
+    },
+    {
+      "question": "¿Por qué las bombonas de camping gas pequeñas se pesan mejor en balanza de cocina?",
+      "answer": "Porque un cartucho o botella pequeña pesa entre 500 g y 6 kg brutos, rango donde una balanza de cocina de 5–10 kg con división de 1 gramo tiene mucha más resolución que una báscula colgante de 50 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

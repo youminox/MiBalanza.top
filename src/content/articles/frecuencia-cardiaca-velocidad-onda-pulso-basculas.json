@@ -1,0 +1,176 @@
+{
+  "id": 270,
+  "slug": "frecuencia-cardiaca-velocidad-onda-pulso-basculas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Frecuencia Cardíaca y Velocidad de Onda del Pulso en Básculas",
+  "metaDescription": "Cómo miden las básculas avanzadas tu pulso de pie y la rigidez arterial (edad vascular) a través de balistocardiografía en los pies.",
+  "primaryKeyword": "que es velocidad de onda del pulso en basculas inteligentes",
+  "secondaryKeywords": [
+    "que es velocidad de onda del pulso en basculas inteligentes",
+    "que es velocidad de onda del pulso en basculas inteligentes guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Salud Cardiovascular BIA/BCG",
+    "maxCapacity": "180 kg – 200 kg",
+    "division": "50 g · PWV (m/s) · Edad Vascular",
+    "calibrationOrLegal": "Balistocardiografía / Impedancia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La velocidad de onda del pulso (PWV, por sus siglas en inglés) en básculas inteligentes avanzadas estima la rigidez arterial y la 'edad vascular' midiendo el tiempo que tarda la onda de presión de cada latido cardíaco en viajar desde la aorta hasta los vasos de los pies. Lo consigue combinando balistocardiografía (microvibraciones mecánicas del latido en las celdas de carga) y pletismografía por impedancia.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Withings Body Cardio / Body Comp",
+      "badge": "Pionera en Edad Vascular y PWV",
+      "bestFor": "Usuarios preocupados por la salud cardiovascular a largo plazo y rigidez arterial",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · USB-C recargable",
+      "priceRange": "170–210 €/$",
+      "keySpecs": [
+        "Medición de frecuencia cardíaca en reposo de pie",
+        "Estimación de Velocidad de Onda del Pulso / Edad Vascular",
+        "Sincronización automática por Wi-Fi sin abrir el móvil",
+        "Electrodo ITO continuo de cristal templado"
+      ],
+      "pros": [
+        "Registra la evolución cardiovascular en segundo plano cada mañana",
+        "Pantalla de alta resolución muy clara con tendencias"
+      ],
+      "cons": [
+        "Exige estar completamente inmóvil 15–20 segundos sobre la báscula",
+        "Precio elevado frente a básculas BIA estándar"
+      ],
+      "analysis": "Withings popularizó la medición de velocidad de onda del pulso y edad vascular en el baño mediante sensores de fuerza ultrasensibles y pletismografía plantar. Aunque no sustituye a una tonometría clínica de hospital, ofrece una tendencia valiosa del estado arterial.",
+      "queryES": "Withings Body Comp bascula edad vascular",
+      "queryUS": "Withings Body Comp smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "balistocardiografia-como-detecta-el-latido-por-los-pies",
+      "heading": "Balistocardiografía: cómo detecta tu pulso una báscula por los pies",
+      "level": 2,
+      "paragraphs": [
+        "Puede parecer magia que una báscula mida tus pulsaciones sin llevar ningún sensor en la muñeca ni banda en el pecho. El principio físico detrás se llama balistocardiografía (BCG): cada vez que el corazón se contrae y expulsa sangre hacia el arco aórtico, se produce un microimpulso mecánico de retroceso que recorre todo el cuerpo verticalmente.",
+        "Las celdas de carga de alta sensibilidad de las básculas avanzadas (como Withings Body Smart/Comp o Xiaomi S400 en frecuencia cardíaca) detectan esas microoscilaciones de fuerza —del orden de apenas unos gramos rítmicos— transmitidas a través de tus plantas de los pies. Un filtro digital separa el temblor postural normal del patrón periódico cardíaco para calcular los latidos por minuto (lpm)."
+      ],
+      "bullets": [
+        "El pulso en báscula se mide de pie (ortostatismo), por lo que suele ser 8–15 lpm más alto que tu pulso tumbado en cama o sentado.",
+        "Para que la lectura funcione, debes permanecer completamente inmóvil y sin hablar durante unos 10–15 segundos."
+      ]
+    },
+    {
+      "id": "que-es-velocidad-de-onda-del-pulso-pwv",
+      "heading": "Qué es la Velocidad de Onda del Pulso (PWV) y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "Mientras la frecuencia cardíaca solo indica cuántas veces late el corazón por minuto, la Velocidad de Onda del Pulso (Pulse Wave Velocity o PWV, medida en metros por segundo) evalúa la elasticidad de tus arterias.",
+        "Cuando el corazón bombea, genera una onda de presión que viaja por las paredes arteriales mucho más rápido que el propio flujo sanguíneo. En arterias jóvenes y elásticas, las paredes se expanden ligeramente y amortiguan la onda (PWV baja, en torno a 5–7 m/s). Cuando las arterias se vuelven más rígidas por el envejecimiento, la hipertensión o el sedentarismo, la onda viaja mucho más rápido (PWV alta, > 9–10 m/s), obligando al corazón a trabajar contra mayor resistencia."
+      ],
+      "table": {
+        "caption": "Interpretación orientativa de la Velocidad de Onda del Pulso (PWV) en adultos",
+        "headers": [
+          "PWV estimada (m/s)",
+          "Estado arterial orientativo",
+          "Significado práctico"
+        ],
+        "rows": [
+          [
+            "< 6,5 m/s",
+            "Óptimo / Arterias elásticas",
+            "Habitual en adultos jóvenes y personas con buena salud aeróbica"
+          ],
+          [
+            "6,5 – 8,5 m/s",
+            "Rango normal según edad",
+            "Rigidez arterial moderada esperada en mediana edad"
+          ],
+          [
+            "8,5 – 10,0 m/s",
+            "Límite alto / Edad vascular elevada",
+            "Conviene vigilar tensión arterial, estrés y ejercicio aeróbico"
+          ],
+          [
+            "> 10,0 m/s",
+            "Rigidez arterial marcada",
+            "Recomendable evaluación médica y control de presión arterial"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcula-la-bascula-el-tiempo-de-transito",
+      "heading": "Cómo mide la báscula ese tiempo en milisegundos",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular una velocidad (distancia / tiempo), la báscula necesita dos referencias temporales: el instante exacto en que el corazón eyecta la sangre y el instante en que la onda de pulso llega a los vasos sanguíneos de los pies.",
+        "El momento de eyección en la aorta lo obtiene mediante el pico de la señal de balistocardiografía (fuerza mecánica vertical). El momento de llegada a los pies lo detecta mediante pletismografía por impedancia (variaciones rítmicas de conductividad eléctrica en las plantas al llenarse los capilares). Dividiendo tu estatura aproximada (distancia corazón-pies) entre ese retardo en milisegundos, obtiene la PWV."
+      ],
+      "callout": {
+        "label": "Edad Vascular vs PWV",
+        "text": "Para hacer el dato más comprensible, marcas como Withings traducen la PWV a 'Edad Vascular', comparando tu rigidez arterial frente a tablas estadísticas de población sana de distintas edades."
+      }
+    },
+    {
+      "id": "precision-y-factores-que-alteran-la-lectura",
+      "heading": "Limitaciones reales y factores que distorsionan la medición",
+      "level": 2,
+      "paragraphs": [
+        "Medir una onda arterial desde los pies es tecnológicamente brillante, pero mucho más sensible al ruido que medir el peso. Si tienes temblor muscular tras entrenar piernas, si acabas de tomar café o si te mueves para mirar la pantalla, la báscula abortará la lectura o arrojará un pulso erróneo.",
+        "Además, las básculas domésticas no miden la PWV carótida-femoral directa (el estándar de oro clínico con ecografía o tonometría), sino una estimación periférica. Por ello, nunca sustituyen a un tensiómetro validado ni a una revisión cardiológica."
+      ]
+    },
+    {
+      "id": "como-mejorar-tu-rigidez-arterial",
+      "heading": "Hábitos que mejoran la velocidad de onda del pulso",
+      "level": 2,
+      "paragraphs": [
+        "La rigidez arterial funcional responde bien a cambios en el estilo de vida. El ejercicio aeróbico regular (caminar rápido, ciclismo, natación o carrera suave 150–300 minutos a la semana) mejora la función endotelial y la liberación de óxido nítrico, ayudando a relajar y flexibilizar la pared arterial.",
+        "Controlar la presión arterial, reducir el exceso de sodio, dejar el tabaco y mantener un descanso nocturno adecuado suelen reflejarse en descensos progresivos de la PWV en las gráficas de 3 a 6 meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena pagar más por una báscula con PWV y pulso?",
+    "paragraphs": [
+      "Si ya tienes un reloj deportivo o pulsera de actividad que registra tu frecuencia cardíaca las 24 horas (incluso tumbado al despertar, que es un dato más fiable que el pulso de pie), pagar un sobreprecio solo por ver las pulsaciones en la báscula no aporta demasiado valor.",
+      "Sin embargo, si no usas reloj inteligente o tienes antecedentes familiares de hipertensión y quieres vigilar tu edad vascular de forma pasiva cada mañana en el baño, modelos como la Withings Body Comp ofrecen un seguimiento cardiovascular único en el mercado doméstico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula marca 80 lpm cuando mi reloj dice 62 lpm?",
+      "answer": "Es completamente normal: el reloj mide tu frecuencia cardíaca en reposo sentado o tumbado, mientras que en la báscula estás de pie. Al ponerte erguido, el sistema nervioso eleva el pulso entre 10 y 15 latidos por minuto para mantener la presión sanguínea hacia el cerebro."
+    },
+    {
+      "question": "¿La medición de onda de pulso funciona si tengo marcapasos?",
+      "answer": "No debe usarse. Aunque la detección mecánica por balistocardiografía es pasiva, la parte de pletismografía por impedancia envía una microcorriente eléctrica igual que el análisis de grasa corporal, por lo que está contraindicada en personas con marcapasos."
+    },
+    {
+      "question": "¿Cuánto tarda una báscula en medir la velocidad de onda del pulso?",
+      "answer": "Mientras el peso tarda 2 segundos y la grasa corporal unos 5 segundos, la captura de pulso y PWV requiere permanecer quieto sobre los electrodos entre 15 y 25 segundos para promediar varios latidos cardíacos limpios."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

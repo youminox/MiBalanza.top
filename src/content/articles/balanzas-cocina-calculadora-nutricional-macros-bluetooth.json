@@ -1,0 +1,264 @@
+{
+  "id": 219,
+  "slug": "balanzas-cocina-calculadora-nutricional-macros-bluetooth",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Balanzas de Cocina con Calculadora Nutricional y Macros",
+  "metaDescription": "Comparamos las mejores básculas de alimentos inteligentes en Amazon para contar calorías, proteínas y carbohidratos sin cálculos manuales.",
+  "primaryKeyword": "balanzas de cocina con calculadora nutricional y macros",
+  "secondaryKeywords": [
+    "bascula alimentos calorias bluetooth",
+    "bascula cocina dieta fitness keto",
+    "bascula macros app"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity Smart Nutrition ESN00",
+    "Cecotec Cook Control 10400",
+    "Greater Goods Nourish",
+    "Renpho Smart Food Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Nutricional Inteligente",
+    "maxCapacity": "5 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Uso doméstico / Seguimiento de macros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "8 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores balanzas de cocina con calculadora nutricional y macros combinan células de carga de 1 g hasta 5 kg con conectividad Bluetooth o bases de datos internas para traducir los gramos en calorías, proteínas, grasas y carbohidratos al instante. La Etekcity Smart Nutrition ESN00 y la Renpho Smart Food Scale destacan por sus apps con escáner de códigos de barras, mientras que la Cecotec Cook Control 10400 y la Greater Goods Nourish funcionan sin depender del móvil.",
+  "comparisonTable": {
+    "caption": "Comparativa de las 4 mejores balanzas nutricionales de cocina en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Conectividad / App",
+      "Base de datos",
+      "Material plato"
+    ],
+    "rows": [
+      [
+        "Etekcity Smart Nutrition ESN00",
+        "5 kg / 1 g",
+        "Bluetooth (App VeSync)",
+        "Nutritionix + escáner barras",
+        "Acero inoxidable 304"
+      ],
+      [
+        "Renpho Smart Food Scale",
+        "5 kg / 1 g",
+        "Bluetooth (Renpho Health)",
+        "USDA + MyFitnessPal / Apple",
+        "Acero inoxidable / vidrio"
+      ],
+      [
+        "Cecotec Cook Control 10400",
+        "5 kg / 1 g",
+        "Sin app (autónoma)",
+        "999 códigos en memoria",
+        "Acero inoxidable"
+      ],
+      [
+        "Greater Goods Nourish",
+        "5 kg / 1 g",
+        "Sin app (autónoma)",
+        "2,000 códigos + 99 propios",
+        "Vidrio templado liso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity Smart Nutrition ESN00 Balanza Bluetooth",
+      "badge": "Mejor Calidad-Precio con App",
+      "bestFor": "Dieta cetogénica, déficit calórico y registro rápido con código de barras",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "20 × 16 cm",
+      "powerOrConnectivity": "Bluetooth 4.0 · VeSync · 3× AAA",
+      "priceRange": "26–34 €/$",
+      "keySpecs": [
+        "Cálculo en vivo de calorías y 19 nutrientes en VeSync",
+        "Desglose automático de carbohidratos netos para dieta keto",
+        "Escáner de códigos de barras integrado en la app",
+        "Sincronización con Apple Salud y Fitbit"
+      ],
+      "pros": [
+        "Plataforma amplia de acero inoxidable 304 fácil de limpiar",
+        "Lectura rápida y estable a partir de 3 g",
+        "Excelente integración si ya usas básculas de baño Etekcity en VeSync"
+      ],
+      "cons": [
+        "Requiere crear entradas personalizadas para marcas locales no listadas",
+        "Sin enlace directo nativo con MyFitnessPal"
+      ],
+      "analysis": "La Etekcity Smart Nutrition ESN00 lidera nuestra comparativa porque resuelve la mayor fricción de cualquier dieta: no tener que teclear manualmente cuántos gramos pesó cada ingrediente en otra aplicación. Conecta por Bluetooth con VeSync en menos de dos segundos, calcula carbohidratos netos al instante y permite escanear envases con la cámara del teléfono. Su hardware mantiene la precisión de 1 g habitual de la marca y funciona también de forma autónoma sin abrir el móvil.",
+      "queryES": "Etekcity Smart Nutrition ESN00",
+      "queryUS": "Etekcity Smart Nutrition ESN00"
+    },
+    {
+      "name": "Renpho Smart Food Scale (Balanza Nutricional Bluetooth)",
+      "badge": "Mejor Integración con Apps Fitness",
+      "bestFor": "Usuarios del ecosistema Renpho y seguidores de macros diarios",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "19 × 16.5 cm",
+      "powerOrConnectivity": "Bluetooth · Renpho Health · 3× AAA / USB-C",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Base de datos USDA amplia con registro de comidas",
+        "Temporizador integrado útil también para café o infusiones",
+        "Cálculo de 23 valores nutricionales",
+        "Modo tara y unidades en g, ml, oz y lb:oz"
+      ],
+      "pros": [
+        "Unifica datos de báscula corporal y báscula de cocina en una sola app",
+        "Botón de temporizador integrado muy práctico en cocina",
+        "Precio muy competitivo en Amazon"
+      ],
+      "cons": [
+        "Base de datos más enfocada a alimentos genéricos en inglés/español neutro",
+        "Superficie algo más compacta para platos muy anchos"
+      ],
+      "analysis": "Si ya te pesas cada mañana en una báscula inteligente Renpho, la Renpho Smart Food Scale es su compañera natural. Centraliza en la misma aplicación tu ingesta de macros y tu gasto o evolución de peso corporal. Su precisión al gramo es consistente y añade un temporizador en el frontal que resulta muy cómodo al cocinar pasta o preparar café.",
+      "queryES": "Renpho bascula cocina nutricional",
+      "queryUS": "Renpho smart food scale"
+    },
+    {
+      "name": "Cecotec Cook Control 10400 Nutrition",
+      "badge": "Mejor Autónoma Sin Móvil (España)",
+      "bestFor": "Quienes no quieren usar smartphone ni apps en la cocina",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "22 × 16 cm",
+      "powerOrConnectivity": "Sin Bluetooth · 999 códigos en memoria",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Memoria interna con 999 ingredientes comunes",
+        "Muestra kcal, proteínas, grasas, carbohidratos, fibra y sodio",
+        "Plataforma de acero inoxidable de fácil limpieza",
+        "Función TARE y conversión a mililitros"
+      ],
+      "pros": [
+        "Cero dependencia de Bluetooth, cuentas o actualizaciones",
+        "Pantalla clara con desglose simultáneo de varios nutrientes"
+      ],
+      "cons": [
+        "Introducir códigos numéricos manualmente lleva más tiempo que usar un escáner",
+        "No guarda historial diario ni semanal de comidas"
+      ],
+      "analysis": "La Cecotec Cook Control 10400 es una solución práctica para personas que prefieren mantener el móvil fuera de la encimera. Permite consultar al instante las calorías y macros de un filete o una pieza de fruta tecleando su código de tres cifras, aunque carece de diario acumulativo.",
+      "queryES": "Cecotec Cook Control 10400",
+      "queryUS": "Cecotec Cook Control 10400"
+    },
+    {
+      "name": "Greater Goods Nourish Digital Food Scale",
+      "badge": "Mejor Autónoma en EE. UU. / Latam",
+      "bestFor": "Control rápido de porciones sin app con base de datos amplia",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "21.5 × 15.8 cm",
+      "powerOrConnectivity": "Sin Bluetooth · 2,000 códigos",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "2,000 alimentos precargados más 99 ranuras personalizables",
+        "Superficie lisa de cristal templado sin ranuras",
+        "Display retroiluminado de alto contraste",
+        "División de 1 g hasta 5,000 g"
+      ],
+      "pros": [
+        "Permite guardar tus propias recetas o marcas habituales en memoria",
+        "Cristal liso muy fácil de limpiar tras pesar"
+      ],
+      "cons": [
+        "Sin sincronización con Apple Health o Google Fit",
+        "Interfaz en inglés"
+      ],
+      "analysis": "La Greater Goods Nourish duplica la memoria de las balanzas autónomas estándar (2,000 códigos) y permite programar 99 alimentos propios. Es muy apreciada en Amazon US por su cristal fácil de limpiar, aunque frente a Etekcity o Renpho pierde la comodidad del escáner de barras.",
+      "queryES": "Greater Goods Nourish bascula",
+      "queryUS": "Greater Goods Nourish food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bluetooth-vs-memoria-interna",
+      "heading": "Balanzas Bluetooth con app vs balanzas autónomas con códigos internos",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar una balanza nutricional te encontrarás con dos filosofías de diseño completamente distintas. Las balanzas autónomas (como Cecotec Cook Control 10400 o Greater Goods Nourish) guardan cientos o miles de alimentos en un chip interno y muestran las calorías directamente en su LCD tras teclear un código numérico.",
+        "Las balanzas inteligentes Bluetooth (como Etekcity ESN00 o Renpho Smart Food Scale) trasladan la inteligencia al teléfono móvil. Aunque exigen tener el smartphone cerca al emplatar, permiten buscar por texto, escanear el código de barras de cualquier producto del supermercado y sumar automáticamente todas las comidas del día en un diario calórico."
+      ],
+      "bullets": [
+        "Si cuentas macros diarios para hipertrofia, definición o diabetes, una balanza Bluetooth ahorra muchísimo tiempo.",
+        "Si solo quieres saber cuántas calorías tiene una ración puntual sin llevar el móvil a la cocina, una autónoma es más directa."
+      ]
+    },
+    {
+      "id": "precision-1g-densidad-calorica",
+      "heading": "Por qué importa la precisión al 1 g en grasas, frutos secos y keto",
+      "level": 2,
+      "paragraphs": [
+        "Un alimento proteico magro aporta unas 4 kcal por gramo, pero las grasas puras (aceite de oliva, mantequilla, aguacate, nueces) alcanzan las 9 kcal por gramo. Una balanza lenta o imprecisa que redondea en saltos de 5 g introduce errores de hasta 45 kcal en una sola cucharada de aceite o crema de cacahuete.",
+        "Todas las opciones seleccionadas trabajan con división de 1 g y cuatro sensores extensiométricos. Aun así, en pesos muy bajos (por debajo de 5 g) las células de carga de 5 kg tienen menor sensibilidad inicial; para medir 3 g de aceite, es mejor apoyar la botella entera, pulsar TARE y verter hasta leer -3 g."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Pesa siempre los alimentos en su estado original antes de cocinarlos (arroz crudo, pollo crudo, avena seca) siempre que sea posible. Cocinar añade o evapora agua sin cambiar las calorías reales, lo que altera los cálculos por cada 100 g."
+      }
+    },
+    {
+      "id": "escaneo-barras-y-carbohidratos-netos",
+      "heading": "Escáner de códigos de barras, carbohidratos netos y recetas compuestas",
+      "level": 2,
+      "paragraphs": [
+        "Una función clave en las apps modernas como VeSync y Renpho Health es el cálculo automático de carbohidratos netos (carbohidratos totales menos fibra dietética), fundamental en protocolos cetogénicos y en el ajuste de unidades de insulina en diabetes tipo 1.",
+        "Además, el escáner de códigos de barras evita tener que buscar manualmente yogures, panes proteicos o salsas envasadas: apuntas con la cámara, apoyas el plato, taras y sirves la porción deseada mientras la app actualiza el porcentaje de tu objetivo diario."
+      ]
+    },
+    {
+      "id": "alimentos-crudos-vs-cocinados-al-registrar-macros",
+      "heading": "Error clásico en apps nutricionales: pesar en crudo frente a cocinado",
+      "level": 2,
+      "paragraphs": [
+        "La conectividad Bluetooth acelera enormemente el registro de macronutrientes, pero el resultado calórico solo será exacto si seleccionas en la app el estado correcto del alimento. Por ejemplo, 100 g de arroz o pasta en seco absorben agua hasta pesar 250–300 g tras cocer, mientras que 150 g de pechuga de pollo cruda pierden agua y bajan a unos 110–115 g a la plancha.",
+        "Siempre que sea posible, pesa los ingredientes en crudo sobre la balanza Bluetooth antes de cocinar, o asegúrate de elegir la entrada específica cocido/a la plancha dentro de la base de datos de tu aplicación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu balanza nutricional según tu dieta y rutina",
+    "paragraphs": [
+      "Elige la Etekcity Smart Nutrition ESN00 si buscas la mejor experiencia general con app, escáner de códigos de barras y plataforma de acero inoxidable amplia para platos grandes. Opta por la Renpho Smart Food Scale si ya utilizas la app Renpho Health con tu báscula de baño.",
+      "Si prefieres cero pantallas móviles mientras cocinas y solo quieres consultar nutrientes puntuales sobre la encimera, quédate con la Cecotec Cook Control 10400 en Europa o la Greater Goods Nourish en América."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una balanza nutricional Bluetooth como balanza de cocina normal sin el móvil?",
+      "answer": "Sí. Tanto la Etekcity ESN00 como la Renpho Smart Food Scale funcionan de forma autónoma para pesar ingredientes al gramo y tarar recipientes en su propia pantalla LCD sin necesidad de abrir la aplicación."
+    },
+    {
+      "question": "¿Qué base de datos es más fiable para productos españoles o latinoamericanos?",
+      "answer": "Las apps como VeSync y Renpho usan bases USDA/Nutritionix muy buenas en genéricos (pollo, arroz, huevos, fruta), pero en marcas blancas locales conviene escanear el código de barras o introducir la etiqueta nutricional una sola vez para guardarla."
+    },
+    {
+      "question": "¿Miden también líquidos en mililitros además de gramos?",
+      "answer": "Sí, todas incluyen conversión a mililitros (ml) y onzas líquidas (fl oz). Recuerda que 1 g equivale a 1 ml en agua, pero en aceites o leche la densidad cambia ligeramente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

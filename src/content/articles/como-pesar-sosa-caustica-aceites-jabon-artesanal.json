@@ -1,0 +1,176 @@
+{
+  "id": 280,
+  "slug": "como-pesar-sosa-caustica-aceites-jabon-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Pesar Sosa Cáustica y Aceites para Jabón Artesanal",
+  "metaDescription": "Por qué la saponificación en frío exige precisión de 0.1 g a 1 g, cómo proteger el plato de tu balanza frente a la lejía (NaOH) y cálculo de sobreengrasado.",
+  "primaryKeyword": "como pesar sosa caustica para jabon artesanal",
+  "secondaryKeywords": [
+    "como pesar sosa caustica para jabon artesanal",
+    "como pesar sosa caustica para jabon artesanal guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Etekcity EK6015"
+  ],
+  "scaleSpecBadge": {
+    "category": "Jabonería Artesanal y Cosmética",
+    "maxCapacity": "500 g – 2000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Seguridad con NaOH · Saponificación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1156,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la elaboración de jabón artesanal por saponificación en frío, la sosa cáustica (NaOH) nunca se mide en cucharadas ni por volumen: debe pesarse exactamente en gramos con una balanza de 0.1 g (especialmente en lotes pequeños de menos de 1 kg) para no dejar sosa libre cáustica en la pastilla. Protege siempre el plato con film transparente o bandeja de polipropileno, pesa la sosa en un recipiente aparte de los aceites y respeta un sobreengrasado seguro del 5 % al 8 %.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Balanza Digital 2000 g × 0.1 g con Alfombrilla Protectora",
+      "badge": "Precisión Segura para Sosa (NaOH)",
+      "bestFor": "Pesar tanto las perlas de sosa cáustica al 0.1 g como los aceites vegetales y aceites esenciales en lotes artesanales",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "13 × 13 cm",
+      "powerOrConnectivity": "USB-C o pilas AAA",
+      "priceRange": "18–35 €/$",
+      "keySpecs": [
+        "Resolución de 0.1 g que elimina el riesgo de exceso de sosa en lotes pequeños",
+        "Alfombrilla de silicona desmontable fácil de enjuagar",
+        "Capacidad de 2 kg apta para ollas de aceite medianas"
+      ],
+      "pros": [
+        "Mucho más segura que una báscula de cocina de 1 g al pesar 50–100 g de NaOH",
+        "Fácil de proteger cubriendo el plato con film de cocina"
+      ],
+      "cons": [
+        "Nunca dejes caer perlas de sosa directamente sobre el metal sin recipiente"
+      ],
+      "analysis": "En lotes de 500 g de jabón donde se utilizan unos 65 g de sosa cáustica, un error de ±2 gramos en una báscula de cocina imprecisa puede volver irritante la pastilla. Una balanza de 0.1 g aporta un margen de seguridad enorme en jabonería artesanal.",
+      "queryES": "balanza precision 2000g 0.1g digital",
+      "queryUS": "digital scale 2000g 0.1g soap making"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-precision-en-saponificacion",
+      "heading": "Por qué un error de pocos gramos en la sosa arruina el jabón",
+      "level": 2,
+      "paragraphs": [
+        "La fabricación de jabón es una reacción química estequiométrica exacta entre ácidos grasos (aceite de oliva, coco, manteca de karité) y un álcali fuerte: el hidróxido de sodio (sosa cáustica, NaOH). Cada aceite tiene un índice de saponificación distinto (por ejemplo, el aceite de coco consume bastante más sosa por gramo que el aceite de oliva).",
+        "Si pesas menos sosa de la necesaria, el jabón queda blando y excesivamente graso. Pero el peligro real es el contrario: si tu báscula redondea mal y añades sosa de más superando el margen de sobreengrasado, quedará sosa libre sin reaccionar en el jabón terminado, provocando irritación o quemaduras químicas en la piel."
+      ],
+      "table": {
+        "caption": "Impacto del error de pesaje según el tamaño del lote de jabón",
+        "headers": [
+          "Tamaño del Lote (Aceites)",
+          "Sosa Aprox. (NaOH)",
+          "Resolución Recomendada",
+          "Riesgo con Báscula Imprecisa (1 g)"
+        ],
+        "rows": [
+          [
+            "300 g (lote de prueba)",
+            "~40 g",
+            "0.1 g obligatorio",
+            "Alto (error de ±2 g equivale al 5 %)"
+          ],
+          [
+            "500 g – 1000 g",
+            "65 – 135 g",
+            "0.1 g recomendado",
+            "Medio (conviene comprobar calibración)"
+          ],
+          [
+            "2000 g – 5000 g",
+            "270 – 680 g",
+            "0.1 g o 1 g verificado",
+            "Bajo si la báscula de 1 g está calibrada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-proteger-balanza-frente-a-lejia-naoh",
+      "heading": "Cómo proteger tu balanza frente a la corrosión de la sosa cáustica",
+      "level": 2,
+      "paragraphs": [
+        "La sosa cáustica es altamente higroscópica (absorbe humedad del aire formando gotitas corrosivas) y ataca químicamente al aluminio, el cristal en contacto prolongado y los plásticos de las carcasas. Si caen dos perlas de NaOH entre las rendijas de los botones de tu báscula, corroerán la placa electrónica en pocos días.",
+        "Antes de empezar tu sesión de jabonería, envuelve la báscula completa en film transparente de cocina bien tensado (dejando visibles los números) o colócale una bolsa tipo zip fina. Al terminar, retira el plástico y tíralo de forma segura: la balanza quedará intacta."
+      ],
+      "callout": {
+        "label": "Seguridad Química Obligatoria",
+        "text": "Pesa siempre la sosa cáustica en un vaso separado de polipropileno (PP, símbolo de reciclaje #5) o acero inoxidable —nunca aluminio ni vidrio fino que pueda estallar por choque térmico— y vierte SIEMPRE la sosa sobre el agua fría, nunca al revés."
+      }
+    },
+    {
+      "id": "sobreengrasado-como-colchon-de-seguridad",
+      "heading": "El sobreengrasado (5 % – 8 %): tu colchón de seguridad frente al error de báscula",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras profesionales de saponificación (como Mendrulandia o SoapCalc) aplican por defecto un 'sobreengrasado' del 5 % al 8 %. Esto significa que reducen intencionadamente la cantidad de sosa entre un 5 % y un 8 % respecto al punto estequiométrico exacto.",
+        "Ese margen cumple una doble función: deja aceites libres nutritivos que hidratan la piel y, al mismo tiempo, absorbe pequeñas tolerancias de pureza de la sosa (habitualmente 98–99 %) o décimas de gramo de desviación de la báscula."
+      ]
+    },
+    {
+      "id": "orden-correcto-de-pesaje-aceites-y-esencias",
+      "heading": "Orden práctico de pesaje: agua, sosa, mantecas, aceites y esenciales",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre en mesa despejada con guantes de nitrilo y gafas de protección. Empieza pesando el agua destilada en una jarra de PP resistente al calor y apártala. En otro vaso seco, pesa las perlas de sosa al 0.1 g (si te pasas por 0.5 g, retira unas pocas perlas con una cuchara de acero exclusiva para jabón).",
+        "Después, pesa las mantecas sólidas y aceites líquidos directamente en tu olla de acero inoxidable usando la función TARE entre cada aceite. Por último, pesa los aceites esenciales o fragancias en un vasito de vidrio separado (nunca en plástico, porque los aceites esenciales lo disuelven)."
+      ],
+      "bullets": [
+        "No reutilices nunca la misma báscula o recipientes sin limpiar rigurosamente si también pesas alimentos.",
+        "Pesa el agua y la sosa lejos de corrientes de aire para que el polvo de NaOH no vuele.",
+        "Verifica la pureza de tu sosa (debe ser 98–100 % NaOH, sin aditivos desatascadores)."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-calibracion-para-jaboneria",
+      "heading": "Comprobación rápida de la báscula antes de cada lote",
+      "level": 2,
+      "paragraphs": [
+        "Antes de formular un lote nuevo, apoya una moneda de 1 euro (7.50 g) o una pesa patrón de 100 g para confirmar que tu balanza no tiene deriva por pilas débiles. Cambiar las pilas a tiempo evita que la báscula se apague justo cuando estás añadiendo el aceite de oliva y pierdas la cuenta acumulada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir para hacer jabón artesanal en casa",
+    "paragraphs": [
+      "Si haces lotes pequeños de 500 g a 1.5 kg de jabón, una balanza de 2000 g × 0.1 g es la mejor inversión porque te permite pesar con total seguridad tanto los 65 g de sosa como los aceites esenciales de 15 g.",
+      "Si produces lotes grandes de 3 a 5 kg, combina una báscula de cocina robusta de 5 kg (1 g) para la olla de aceites con una balanza auxiliar de 0.1 g dedicada exclusivamente a la sosa cáustica, colorantes y esencias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una báscula de cocina de 1 gramo para hacer jabón artesanal?",
+      "answer": "Sirve para lotes grandes de más de 1.5 kg de aceites siempre que mantengas un sobreengrasado mínimo del 8 %. Para lotes pequeños de 300 a 800 g es mucho más seguro utilizar una balanza con división de 0.1 gramos."
+    },
+    {
+      "question": "¿Puedo pesar la sosa cáustica directamente sobre el plato de acero de la balanza?",
+      "answer": "No. Pesa la sosa siempre dentro de un vaso de plástico polipropileno (#5) o acero inoxidable previamente tarado, y cubre la báscula con film transparente para proteger los botones de cualquier grano suelto."
+    },
+    {
+      "question": "¿Los aceites esenciales se pesan en gramos o se cuentan por gotas?",
+      "answer": "En jabonería siempre se pesan en gramos (habitualmente entre el 2 % y el 4 % del peso total de los aceites) sobre una balanza de 0.1 g, ya que el tamaño de las gotas varía muchísimo según la densidad de cada esencia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

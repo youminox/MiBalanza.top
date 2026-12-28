@@ -1,0 +1,185 @@
+{
+  "id": 49,
+  "slug": "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Homologación Metrológica (CE + M / NOM / INACAL): Guía Legal",
+  "metaDescription": "Cuándo exige la ley una balanza comercial verificada en España, México, Perú y Colombia, cómo identificar la etiqueta verde 'M' y qué documentación guardar.",
+  "primaryKeyword": "que es la homologacion metrologica ce m en balanzas comerciales",
+  "secondaryKeywords": [
+    "que es la homologacion metrologica ce m en balanzas comerciales",
+    "que es la homologacion metrologica ce m en balanzas comerciales guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada M"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Legal Comercial",
+    "maxCapacity": "6 kg – 30 kg",
+    "division": "2 g / 5 g / 10 g (Clase III)",
+    "calibrationOrLegal": "Directiva 2014/31/UE (CE + M) / NOM / INACAL"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1072,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La homologación metrológica (marcado CE + M verde en Europa, aprobación NOM en México o verificación INACAL en Perú) es obligatoria por ley siempre que el peso determine el precio de venta al público, el cálculo de tasas, envíos o transacciones comerciales. En Europa, la placa de características debe mostrar el símbolo 'CE', la 'M' junto al año (ej. M26) y el número del organismo notificado.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Comercial Homologada CE + M",
+      "badge": "Cumplimiento Legal Listo",
+      "bestFor": "Fruterías, carnicerías, mercados y tiendas a granel sujetas a inspección",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g (Clase III)",
+      "platformSize": "30 × 23 cm (Acero inox)",
+      "powerOrConnectivity": "Red eléctrica + Batería interna 60 h",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Verificación CE de serie con etiqueta verde 'M' para venta directa",
+        "Doble display retroiluminado (vendedor y comprador)",
+        "Cálculo automático de peso, precio por kg e importe total",
+        "Teclas de memoria PLU y función de cambio a devolver"
+      ],
+      "pros": [
+        "Llega verificada de fábrica y acompañada de Declaración de Conformidad UE",
+        "Batería interna recargable ideal para puestos ambulantes o ferias"
+      ],
+      "cons": [
+        "No incluye impresora de tickets integrada (solo cálculo en pantalla)",
+        "Los precintos metrológicos impiden abrir la carcasa por cuenta propia"
+      ],
+      "analysis": "Muchas balanzas baratas en internet muestran el sello CE de seguridad eléctrica, pero carecen de la verificación metrológica ('M') que exige la Directiva Europea 2014/31/UE para vender al público. La Baxtran BFN llega precintada, con la placa CE + M y la documentación legal lista para colgar junto al mostrador y superar sin sobresaltos cualquier inspección de consumo.",
+      "queryES": "Baxtran BFN balanza comercial homologada CE M",
+      "queryUS": "NTEP legal for trade commercial scale 30lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ce-electrico-y-ce-m-metrologico",
+      "heading": "Por qué el sello 'CE' normal NO autoriza a vender al público",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los malentendidos más costosos al abrir una tienda es asumir que cualquier balanza con el logotipo 'CE' es legal para cobrar a clientes. Ese marcado CE básico únicamente declara que el equipo cumple directivas de seguridad eléctrica y compatibilidad electromagnética, exactamente igual que una tostadora.",
+        "Para transacciones comerciales en la Unión Europea se exige la Verificación CE de Instrumentos de Pesaje de Funcionamiento No Automático (Directiva 2014/31/UE, Clase III). Esta aprobación garantiza que la célula de carga no deriva fuera de los errores máximos permitidos y que el software de pesaje está protegido contra manipulaciones mediante precintos físicos o electrónicos."
+      ]
+    },
+    {
+      "id": "cuando-es-obligatoria-la-homologacion",
+      "heading": "Cuándo es obligatoria por ley y cuándo basta con uso interno",
+      "level": 2,
+      "paragraphs": [
+        "La normativa distingue de forma tajante entre pesaje de control interno y pesaje con repercusión económica o sanitaria. Si pesas harina en el obrador para seguir una receta propia sin cobrar por gramos al cliente, puedes usar una balanza no homologada de uso interno.",
+        "En cambio, la homologación es obligatoria en cuanto el peso mostrado fija un importe, determina una tarifa postal, sirve para envasar productos preembalados que indican peso neto en la etiqueta o se utiliza en farmacias y consultas médicas oficiales."
+      ],
+      "bullets": [
+        "Venta directa al público: fruterías, charcuterías, pescaderías, panaderías a granel, tiendas de té o frutos secos.",
+        "Compraventa de metales preciosos: joyerías y casas de empeño (exigen Clase I o II verificada).",
+        "Logística y paquetería con tarificación por peso exacto al cliente.",
+        "Control de peso en lotes preenvasados con etiqueta de contenido neto."
+      ]
+    },
+    {
+      "id": "equivalencias-espana-mexico-peru-colombia",
+      "heading": "Normativa por países: España (CE + M), México (NOM), Perú (INACAL) y Colombia",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los principios técnicos siguen las recomendaciones internacionales de la OIML (Organización Internacional de Metrología Legal), cada país exige su propio distintivo visible en el equipo y su organismo de control.",
+        "Si importas o compras por internet, asegúrate de que la balanza cuente con la aprobación específica del país donde vas a operar."
+      ],
+      "table": {
+        "caption": "Organismos y distintivos de homologación comercial por país",
+        "headers": [
+          "País / Región",
+          "Norma o Distintivo",
+          "Organismo Supervisor",
+          "Requisito clave en mostrador"
+        ],
+        "rows": [
+          [
+            "España / Unión Europea",
+            "CE + M + Año (ej. M26) + N.º Organismo",
+            "CEM / Consejerías de Industria y Consumo",
+            "Placa visible + Declaración UE + Verificación periódica cada 2 años"
+          ],
+          [
+            "México",
+            "NOM-010-SCFI (aprobación de modelo)",
+            "PROFECO / DGN",
+            "Calcomanía de verificación anual vigente (holograma)"
+          ],
+          [
+            "Perú",
+            "NMP / Verificación Inicial y Periódica",
+            "INACAL",
+            "Certificado de verificación y precinto intacto"
+          ],
+          [
+            "Colombia",
+            "Resolución SIC (Reglamento Técnico)",
+            "Superintendencia de Industria y Comercio (SIC)",
+            "Registro en SIMEL y verificación metrológica periódica"
+          ],
+          [
+            "Estados Unidos",
+            "NTEP (Certificate of Conformance)",
+            "NCWM / Pesos y Medidas estatales",
+            "Etiqueta 'Legal for Trade' + registro estatal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-leer-la-placa-de-caracteristicas",
+      "heading": "Cómo identificar una balanza homologada revisando su placa",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aceptar una balanza comercial, busca la placa metálica o etiqueta indestructible remachada en el lateral o bajo el display. En Europa debe figurar el marcado CE seguido de un rectángulo con la letra 'M' y los dos últimos dígitos del año de fabricación (por ejemplo, CE M26) más un código de cuatro cifras correspondiente al laboratorio notificado.",
+        "También debe indicar la clase de exactitud en un óvalo (normalmente III para comercio general, o II para joyería), la carga máxima (Max), la carga mínima (Min) y el escalón de verificación (e = d). Además, la balanza debe contar con un visor orientado hacia el cliente para que este pueda comprobar el peso en todo momento."
+      ],
+      "callout": {
+        "label": "Aviso Legal",
+        "text": "Una balanza homologada pierde automáticamente su validez legal si rompes el precinto físico o modificas los parámetros de calibración sin la intervención de un verificador autorizado."
+      }
+    },
+    {
+      "id": "verificacion-periodica-y-documentacion",
+      "heading": "Qué documentación guardar y cada cuánto se renueva la verificación",
+      "level": 2,
+      "paragraphs": [
+        "La homologación inicial de fábrica no dura indefinidamente. En España, los instrumentos de pesaje de uso comercial deben pasar una verificación periódica cada dos años (o tras cualquier reparación que rompa el precinto) realizada por un Organismo Autorizado de Verificación Metrológica (OAVM). En México, PROFECO exige la calibración periódica anual con holograma adherido.",
+        "Guarda en una carpeta accesible dentro del local la factura de compra donde conste el número de serie, la Declaración de Conformidad UE (o certificado equivalente) y los boletines de las verificaciones periódicas para mostrarlos de inmediato ante una visita de inspección."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo homologar después una balanza barata comprada sin verificación 'M'?",
+      "answer": "En la práctica no compensa y casi nunca es posible. Para pasar la verificación inicial, el modelo entero debe tener un Certificado de Examen de Tipo aprobado, precintos físicos y software bloqueado. Si la balanza dice 'Solo uso interno', no puede legalizarse para venta al público."
+    },
+    {
+      "question": "¿Necesito balanza homologada si vendo paquetes cerrados por unidad y no al peso?",
+      "answer": "Si vendes productos por unidad fija (por ejemplo, un tarro de mermelada ya etiquetado por el fabricante) sin pesar delante del cliente ni calcular precios por gramo, no necesitas balanza homologada en el mostrador."
+    },
+    {
+      "question": "¿Qué significa 'e = 5 g' en la placa de una balanza comercial?",
+      "answer": "La letra 'e' indica el escalón de verificación legal. En balanzas comerciales Clase III suele coincidir con la división real de pantalla ('d'), marcando el incremento mínimo autorizado para el cálculo del precio al público."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "multas-inspecciones-balanza-no-homologada-tienda"
+  ]
+}

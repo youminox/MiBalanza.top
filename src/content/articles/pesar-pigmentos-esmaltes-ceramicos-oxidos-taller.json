@@ -1,0 +1,237 @@
+{
+  "id": 256,
+  "slug": "pesar-pigmentos-esmaltes-ceramicos-oxidos-taller",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Cómo Pesar Pigmentos, Esmaltes Cerámicos y Óxidos al 0.1 g",
+  "metaDescription": "Guía para ceramistas y artistas: formulación en porcentajes sobre base seca, protección de la balanza frente al polvo mineral y reproducibilidad de color.",
+  "primaryKeyword": "como pesar pigmentos y esmaltes ceramicos en balanza",
+  "secondaryKeywords": [
+    "como pesar pigmentos y esmaltes ceramicos en balanza",
+    "como pesar pigmentos y esmaltes ceramicos en balanza guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "MyWeigh KD-8000",
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Formulación Cerámica · Taller y Bellas Artes",
+    "maxCapacity": "500 g – 8 kg (doble balanza recomendada)",
+    "division": "0,01 g / 0,1 g (óxidos) · 1 g (base seca)",
+    "calibrationOrLegal": "Porcentaje sobre 100 % de base seca"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1260,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En cerámica y formulación de esmaltes, los pigmentos y óxidos metálicos (cobalto, cobre, manganeso) deben pesarse con una balanza de 0,1 g o 0,01 g expresados como porcentaje adicional sobre el 100 % de la base seca (frita, feldespato, sílice y caolín). Un error de apenas 0,5 gramos en óxido de cobalto al hacer una prueba de 100 g altera drásticamente el tono azul tras la cocción.",
+  "comparisonTable": {
+    "caption": "Resolución de balanza recomendada según tipo de lote y material cerámico",
+    "headers": [
+      "Fase / Material",
+      "Tamaño de lote habitual",
+      "División necesaria",
+      "Ejemplo de error si usas 1 g"
+    ],
+    "rows": [
+      [
+        "Pruebas de color (test tiles)",
+        "50 g – 100 g de base seca",
+        "0,01 g o 0,1 g",
+        "0,5 g de óxido de cobalto cambia el tono por completo"
+      ],
+      [
+        "Óxidos colorantes fuertes (Co, Cr, Cu)",
+        "0,2 % al 3 % sobre base",
+        "0,01 g (en lotes <500 g)",
+        "Desviación de color irreproducible entre hornadas"
+      ],
+      [
+        "Base seca en cubo de taller",
+        "1 kg – 5 kg (sílice, nefelina, caolín)",
+        "1 g",
+        "Aceptable (±1 g en 2.000 g es 0,05 %)"
+      ],
+      [
+        "Pigmentos cerámicos encapsulados",
+        "4 % al 10 % sobre base",
+        "0,1 g",
+        "Pérdida de consistencia en esmaltes pastel"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Balanza Base Seca (Cubos 1–8 kg)",
+      "bestFor": "Pesar lotes grandes de fritas, caolín, sílice y engobes en el taller",
+      "capacityMax": "8 kg (8.000 g)",
+      "precisionDivision": "1 g",
+      "platformSize": "17,5 × 17,5 cm",
+      "powerOrConnectivity": "Adaptador AC + Pilas AA",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Protector plástico extraíble sobre display y botones frente a polvo mineral",
+        "Modo porcentaje y capacidad hasta 8 kg",
+        "Autoapagado configurable para no perder la tara mientras tamizas"
+      ],
+      "pros": [
+        "La funda protectora evita que la sílice o el feldespato entren en los botones",
+        "Soporta cubos grandes llenos sin saturar"
+      ],
+      "cons": [
+        "División de 1 g insuficiente para óxidos puros en pruebas pequeñas"
+      ],
+      "analysis": "En un taller de cerámica el polvo mineral flota por todas partes y destruye rápido las básculas convencionales. La MyWeigh KD-8000 incorpora un escudo plástico lavable que protege la electrónica mientras pesas cubos de hasta 8 kg de esmalte base.",
+      "queryES": "MyWeigh KD-8000 bascula taller",
+      "queryUS": "MyWeigh KD-8000 digital scale"
+    },
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Precisión para Óxidos y Pruebas",
+      "bestFor": "Óxido de cobalto, cobre, rutilo y pruebas de esmalte de 100 g",
+      "capacityMax": "20 g (o modelos 500 g / 0,01 g)",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Mini plato con cúpula",
+      "powerOrConnectivity": "2× AAA / USB",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Resolución extrema para décimas y centésimas de gramo",
+        "Incluye pinzas y platillo auxiliar",
+        "Pesa de calibración de 10 g incluida"
+      ],
+      "pros": [
+        "Permite formular lotes de prueba de 50–100 g con total reproducibilidad"
+      ],
+      "cons": [
+        "Capacidad limitada a 20 g (usar con papel de pesaje tarado)"
+      ],
+      "analysis": "Cuando preparas pruebas triaxiales o lineales de 100 g con un 0,25 % de óxido de cobalto (0,25 gramos exactos), una balanza de bolsillo de 0,01 g o 0,001 g como la Smart Weigh GEM20 garantiza que puedas repetir el color exacto meses después en un cubo de 5 kilos.",
+      "queryES": "Smart Weigh GEM20 balanza precision 0.001g",
+      "queryUS": "Smart Weigh GEM20 precision scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-del-100-por-ciento-base-seca",
+      "heading": "La regla del 100 % en cerámica: base seca + aditivos porcentuales",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la cocina tradicional, las recetas de esmaltes cerámicos no suman 100 % contando los colorantes. Primero se formula la base seca (por ejemplo: 40 % nefelina sienita, 30 % sílice, 20 % wollastonita, 10 % caolín EPK = 100 % base).",
+        "Los opacificantes (como el silicato de zirconio al 8 %), agentes de suspensión (bentonita al 2 %) y óxidos o pigmentos (por ejemplo, 0,5 % de óxido de cobalto y 2 % de óxido de hierro rojo) se añaden 'por encima' de ese 100 %. Así, para un lote de prueba de 200 g de base seca, pesarás 1,0 g de cobalto y 4,0 g de hierro."
+      ],
+      "bullets": [
+        "Pesa siempre los ingredientes secos de menor a mayor masa (primero óxidos, luego fritas y feldespatos) o usa dos balanzas distintas.",
+        "Anota siempre si el óxido es negro, rojo o carbonato, ya que su peso molecular y poder tintóreo cambian."
+      ]
+    },
+    {
+      "id": "por-que-tener-dos-balanzas-en-taller",
+      "heading": "Por qué los ceramistas trabajan con dos balanzas (1 g y 0,01 g)",
+      "level": 2,
+      "paragraphs": [
+        "No existe una balanza económica única que pese cubos de 5 kilos de esmalte y al mismo tiempo detecte 0,05 gramos de óxido de cromo. Por eso la configuración estándar en talleres de cerámica combina dos equipos: una balanza robusta de 5 a 10 kg (división 1 g) para la base seca, y una balanza de bolsillo de 200–500 g (división 0,01 g) para pigmentos, óxidos y pruebas pequeñas."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Cuando peses óxidos metálicos tóxicos (cobalto, cromo, níquel, manganeso o bario), usa mascarilla FFP2/N95 y pesa sobre papeles encerados o vasitos desechables tarados para no contaminar el plato metálico."
+      }
+    },
+    {
+      "id": "proteccion-contra-polvo-silice-y-limpieza",
+      "heading": "Cómo proteger la balanza frente al polvo de sílice, caolín y fritas",
+      "level": 2,
+      "paragraphs": [
+        "El polvo cerámico (especialmente la sílice cristalina y los feldespatos) es abrasivo y se cuela por las rendijas debajo del plato, bloqueando la célula de carga o inutilizando los botones táctiles. Dos trucos sencillos multiplican la vida útil de cualquier balanza de taller:",
+        "Primero, cubre toda la balanza con una bolsa transparente tipo zip o film de cocina holgado (sin tensar los bordes del plato para no falsear el peso). Segundo, limpia siempre con brocha seca o aspirador antes de pasar un paño húmedo; si mojas el polvo de arcilla o caolín sobre las juntas, formarás barro seco que pega el plato."
+      ]
+    },
+    {
+      "id": "densidad-y-peso-del-agua-en-esmaltes",
+      "heading": "Pesaje del agua para mantener la densidad (peso específico) constante",
+      "level": 2,
+      "paragraphs": [
+        "Una vez mezclados todos los polvos secos en el cubo, el comportamiento del esmalte al baño o inmersión depende de cuánta agua añadas (habitualmente entre 70 % y 100 % respecto al peso seco, buscando una densidad de 1,42 a 1,48 g/cm³). Pesar el agua en balanza desde el primer día y anotar los gramos exactos permite replicar la misma viscosidad en futuras hornadas, comprobando después con un probeta de 100 ml tarada en tu balanza de 0,1 g."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico de formulación de esmalte celadón (lote de 500 g base)",
+        "headers": [
+          "Material",
+          "% en fórmula",
+          "Gramos para 500 g",
+          "Balanza recomendada"
+        ],
+        "rows": [
+          [
+            "Feldespato potásico",
+            "42 %",
+            "210,0 g",
+            "Balanza 1 g (base seca)"
+          ],
+          [
+            "Sílice (Cuarzo 325)",
+            "28 %",
+            "140,0 g",
+            "Balanza 1 g (base seca)"
+          ],
+          [
+            "Carbonato cálcico + Caolín",
+            "30 % (18+12)",
+            "90,0 g + 60,0 g",
+            "Balanza 1 g (base seca)"
+          ],
+          [
+            "Óxido de hierro rojo (+1,5 %)",
+            "+1,5 % adicional",
+            "7,5 g",
+            "Balanza 0,01 g / 0,1 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reproducibilidad-y-calibracion-taller",
+      "heading": "Calibración periódica para no perder recetas tras meses de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Si pasas meses formulando pruebas hasta dar con el esmalte perfecto y tu balanza de pigmentos estaba desviada un 5 %, cuando compres una nueva o cambies de taller la receta no saldrá igual. Verifica cada trimestre tu balanza de 0,01 g con una pesa patrón M1 de 100 g para garantizar que tus cuadernos de recetas sigan siendo válidos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Equipo mínimo de pesaje para un taller de cerámica",
+    "paragraphs": [
+      "Equipa tu mesa de esmaltes con dos balanzas complementarias: una de gran capacidad con protección contra polvo como la MyWeigh KD-8000 (8 kg / 1 g) para cubos y materias primas base, y una balanza compacta de 0,01 g o 0,001 g (como la Smart Weigh GEM20 o una miligramera de 200 g) para óxidos, pigmentos y pruebas pequeñas.",
+      "Recuerda proteger ambas con fundas transparentes o papel de pesaje y manipular los óxidos colorantes siempre con mascarilla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no me basta una balanza de cocina de 1 gramo para pesar óxidos cerámicos?",
+      "answer": "En pruebas de 100 g de esmalte, un 0,5 % de óxido de cobalto son 0,5 gramos. Una balanza de 1 g redondea hacia 0 g o hacia 1 g, duplicando o anulando el colorante de tu prueba."
+    },
+    {
+      "question": "¿Puedo usar la misma balanza para pesar alimentos y esmaltes cerámicos?",
+      "answer": "Nunca. Muchos componentes de esmaltes (cobalto, bario, manganeso, cobre, cadmio o sílice fina) son tóxicos por ingestión o inhalación. Dedica balanzas exclusivas para el taller."
+    },
+    {
+      "question": "¿Cómo mido la densidad (peso específico) de un esmalte líquido con mi balanza?",
+      "answer": "Coloca una probeta o jeringa de 100 ml vacía sobre una balanza de 0,1 g o 1 g, pulsa TARE, llénala exactamente hasta la marca de 100 ml con el esmalte bien batido y divide los gramos marcados entre 100 (ej. 145 g = 1,45 g/cm³)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

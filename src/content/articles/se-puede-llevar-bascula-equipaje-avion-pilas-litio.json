@@ -1,0 +1,242 @@
+{
+  "id": 76,
+  "slug": "se-puede-llevar-bascula-equipaje-avion-pilas-litio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "¿Se Puede Llevar una Báscula de Equipaje en el Avión? Normativa",
+  "metaDescription": "Reglas IATA y AESA sobre pilas de botón de litio CR2032, pilas alcalinas AAA y modelos dinamo sin baterías en equipaje de mano y maleta facturada.",
+  "primaryKeyword": "se puede llevar bascula de equipaje en el avion cabina o bodega",
+  "secondaryKeywords": [
+    "se puede llevar bascula de equipaje en el avion cabina o bodega",
+    "se puede llevar bascula de equipaje en el avion cabina o bodega guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Beurer LS 20 Eco"
+  ],
+  "scaleSpecBadge": {
+    "category": "Normativa Aeronáutica · Transporte de Básculas",
+    "maxCapacity": "50 kg (uso personal)",
+    "division": "10 g – 50 g",
+    "calibrationOrLegal": "Cumple IATA / AESA / TSA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí, puedes llevar una báscula digital de equipaje en el avión tanto en la maleta de cabina como en el equipaje facturado. La normativa IATA permite transportar dispositivos electrónicos portátiles con pilas alcalinas AAA o pilas botón de litio CR2032 instaladas dentro del aparato (menos de 2 g de litio). Solo si llevas pilas de litio sueltas de repuesto o una báscula con batería recargable USB, debes guardarlas obligatoriamente en el equipaje de mano.",
+  "comparisonTable": {
+    "caption": "Reglas de transporte en avión según el tipo de alimentación de tu pesamaletas",
+    "headers": [
+      "Tipo de batería / báscula",
+      "En equipaje de mano (cabina)",
+      "En maleta facturada (bodega)",
+      "Requisito de seguridad"
+    ],
+    "rows": [
+      [
+        "Pila botón litio CR2032 instalada",
+        "Permitida",
+        "Permitida (dispositivo apagado)",
+        "Contenido de litio ~0,07 g (límite IATA: 2 g)"
+      ],
+      [
+        "Pilas alcalinas AAA / AA",
+        "Permitidas",
+        "Permitidas",
+        "Sin restricciones de litio"
+      ],
+      [
+        "Batería de ion-litio recargable (USB)",
+        "Permitida",
+        "Permitida instalada (mejor en cabina)",
+        "Debe ir protegida contra encendido accidental"
+      ],
+      [
+        "Pilas de litio sueltas de repuesto",
+        "Permitidas (protegidas)",
+        "PROHIBIDAS en bodega",
+        "En blíster original o polos encintados"
+      ],
+      [
+        "Modelo cinético sin pilas (Dinamo)",
+        "Permitida sin restricciones",
+        "Permitida sin restricciones",
+        "Cero baterías ni riesgo térmico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer LS 20 Eco",
+      "badge": "Cero Restricciones en Vuelos",
+      "bestFor": "Viajeros que quieren evitar cualquier pila en controles de seguridad",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "17,3 × 3,5 cm",
+      "powerOrConnectivity": "Generador cinético integrado (sin pilas)",
+      "priceRange": "20–27 €/$",
+      "keySpecs": [
+        "Funciona apretando el gatillo lateral sin baterías ni cables",
+        "Correa resistente con cierre rápido",
+        "Apagado automático tras la medición"
+      ],
+      "pros": [
+        "Nunca genera dudas en escáneres ni se agota en destino",
+        "Libre de mantenimiento durante años"
+      ],
+      "cons": [
+        "Pantalla LCD sin luz de fondo"
+      ],
+      "analysis": "Si quieres olvidarte por completo de normativas de pilas de litio o de llevar repuestos en el neceser, la Beurer LS 20 Eco genera su propia energía con un par de pulsaciones manuales antes de pesar.",
+      "queryES": "Beurer LS 20 Eco bascula equipaje sin pilas",
+      "queryUS": "Beurer LS 20 Eco battery-free luggage scale"
+    },
+    {
+      "name": "Etekcity EL11",
+      "badge": "Estándar con Pila CR2032",
+      "bestFor": "Equipaje de mano o facturado con pantalla retroiluminada",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 cm",
+      "powerOrConnectivity": "1× pila botón CR2032",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Pila CR2032 instalada de consumo mínimo (~0,07 g litio)",
+        "Correa de nailon no punzante",
+        "Pantalla retroiluminada y diseño compacto"
+      ],
+      "pros": [
+        "Pasa sin problemas por arcos de seguridad AESA, TSA e IATA",
+        "Muy ligera para llevar en el bolso de mano"
+      ],
+      "cons": [
+        "Si llevas una CR2032 de repuesto, métela en cabina en su blíster"
+      ],
+      "analysis": "La Etekcity EL11 utiliza una única pila botón CR2032 alojada tras un tornillo o tapa trasera, cumpliendo sobradamente los límites aeronáuticos internacionales para volar tanto en cabina como en bodega.",
+      "queryES": "Etekcity EL11 bascula equipaje 50 kg",
+      "queryUS": "Etekcity EL11 luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-iata-aesa-tsa-pilas-litio",
+      "heading": "Qué dice exactamente la normativa IATA, AESA y TSA sobre baterías",
+      "level": 2,
+      "paragraphs": [
+        "Las restricciones aéreas para dispositivos electrónicos pequeños no prohíben las básculas de equipaje, sino las baterías de litio sueltas en la bodega del avión por riesgo de cortocircuito e incendio no atendido. Según las instrucciones técnicas de la IATA (aplicadas por AESA en Europa, TSA en Estados Unidos y aerolíneas latinoamericanas), una pila de botón CR2032 contiene alrededor de 0,07 gramos de litio metálico, muy por debajo del límite permitido de 2 gramos por pila.",
+        "Cuando esa pila está instalada dentro del compartimento de la báscula, se considera 'batería contenida en equipo' y puede viajar tanto en el equipaje de mano como en la maleta facturada. Lo único que debes evitar es meter pilas de botón o baterías de litio recargables sueltas dentro de la maleta que va a bodega."
+      ],
+      "bullets": [
+        "Pila instalada dentro de la báscula: permitida en cabina y en bodega.",
+        "Pila de repuesto suelta: siempre en el equipaje de mano y protegida en su envase original.",
+        "Modelos con batería recargable USB (ion-litio): preferiblemente siempre en cabina."
+      ]
+    },
+    {
+      "id": "cabina-vs-bodega-donde-llevarla",
+      "heading": "¿Es mejor llevar el pesamaletas en la maleta de mano o en la facturada?",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista práctico, conviene llevar la báscula en el equipaje de mano o en un bolsillo accesible de la mochila. Primero, porque si al llegar al mostrador de facturación tu maleta grande marca 23,8 kg y tienes que pasar un par de chaquetas al bolso de cabina, podrás volver a pesar ambos bultos al instante.",
+        "Segundo, porque en el improbable caso de que tu maleta facturada se retrase o extravíe, conservarás tu báscula contigo. Además, al llevarla en cabina evitas golpes bruscos en la cinta de equipajes que podrían descalibrar o dañar la célula de carga."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu báscula de equipaje tiene gancho metálico abierto en lugar de correa de nailon, guárdala dentro de una funda o envuelta en ropa en el equipaje de mano para que el gancho no sea confundido con un objeto punzante en el escáner."
+      }
+    },
+    {
+      "id": "modelos-gancho-vs-correa-en-control-seguridad",
+      "heading": "Controles de seguridad: correa textil vs. gancho metálico",
+      "level": 2,
+      "paragraphs": [
+        "En los arcos de rayos X de los aeropuertos europeos y estadounidenses, los agentes revisan objetos con puntas metálicas afiladas o herramientas de más de 6 cm. Una báscula moderna con correa de nailon y hebilla plana (como la Etekcity EL11 o la Beurer LS 20 Eco) no presenta ninguna arista cortante y pasa el control dentro de la mochila sin que nadie te pida sacarla.",
+        "En cambio, algunas romanas digitales industriales o básculas de pesca llevan un gancho grueso de acero en S en la parte inferior y una argolla superior. Aunque no están prohibidas explícitamente, su silueta en el escáner puede motivar una inspección manual de la mochila, haciéndote perder unos minutos en la cola."
+      ]
+    },
+    {
+      "id": "basculas-con-cinta-metrica-o-bateria-usb",
+      "heading": "Cuidado con las básculas recargables por USB y las cintas métricas",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez aparecen más básculas portátiles que sustituyen la pila de botón por una batería interna recargable vía USB-C, e incluso modelos que funcionan como powerbank de emergencia. Si tu báscula puede cargar el móvil (powerbank), las aerolíneas prohíben terminantemente facturarla en bodega: debe ir contigo en cabina.",
+        "Respecto a modelos con cinta métrica retráctil integrada (como la Beurer LS 10), la cinta flexible de fibra o metal fino de 1 metro no se considera herramienta peligrosa y está admitida en cabina sin problemas."
+      ],
+      "table": {
+        "caption": "Checklist rápido antes de pasar el control del aeropuerto con tu báscula",
+        "headers": [
+          "Elemento",
+          "Acción recomendada",
+          "Motivo"
+        ],
+        "rows": [
+          [
+            "Pila CR2032 puesta",
+            "Déjala dentro de la báscula",
+            "Cumple normativa IATA (<2 g litio)"
+          ],
+          [
+            "Pila CR2032 de repuesto",
+            "Guárdala en el bolso de cabina",
+            "Prohibido llevar litio suelto en bodega"
+          ],
+          [
+            "Báscula con gancho metálico",
+            "Métela en la maleta facturada o funda",
+            "Evita inspecciones manuales en rayos X"
+          ],
+          [
+            "Báscula con cinta métrica",
+            "Llévala en cabina sin problema",
+            "No excede límites de herramientas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "resumen-viajero-sin-sustos",
+      "heading": "Recomendación final para viajar sin contratiempos",
+      "level": 2,
+      "paragraphs": [
+        "Llevar una báscula portátil de equipaje es completamente legal en vuelos nacionales e internacionales. Elige un modelo con correa textil en lugar de gancho rígido, llévalo en tu mochila de cabina con su pila instalada (o en versión cinética sin pilas) y mantén cualquier pila de botón de repuesto dentro de su blíster en el equipaje de mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pesamaletas elegir si viajas mucho en avión",
+    "paragraphs": [
+      "Si quieres cero preocupaciones en controles de seguridad y cero riesgo de quedarte sin batería en el hotel de vuelta, la Beurer LS 20 Eco sin pilas es la opción más limpia. Si prefieres pantalla retroiluminada y menor peso, una báscula compacta con correa de nailon y una sola pila CR2032 como la Etekcity EL11 cumple todas las normas aéreas internacionales.",
+      "Evita únicamente los modelos con función powerbank si piensas facturarlos en bodega, y recuerda guardar siempre las pilas de repuesto en cabina."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Me quitarán la báscula de maletas en el control de seguridad del aeropuerto?",
+      "answer": "No. Las básculas digitales de equipaje están permitidas en el equipaje de mano. Solo asegúrate de que las pilas de repuesto sueltas vayan en su envase original y, si tiene gancho metálico grande, considera facturarla."
+    },
+    {
+      "question": "¿Puedo facturar en bodega una báscula con pila de botón CR2032?",
+      "answer": "Sí, siempre que la pila esté instalada dentro del compartimento de la báscula y el aparato esté apagado. Lo que está prohibido en bodega son las pilas de litio sueltas fuera del dispositivo."
+    },
+    {
+      "question": "¿Qué pasa si mi báscula usa pilas alcalinas AAA?",
+      "answer": "Las pilas alcalinas AAA o AA no contienen litio y no están sujetas a las restricciones de baterías peligrosas de la IATA; pueden ir tanto en cabina como en equipaje facturado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

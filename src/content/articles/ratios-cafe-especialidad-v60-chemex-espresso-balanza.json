@@ -1,0 +1,209 @@
+{
+  "id": 46,
+  "slug": "ratios-cafe-especialidad-v60-chemex-espresso-balanza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Ratios de Café de Especialidad Explicados (1:2, 1:15, 1:16, 1:17)",
+  "metaDescription": "Tabla completa de gramos de café y agua para espresso, V60, Chemex, AeroPress, prensa francesa y Cold Brew lista para usar sobre tu balanza.",
+  "primaryKeyword": "ratios de cafe de especialidad con balanza",
+  "secondaryKeywords": [
+    "ratios de cafe de especialidad con balanza",
+    "ratios de cafe de especialidad con balanza guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Extracción y Ratios Barista",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g + Temporizador",
+    "calibrationOrLegal": "Pesaje en seco y bebida final"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ratio de café expresa la proporción en peso entre café molido y agua. En espresso el estándar moderno es 1:2 (18 g de café seco para obtener 36 g de bebida líquida en taza); en métodos de filtro como V60 o Chemex oscila entre 1:15 y 1:17 (por ejemplo, 15 g de café y 250 g de agua); y en inmersión concentrada o Cold Brew baja a 1:8 o 1:10.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Estándar para Filtro y Pour-Over",
+      "bestFor": "Preparar V60, Chemex, AeroPress y prensa francesa con control de caudal",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 × 2,6 cm",
+      "powerOrConnectivity": "Batería USB-C (1.600 mAh) · Auto-timer + Flow rate",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Plataforma amplia para jarras Chemex y servidores V60",
+        "Resolución de 0,1 g con lectura fluida al verter agua",
+        "Medidor de caudal en gramos por segundo (g/s)",
+        "Temporizador automático integrado"
+      ],
+      "pros": [
+        "Tamaño ideal para jarras de hasta 1 litro sin tapar los dígitos LED",
+        "Batería USB-C de gran duración y alfombrilla térmica incluida"
+      ],
+      "cons": [
+        "Demasiado grande para bandejas de espresso muy estrechas"
+      ],
+      "analysis": "Para aplicar ratios de filtro (1:15 a 1:17) sin perder el control del vertido, necesitas una plataforma amplia y una respuesta rápida al chorro de la tetera. La Timemore Black Mirror Basic 2 ofrece 0,1 g de precisión, temporizador automático y lectura en tiempo real de gramos por segundo para mantener vertidos constantes.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula cafe",
+      "queryUS": "TIMEMORE Black Mirror Basic 2 coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-se-lee-un-ratio-de-cafe",
+      "heading": "Cómo se lee un ratio de café (y la diferencia clave entre filtro y espresso)",
+      "level": 2,
+      "paragraphs": [
+        "Un ratio como 1:16 significa literalmente 1 parte de café molido por cada 16 partes de agua en gramos. Si utilizas 15 gramos de café, multiplicas 15 × 16 para saber que debes verter 240 gramos de agua caliente sobre el filtro.",
+        "Aquí existe una distinción fundamental entre el café de filtro y el espresso. En métodos de filtro (V60, Chemex, Kalita, prensa francesa), el segundo número representa el peso del agua que viertes. En espresso, en cambio, el segundo número (por ejemplo, 1:2) representa el peso de la bebida líquida final que cae en la taza, no el agua que inyecta la caldera."
+      ]
+    },
+    {
+      "id": "tabla-ratios-por-metodo",
+      "heading": "Tabla maestra de ratios por método de extracción sobre balanza",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla reúne los puntos de partida más equilibrados según la Specialty Coffee Association (SCA) y baristas de competición. Úsalos como base fija y ajusta después según el tueste de tu grano."
+      ],
+      "table": {
+        "caption": "Ratios recomendados y dosis prácticas en gramos para cada método",
+        "headers": [
+          "Método",
+          "Ratio habitual",
+          "Dosis café (1 taza / estándar)",
+          "Agua o bebida objetivo"
+        ],
+        "rows": [
+          [
+            "Espresso (clásico / moderno)",
+            "1:2",
+            "18,0 g en portafiltro",
+            "36,0 g líquido en taza"
+          ],
+          [
+            "Ristretto",
+            "1:1 a 1:1,5",
+            "18,0 g en portafiltro",
+            "18–27 g líquido en taza"
+          ],
+          [
+            "Lungo / Espresso largo",
+            "1:2,5 a 1:3",
+            "18,0 g en portafiltro",
+            "45–54 g líquido en taza"
+          ],
+          [
+            "Hario V60 / Kalita Wave",
+            "1:15 a 1:16,5",
+            "15,0 g (o 20,0 g)",
+            "240–250 g (o 320–330 g) agua"
+          ],
+          [
+            "Chemex",
+            "1:16 a 1:17",
+            "30,0 g (para 2–3 tazas)",
+            "480–510 g agua"
+          ],
+          [
+            "AeroPress (estándar)",
+            "1:14 a 1:16",
+            "15,0 g",
+            "210–240 g agua"
+          ],
+          [
+            "Prensa Francesa",
+            "1:15 a 1:16",
+            "20,0 g",
+            "300–320 g agua"
+          ],
+          [
+            "Cafetera Italiana (Moka)",
+            "1:10 (aprox.)",
+            "15–18 g (cazo lleno)",
+            "150–180 g agua en base"
+          ],
+          [
+            "Cold Brew (concentrado / listo)",
+            "1:8 / 1:12",
+            "60,0 g",
+            "480 g / 720 g agua fría"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-nunca-medir-en-cucharadas",
+      "heading": "Por qué las cucharadas de café engañan tanto según el tueste",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados miden el café con una cuchara medidora de plástico asumiendo que 'una cucharada son 7 gramos'. En realidad, un café de tueste ligero (muy denso y compacto) puede pesar 9,5 gramos en la misma cuchara en la que un café de tueste oscuro y aceitoso apenas llega a 6 gramos.",
+        "Esa diferencia de más del 35 % transforma por completo la intensidad y el equilibrio de la taza. Pesar siempre los granos en una balanza de 0,1 g antes de molerlos garantiza que el ratio sea exacto independientemente del origen o del tueste."
+      ]
+    },
+    {
+      "id": "como-ajustar-el-ratio-al-gusto",
+      "heading": "Cómo ajustar el ratio según el tueste y tu paladar",
+      "level": 2,
+      "paragraphs": [
+        "El ratio es la herramienta más rápida para controlar la concentración (cuerpo) y la extracción sin complicarte con la química del agua. Si un café de filtro en 1:16 te sabe demasiado intenso o amargo, prueba a alargar ligeramente hacia 1:17; si te resulta aguado o falto de dulzor, acorta a 1:15.",
+        "En tuestes claros de especialidad (muy florales y ácidos), suelen funcionar mejor ratios ligeramente más largos (1:16,5 en filtro o 1:2,2 en espresso) para facilitar una extracción completa. En tuestes medios-oscuros tradicionales, los ratios algo más cortos (1:15 en filtro o 1:1,8 en espresso) evitan notas amargas finales."
+      ],
+      "callout": {
+        "label": "Consejo de Barista",
+        "text": "Cambia solo una variable cada vez. Si modificas el ratio (gramos de agua o bebida), mantén exactamente el mismo grosor de molienda y la misma temperatura del agua para saber con certeza qué ha mejorado la taza."
+      }
+    },
+    {
+      "id": "el-papel-de-la-tara-y-el-bloom",
+      "heading": "Uso del botón Tara y control del bloom (preinfusión) en filtro",
+      "level": 2,
+      "paragraphs": [
+        "Al preparar un V60 o Chemex sobre la balanza, coloca la jarra con el filtro de papel ya enjuagado con agua caliente, añade el café molido (por ejemplo, 15,0 g), nivela el lecho y pulsa Tara para dejar la pantalla en 0.0 g antes de iniciar el temporizador.",
+        "Realiza primero el 'bloom' o preinfusión vertiendo el doble o triple del peso del café en agua (30–45 g) durante los primeros 35–45 segundos para liberar el CO2 del tueste fresco. Después, completa el resto de vertidos hasta alcanzar exactamente los 250 g objetivo en la balanza."
+      ],
+      "bullets": [
+        "Enjuaga el filtro de papel antes de tarar para eliminar sabor a celulosa y precalentar la jarra.",
+        "Usa agua equivalente a 2–3× el peso del café seco para la preinfusión (bloom).",
+        "Controla que el vertido no supere la capacidad de drenaje del cono manteniendo un flujo estable en g/s."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir según tu método principal de café",
+    "paragraphs": [
+      "Si preparas principalmente café de filtro (V60, Chemex, prensa francesa), busca una balanza de plataforma media (13–15 cm) con resolución de 0,1 g y cronómetro integrado, como la Timemore Black Mirror Basic 2. Si tu prioridad es el espresso bajo el portafiltro, opta por una mini balanza de menos de 11 cm con auto-timer por primera gota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El ratio 1:16 se calcula con agua filtrada o con el líquido final en la taza?",
+      "answer": "En todos los métodos de filtro e inmersión (V60, Chemex, AeroPress, prensa francesa), el ratio se calcula sobre el peso total de agua vertida, ya que el poso del café retiene aproximadamente el doble de su propio peso en agua. Solo en espresso se mide el líquido final en la taza."
+    },
+    {
+      "question": "¿Qué pasa si mi balanza es de 1 gramo en lugar de 0,1 gramos?",
+      "answer": "Para jarras grandes de filtro (30 g de café y 500 g de agua), una balanza de cocina de 1 g puede servir de apuro, aunque perderás precisión en dosis pequeñas y no tendrás cronómetro integrado. En espresso, 0,1 g es obligatorio porque 0,5 g de diferencia en la dosis cambia notablemente el flujo."
+    },
+    {
+      "question": "¿Cuántos gramos de café son una taza normal de filtro?",
+      "answer": "Una taza individual estándar de café de especialidad suele prepararse con 15 g de café y 240–250 g de agua (ratio 1:16), lo que entrega alrededor de 210–220 ml de bebida final en taza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

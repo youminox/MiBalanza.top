@@ -1,0 +1,235 @@
+{
+  "id": 246,
+  "slug": "historia-evolucion-balanza-romana-platillos-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Historia de la Balanza: De Platillos y Romana al Sensor Digital",
+  "metaDescription": "Recorrido técnico por la evolución del pesaje humano: balanzas de brazos iguales egipcias, la romana de pilón, las básculas de Roberval y las galgas digitales.",
+  "primaryKeyword": "historia y evolucion de la balanza desde egipto hasta hoy",
+  "secondaryKeywords": [
+    "historia y evolucion de la balanza desde egipto hasta hoy",
+    "historia y evolucion de la balanza desde egipto hasta hoy guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran PTI Ticket Homologada",
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Divulgación Metrológica · Historia del Pesaje",
+    "maxCapacity": "Desde 0,001 g hasta toneladas",
+    "division": "Evolución mecánica a galga extensométrica",
+    "calibrationOrLegal": "Masa (equilibrio) vs Fuerza (célula de carga)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1165,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La historia de la balanza abarca más de cinco milenios de ingeniería: comenzó en el Antiguo Egipto y Mesopotamia con la balanza de brazos iguales (que compara masas frente a pesas patrón), dio un salto portátil con la romana de brazos desiguales y pilón deslizante, ganó estabilidad sobre mostrador gracias al paralelogramo de Roberval en 1669, y culminó en el siglo XX con las galgas extensométricas digitales.",
+  "comparisonTable": {
+    "caption": "Hitos tecnológicos en la evolución de la balanza y la báscula",
+    "headers": [
+      "Instrumento / Hito",
+      "Época aproximada",
+      "Principio físico",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Balanza de brazos iguales (Egipto)",
+        "~3000 a. C.",
+        "Equilibrio de momentos (L1 = L2)",
+        "Inmune a variaciones de gravedad local"
+      ],
+      [
+        "Balanza romana (Estatera)",
+        "~200 a. C.",
+        "Palanca asimétrica con pilón móvil",
+        "Pesa grandes cargas con un solo contrapeso"
+      ],
+      [
+        "Balanza de Roberval",
+        "1669 (Francia)",
+        "Paralelogramo articulado",
+        "Platillos superiores inmunes a excentricidad"
+      ],
+      [
+        "Báscula de plataforma decimal",
+        "Siglo XIX",
+        "Sistema de palancas multiplicadoras",
+        "Permite pesar carros y bultos de cientos de kilos"
+      ],
+      [
+        "Célula de carga digital",
+        "1938–Actualidad",
+        "Galga extensométrica (Puente de Wheatstone)",
+        "Lectura instantánea, tara electrónica y RS-232/Wi-Fi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baxtran PTI Ticket Homologada",
+      "badge": "Heredera Digital de Mostrador",
+      "bestFor": "Comercios modernos que exigen precisión legal e impresión térmica",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "36 × 23,5 cm",
+      "powerOrConnectivity": "Red eléctrica + Batería · RS-232",
+      "priceRange": "240–310 €",
+      "keySpecs": [
+        "Célula de carga electrónica con verificación CE-M",
+        "Cálculo instantáneo de peso × precio/kg",
+        "Impresora térmica de ticket integrada"
+      ],
+      "pros": [
+        "Sustituye en segundos el juego manual de pesas de latón",
+        "Multirrango automático con totalización legal"
+      ],
+      "cons": [
+        "Requiere calibración ajustada a la gravedad de la zona"
+      ],
+      "analysis": "Donde hace un siglo un tendero necesitaba una balanza de Roberval y una caja de pesas de hierro fundido, hoy una balanza comercial homologada con célula de carga calcula el importe y emite el ticket en una fracción de segundo.",
+      "queryES": "Baxtran PTI balanza comercial homologada",
+      "queryUS": "Baxtran commercial printing scale"
+    },
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Precisión Miligramera Moderna",
+      "bestFor": "Joyería, laboratorio doméstico y calibración con pesa patrón",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Mini plato con cortavientos",
+      "powerOrConnectivity": "2× AAA / USB",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Resolución de 1 miligramo en tamaño bolsillo",
+        "Incluye pesas patrón de calibración de 10 g",
+        "Cúpula protectora contra corrientes de aire"
+      ],
+      "pros": [
+        "Aporta resolución de miligramos por una fracción de una balanza analítica de cruz"
+      ],
+      "cons": [
+        "Sensible a vibraciones y cambios térmicos"
+      ],
+      "analysis": "La miniaturización de las galgas extensométricas permite llevar en el bolsillo una precisión de 0,001 gramos que hasta hace unas décadas requería vitrinas de cristal y brazos de ágata.",
+      "queryES": "Smart Weigh GEM20 balanza miligramo 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "egipto-y-brazos-iguales",
+      "heading": "Antiguo Egipto y Mesopotamia: la balanza de brazos iguales",
+      "level": 2,
+      "paragraphs": [
+        "La necesidad de medir grano, oro y especias sin depender del volumen (que cambia si el grano se compacta) dio lugar hacia el 3000 a. C. a la primera balanza de brazos iguales. Consistía en un astil horizontal suspendido por su punto medio exacto, con dos platillos colgando de los extremos.",
+        "Al colocar la mercancía en un plato y piedras talladas de masa conocida en el otro, la gravedad actuaba por igual sobre ambos lados. Por eso, desde el punto de vista físico, una balanza de platillos mide masa real y no cambia aunque la subas a lo alto de una montaña o la lleves al ecuador."
+      ],
+      "bullets": [
+        "Los egipcios perfeccionaron el fiel o aguja vertical para detectar desequilibrios de apenas unos gramos.",
+        "Las pesas patrón antiguas se tallaban en basalto o hematita con forma de animales o granos."
+      ]
+    },
+    {
+      "id": "la-romana-de-pilon-deslizante",
+      "heading": "La romana (estatera): el ingenio de la palanca asimétrica",
+      "level": 2,
+      "paragraphs": [
+        "Cargar con decenas de kilos de pesas de piedra o bronce resultaba poco práctico para mercaderes itinerantes. La solución, popularizada en el mundo grecorromano (la llamada 'statera' o romana), consistió en desplazar el punto de apoyo hacia un extremo del astil.",
+        "Aplicando la ley de la palanca de Arquímedes, un único contrapeso pequeño (el pilón) deslizándose por un brazo largo graduado podía equilibrar sacos de 50 o 100 kilos colgados del brazo corto. Su nombre ha sobrevivido hasta hoy en mercados rurales y básculas ganaderas."
+      ]
+    },
+    {
+      "id": "roberval-y-basculas-de-plataforma",
+      "heading": "Gilles de Roberval (1669) y las básculas decimales de almacén",
+      "level": 2,
+      "paragraphs": [
+        "Durante siglos, el gran defecto de las balanzas colgantes era que los platillos oscilaban si la carga no se colocaba en el centro. En 1669, el matemático francés Gilles Personne de Roberval presentó ante la Academia de Ciencias un mecanismo de paralelogramo articulado que permitía situar los platillos encima del astil.",
+        "Gracias a esa geometría, el peso marcado era idéntico sin importar en qué rincón del plato apoyaras el queso o la harina. Más tarde, en el siglo XIX, Thaddeus Fairbanks aplicó sistemas compuestos de palancas bajo el suelo para crear las primeras básculas de plataforma capaces de pesar vagones y ganado."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "En español distinguimos tradicionalmente entre 'balanza' (originalmente de platillos colgantes y alta precisión) y 'báscula' (del francés bascule, con plataforma inferior para grandes pesos), aunque hoy ambos términos conviven en electrónica."
+      }
+    },
+    {
+      "id": "galga-extensometrica-era-digital",
+      "heading": "De la palanca al silicio: la galga extensométrica y el puente de Wheatstone",
+      "level": 2,
+      "paragraphs": [
+        "El salto definitivo hacia la balanza digital moderna ocurrió tras la invención de la galga extensométrica (strain gauge) a finales de los años treinta. Una célula de carga moderna es un bloque mecanizado de aluminio o acero que se deforma microscópicamente bajo el peso del objeto.",
+        "Pegadas a ese bloque van cuatro resistencias eléctricas diminutas conectadas en un circuito llamado puente de Wheatstone. Al estirarse o comprimirse el metal unas micras, cambia la resistencia eléctrica de las galgas; un conversor analógico-digital traduce esa variación de milivoltios en gramos o kilogramos en pantalla."
+      ],
+      "table": {
+        "caption": "Diferencia física fundamental entre balanzas mecánicas clásicas y digitales",
+        "headers": [
+          "Aspecto",
+          "Balanza mecánica de pesas",
+          "Balanza digital (Célula de carga)"
+        ],
+        "rows": [
+          [
+            "Magnitud medida",
+            "Compara masa directamente contra masa patrón",
+            "Mide fuerza gravitatoria (F = m · g) sobre un resorte metálico"
+          ],
+          [
+            "Sensibilidad a gravedad",
+            "Ninguna (exacta en cualquier latitud)",
+            "Sí (requiere calibración si viaja miles de km en latitud)"
+          ],
+          [
+            "Velocidad y tara",
+            "Lenta (colocar pesas manualmente)",
+            "Instantánea (tara con un botón y cálculo de precio)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "presente-conectado-y-futuro",
+      "heading": "Básculas inteligentes, bioimpedancia y conectividad en red",
+      "level": 2,
+      "paragraphs": [
+        "Hoy la célula de carga es solo el punto de partida. En el hogar, las básculas añaden recubrimientos conductores ITO para bioimpedancia y chips Wi-Fi; en cafeterías de especialidad, muestrean cada 20 milisegundos para medir caudal; y en comercios, integran impresoras térmicas EAN-13 conectadas al ERP de la empresa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué tecnología de pesaje elegir hoy según tu necesidad",
+    "paragraphs": [
+      "Aunque las balanzas mecánicas de Roberval o de brazo (como algunas de recarga deportiva) siguen apreciándose por su independencia eléctrica, la electrónica digital moderna ofrece mayor rapidez, función tara instantánea y mejor relación precisión-precio.",
+      "Para uso comercial elige siempre célula de carga homologada (CE-M / NOM), y para laboratorio doméstico de miligramos busca modelos con cortavientos y pesa patrón de calibración incluida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia etimológica entre balanza y báscula?",
+      "answer": "Balanza proviene del latín 'bilanx' (dos platillos) y designaba instrumentos de brazos suspendidos. Báscula viene del francés 'bascule' (bascular) y se aplicó a plataformas apoyadas sobre palancas para pesar bultos grandes o personas."
+    },
+    {
+      "question": "¿Por qué una balanza de platillos antigua no se descalibra si la llevas de viaje?",
+      "answer": "Porque compara dos masas sometidas exactamente a la misma aceleración de la gravedad local. En cambio, una balanza digital mide fuerza sobre una célula de carga, por lo que un cambio grande de latitud o altitud puede requerir recalibración."
+    },
+    {
+      "question": "¿Cuándo se inventó la primera balanza electrónica digital?",
+      "answer": "Aunque la galga extensométrica se patentó en 1938, las primeras balanzas digitales comerciales con microprocesador y pantalla LED/LCD llegaron al mercado entre finales de los años setenta y principios de los ochenta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

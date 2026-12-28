@@ -1,0 +1,196 @@
+{
+  "id": 218,
+  "slug": "dosificacion-medicamentos-desparasitantes-mascotas-peso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Por Qué el Peso Exacto Es Vital al Desparasitar a tu Mascota",
+  "metaDescription": "Riesgos de infradosificar o sobredosificar antiparasitarios y medicamentos veterinarios al estimar el peso a ojo y cómo llevar el dato exacto a consulta.",
+  "primaryKeyword": "importancia del peso exacto para desparasitar perros y gatos",
+  "secondaryKeywords": [
+    "importancia del peso exacto para desparasitar perros y gatos",
+    "importancia del peso exacto para desparasitar perros y gatos guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Dosificación Veterinaria Doméstica",
+    "maxCapacity": "20 kg – 150 kg",
+    "division": "5 g – 100 g (según talla)",
+    "calibrationOrLegal": "Control posológico en perros y gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Calcular a ojo el peso de un perro o gato antes de administrar antiparasitarios internos, pipetas o antibióticos provoca dos riesgos graves: la infradosificación (que deja parásitos vivos y genera resistencias) o la sobredosificación tóxica (especialmente peligrosa en cachorros, gatos y razas sensibles como el Collie). Pesar al animal en una báscula con división adecuada —5 g en cachorros y gatos, 50–100 g en perros adultos— garantiza la dosis exacta por kilogramo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 Báscula Digital para Bebés y Mascotas",
+      "badge": "Precisión 5 g para Gatos y Cachorros",
+      "bestFor": "Gatos, cachorros, perros toy y razas pequeñas hasta 20 kg",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm",
+      "powerOrConnectivity": "2× AA · Función Hold",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Resolución de 5 g ideal para ajustar miligramos en gatitos y cachorros",
+        "Función Hold que estabiliza el peso si el animal se mueve",
+        "Bandeja cóncava amplia y fácil de limpiar",
+        "Botón TARE para usar con manta o empapador"
+      ],
+      "pros": [
+        "Evita errores peligrosos de redondeo en animales de menos de 5 kg",
+        "La función Hold congela el dato aunque el gato intente bajarse"
+      ],
+      "cons": [
+        "Limitada a 20 kg: no sirve para perros medianos-grandes adultos"
+      ],
+      "analysis": "En animales pequeños de 1 a 4 kg, un error de 500 g puede cambiar de tramo posológico una pipeta o un comprimido de milbemicina. La Beurer BY 80 mide con saltos de 5 g y bloquea la lectura en movimiento mediante Hold, aportando seguridad real en casa.",
+      "queryES": "Beurer BY 80 bascula mascotas",
+      "queryUS": "Beurer BY 80 pet scale"
+    },
+    {
+      "name": "Seca 803 Báscula Digital Antideslizante (150 kg)",
+      "badge": "Para Perros Medianos y Grandes",
+      "bestFor": "Pesaje en brazos o sobre plataforma estable hasta 150 kg",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "31.6 × 32.6 cm",
+      "powerOrConnectivity": "4× AAA · Goma antideslizante",
+      "priceRange": "75–98 €/$",
+      "keySpecs": [
+        "Superficie de goma bicomponente muy adherente",
+        "División de 100 g y dígitos grandes de 28 mm",
+        "Alta repetibilidad al pesar en brazos"
+      ],
+      "pros": [
+        "No resbala al sujetar un perro nervioso en brazos",
+        "Repetibilidad clínica en la resta (tú + perro menos tu peso)"
+      ],
+      "cons": [
+        "División de 100 g insuficiente para gatitos neonatos"
+      ],
+      "analysis": "Cuando un perro supera los 20 kg y no cabe en una báscula pediátrica, el método de pesarte con él en brazos sobre una báscula de suelo firme como la Seca 803 ofrece una desviación mínima gracias a su base antideslizante y su excelente linealidad.",
+      "queryES": "Seca 803 bascula digital",
+      "queryUS": "Seca 803 floor scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgos-infradosificar-sobredosificar",
+      "heading": "Infradosificación vs sobredosificación: qué ocurre cuando estimas el peso a ojo",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano engaña con facilidad bajo el pelaje abundante de un gato Maine Coon, un Pomerania o un Pastor Alemán. Muchos tutores calculan «pesará unos 4 kilos» cuando el animal está realmente en 2.7 kg o en 5.3 kg. Esa diferencia de apenas un kilo cambia por completo la concentración plasmática de principios activos como praziquantel, febantel, fluralaner, selamectina o meloxicam.",
+        "Si administras una dosis inferior a la necesaria (infradosificación), no alcanzas la concentración letal para los parásitos intestinales o externos; los ejemplares más resistentes sobreviven y transmiten resistencia farmacológica. En el extremo opuesto, dar un comprimido de tramo superior a un animal ligero (sobredosificación) puede provocar vómitos, diarrea, ataxia neurológica o daño hepático y renal, especialmente en cachorros y gatos."
+      ],
+      "bullets": [
+        "Los gatos carecen de ciertas enzimas hepáticas de glucuronidación, lo que estrecha su margen de seguridad frente a sobredosis.",
+        "Razas con mutación MDR1 (Collie, Pastor Australiano, Shetland) sufren toxicidad neurológica grave si se excede la dosis de lactonas macrocíclicas.",
+        "En cachorros en crecimiento rápido, el peso de hace cuatro semanas ya no sirve para la desparasitación del mes actual."
+      ]
+    },
+    {
+      "id": "tramos-posologicos-ejemplo-practico",
+      "heading": "Cómo funcionan los tramos de peso en antiparasitarios y fármacos",
+      "level": 2,
+      "paragraphs": [
+        "Tanto las pipetas spot-on como los comprimidos masticables comerciales se formulan en rangos cerrados de peso corporal. Estar 200 gramos por encima o por debajo de la frontera del envase obliga al veterinario a combinar presentaciones o partir tabletas ranuradas con precisión.",
+        "La siguiente tabla ilustra cómo pequeñas desviaciones en báscula alteran la seguridad del tratamiento según la talla del animal."
+      ],
+      "table": {
+        "caption": "Impacto de un error de pesaje según el tamaño de la mascota",
+        "headers": [
+          "Perfil del animal",
+          "Peso real",
+          "Error típico a ojo",
+          "Riesgo clínico principal"
+        ],
+        "rows": [
+          [
+            "Gatito / Cachorro toy",
+            "0.8 – 1.8 kg",
+            "± 0.5 kg (± 40 %)",
+            "Toxicidad aguda o fallo total del antiparasitario"
+          ],
+          [
+            "Gato adulto / Perro mini",
+            "3.5 – 6.0 kg",
+            "± 1.0 kg (± 20 %)",
+            "Cambio erróneo de tramo de pipeta o pastilla"
+          ],
+          [
+            "Perro mediano",
+            "12 – 22 kg",
+            "± 2.5 kg (± 15 %)",
+            "Infradosificación en frontera de 20 kg"
+          ],
+          [
+            "Perro grande / gigante",
+            "32 – 55 kg",
+            "± 5.0 kg (± 12 %)",
+            "Dosis insuficiente de antibiótico o antiinflamatorio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pesar-cada-tamano-en-casa",
+      "heading": "Método correcto para pesar gatos, cachorros y perros grandes sin error",
+      "level": 2,
+      "paragraphs": [
+        "Para gatitos, perros toy o gatos de hasta 15–20 kg, la opción más limpia es usar una báscula pediátrica o veterinaria de 5 g de división, o bien colocar un transportín ligero sobre una báscula de plataforma de 1 g a 5 g (si no supera la capacidad máxima), pulsar TARE y meter al animal dentro.",
+        "En perros medianos y grandes que no caben en bandejas domésticas, sube primero solo a una báscula de baño rígida colocada sobre suelo duro, anota tu peso exacto y vuelve a subir con el perro en brazos. Realiza dos mediciones seguidas para confirmar que no hay variación superior a 100 g y resta tu peso."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu perro pesa más de 35–40 kg y te cuesta mantener el equilibrio con él en brazos, no improvises: casi todas las clínicas veterinarias y muchas tiendas de mascotas permiten pasar un minuto por su báscula de suelo de sala de espera de forma gratuita antes de comprar el antiparasitario."
+      }
+    },
+    {
+      "id": "que-datos-llevar-consulta-veterinaria",
+      "heading": "Registro de peso previo a la consulta veterinaria",
+      "level": 2,
+      "paragraphs": [
+        "Llevar anotado el peso exacto de las últimas semanas en el móvil ayuda muchísimo al veterinario en situaciones de urgencia, anestesia o ajuste de dosis crónicas (tiroides, cardiopatías, insuficiencia renal). Si tu mascota ha bajado o subido un 5 % respecto al mes anterior sin cambiar su ración de comida, ese registro doméstico permite detectar patologías antes de que aparezcan síntomas evidentes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula tener en casa si convives con perros o gatos",
+    "paragraphs": [
+      "Para hogares con gatos, conejos o perros de menos de 15 kg, una báscula digital con bandeja curva, división de 5 g y función Hold como la Beurer BY 80 es la inversión más segura para dosificar fármacos sin margen de error.",
+      "Si tienes un perro grande, asegúrate de contar con una báscula de suelo antideslizante de al menos 150 kg y división de 50–100 g para poder aplicar el método de pesaje en brazos con estabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo partir una pastilla antiparasitaria de perro grande para dársela a dos perros pequeños?",
+      "answer": "No debes hacerlo sin indicación expresa de tu veterinario. Muchos comprimidos masticables no distribuyen el principio activo de forma homogénea en toda la masa de la pastilla, por lo que una mitad puede concentrar más fármaco que la otra."
+    },
+    {
+      "question": "¿Qué hago si mi mascota está justo en el límite entre dos presentaciones (por ejemplo, 10.0 kg)?",
+      "answer": "Consulta siempre el prospecto o a tu veterinario: por norma general, cuando un animal se sitúa exactamente en la frontera (como 10.0 kg en tramos de 5–10 kg y 10–25 kg), se ajusta según evolución clínica o combinando dosis exactas por mg/kg."
+    },
+    {
+      "question": "¿Sirve una báscula de equipaje colgando la bolsa del perro para pesarlo?",
+      "answer": "Solo con cachorros tranquilos dentro de un bolso de tela acolchado tarado previamente, y únicamente en básculas de equipaje precisas de 50 g; nunca cuelgues a un animal de asas estrechas que puedan hacerle daño o asustarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 180,
+  "slug": "errores-comunes-pesar-espresso-taza-toca-bandeja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "5 Errores al Pesar Espresso que Arruinan tu Lectura en Balanza",
+  "metaDescription": "Tazas rozando el chasis de la cafetera, vibración de la bomba rotativa o vibratoria y cómo posicionar una mini balanza sin falsear el peso.",
+  "primaryKeyword": "errores al pesar espresso con balanza bandeja goteo",
+  "secondaryKeywords": [
+    "errores al pesar espresso con balanza bandeja goteo",
+    "errores al pesar espresso con balanza bandeja goteo guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Nano",
+    "Acaia Lunar"
+  ],
+  "scaleSpecBadge": {
+    "category": "Barismo y Extracción Espresso",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Aislamiento mecánico en bandeja"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1234,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cinco errores que más alteran el peso de un espresso en la bandeja de goteo son: 1) dejar que la taza o la propia balanza rocen el chasis o las salidas del portafiltros, 2) apoyar una balanza más grande que la rejilla haciendo que vuelque por los bordes, 3) no usar alfombrilla térmica ante el calor de la bandeja, 4) olvidar la vibración de las bombas vibratorias y 5) tarar con las manos apoyadas en la encimera.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Nano Mini Balanza Espresso",
+      "badge": "Tamaño Bandeja Estrecha",
+      "bestFor": "Evitar que la balanza sobresalga de la bandeja de goteo en cafeteras domésticas compactas",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,0 × 11,5 × 2,0 cm",
+      "powerOrConnectivity": "Batería USB-C · LED inclinado",
+      "priceRange": "80–100 €/$",
+      "keySpecs": [
+        "Huella ultracompacta de 10 × 11,5 cm diseñada para bandejas estrechas",
+        "Solo 20 mm de perfil para dejar espacio bajo el portafiltros sin rozar",
+        "Almohadilla de silicona térmica e impermeable incluida",
+        "Modo espresso automático que arranca el timer con la primera gota"
+      ],
+      "pros": [
+        "Elimina el problema de que la balanza quede volando fuera de la rejilla",
+        "Pantalla inclinada fácil de leer sin agacharse",
+        "Buena resistencia a salpicaduras de café"
+      ],
+      "cons": [
+        "Batería más pequeña que modelos de filtro",
+        "Demasiado pequeña para jarras grandes de V60"
+      ],
+      "analysis": "La mayoría de lecturas erráticas al tirar un espresso no son culpa del sensor, sino de meter una balanza de cocina de 15 cm en una bandeja de 11 cm. La Timemore Black Mirror Nano resuelve el problema desde la raíz gracias a su formato mini de 10 × 11,5 cm y 2 cm de altura, evitando roces con el frontal de la cafetera y dejando altura libre para la taza.",
+      "queryES": "Timemore Black Mirror Nano balanza espresso",
+      "queryUS": "Timemore Black Mirror Nano espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-taza-o-balanza-rozando-chasis",
+      "heading": "1. El roce silencioso: cuando la taza toca el chasis o los caños del portafiltros",
+      "level": 2,
+      "paragraphs": [
+        "Este es el fallo número uno en cafeteras domésticas compactas. Si usas una taza alta o un vaso de cortado y queda apenas tocando la parte inferior de los caños dobles del portafiltros —o si el asa de la taza roza la chapa trasera de la cafetera—, parte de la fuerza del líquido se descarga contra la máquina en lugar de ir hacia la célula de carga.",
+        "El síntoma típico es ver cómo el peso sube muy lento (por ejemplo se queda clavado en 18 g cuando sabes que ya hay 36 g en la taza) y de repente da un salto brusco al mover la taza. La solución es dejar siempre al menos 5 mm de aire libre alrededor y encima de la taza, o usar un portafiltros sin fondo (bottomless) que gana 2–3 cm de altura libre."
+      ]
+    },
+    {
+      "id": "error-2-balanza-sobresaliendo-de-la-rejilla",
+      "heading": "2. Apoyar una balanza demasiado grande sobre una rejilla estrecha",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de café tienen cuatro patas de goma en las esquinas inferiores. Si tu bandeja de goteo mide 10 cm de fondo y pones una balanza de 14 cm, las dos patas delanteras quedarán en el aire o apoyadas sobre el borde redondeado del chasis.",
+        "Cuando la carcasa de la balanza apoya sobre su panza central o sobre un escalón de la rejilla en vez de sobre sus cuatro patas, la célula de carga se flexiona de forma irregular y puede marcar un 20 % de menos. Si tu balanza es ligeramente más ancha que la rejilla, coloca una lámina rígida y plana (como una placa fina de metacrilato o aluminio) sobre la rejilla para crear una base firme, siempre que no toque las paredes."
+      ]
+    },
+    {
+      "id": "error-3-vibracion-de-bomba-vibratoria",
+      "heading": "3. Vibración de la bomba (Ulka) haciendo saltar los decimales",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las cafeteras comerciales con bomba rotativa silenciosa, casi todas las máquinas domésticas emplean bombas vibratorias (solenoide) que transmiten una vibración mecánica de 50 Hz a toda la bandeja de goteo.",
+        "Esa vibración provoca que algunas balanzas baratas oscilen ±0,8 g durante la extracción o disparen el auto-timer antes de que caiga la primera gota. Asegúrate de que la rejilla metálica de la bandeja esté bien asentada (a veces sus gomas amortiguadoras están desgastadas) y usa siempre la alfombrilla de silicona sobre el plato."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido de fallos al pesar espresso en bandeja",
+        "headers": [
+          "Síntoma en pantalla",
+          "Causa probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "El peso se congela y salta de golpe",
+            "Taza rozando el caño o chapa trasera",
+            "Usar taza más baja o portafiltros naked"
+          ],
+          [
+            "Marca 28 g cuando hay 36 g reales",
+            "Patas de la balanza fuera de la rejilla",
+            "Centrar patas o usar mini balanza (Nano)"
+          ],
+          [
+            "El timer arranca antes de salir café",
+            "Vibración fuerte de la bomba en la rejilla",
+            "Revisar gomas de la rejilla / modo manual"
+          ],
+          [
+            "Deriva de +0,5 g tras 1 minuto",
+            "Bandeja muy caliente sin aislante térmico",
+            "Colocar siempre la base de silicona incluida"
+          ],
+          [
+            "Lectura errática tras limpiar",
+            "Agua o humedad bajo el platillo",
+            "Secar ranuras y puerto USB-C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "error-4-deriva-termica-en-bandeja-caliente",
+      "heading": "4. Deriva térmica por el calor acumulado en la bandeja de goteo",
+      "level": 2,
+      "paragraphs": [
+        "En máquinas de grupo E61 o termobloques que llevan 30 minutos encendidas, la bandeja de goteo suele recibir purgas de agua hirviendo y está muy caliente. El calor que sube hacia el aluminio de la célula de carga dilata el metal y provoca derivas lentas de +0,3 a +0,8 gramos en apenas 30 segundos.",
+        "Nunca dejes la balanza aparcada indefinidamente encima de la bandeja caliente entre cafés, y utiliza siempre la funda o almohadilla de silicona para crear una barrera térmica."
+      ]
+    },
+    {
+      "id": "error-5-cortar-tarde-por-inercia-y-goteo-residual",
+      "heading": "5. No anticipar el goteo residual (lag) al parar la bomba",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con una balanza rápida de 0,1 g, existe un retraso físico entre que pulsas el botón de parada de la cafetera y deja de caer líquido por gravedad desde la ducha y los caños. Dependiendo de la máquina (y de si tiene válvula solenoide de 3 vías), caerán entre 1,5 y 3,5 gramos extra después de cortar.",
+        "Si tu objetivo es un espresso de 36,0 g (ratio 1:2 desde 18 g secos), prueba a cortar la extracción cuando la pantalla marque 33,5–34,0 g y comprueba en qué cifra final se estabiliza."
+      ],
+      "callout": {
+        "label": "Regla de Oro en Espresso",
+        "text": "Espera 2 segundos tras parar la bomba antes de retirar la taza si quieres medir el rendimiento exacto de la extracción, o retira la taza justo al llegar a tu peso objetivo si buscas evitar las últimas gotas amargas."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir una mini balanza que evite estos cinco errores",
+    "paragraphs": [
+      "Mide con una regla el espacio disponible entre las paredes de tu bandeja de goteo y la altura libre desde la rejilla hasta la punta del portafiltros. Busca balanzas de menos de 11 cm de ancho y menos de 2 cm de grosor.",
+      "Modelos como la Timemore Black Mirror Nano o la Acaia Lunar están diseñados específicamente con ese perfil ultrabajo, tiempo de respuesta rápido y sellado frente a salpicaduras de café."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor el modo automático de temporizador o el modo manual en espresso?",
+      "answer": "En máquinas con mucha vibración de bomba, el modo automático a veces se dispara por error o cuenta desde la preinfusión. Muchos baristas prefieren el modo manual (pulsar timer al encender la bomba) para medir el tiempo total de contacto del agua con el café."
+    },
+    {
+      "question": "¿Qué hago si mi taza de desayuno es tan alta que toca los caños sobre la balanza?",
+      "answer": "Extrae el espresso en un vasito medidor pequeño o taza baja sobre la balanza y luego viértelo en tu taza alta precalentada, o cambia a un portafiltros sin fondo que gana unos 2,5 cm de altura."
+    },
+    {
+      "question": "¿Por qué la balanza marca -0,2 g cuando quito la taza caliente?",
+      "answer": "Es una pequeña deriva térmica temporal provocada por el calor que transfirió la taza al platillo. Pulsa TARE o espera 10 segundos a que se enfríe para volver a cero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

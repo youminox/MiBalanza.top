@@ -1,0 +1,196 @@
+{
+  "id": 290,
+  "slug": "pesar-sobres-cartas-coleccionables-pokemon-mito-realidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Pesar Sobres de Cartas Coleccionables (Pokémon): Mito vs Realidad",
+  "metaDescription": "Cómo nació el pesaje de sobres al 0.01 g en colecciones vintage, por qué las tarjetas de código de distinto gramaje lo neutralizaron en ediciones modernas y qué debes saber.",
+  "primaryKeyword": "pesar sobres cartas coleccionables pokemon mito o realidad",
+  "secondaryKeywords": [
+    "pesar sobres cartas coleccionables pokemon mito o realidad",
+    "pesar sobres cartas coleccionables pokemon mito o realidad guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "MyWeigh Triton T3"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología en Coleccionismo TCG",
+    "maxCapacity": "20 – 400 g",
+    "division": "0,01 g / 0,001 g",
+    "calibrationOrLegal": "Análisis de gramaje en sobres"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1117,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pesar sobres de Pokémon con una balanza de 0,01 g funcionaba de forma fiable en sets antiguos (1999–2015) porque las cartas holográficas añaden entre 0,3 y 0,6 gramos de lámina metálica. Sin embargo, desde que The Pokémon Company introdujo tarjetas de código con distinto gramaje y bordes diferenciados (y posteriormente garantizó al menos 3 cartas foil por sobre en Escarlata y Púrpura), el pesaje en ediciones modernas dejó de ser fiable y se ha convertido casi en un mito.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "MyWeigh Triton T3 (400 g × 0,01 g)",
+      "badge": "Recomendada para Sobres y Cajas",
+      "bestFor": "Coleccionistas vintage que verifican sobres antiguos (WOTC/EX) antes de abrir o gradear",
+      "capacityMax": "400 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "8 × 6 cm acero inoxidable",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "División exacta de 0,01 g para distinguir diferencias de 0,25 g",
+        "Plataforma amplia para apoyar el sobre completo en horizontal",
+        "Carcasa antigolpes ideal para ferias de coleccionismo",
+        "Calibración externa sencilla"
+      ],
+      "pros": [
+        "Permite apoyar sobres sellados sin doblarlos ni dañar el precinto",
+        "Muy estable frente a vibraciones ligeras"
+      ],
+      "cons": [
+        "Pesa de calibración no incluida"
+      ],
+      "analysis": "Un sobre de Pokémon pesa alrededor de 20–23 gramos, justo en el límite superior de las balanzas de 20 g. Por eso la MyWeigh Triton T3 de 400 g × 0,01 g es mucho más segura: ofrece plataforma amplia para apoyar el sobre plano y margen de sobra.",
+      "queryES": "MyWeigh Triton T3 0.01g bascula",
+      "queryUS": "MyWeigh Triton T3 400g scale"
+    },
+    {
+      "name": "Smart Weigh GEM20 (20 g × 0,001 g)",
+      "badge": "Para Cartas Sueltas y Autenticación",
+      "bestFor": "Verificar el peso exacto de cartas individuales sueltas (1,7–1,9 g) frente a falsificaciones",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Ø 5 cm con cortavientos",
+      "powerOrConnectivity": "2× AAA · Incluye pesas de 10 g",
+      "priceRange": "22–32 €/$",
+      "keySpecs": [
+        "Resolución de 0,001 g ideal para cartas individuales de ~1,8 g",
+        "Cortavientos abatible",
+        "Incluye 2 pesas patrón de 10 g"
+      ],
+      "pros": [
+        "Detecta diferencias de miligramos en cartas raras sueltas",
+        "Viene calibrable desde el primer día"
+      ],
+      "cons": [
+        "Tope de 20 g: muchos sobres modernos pesan 21–23 g y darían sobrecarga"
+      ],
+      "analysis": "Aunque su tope de 20 g la descarta para muchos sobres sellados de 22 g, la Smart Weigh GEM20 es excelente para comprobar el gramaje de cartas sueltas sospechosas sin fundas.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "origen-pesaje-sobres-vintage",
+      "heading": "Cómo nació el pesaje de sobres en sets clásicos (Base Set hasta XY)",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros quince años del juego de cartas coleccionables de Pokémon, los sobres contenían 10 o 11 cartas de cartulina estándar y únicamente los sobres con premio incluían una carta holográfica (foil). La fina capa metálica reflectante añadía entre 0,30 y 0,60 gramos adicionales al conjunto.",
+        "Con una balanza de bolsillo de 0,01 g era posible ordenar una caja de 36 sobres (booster box) de menor a mayor peso: los sobres 'ligeros' (ej. 20,7 g) rara vez contenían holográfica, mientras que los sobres 'pesados' (ej. 21,3 g) garantizaban prácticamente el acierto. Esta práctica se volvió tan popular en tiendas y mercadillos que obligó al fabricante a cambiar el diseño del producto."
+      ]
+    },
+    {
+      "id": "por-que-dejo-de-funcionar-en-ediciones-modernas",
+      "heading": "Tarjetas de código variables y era Escarlata y Púrpura: por qué ya no sirve",
+      "level": 2,
+      "paragraphs": [
+        "A partir de las expansiones de Sol y Luna y Espada y Escudo, The Pokémon Company introdujo tarjetas de código para el juego online con distinto gramaje de papel y tinta (los famosos códigos blancos/negros frente a los verdes). A propósito, los códigos asignados a sobres sin carta rara pesaban más que los códigos de sobres con premio, compensando físicamente el peso de la lámina holográfica.",
+        "Finalmente, desde la era Escarlata y Púrpura (2023 en adelante), todos los sobres incluyen de serie dos cartas reverse holo y al menos una carta rara holográfica, igualando todavía más la masa total y dejando únicamente variaciones mínimas por humedad del papel o exceso de pegamento en el sellado."
+      ],
+      "table": {
+        "caption": "Fiabilidad real del pesaje de sobres según época de lanzamiento",
+        "headers": [
+          "Era / Colección",
+          "Diferencia típica (Heavy vs Light)",
+          "Fiabilidad del pesaje"
+        ],
+        "rows": [
+          [
+            "WOTC / Clásicas (1999–2003)",
+            "+0,35 g a +0,65 g",
+            "Muy alta (dentro de la misma caja)"
+          ],
+          [
+            "EX / Diamante y Perla / BW / XY",
+            "+0,25 g a +0,50 g",
+            "Alta (salvo lotes con sobres especiales)"
+          ],
+          [
+            "Sol y Luna / Espada y Escudo",
+            "Neutralizado por tarjeta código",
+            "Baja (salvo errores de lote / God Packs)"
+          ],
+          [
+            "Escarlata y Púrpura (2023+)",
+            "Mínima (todos llevan 3 foils)",
+            "Nula en sobres estándar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "factores-que-enganan-a-la-balanza",
+      "heading": "Humedad, pegamento y lotes de impresión: por qué un sobre pesado puede venir vacío",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en colecciones antiguas, comparar el peso absoluto de un sobre comprado suelto en internet frente a una tabla de internet es un error frecuente. Dos tiradas de imprenta distintas pueden variar en el grosor del plástico exterior (wrapper) o en la cantidad de pegamento termosellado hasta en 0,4 gramos.",
+        "Además, la cartulina es higroscópica: un sobre almacenado en una ciudad costera húmeda pesa unas décimas de gramo más que uno guardado en clima seco. Por eso, en numismática o TCG vintage, el pesaje solo es orientativo cuando comparas sobres procedentes exactamente de la misma caja sellada."
+      ],
+      "callout": {
+        "label": "Advertencia de Coleccionista",
+        "text": "Al comprar sobres sueltos vintage (1999–2015) sin caja sellada, asume siempre que el vendedor pudo haberlos pesado previamente ('light packs'). Exige transparencia o compra sobres con etiqueta 'Heavy' verificada si buscas holográficas."
+      }
+    },
+    {
+      "id": "como-pesar-correctamente-si-coleccionas-vintage",
+      "heading": "Protocolo seguro si vas a pesar sobres antiguos sin dañar el precinto",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas verificar un lote clásico o comprobar que un sobre antiguo no ha sido manipulado, utiliza una balanza de 0,01 g con plataforma amplia (como la Triton T3) sobre una mesa rígida sin corrientes de aire. Nunca dobles el sobre para encajarlo en un platillo diminuto de 5 cm; apoya una cartulina ligera o protector tarado a 0,00 g si necesitas ampliar la superficie."
+      ],
+      "bullets": [
+        "Realiza siempre el ajuste a cero (TARE) y calibra con pesa patrón antes de medir.",
+        "Apoya el sobre en horizontal, centrado y sin que las solapas toquen la mesa.",
+        "Anota dos lecturas consecutivas para descartar errores de repetibilidad."
+      ]
+    },
+    {
+      "id": "uso-legitimo-autenticar-cartas-sueltas",
+      "heading": "El verdadero uso útil hoy: detectar cartas falsas sueltas por gramaje",
+      "level": 2,
+      "paragraphs": [
+        "Donde una balanza de precisión de 0,01 g o 0,001 g sigue siendo valiosísima en el coleccionismo moderno es al autenticar cartas individuales de alto valor. Una carta estándar de Pokémon suele pesar alrededor de 1,75 g (normal) o 1,85–1,95 g (holográfica), mientras que muchas falsificaciones de cartón barato pesan 1,4–1,5 g o superan los 2,2 g por plásticos laminados."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se pueden pesar los sobres de Pokémon Escarlata y Púrpura para sacar cartas raras?",
+      "answer": "No de forma fiable. Todos los sobres modernos incluyen tarjetas de código compensadas y tres cartas brillantes garantizadas de fábrica, lo que elimina la diferencia clara de peso que existía en las colecciones antiguas."
+    },
+    {
+      "question": "¿Cuánto pesa normalmente un sobre de Pokémon cerrado?",
+      "answer": "Un sobre estándar de 10 cartas suele pesar entre 20,5 y 23,0 gramos dependiendo de la época, el idioma y la colección. Por eso una balanza con tope de 20 g suele dar error de sobrecarga en sobres modernos; necesitas al menos 50–100 g de capacidad."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina de 1 gramo para pesar sobres?",
+      "answer": "No. Las diferencias entre sobres con o sin carta especial en colecciones antiguas rondaban los 0,30–0,50 gramos, por lo que una balanza de cocina de 1 g de división es incapaz de distinguirlos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

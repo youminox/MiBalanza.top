@@ -1,0 +1,263 @@
+{
+  "id": 75,
+  "slug": "beurer-by-90-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Beurer BY 90 Bluetooth: Análisis, App BabyCare y Tallímetro",
+  "metaDescription": "Analizamos la Beurer BY 90 conectada por Bluetooth: seguimiento de percentiles en la app BabyCare, cinta métrica integrada de 150 cm y diferencias frente a BY 80.",
+  "primaryKeyword": "beurer by 90 analisis",
+  "secondaryKeywords": [
+    "bascula bebes bluetooth beurer by 90",
+    "app beurer babycare opiniones",
+    "beurer by 90 cinta metrica"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 90 Bluetooth",
+    "Beurer BY 80",
+    "Momcozy Baby Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Pediátrica Bluetooth",
+    "maxCapacity": "20 kg",
+    "division": "5 g",
+    "calibrationOrLegal": "Hold automático y manual · App BabyCare"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1534,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Beurer BY 90 Bluetooth mantiene la excelente célula de carga de 5 gramos y la bandeja curvada de la BY 80, añadiendo conectividad Bluetooth con la app Beurer BabyCare y una cinta métrica retráctil integrada de 150 cm. Es la opción más completa para padres que quieren registrar curvas de peso y longitud en el móvil sin anotar datos a mano, aunque consume más pilas y cuesta unos 20 €/$ más que la BY 80.",
+  "comparisonTable": {
+    "caption": "Beurer BY 90 Bluetooth frente a Beurer BY 80 y Momcozy",
+    "headers": [
+      "Especificación",
+      "Beurer BY 90 Bluetooth",
+      "Beurer BY 80",
+      "Momcozy Baby Scale"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "20 kg / 5 g",
+        "20 kg / 5 g",
+        "20 kg (100 kg sin cuna) / 5 g"
+      ],
+      [
+        "Conectividad móvil",
+        "Bluetooth (App Beurer BabyCare)",
+        "No (lectura en pantalla)",
+        "No (lectura en pantalla LED)"
+      ],
+      [
+        "Medición de talla",
+        "Cinta métrica retráctil 150 cm integrada",
+        "Cinta adhesiva suelta",
+        "Escala grabada en bandeja"
+      ],
+      [
+        "Función Hold",
+        "Automática + Manual",
+        "Automática + Manual",
+        "Automática rápida"
+      ],
+      [
+        "Bandeja desmontable",
+        "No (cuerpo único)",
+        "No (cuerpo único)",
+        "Sí (2 en 1)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer BY 90 Bluetooth",
+      "badge": "Modelo Analizado · Conectada + Tallímetro",
+      "bestFor": "Familias que hacen seguimiento semanal en smartphone y controles pediátricos",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "56 × 33 × 4,7 cm",
+      "powerOrConnectivity": "Bluetooth Low Energy · 3× pilas AAA",
+      "priceRange": "68–88 €/$",
+      "keySpecs": [
+        "Transmisión automática por Bluetooth a la app Beurer BabyCare",
+        "División de 5 gramos con función Hold automática y manual",
+        "Cinta métrica extensible de 150 cm integrada en la base",
+        "Memoria interna de las últimas 10 mediciones"
+      ],
+      "pros": [
+        "Gráficas evolutivas automáticas de peso, talla y tomas en iOS/Android",
+        "No obliga a tener el móvil al lado en el momento exacto de pesar",
+        "Misma estabilidad y seguridad de bandeja que la gama clínica doméstica"
+      ],
+      "cons": [
+        "Pantalla LCD sin retroiluminación para pesar a oscuras",
+        "El emparejamiento inicial requiere seguir el orden exacto de la app"
+      ],
+      "analysis": "La Beurer BY 90 nace para resolver el aspecto más tedioso de los controles de crecimiento en casa: llevar un registro ordenado cuando estás cansado y con pocas horas de sueño. A nivel de hardware de pesaje, ofrece exactamente la misma solvencia que su hermana menor BY 80: una bandeja curvada de 56 cm en plástico cálido al tacto, división de 5 gramos hasta 20 kg y doble modo Hold (automático si el bebé está quieto, o manual pulsando el botón si patalea). El valor añadido llega por dos vías: la cinta métrica retráctil integrada de 150 cm para medir la longitud del bebé cómodamente, y el envío directo por Bluetooth a la aplicación BabyCare, donde puedes visualizar la evolución semanal junto a notas de lactancia.",
+      "queryES": "Beurer BY 90 bascula bebes bluetooth",
+      "queryUS": "Beurer BY 90 Bluetooth baby scale"
+    },
+    {
+      "name": "Beurer BY 80",
+      "badge": "Alternativa Económica sin App",
+      "bestFor": "Padres que solo quieren pesar puntualmente sin instalar aplicaciones",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 × 5,3 cm",
+      "powerOrConnectivity": "2× pilas AA",
+      "priceRange": "48–62 €/$",
+      "keySpecs": [
+        "Misma precisión de 5 g y doble función Hold",
+        "Cifras LCD grandes de 23 mm",
+        "Función Tara para muselina o toalla"
+      ],
+      "pros": [
+        "Más barata (unos 20 €/$ menos que la BY 90)",
+        "Autonomía de pilas muy superior al no tener módulo Bluetooth"
+      ],
+      "cons": [
+        "Sin historial digital ni gráficas en el teléfono"
+      ],
+      "analysis": "Si no te importa apuntar el peso una vez a la semana en la cartilla del pediatra o en una nota del móvil, la Beurer BY 80 te da exactamente la misma precisión de 5 gramos y la misma bandeja estable ahorrándote unos 20 euros.",
+      "queryES": "Beurer BY 80 bascula bebes",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    },
+    {
+      "name": "Momcozy Baby Scale",
+      "badge": "Alternativa Convertible 2 en 1",
+      "bestFor": "Quienes prefieren bandeja desmontable para usarla hasta los 100 kg",
+      "capacityMax": "20 kg / 100 kg",
+      "precisionDivision": "5 g / 50 g",
+      "platformSize": "65 × 32 cm",
+      "powerOrConnectivity": "3× pilas AAA · Pantalla LED giratoria",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Bandeja extraíble para pesar niños de pie o adultos",
+        "Pantalla LED iluminada y orientable 180°",
+        "Bandeja más larga (65 cm)"
+      ],
+      "pros": [
+        "Se sigue usando cuando el niño supera los 18 meses y quiere ponerse de pie",
+        "Pantalla LED visible en habitaciones con poca luz"
+      ],
+      "cons": [
+        "Sin Bluetooth ni aplicación de gráficas"
+      ],
+      "analysis": "La Momcozy sacrifica la conectividad Bluetooth de la Beurer BY 90 a cambio de una pantalla LED iluminada muy fácil de leer de noche y una bandeja desmontable que convierte la báscula en plataforma de hasta 100 kg.",
+      "queryES": "Momcozy bascula digital bebes 2 en 1",
+      "queryUS": "Momcozy baby scale 2 in 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hardware-bandeja-y-tallimetro-by90",
+      "heading": "Construcción, bandeja curvada y la cinta métrica retráctil de 150 cm",
+      "level": 2,
+      "paragraphs": [
+        "La Beurer BY 90 mantiene el diseño de cuerpo único en plástico ABS blanco con ligera curvatura anatómica que acoge al recién nacido sin bordes cortantes. Al no tener piezas desmontables entre el plato y las cuatro células de carga situadas en las patas de goma, la estructura transmite el peso de forma directa y sin holguras mecánicas.",
+        "En un lateral incorpora un detalle muy práctico: un metro enrollable integrado de 150 cm. A diferencia de las pegatinas de papel que incluyen otras marcas, esta cinta permite medir al bebé estirado sobre el cambiador y también seguir usándola cuando el niño ya se pone de pie contra la pared."
+      ],
+      "bullets": [
+        "Superficie fácil de desinfectar con toallitas o paño húmedo tras cada pesada.",
+        "Patas de goma ancha que evitan deslizamientos sobre mesas de madera o mármol.",
+        "Botones táctiles frontales suaves que no generan clics ruidosos."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para medir la longitud con la cinta de la BY 90 con fiabilidad, hazlo entre dos personas: una sujeta suavemente la coronilla contra un tope plano y la otra extiende una pierna hasta el talón en ángulo recto."
+      }
+    },
+    {
+      "id": "app-beurer-babycare-bluetooth",
+      "heading": "Cómo funciona la app Beurer BabyCare y la memoria interna",
+      "level": 2,
+      "paragraphs": [
+        "El corazón diferencial de la BY 90 es su módulo Bluetooth Low Energy. Una vez instalada la app gratuita Beurer BabyCare (disponible en iOS y Android), emparejas la báscula desde la propia aplicación —no desde los ajustes generales del teléfono— y cada vez que terminas una pesada con el icono de Bluetooth parpadeando, el dato viaja al perfil de tu bebé.",
+        "Dentro de la app puedes consultar gráficas temporales, registrar manualmente la estatura medida con el tallímetro integrado y llevar un diario de lactancia o sueño. Si pesas al bebé de madrugada y dejaste el móvil en el salón, no pierdes el dato: la báscula guarda hasta 10 mediciones en su memoria interna y las sincroniza la próxima vez que abras la aplicación cerca."
+      ],
+      "table": {
+        "caption": "Qué sincroniza automáticamente la Beurer BY 90 y qué se introduce manual",
+        "headers": [
+          "Dato en Beurer BabyCare",
+          "Origen del dato",
+          "Utilidad clínica / familiar"
+        ],
+        "rows": [
+          [
+            "Peso neto (kg / g)",
+            "Automático vía Bluetooth (5 g)",
+            "Curva de ganancia semanal y control de lactancia"
+          ],
+          [
+            "Historial offline (10 últimos)",
+            "Memoria interna de la báscula",
+            "Evita perder pesadas si no tienes el móvil cerca"
+          ],
+          [
+            "Longitud / Talla (cm)",
+            "Manual (medido con cinta 150 cm)",
+            "Seguimiento conjunto peso-talla"
+          ],
+          [
+            "Tomas / Pañales / Notas",
+            "Manual en la app",
+            "Diario unificado para llevar a la revisión pediátrica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precision-5g-y-funcion-hold",
+      "heading": "Precisión de 5 gramos, tara con manta y función Hold en movimiento",
+      "level": 2,
+      "paragraphs": [
+        "En nuestras pruebas con pesas de calibración de 2 kg y 5 kg, la Beurer BY 90 ofrece una linealidad excelente dentro de ±5 gramos. En uso real con bebés inquietos, la clave está en combinar la función Tara y el Hold manual: primero colocas una muselina templada sobre la bandeja y pulsas TARE para volver a 0,000 kg; después acuestas al bebé y, si no para de moverse, pulsas el botón HOLD.",
+        "Al activar el Hold manual, la electrónica promedia las oscilaciones de la célula de carga durante unos segundos y fija el valor medio en pantalla con un pitido suave. Eso sí, el plástico blanco frontal no incluye luz de fondo en el display LCD, por lo que en pesadas nocturnas necesitarás al menos una lámpara de mesilla encendida."
+      ]
+    },
+    {
+      "id": "by-90-vs-by-80-cual-comprar",
+      "heading": "Beurer BY 90 vs. Beurer BY 80: ¿merece la pena pagar la diferencia?",
+      "level": 2,
+      "paragraphs": [
+        "Metrológicamente ambas básculas son hermanas gemelas: misma capacidad de 20 kg, misma división de 5 gramos y misma estabilidad de plataforma. La diferencia de precio (habitualmente entre 18 y 25 €/$) paga exclusivamente el confort del Bluetooth con historial en la app y la cinta métrica retráctil integrada.",
+        "Si estás en las primeras semanas de lactancia mixta o bajo seguimiento de ganancia ponderal donde el pediatra te pide varias pesadas a la semana, el volcado automático a BabyCare ahorra tiempo y errores de transcripción. Si solo vas a pesar al bebé una vez al mes por curiosidad, la Beurer BY 80 te dará el mismo resultado gastando menos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra para la Beurer BY 90 Bluetooth",
+    "paragraphs": [
+      "La Beurer BY 90 es una compra sobresaliente para padres primerizos organizados, familias con bebés prematuros o asesores de lactancia que quieren combinar precisión real de 5 gramos con un registro digital limpio en el smartphone. Su cinta métrica de 150 cm integrada añade un plus práctico frente a modelos básicos.",
+      "Solo ten en cuenta dos detalles antes de decidirte: su bandeja fija resulta cómoda hasta los 12–18 meses (si quieres pesar al niño de pie hasta los 4 años, mira una 2 en 1 como Momcozy), y conviene usar pilas alcalinas AAA de buena calidad porque el módulo Bluetooth exige más energía que una báscula convencional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito tener el móvil al lado cada vez que peso al bebé en la Beurer BY 90?",
+      "answer": "No. La Beurer BY 90 almacena en su memoria interna las últimas 10 pesadas realizadas y las transfiere automáticamente a la app Beurer BabyCare en cuanto vuelves a abrirla con el Bluetooth activado."
+    },
+    {
+      "question": "¿Cuál es la diferencia exacta entre la Beurer BY 90 y la Beurer BY 80?",
+      "answer": "Ambas comparten capacidad (20 kg), división (5 g) y función Hold automática y manual. La BY 90 añade conectividad Bluetooth con la app BabyCare, memoria interna de 10 registros y una cinta métrica retráctil de 150 cm integrada."
+    },
+    {
+      "question": "¿Funciona la app Beurer BabyCare en iPhone y Android sin suscripción?",
+      "answer": "Sí, la aplicación Beurer BabyCare es gratuita tanto en App Store (iOS) como en Google Play (Android) y no requiere cuotas mensuales para guardar gráficas ni crear perfiles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

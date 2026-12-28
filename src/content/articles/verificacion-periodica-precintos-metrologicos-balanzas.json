@@ -1,0 +1,182 @@
+{
+  "id": 120,
+  "slug": "verificacion-periodica-precintos-metrologicos-balanzas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Verificación Periódica y Precintos en Balanzas Comerciales",
+  "metaDescription": "Cada cuánto caduca la verificación metrológica oficial, qué ocurre si rompes el precinto en una reparación y cómo contratar un organismo autorizado.",
+  "primaryKeyword": "cada cuanto toca verificacion periodica balanza comercial",
+  "secondaryKeywords": [
+    "cada cuanto toca verificacion periodica balanza comercial",
+    "cada cuanto toca verificacion periodica balanza comercial guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Metrología Legal",
+    "maxCapacity": "Clase III / Clase II",
+    "division": "Verificación Periódica",
+    "calibrationOrLegal": "Organismo Autorizado / Precinto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1265,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, la verificación periódica de una balanza comercial (instrumento de pesaje de funcionamiento no automático en venta directa al público) es obligatoria cada 2 años, salvo normativas autonómicas o sectoriales específicas, y en Latinoamérica varía entre 1 y 2 años según la autoridad nacional (INACAL, PROFECO, SIC o INTI). Si se rompe el precinto oficial durante una reparación, la balanza queda fuera de uso legal hasta superar una nueva verificación tras reparación.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Comercial Homologada (CE M)",
+      "badge": "Homologada Lista para Inspección",
+      "bestFor": "Fruterías, carnicerías, mercados y comercios que venden por peso al público",
+      "capacityMax": "15 kg / 30 kg (multirrango)",
+      "precisionDivision": "2 g / 5 g (e = d)",
+      "platformSize": "33 × 23 cm",
+      "powerOrConnectivity": "Batería interna + red 230V",
+      "priceRange": "135–185 €",
+      "keySpecs": [
+        "Homologación CE con marcado metrológico M (Directiva 2014/31/UE)",
+        "Precinto físico oficial de fábrica y libro de control metrológico",
+        "Doble display retroiluminado (vendedor y comprador)",
+        "Plato de acero inoxidable desmontable"
+      ],
+      "pros": [
+        "Cumple desde el primer día con la legislación de venta directa al público",
+        "Precintos accesibles y servicio técnico autorizado en España"
+      ],
+      "cons": [
+        "No incluye impresora de tickets integrada",
+        "Más cara que una balanza sin homologación de Amazon"
+      ],
+      "analysis": "La Baxtran BFN es un ejemplo claro de balanza comercial legalmente apta para mostrador: llega verificada de fábrica con su declaración de conformidad y precinto metrológico, lista para pasar futuras verificaciones periódicas bienales.",
+      "queryES": "Baxtran BFN balanza comercial homologada",
+      "queryUS": "NTEP legal for trade retail price computing scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-obligatoria-la-verificacion-periodica",
+      "heading": "Cada cuánto caduca la verificación metrológica oficial",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una balanza homologada (con marcado CE M en la Unión Europea o NTEP/NOM/INACAL en América) no te exime de mantenerla controlada. Con el paso del tiempo, los cambios térmicos, los golpes en el plato y el desgaste de la celda de carga pueden sacar al equipo de los errores máximos permitidos (EMP).",
+        "Por ley, cualquier instrumento de pesaje de funcionamiento no automático (IPFNA) utilizado en transacciones comerciales, cálculo de precios, tasas o ámbito sanitario/judicial debe someterse a una verificación periódica. En España, la Orden ICT/155/2020 establece un plazo general de cada 2 años para básculas y balanzas comerciales de Clase II y Clase III, contando desde la fecha de puesta en servicio o desde la última verificación."
+      ],
+      "bullets": [
+        "España: verificación periódica obligatoria cada 2 años mediante Organismo Autorizado de Verificación Metrológica (OAVM).",
+        "México (PROFECO / NOM-010-SCFI): verificación anual obligatoria para instrumentos de uso comercial, con holograma vigente visible.",
+        "Colombia (SIC) y Perú (INACAL): inspecciones periódicas o campañas anuales según municipio y tipo de báscula.",
+        "Argentina (INTI) y Chile: control metrológico periódico sujeto a ordenanzas municipales y reglamentos de metrología legal."
+      ]
+    },
+    {
+      "id": "que-son-los-precintos-y-por-que-protegen-el-equipo",
+      "heading": "Qué protegen los precintos metrológicos y qué pasa si se rompen",
+      "level": 2,
+      "paragraphs": [
+        "Toda balanza homologada incorpora uno o varios precintos físicos (plomo con alambre, cápsulas plásticas numeradas o etiquetas autodestructivas de seguridad) colocados estratégicamente sobre los tornillos que dan acceso a la placa electrónica, al puente de calibración interno (jumper/botón CAL) o a la celda de carga.",
+        "Su función es impedir que nadie altere el factor de calibración para pesar de menos sin dejar rastro. Un error muy frecuente ocurre cuando el dueño abre la carcasa para cambiar la batería interna o limpiar un derrame y rompe sin querer la etiqueta o el precinto de seguridad: en ese mismo instante, la verificación pierde su validez legal y la balanza queda inhabilitada para vender al público hasta que un reparador autorizado y un organismo verificador vuelvan a precintarla."
+      ],
+      "table": {
+        "caption": "Tipos de verificación metrológica y documentos que debes conservar",
+        "headers": [
+          "Situación del equipo",
+          "Tipo de trámite obligatorio",
+          "Etiqueta / Documento resultante"
+        ],
+        "rows": [
+          [
+            "Balanza nueva homologada",
+            "Evaluación de conformidad en fábrica (CE M / NTEP)",
+            "Declaración de conformidad + placa de características"
+          ],
+          [
+            "Cumplimiento de plazo (2 años en España)",
+            "Verificación periódica por OAVM",
+            "Etiqueta verde con mes/año de caducidad + boletín"
+          ],
+          [
+            "Avería o rotura de precinto en reparación",
+            "Reparación por entidad inscrita + verificación tras reparación",
+            "Precinto del reparador + nueva etiqueta metrológica"
+          ],
+          [
+            "Equipo rechazado por error fuera de tolerancia",
+            "Inhabilitación inmediata (etiqueta roja)",
+            "Prohibido su uso comercial hasta reparar y reverificar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-es-una-inspeccion-y-quien-la-realiza",
+      "heading": "Cómo se realiza la verificación periódica y cuánto cuesta",
+      "level": 2,
+      "paragraphs": [
+        "Las verificaciones periódicas no las hace un técnico cualquiera de electrónica, sino un Organismo Autorizado de Verificación Metrológica (OAVM) acreditado por ENAC en España, o una Unidad de Inspección acreditada en Latinoamérica. El inspector acude al comercio con un juego de pesas patrón trazables (generalmente clase M1 para balanzas comerciales de hasta 30 kg).",
+        "Durante la prueba, que dura unos 15 a 20 minutos, se comprueban cuatro parámetros clave: el aspecto visual y la integridad de los precintos, la exactitud en cero y en distintos puntos hasta la carga máxima, la repetibilidad (pesar la misma masa varias veces) y la prueba de excentricidad (colocar la carga en las cuatro esquinas del plato). El coste orientativo en España suele rondar entre 40 € y 90 € por balanza dependiendo del desplazamiento y número de equipos."
+      ],
+      "callout": {
+        "label": "Multas por Inspección",
+        "text": "Vender al público con una balanza sin homologación (como muchas balanzas baratas de Amazon), con la etiqueta de verificación caducada o con el precinto roto constituye una infracción grave de metrología legal sancionable por Consumo o Industria."
+      }
+    },
+    {
+      "id": "cuando-no-necesitas-verificacion-legal",
+      "heading": "Cuándo NO es obligatoria la verificación metrológica",
+      "level": 2,
+      "paragraphs": [
+        "La ley solo exige verificación periódica cuando el peso determina directamente el precio de una transacción comercial, un salario, una tarifa postal/transporte o un control oficial. No estás obligado a pasar verificaciones periódicas en los siguientes casos:"
+      ],
+      "bullets": [
+        "Control interno de inventario o dosificación de recetas dentro de la cocina de un restaurante (donde cobras por plato, no por gramo al cliente).",
+        "Comprobación previa de peso en almacén cuando el transportista vuelve a pesar el bulto en su báscula certificada para facturar.",
+        "Uso doméstico, afición o laboratorio interno sin certificación exigida por clientes."
+      ]
+    },
+    {
+      "id": "consejos-para-superar-la-verificacion-sin-sustos",
+      "heading": "Cómo preparar tu balanza antes de que llegue el inspector",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que te coloquen la etiqueta roja de inhabilitación y tengas que pagar una segunda visita, revisa estos puntos días antes de la inspección:",
+        "Asegúrate de que el nivel de burbuja está centrado y el mostrador es firme; limpia restos de grasa o producto bajo el plato de acero inoxidable para que no rocen con la carcasa; verifica que ningún dígito de la pantalla LCD del comprador esté fundido; y ten a mano el libro de registro metrológico y la factura o declaración de conformidad CE."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir proveedor y evitar problemas de precintos",
+    "paragraphs": [
+      "Si vas a abrir una tienda o renovar equipo de mostrador, desconfía de cualquier balanza comercial económica que no especifique claramente su certificado de homologación CE con marcado M (para Europa) o registro oficial equivalente en tu país. Una balanza no homologada nunca podrá pasar una verificación periódica aunque pese con exactitud.",
+      "Además, pregunta siempre si el compartimento de la batería es accesible para el usuario sin romper el precinto metrológico. En buenos modelos comerciales, la tapa inferior de la batería queda fuera del área precintada para que puedas sustituirla cuando se agote tras unos años sin necesidad de llamar al verificador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo calibrar yo mismo una balanza comercial homologada con una pesa?",
+      "answer": "No si está precintada para venta al público. En las balanzas homologadas, el acceso al menú de ajuste de calibración está bloqueado por software o protegido tras un precinto físico. Si rompes ese precinto para ajustarla, pierdes la validez legal y deberás pasar una verificación tras reparación."
+    },
+    {
+      "question": "¿Qué diferencia hay entre calibración y verificación periódica?",
+      "answer": "La calibración compara la lectura de la balanza frente a pesas patrón y puede incluir un ajuste técnico, pero no tiene carácter legal de inspección comercial. La verificación periódica es un acto oficial realizado por un organismo autorizado (OAVM) que certifica que el equipo cumple la ley y coloca la etiqueta de vigencia."
+    },
+    {
+      "question": "¿Dónde se coloca la etiqueta de verificación periódica?",
+      "answer": "Debe adherirse en un lugar visible tanto para el vendedor como para el cliente, normalmente en el frontal o lateral del visor de la balanza. En ella figuran el año y el mes límite hasta el cual es válida la verificación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

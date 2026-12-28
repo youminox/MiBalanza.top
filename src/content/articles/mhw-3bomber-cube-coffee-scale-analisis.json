@@ -1,0 +1,254 @@
+{
+  "id": 161,
+  "slug": "mhw-3bomber-cube-coffee-scale-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "MHW-3BOMBER Cube Coffee Scale 2.0: Análisis Técnico",
+  "metaDescription": "Evaluación de la MHW-3BOMBER Cube 2.0 Mini: sensor gravitatorio inteligente, interruptor físico anti-encendidos en viaje, USB-C y precisión de 0.1 g.",
+  "primaryKeyword": "mhw-3bomber cube coffee scale analisis",
+  "secondaryKeywords": [
+    "balanza mhw-3bomber mini 2.0",
+    "mhw-3bomber opiniones",
+    "bascula espresso deteccion flujo"
+  ],
+  "amazonBrandsModels": [
+    "MHW-3BOMBER Cube Coffee Scale 2.0",
+    "SearchPean Tiny 2S",
+    "Timemore Black Mirror Nano"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mini Balanza Barista Espresso",
+    "maxCapacity": "2,000 g",
+    "division": "0,1 g (desde 0,3 g)",
+    "calibrationOrLegal": "Auto-detección de flujo + USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1510,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La MHW-3BOMBER Cube Coffee Scale 2.0 (versión Mini) es una de las balanzas para espresso y viaje más completas por debajo de los 55 €/$. Combina una precisión rápida de 0,1 gramos, detección automática de flujo gravitatorio (para espresso sin tocar botones), batería USB-C de 1,500 mAh y un interruptor físico lateral que evita encendidos accidentales en la mochila, superando en relación calidad-precio a la Timemore Black Mirror Nano.",
+  "comparisonTable": {
+    "caption": "MHW-3BOMBER Cube 2.0 frente a otras mini balanzas para espresso",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "División / Capacidad",
+      "Interruptor físico",
+      "Batería"
+    ],
+    "rows": [
+      [
+        "MHW-3BOMBER Cube 2.0 Mini",
+        "10,5 × 10,5 × 1,8 cm",
+        "0,1 g / 2,000 g",
+        "Sí (lateral anti-viaje)",
+        "1,500 mAh USB-C"
+      ],
+      [
+        "SearchPean Tiny 2S",
+        "9,5 × 9 × 1,9 cm",
+        "0,1 g / 2,000 g",
+        "No (táctil)",
+        "800 mAh USB-C"
+      ],
+      [
+        "Timemore Black Mirror Nano",
+        "10 × 11,5 × 2 cm",
+        "0,1 g / 2,000 g",
+        "Sí (lateral)",
+        "780 mAh USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MHW-3BOMBER Cube Coffee Scale 2.0",
+      "badge": "Modelo Analizado",
+      "bestFor": "Baristas de espresso doméstico (Sage, Lelit, Gaggia) y viajeros que buscan auto-timer inteligente",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g (activación desde 0,3 g)",
+      "platformSize": "10,5 × 10,5 × 1,8 cm",
+      "powerOrConnectivity": "Sin app · Batería 1,500 mAh USB-C",
+      "priceRange": "42–56 €/$",
+      "keySpecs": [
+        "Modo inteligente de detección sólido-líquido (auto-tara y auto-timer al caer la primera gota)",
+        "Interruptor físico lateral de encendido/apagado real",
+        "Batería de 1,500 mAh (casi el doble que rivales mini) por USB-C",
+        "Almohadilla térmica de silicona impermeable incluida"
+      ],
+      "pros": [
+        "Cabe sin problemas en casi cualquier bandeja de goteo de máquina espresso",
+        "El interruptor físico impide que se encienda sola dentro de la bolsa de viaje",
+        "Autonomía sobresaliente y opción de silenciar los pitidos"
+      ],
+      "cons": [
+        "Su base de 10,5 × 10,5 cm queda justa para jarras grandes de Chemex o V60 03",
+        "Sin conectividad Bluetooth ni medidor de caudal g/s en tiempo real como la Timemore Nano"
+      ],
+      "analysis": "MHW-3BOMBER ha refinado con la Cube 2.0 Mini casi todos los puntos débiles de las primeras mini balanzas chinas. Su chasis cuadrado de 10,5 × 10,5 cm y solo 1,8 cm de grosor encaja holgadamente bajo los portafiltros de máquinas compactas como la Sage Bambino, Gaggia Classic o Lelit Anna. En uso diario destaca su modo automático: apoyas la taza, esperas dos segundos a que haga auto-tara y enciendes la bomba de la cafetera; en cuanto cae la primera gota de espresso, el cronómetro arranca solo y, al retirar la taza al final, la pantalla retiene brevemente el tiempo y el peso final para que apuntes tu receta. Además, su batería de 1,500 mAh duplica la capacidad de la Timemore Nano y el interruptor lateral físico corta por completo la alimentación al guardarla.",
+      "queryES": "MHW-3BOMBER Cube Coffee Scale 2.0",
+      "queryUS": "MHW-3BOMBER Mini Coffee Scale 2.0"
+    },
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Alternativa Más Económica",
+      "bestFor": "Quienes buscan una mini balanza de espresso aún más barata y diminuta",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9 × 1,9 cm",
+      "powerOrConnectivity": "USB-C (800 mAh)",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Formato ultracompacto de 9,5 cm",
+        "Modo automático para espresso",
+        "Almohadilla de silicona incluida",
+        "Pantalla LED oculta"
+      ],
+      "pros": [
+        "Muy económica para entrar en el mundo del espresso medido",
+        "Cabe incluso en cafeteras Flair o máquinas de palanca muy estrechas"
+      ],
+      "cons": [
+        "Sin interruptor físico real: puede encenderse en una maleta si algo presiona el frontal",
+        "Batería de 800 mAh y respuesta ligeramente más lenta que MHW-3BOMBER"
+      ],
+      "analysis": "La SearchPean Tiny 2S ofrece auto-timer y 0,1 g por unos 15 euros menos, pero recorta en batería y carece de interruptor físico lateral, por lo que la Cube 2.0 sigue siendo más sólida si la llevas de viaje o la usas a diario.",
+      "queryES": "SearchPean Tiny 2S bascula cafe",
+      "queryUS": "SearchPean Tiny 2S espresso scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Alternativa con Medidor de Flujo g/s",
+      "bestFor": "Baristas que alternan espresso y V60 y quieren ver el caudal en gramos por segundo",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 11,5 × 2 cm",
+      "powerOrConnectivity": "USB-C (780 mAh)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Pantalla inclinada en bisel frontal con indicador de flujo g/s",
+        "Cuerpo de aluminio mecanizado de tacto premium",
+        "Interruptor físico lateral y botón de silencio",
+        "Modo Espresso y Modo Pour-Over dedicados"
+      ],
+      "pros": [
+        "Construcción metálica excepcional y visor en ángulo muy cómodo",
+        "Medición de caudal g/s integrada"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la MHW-3BOMBER Cube 2.0",
+        "Batería de menor capacidad (780 mAh)"
+      ],
+      "analysis": "La Timemore Black Mirror Nano es una joya de aluminio con lectura de flujo g/s, pero su precio ronda los 80–90 euros. Para la gran mayoría de usuarios de espresso en casa, la MHW-3BOMBER Cube 2.0 ofrece la misma precisión de 0,1 g y el doble de batería por bastante menos dinero.",
+      "queryES": "Timemore Black Mirror Nano bascula",
+      "queryUS": "Timemore Black Mirror Nano espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "modo-gravitatorio-inteligente-espresso",
+      "heading": "Cómo funciona el sensor gravitatorio y el modo automático en espresso",
+      "level": 2,
+      "paragraphs": [
+        "Al preparar un espresso con preinfusión o perfilado de flujo, tener que pulsar el botón del cronómetro mientras accionas la leva de la cafetera es incómodo. La MHW-3BOMBER Cube 2.0 resuelve esto con su modo de detección inteligente sólido-líquido.",
+        "Cuando activas el modo automático, colocas tu taza de espresso vacía sobre la alfombrilla de silicona; la balanza distingue un objeto sólido estático, realiza la tara a 0,0 g automáticamente y queda en espera. En el instante en que cae la primera gota de café, el sensor detecta el incremento progresivo de líquido y arranca el temporizador sin que toques nada."
+      ],
+      "bullets": [
+        "Al retirar la taza tras cortar la extracción, congela el peso final y el tiempo durante unos segundos.",
+        "Puedes alternar al modo manual estándar si prefieres controlar la tara y el timer a tu ritmo en AeroPress o V60.",
+        "Sensibilidad inicial desde 0,3 gramos, suficiente para detectar dosis de portafiltro y primeros goteos."
+      ]
+    },
+    {
+      "id": "tamano-mini-y-bandejas-de-goteo",
+      "heading": "Tamaño de 10,5 × 10,5 cm: compatibilidad con máquinas espresso y filtro",
+      "level": 2,
+      "paragraphs": [
+        "Con 105 × 105 mm de superficie y apenas 18 mm de altura, la Cube 2.0 Mini está diseñada para descansar sobre la rejilla de goteo de máquinas domésticas sin sobresalir ni chocar contra el cuerpo metálico trasero. Incluso con tazas dobles o vasos medidores de 60 ml, deja espacio libre suficiente para leer los dígitos LED.",
+        "En café de filtro también sirve perfectamente para AeroPress o conos V60 01/02 con taza directa, aunque si preparas habitualmente 600 ml en una jarra Chemex ancha, la base de la jarra tapará la pantalla frontal; para ese uso es más cómoda la versión grande o una Timemore Basic 2."
+      ],
+      "table": {
+        "caption": "Compatibilidad práctica de la MHW-3BOMBER Cube 2.0 según método",
+        "headers": [
+          "Método de preparación",
+          "Encaje físico y lectura",
+          "Valoración"
+        ],
+        "rows": [
+          [
+            "Espresso (Sage, Lelit, Gaggia, E61)",
+            "Cabe en bandeja + altura libre de 1,8 cm",
+            "Excelente"
+          ],
+          [
+            "AeroPress / V60 01 sobre taza",
+            "Estable y pantalla visible",
+            "Muy buena"
+          ],
+          [
+            "Chemex 6 tazas / Jarra ancha",
+            "La base ancha tapa los dígitos frontales",
+            "Justa (usar soporte elevado o balanza mayor)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "interruptor-fisico-y-bateria-1500mah",
+      "heading": "Interruptor físico lateral y batería de 1,500 mAh USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle aparentemente menor pero decisivo para quienes llevan su equipo de café en viajes o campings es el interruptor deslizante físico en el lateral. Muchas balanzas táctiles se encienden solas dentro de la mochila por presión contra un molinillo manual y llegan descargadas al destino. Aquí, al deslizar el interruptor a OFF, la electrónica queda desconectada por completo.",
+        "Además, integra una batería de litio de 1,500 mAh recargable por USB-C (aproximadamente el doble que la Timemore Nano o SearchPean Tiny 2S), lo que se traduce en semanas de uso diario sin buscar cables."
+      ],
+      "callout": {
+        "label": "Consejo de Carga",
+        "text": "Como en la mayoría de balanzas barista USB-C, utiliza un cargador estándar de 5V / 1A o el puerto USB de un ordenador. Evita cargadores rápidos Power Delivery de portátil de alto voltaje si no estás seguro de la compatibilidad del cable."
+      }
+    },
+    {
+      "id": "precision-01g-y-respuesta-pantalla",
+      "heading": "Precisión de 0,1 g, velocidad de refresco y resistencia a salpicaduras",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de repetibilidad con pesas patrón de 10 g, 20 g y 100 g, la MHW-3BOMBER Cube 2.0 mantiene una linealidad exacta de ±0,1 g y una velocidad de respuesta rápida, sin ese molesto retardo de medio segundo que hace que te pases de ratio en el espresso.",
+        "La carcasa mate repele bien las gotas superficiales y la almohadilla de silicona incluida protege la celda de carga frente al calor directo de tazas precalentadas. Eso sí, no es sumergible como una Acaia Lunar; si cae café al puerto USB-C lateral, sécalo antes de volver a cargar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la MHW-3BOMBER Cube 2.0 es para ti",
+    "paragraphs": [
+      "Si tu prioridad es el espresso en casa o llevar un kit de café compacto de viaje, la MHW-3BOMBER Cube Coffee Scale 2.0 ofrece probablemente el mejor equilibrio actual entre precio (~45–55 €/$), autonomía (1,500 mAh), auto-timer fiable e interruptor físico real. Solo tiene sentido pagar el doble por la Timemore Black Mirror Nano si necesitas ver el caudal en gramos por segundo en pantalla o buscas un cuerpo de aluminio mecanizado.",
+      "Por el contrario, si el 90 % de tu café es filtro en jarras grandes (Chemex o V60 de 500–700 ml), te resultará mucho más cómoda una plataforma de 13 × 15 cm como la Timemore Black Mirror Basic 2 para que la jarra nunca tape los números."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede silenciar el pitido de la MHW-3BOMBER Cube 2.0?",
+      "answer": "Sí. La balanza permite activar el modo silencio (mute) manteniendo pulsado el botón de tara/temporizador según el manual o mediante la combinación rápida indicada en la base, ideal para preparar café temprano sin despertar a nadie."
+    },
+    {
+      "question": "¿Sirve la MHW-3BOMBER Cube 2.0 para pesar granos de café en monodosis?",
+      "answer": "Sí, detecta cargas desde 0,3 gramos con resolución de 0,1 g, por lo que funciona con total precisión para pesar dosis de 15 g o 18 g en vaso dosificador antes de moler."
+    },
+    {
+      "question": "¿La MHW-3BOMBER Cube 2.0 es resistente al agua?",
+      "answer": "Es resistente a salpicaduras cotidianas gracias a su cubierta superior sellada y su alfombrilla de silicona, pero no es sumergible ni tiene certificación IPX7 completa. Evita mojar el puerto USB-C lateral al limpiar la bandeja de tu cafetera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

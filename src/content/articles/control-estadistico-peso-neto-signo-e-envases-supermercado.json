@@ -1,0 +1,190 @@
+{
+  "id": 200,
+  "slug": "control-estadistico-peso-neto-signo-e-envases-supermercado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Qué Significa el Signo 'e' Junto al Peso en los Envases",
+  "metaDescription": "Normativa europea de productos preenvasados (Directiva 76/211/CEE), tolerancias negativas admisibles y cómo usar una balanza verificadora en pequeños lotes.",
+  "primaryKeyword": "que significa la letra e junto al peso en los envases",
+  "secondaryKeywords": [
+    "que significa la letra e junto al peso en los envases",
+    "que significa la letra e junto al peso en los envases guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada",
+    "Kern PCB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Legal y Envasado",
+    "maxCapacity": "Control de lotes 5 g – 10 kg",
+    "division": "0.1 g – 2 g según envase",
+    "calibrationOrLegal": "Directiva 76/211/CEE · Control estadístico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La letra 'e' minúscula estilizada junto al peso neto en un envase (por ejemplo, '500 g e') indica que el producto cumple el control estadístico europeo de preenvasados (Directiva 76/211/CEE). Garantiza que la media real del lote es igual o superior al peso declarado, que ningún envase supera el error negativo máximo tolerable (T) en más del doble, y permite vender libremente ese producto en toda la Unión Europea.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Homologada",
+      "badge": "Control Legal CE-M",
+      "bestFor": "Obradores, envasadoras artesanales y comercios que necesitan verificar lotes con balanza legal CE-M",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "2 g / 5 g",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "Red AC · Batería recargable",
+      "priceRange": "135–185 €/$",
+      "keySpecs": [
+        "Verificación metrológica CE-M de Clase III incluida",
+        "Plato de acero inoxidable desmontable de limpieza rápida",
+        "Función de límites (Hi/Lo/Ok) con aviso acústico para control de llenado",
+        "Batería interna de larga duración"
+      ],
+      "pros": [
+        "Cumple con la exigencia legal de utilizar instrumento verificado en control de preenvasados",
+        "Función de comprobación rápida de tolerancias por encima/debajo del objetivo"
+      ],
+      "cons": [
+        "División de 2–5 g insuficiente para envases muy pequeños de menos de 50 g",
+        "No imprime informes estadísticos automáticos sin software externo"
+      ],
+      "analysis": "Para pequeños productores de café, miel, frutos secos o repostería envasada que quieren aplicar control de peso neto conforme a normativa europea, la Baxtran BFN homologada aporta verificación CE-M de fábrica y función de aviso por límites de peso.",
+      "queryES": "Baxtran BFN balanza homologada CE-M",
+      "queryUS": "Baxtran BFN legal trade digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "significado-real-simbolo-e-estimado",
+      "heading": "Qué garantiza exactamente el símbolo 'e' (y qué no significa)",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente cree que la 'e' significa 'exacto' o 'euros'. En realidad procede del francés 'estimé' (cantidad nominal sujeta a control estadístico europeo) y su tipografía está estrictamente regulada por la Directiva 76/211/CEE (transpuesta en España mediante el Real Decreto 1801/2008).",
+        "En una línea de envasado industrial es imposible llenar mil bolsas de arroz o mil tarros de miel al gramo exacto sin frenar la producción. El signo 'e' certifica ante las autoridades de metrología que la empresa envasadora aplica tres reglas estadísticas: la media de peso neto del lote completo debe ser igual o superior a la cantidad nominal (Qn); solo un porcentaje mínimo (inferior al 2 %) puede tener un error negativo entre 1T y 2T; y ningún envase comercializado puede faltar en más del doble del error máximo tolerado (2T)."
+      ],
+      "bullets": [
+        "El signo 'e' debe medir al menos 3 mm de altura y situarse en el mismo campo visual que el peso.",
+        "Solo aplica a envases de entre 5 g (o 5 ml) y 10 kg (o 10 L)."
+      ]
+    },
+    {
+      "id": "tabla-errores-negativos-tolerables-t",
+      "heading": "Tabla oficial de errores negativos máximos tolerados (T)",
+      "level": 2,
+      "paragraphs": [
+        "La normativa europea fija cuánto puede faltar como máximo en un envase individual según su peso nominal (Qn). Por debajo de -2T el envase es ilegal para su venta."
+      ],
+      "table": {
+        "caption": "Errores negativos máximos tolerables (T) según Directiva 76/211/CEE",
+        "headers": [
+          "Peso Nominal del Envase (Qn)",
+          "Tolerancia T (% o gramos)",
+          "Error máximo 1T (ej. práctico)",
+          "Límite absoluto ilegal (-2T)"
+        ],
+        "rows": [
+          [
+            "5 g a 50 g",
+            "9 % del peso",
+            "En 50 g: -4.5 g (45.5 g)",
+            "-9.0 g (41.0 g)"
+          ],
+          [
+            "50 g a 100 g",
+            "4.5 g fijos",
+            "En 100 g: -4.5 g (95.5 g)",
+            "-9.0 g (91.0 g)"
+          ],
+          [
+            "100 g a 200 g",
+            "4.5 % del peso",
+            "En 200 g: -9.0 g (191 g)",
+            "-18.0 g (182 g)"
+          ],
+          [
+            "200 g a 300 g",
+            "9 g fijos",
+            "En 250 g: -9.0 g (241 g)",
+            "-18.0 g (232 g)"
+          ],
+          [
+            "300 g a 500 g",
+            "3 % del peso",
+            "En 500 g: -15.0 g (485 g)",
+            "-30.0 g (470 g)"
+          ],
+          [
+            "500 g a 1,000 g",
+            "15 g fijos",
+            "En 1,000 g: -15.0 g (985 g)",
+            "-30.0 g (970 g)"
+          ],
+          [
+            "1,000 g a 10,000 g",
+            "1.5 % del peso",
+            "En 5,000 g: -75 g (4,925 g)",
+            "-150 g (4,850 g)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-controlar-lotes-pequenos-con-balanza",
+      "heading": "Cómo hacer el control de peso neto si envasas lotes artesanales",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un pequeño obrador de café, mermeladas o cosmética sólida y envasas tus productos para vender en tiendas, no estás obligado a poner el signo 'e' si no haces control estadístico formal (puedes llenar garantizando el peso mínimo en cada unidad), pero si decides marcarlo debes llevar un registro documentado de muestreo.",
+        "Para controlar el peso neto real debes descontar siempre la tara media de tus envases vacíos (por ejemplo, pesando 10 tarros de cristal vacíos para calcular su desviación) y utilizar una balanza de control verificada legalmente (CE-M) cuya división sea suficientemente fina respecto a la tolerancia T del producto."
+      ],
+      "callout": {
+        "label": "Regla Metrológica",
+        "text": "La balanza usada para controlar envases preembalados debe tener una división máxima igual o inferior a la quinta parte de la tolerancia T (por ejemplo, para envases de 250 g donde T = 9 g, necesitas una balanza de al menos 1 g o 2 g de resolución)."
+      }
+    },
+    {
+      "id": "escurrido-y-diferencias-productos-frescos-deshidratacion",
+      "heading": "Peso escurrido y pérdida de humedad en productos frescos preenvasados",
+      "level": 2,
+      "paragraphs": [
+        "En conservas vegetales, encurtidos o quesos frescos en salmuera, la normativa europea obliga a indicar tanto el peso neto total como el peso neto escurrido. El control estadístico del signo \"e\" aplica a ambos valores según el método de escurrido fijado en el reglamento técnico.",
+        "Por otra parte, los productos higroscópicos o frescos (panadería, fruta en bandeja, quesos curados o jabones artesanales) pierden agua por evaporación entre el día de envasado y la fecha de compra en supermercado. Por eso las envasadoras experimentadas calculan un sobrellenado preventivo (target weight) ligeramente superior al peso nominal para seguir cumpliendo la tolerancia T días después."
+      ],
+      "callout": {
+        "label": "Consejo de Producción",
+        "text": "Si envasas alimentos artesanales con merma de humedad, registra el peso de una muestra testigo a las 48 y 96 horas para ajustar tu peso objetivo de llenado."
+      }
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Si compro un paquete de 500 g e y mi báscula de cocina marca 492 g, me han estafado?",
+      "answer": "No necesariamente. Para un envase de 500 g, la tolerancia legal T es de 15 gramos (3 %), por lo que una unidad puntual de 492 g está dentro del margen legal siempre que la media de todo el lote de fabricación sea de al menos 500 g."
+    },
+    {
+      "question": "¿El peso declarado junto a la 'e' incluye el envase?",
+      "answer": "No, jamás. El peso nominal siempre se refiere al contenido neto del producto sin bolsa, caja ni tarro. En conservas con líquido de gobierno (como aceitunas o espárragos) suele indicarse además el 'peso escurrido'."
+    },
+    {
+      "question": "¿Es obligatorio poner la letra 'e' en productos artesanales en España?",
+      "answer": "No es obligatorio. El signo 'e' es voluntario para el envasador, pero si se imprime en la etiqueta obliga legalmente a cumplir los requisitos de control estadístico y trazabilidad de la Directiva 76/211/CEE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

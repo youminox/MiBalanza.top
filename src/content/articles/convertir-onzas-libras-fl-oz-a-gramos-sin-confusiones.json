@@ -1,0 +1,181 @@
+{
+  "id": 190,
+  "slug": "convertir-onzas-libras-fl-oz-a-gramos-sin-confusiones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Onzas (oz) vs Onzas Líquidas (fl oz) y Libras: Cómo No Confundirlas",
+  "metaDescription": "Guía definitiva para adaptar recetas estadounidenses e inglesas al sistema métrico en tu balanza sin arruinar salsas ni horneados.",
+  "primaryKeyword": "diferencia onza liquida fl oz y onza de peso oz en cocina",
+  "secondaryKeywords": [
+    "diferencia onza liquida fl oz y onza de peso oz en cocina",
+    "diferencia onza liquida fl oz y onza de peso oz en cocina guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Cocina y Repostería",
+    "maxCapacity": "5,000 – 8,000 g",
+    "division": "1 g / 0.1 oz",
+    "calibrationOrLegal": "Cambio de unidad g / oz / lb:oz / ml"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 926,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La onza (oz) es una unidad de masa equivalente a 28.35 gramos, mientras que la onza líquida (fl oz) es una unidad de volumen igual a 29.57 ml en EE. UU. (28.41 ml en Reino Unido). Solo coinciden aproximadamente en el agua; en ingredientes densos como miel, sirope o aceite, usar la tecla 'oz' de tu balanza para medir 'fl oz' introduce errores graves que arruinan emulsiones y horneados.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015",
+      "badge": "Conversión Rápida g / oz / ml",
+      "bestFor": "Cocineros que alternan recetas anglosajonas y métricas con necesidad de lectura de 1 g y modo agua/leche",
+      "capacityMax": "5,000 g",
+      "precisionDivision": "1 g / 0.1 oz",
+      "platformSize": "21.5 × 15.5 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Botón Unit con cambio directo entre g, oz, lb:oz, ml agua y ml leche",
+        "Plataforma de acero inoxidable resistente a derrames",
+        "Función Tara para sumar ingredientes en el mismo bol",
+        "Pantalla LCD retroiluminada de lectura clara"
+      ],
+      "pros": [
+        "Evita cálculos manuales al incluir modo específico de densidad para leche",
+        "Precio muy asequible con respuesta rápida"
+      ],
+      "cons": [
+        "El modo ml no sirve para aceites ni miel (sigue usando densidad de agua o leche)",
+        "Resolución de 1 g algo justa para levaduras secas por debajo de 3 g"
+      ],
+      "analysis": "La Etekcity EK6015 facilita el trabajo con recetas estadounidenses gracias a su selector directo entre gramos, onzas y libras con onzas (lb:oz). Aun así, conviene entender que su botón de mililitros solo aplica factores de densidad para agua (1.00) y leche (1.03), por lo que en líquidos espesos siempre es más seguro convertir a gramos.",
+      "queryES": "Etekcity EK6015 balanza cocina",
+      "queryUS": "Etekcity EK6015 digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-oz-vs-fl-oz",
+      "heading": "Masa frente a volumen: la trampa de la onza y la onza líquida",
+      "level": 2,
+      "paragraphs": [
+        "En recetas publicadas en blogs de Estados Unidos o Reino Unido conviven dos siglas casi idénticas que miden magnitudes físicas distintas: oz (ounce, unidad de masa o peso) y fl oz (fluid ounce, unidad de volumen o capacidad). Confundirlas es uno de los fallos más frecuentes al adaptar bizcochos, panes de masa madre o salsas.",
+        "Una onza de peso (oz) equivale siempre a 28.3495 gramos, ya sea de harina, mantequilla o chocolate. Por el contrario, una onza líquida estadounidense (US fl oz) equivale a 29.57 ml de volumen. Si una receta pide 8 fl oz de miel y tú pulsas el botón 'oz' de tu balanza hasta llegar a 8 oz (227 g), estarás añadiendo mucho menos dulce del necesario, porque 8 fl oz de miel pesan alrededor de 336 gramos."
+      ],
+      "bullets": [
+        "1 oz (peso) = 28.35 gramos siempre, sin importar el ingrediente.",
+        "1 US fl oz (volumen) = 29.57 ml (2 cucharadas soperas estadounidenses).",
+        "1 UK fl oz (imperial británico) = 28.41 ml."
+      ]
+    },
+    {
+      "id": "tabla-conversion-practica-cocina",
+      "heading": "Tabla de conversión directa para tu balanza de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de equivalencias reales en gramos para no depender de estimaciones visuales cuando trabajes con ingredientes de densidad distinta a la del agua."
+      ],
+      "table": {
+        "caption": "Equivalencia real en gramos de onzas, libras y onzas líquidas",
+        "headers": [
+          "Unidad en receta",
+          "Agua / Vino (g)",
+          "Leche entera (g)",
+          "Aceite oliva (g)",
+          "Miel / Sirope (g)"
+        ],
+        "rows": [
+          [
+            "1 oz (peso)",
+            "28.35 g",
+            "28.35 g",
+            "28.35 g",
+            "28.35 g"
+          ],
+          [
+            "1 US fl oz (volumen)",
+            "29.6 g",
+            "30.5 g",
+            "27.2 g",
+            "42.0 g"
+          ],
+          [
+            "4 US fl oz (1/2 cup)",
+            "118 g",
+            "122 g",
+            "109 g",
+            "168 g"
+          ],
+          [
+            "8 US fl oz (1 cup)",
+            "237 g",
+            "244 g",
+            "218 g",
+            "336 g"
+          ],
+          [
+            "1 lb (16 oz peso)",
+            "453.6 g",
+            "453.6 g",
+            "453.6 g",
+            "453.6 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-lb-oz-en-balanza-digital",
+      "heading": "El formato 'lb:oz' en la pantalla de tu balanza: por qué engaña",
+      "level": 2,
+      "paragraphs": [
+        "Otro foco de confusión aparece al pulsar el botón UNIT hasta ver las letras 'lb:oz'. Una libra tiene 16 onzas, no 10. Por eso, cuando la pantalla muestra '1:08.0 lb:oz', no significa 1.08 libras decimales, sino 1 libra más 8 onzas (es decir, 1.5 libras o 680 gramos).",
+        "Si una receta pide '1.25 lb' de carne picada o harina, no busques '1:25' en el modo lb:oz porque ese valor ni siquiera existe en base 16 (saltaría de 1:15 a 2:00). Multiplica 1.25 × 453.6 para obtener 567 gramos exactos y pesa directamente en gramos."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Configura tu balanza siempre en gramos (g) como unidad fija y convierte mentalmente 1 oz = 28 g (o 30 g en números redondos si es agua) y 1 lb = 454 g. Ganarás rapidez y eliminarás errores de lectura."
+      }
+    },
+    {
+      "id": "onza-troy-joyeria-no-cocina",
+      "heading": "Mención aparte: la onza troy (ozt) en balanzas de precisión",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una balanza de bolsillo de 0.01 g o 0.1 g compartida para especias, café y otros usos, verás en el selector la unidad 'ozt' junto a 'oz'. La onza troy (ozt) pesa 31.103 gramos y se emplea exclusivamente para metales preciosos como oro y plata.",
+        "Usar accidentalmente el modo 'ozt' en lugar de 'oz' en cocina o barismo añade casi un 10 % de peso extra por cada onza medida, suficiente para desequilibrar recetas de fermentación o mezclas de sales de curado."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos son 8 onzas en una balanza de cocina?",
+      "answer": "Si la receta dice '8 oz' (peso), equivalen exactamente a 226.8 gramos (227 g redondeando). Si dice '8 fl oz' (volumen, equivalente a 1 taza estadounidense), serán 237 g si es agua, 218 g si es aceite o unos 336 g si es miel."
+    },
+    {
+      "question": "¿Es fiable el botón de 'ml' que traen las balanzas digitales?",
+      "answer": "Es fiable únicamente para agua (donde 1 ml = 1 g) o para leche si la balanza dispone de modo específico 'milk'. Para aceites, nata, licores alcohólicos o siropes densos, el botón ml introduce desviaciones porque asume densidad 1.0."
+    },
+    {
+      "question": "¿Por qué las recetas estadounidenses miden en tazas (cups) y fl oz?",
+      "answer": "Por tradición culinaria basada en medidores de volumen de 8 fl oz (237 ml). Para lograr resultados consistentes en repostería, la mejor práctica es convertir cada taza y cada onza líquida a gramos según la densidad del ingrediente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

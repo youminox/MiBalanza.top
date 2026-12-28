@@ -1,0 +1,198 @@
+{
+  "id": 222,
+  "slug": "que-hacer-si-se-moja-balanza-digital-rescate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Se Mojó tu Balanza Digital: Protocolo de Rescate (Sin Arroz)",
+  "metaDescription": "Por qué el truco del arroz no evita la corrosión en la placa electrónica y pasos reales con desmontaje, alcohol isopropílico y gel de sílice.",
+  "primaryKeyword": "se me mojo la balanza digital como arreglarla",
+  "secondaryKeywords": [
+    "se me mojo la balanza digital como arreglarla",
+    "se me mojo la balanza digital como arreglarla guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Rescate y Reparación Electrónica",
+    "maxCapacity": "20 g – 150 kg",
+    "division": "0.01 g – 100 g",
+    "calibrationOrLegal": "Recuperación tras derrame o inmersión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1114,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si se ha mojado tu balanza digital, NO la metas en arroz: el polvo de almidón entra en las galgas extensiométricas y el arroz apenas absorbe la humedad interna antes de que empiece la corrosión. Desconecta y retira las pilas al instante, abre la carcasa si es posible, limpia restos de café, leche o azúcar con alcohol isopropílico (≥ 90 %) y déjala secar 24–48 horas junto a bolsitas de gel de sílice.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "OXO Good Grips Balanza Digital con Plataforma Extraíble",
+      "badge": "Fácil Secado y Mantenimiento",
+      "bestFor": "Evitar filtraciones futuras al lavar el plato aparte",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "25 × 19 cm",
+      "powerOrConnectivity": "4× AAA · Plato lavable",
+      "priceRange": "50–62 €/$",
+      "keySpecs": [
+        "Bandeja superior desmontable para lavar bajo el grifo",
+        "Electrónica protegida en cuerpo inferior independiente",
+        "Pantalla extraíble fácil de limpiar"
+      ],
+      "pros": [
+        "Reduce drásticamente el riesgo de mojar la placa al limpiar",
+        "Excelente durabilidad mecánica"
+      ],
+      "cons": [
+        "No es sumergible ni resistente a inmersión completa"
+      ],
+      "analysis": "La mayoría de averías por humedad ocurren al intentar lavar el plato fijo de una balanza debajo del grifo. Elegir un diseño con plataforma desmontable como la OXO Good Grips elimina ese riesgo de raíz.",
+      "queryES": "OXO Good Grips bascula cocina",
+      "queryUS": "OXO Good Grips food scale"
+    },
+    {
+      "name": "Escali Arti o MyWeigh Agua-Resistente (IPX)",
+      "badge": "Sellada Frente a Salpicaduras",
+      "bestFor": "Cocinas húmedas, cervecería casera y barras de café",
+      "capacityMax": "5 kg – 8 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "20 × 15 cm",
+      "powerOrConnectivity": "Pilas o USB · Sellado anti-salpicaduras",
+      "priceRange": "35–55 €/$",
+      "keySpecs": [
+        "Panel táctil sellado sin rendijas",
+        "Juntas protectoras frente a derrames accidentales",
+        "Alta estabilidad de cero"
+      ],
+      "pros": [
+        "Soporta derrames de líquidos sin cortocircuito inmediato",
+        "Fácil limpieza con paño húmedo"
+      ],
+      "cons": [
+        "Sigue sin ser apta para lavavajillas"
+      ],
+      "analysis": "Si tu balanza anterior murió por un derrame de café o leche en la encimera, dar el salto a un modelo con frontal sellado y protección frente a salpicaduras evita repetir el susto.",
+      "queryES": "balanza cocina resistente al agua",
+      "queryUS": "waterproof digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-arroz",
+      "heading": "Por qué el mito del arroz empeora una balanza mojada",
+      "level": 2,
+      "paragraphs": [
+        "Meter un aparato electrónico mojado en un bol de arroz crudo es uno de los consejos más extendidos y dañinos de internet. El arroz apenas tiene capacidad higroscópica para extraer agua atrapada bajo microchips SMD o conectores planos de pantalla LCD, y mientras esperas 24 horas el agua con sales minerales sigue provocando electrólisis y sulfatación en las pistas de cobre.",
+        "En una balanza digital existe un problema añadido: el arroz suelta polvo fino de almidón que se cuela por las ranuras de la plataforma y se pega a la resina protectora de la célula de carga o a los botones táctiles, provocando lecturas inestables incluso después de secarse."
+      ],
+      "bullets": [
+        "Nunca enciendas la balanza «para probar si funciona» mientras siga húmeda: la corriente acelera la corrosión en segundos.",
+        "No uses secador de pelo con aire caliente: puedes derretir soldaduras finas o deformar el polarizador del display LCD."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-rescate",
+      "heading": "Protocolo real de rescate en 5 pasos según el tipo de líquido",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de la recuperación depende de dos factores: la rapidez con la que cortes la alimentación eléctrica y si el líquido derramado era agua limpia o un líquido conductor y pegajoso (café, leche, zumo, salsa de soja, masa)."
+      ],
+      "table": {
+        "caption": "Actuación recomendada según el líquido derramado sobre la balanza",
+        "headers": [
+          "Tipo de líquido",
+          "Riesgo de corrosión",
+          "Limpieza interna necesaria",
+          "Tiempo de secado mínimo"
+        ],
+        "rows": [
+          [
+            "Agua del grifo limpia",
+            "Medio (minerales conductivos)",
+            "Retirar pilas + secar con paño + sílice",
+            "24 – 36 horas"
+          ],
+          [
+            "Café, té o infusión",
+            "Alto (acidez + residuos)",
+            "Abrir carcasa + lavar placa con alcohol isopropílico ≥ 90 %",
+            "48 horas"
+          ],
+          [
+            "Leche, caldo, zumo o masa",
+            "Muy alto (azúcares y sales)",
+            "Limpieza obligatoria con alcohol isopropílico y cepillo suave",
+            "48 horas"
+          ],
+          [
+            "Agua salada / salmuera",
+            "Crítico (corrosión rápida)",
+            "Enjuague rápido en agua destilada + alcohol isopropílico",
+            "48 – 72 horas"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si el líquido entró debajo de los botones o la placa base, busca los tornillos ocultos bajo las patas de goma de la base. Abrir las dos mitades de la carcasa multiplica por diez la evaporación y te permite limpiar con bastoncillo y alcohol isopropílico antes de que aparezca óxido verde."
+      }
+    },
+    {
+      "id": "gel-silice-y-comprobacion-posterior",
+      "heading": "Secado con gel de sílice y prueba de calibración tras el rescate",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retirada la batería y limpiada la placa con alcohol isopropílico (que desplaza el agua y se evapora sin dejar residuos), introduce la balanza abierta en una bolsa hermética junto a varios sobres de gel de sílice (silica gel) o déjala en una habitación cálida y ventilada durante 48 horas completas.",
+        "Al volver a montar las pilas, observa si los dígitos salen completos o si bailan sin carga. Coloca un peso conocido (por ejemplo, una pesa de 100 g o un paquete cerrado de 500 g): si la lectura oscila de forma errática o marca error «EEEE / Lo» de continuo, la humedad ha dañado la galga extensiométrica de forma irreversible."
+      ]
+    },
+    {
+      "id": "diferencia-agua-limpia-vs-liquidos-corrosivos",
+      "heading": "Agua dulce frente a café, leche o salmuera: por qué cambia el protocolo",
+      "level": 2,
+      "paragraphs": [
+        "No todos los derrames dañan igual una balanza digital. Si se ha vertido agua del grifo limpia, basta con desconectar la alimentación de inmediato y secar por completo con aire templado suave o gel de sílice antes de que aparezca oxidación.",
+        "Sin embargo, si ha entrado café con azúcar, leche, zumo cítrico o agua salada (muy común en cocina y pescadería), dejar que se seque sin limpiar deja residuos conductores y ácidos que corroen las pistas de cobre en días. En ese caso, tras retirar las pilas, limpia suavemente las zonas accesibles de la placa con alcohol isopropílico al 99 % y un bastoncillo antes de proceder al secado."
+      ],
+      "bullets": [
+        "Agua limpia: retirar pilas + secar en corriente de aire seca o con sobres de sílice.",
+        "Líquidos azucarados, ácidos o salados: retirar pilas + limpiar placa con alcohol isopropílico + secar 48 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo compensa reparar y cuándo sustituir la balanza",
+    "paragraphs": [
+      "Si se trata de una balanza de cocina económica de 12–18 € y tras 48 horas de secado y limpieza con alcohol sigue marcando dígitos rotos o derivas constantes, no merece la pena sustituir la célula de carga.",
+      "En cambio, en equipos de gama alta (Acaia, Felicita, Ohaus o Seca), abrir la carcasa con cuidado, limpiar la placa con alcohol isopropílico y sustituir el conector de batería suele rescatar perfectamente el instrumento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol etílico de farmacia (96°) en lugar de alcohol isopropílico?",
+      "answer": "Es preferible alcohol isopropílico (99 % o ≥ 90 %) porque no contiene agua añadida ni aditivos. El alcohol de 96° puede servir en una urgencia extrema, pero el de 70° contiene demasiada agua y no debe aplicarse sobre circuitos."
+    },
+    {
+      "question": "¿Por qué mi balanza enciende después de mojarse pero marca números locos sin parar?",
+      "answer": "La humedad atrapada en las pistas del puente de Wheatstone de la célula de carga o en los contactos flexibles de la pantalla altera la resistencia eléctrica. Apágala, quita las pilas y seca 48 horas antes de volver a probar."
+    },
+    {
+      "question": "¿Cómo sé si el display LCD sufrió daños permanentes?",
+      "answer": "Si tras secar completamente faltan segmentos de los números o aparece una mancha negra en una esquina del cristal líquido, el líquido penetró en las capas del LCD o dañó la tira conductora cebra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

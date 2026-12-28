@@ -1,0 +1,171 @@
+{
+  "id": 172,
+  "slug": "margen-error-basculas-aeropuerto-cuanto-dejar-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Qué Margen de Seguridad Dejar al Pesar tu Maleta en Casa",
+  "metaDescription": "Tolerancia real de las cintas pesadoras de aeropuertos, peso extra de souvenirs en el vuelo de regreso y la regla práctica de los 500 g de colchón.",
+  "primaryKeyword": "cuanto margen de peso dejar en la maleta antes del aeropuerto",
+  "secondaryKeywords": [
+    "cuanto margen de peso dejar en la maleta antes del aeropuerto",
+    "cuanto margen de peso dejar en la maleta antes del aeropuerto guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11 Báscula de Equipaje"
+  ],
+  "scaleSpecBadge": {
+    "category": "Viajes y Equipaje",
+    "maxCapacity": "50 kg (110 lb)",
+    "division": "50 g",
+    "calibrationOrLegal": "Tolerancia aeropuerto ±100–300 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1123,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Deja siempre un margen de seguridad mínimo de 500 gramos (0,5 kg) por debajo del límite de tu billete en el vuelo de ida, y entre 1,5 kg y 2 kg si planeas traer compras o recuerdos a la vuelta. Ese colchón absorbe la tolerancia legal de las cintas pesadoras del aeropuerto (±100 a ±200 g en 20 kg), el error de tu báscula de mano (±100 g) y la humedad absorbida por la ropa.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Digital de Equipaje (50 kg × 50 g)",
+      "badge": "Favorita de Viajeros",
+      "bestFor": "Comprobar maletas de cabina (10 kg) y facturadas (23 kg) en casa y en el hotel",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "Gancho con correa de nylon resistente",
+      "powerOrConnectivity": "1× CR2032 (incluida)",
+      "priceRange": "11–16 €/$",
+      "keySpecs": [
+        "Resolución de 50 g hasta 50 kg (110 lb)",
+        "Función Hold automática que bloquea la cifra al estabilizar",
+        "Termómetro ambiental integrado y pantalla LCD retroiluminada",
+        "Peso ultraligero (~90 g) para llevar en el bolsillo de la maleta"
+      ],
+      "pros": [
+        "Cabe en cualquier neceser para pesar la maleta antes del vuelo de regreso",
+        "Correa ergonómica que no raya las asas de cuero o plástico"
+      ],
+      "cons": [
+        "Exige sostener 23 kg a pulso sin balancear durante 3 segundos",
+        "Usa pila de botón CR2032 en lugar de AAA"
+      ],
+      "analysis": "La Etekcity EL11 es una de las básculas colgantes más vendidas porque resuelve el problema más caro del aeropuerto: llegar al mostrador con 23,4 kg y pagar 60 euros de recargo. Con 50 g de división y bloqueo Hold, te permite ajustar la maleta en casa con precisión y volver a comprobarla en la habitación del hotel antes de regresar.",
+      "queryES": "Etekcity EL11 bascula equipaje",
+      "queryUS": "Etekcity EL11 luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-bascula-del-aeropuerto-marca-distinto",
+      "heading": "Por qué la cinta del aeropuerto puede marcar 300 g más que tu casa",
+      "level": 2,
+      "paragraphs": [
+        "Casi todo viajero ha experimentado esa sensación de vértigo en el mostrador de facturación: en casa la maleta marcaba 22,9 kg y en la cinta del aeropuerto aparece 23,2 kg. Esta discrepancia no siempre significa que el aeropuerto esté trucado.",
+        "Las cintas pesadoras de facturación están sometidas a metrología legal (Clase III o IIII), pero su división habitual es de 100 g o 200 g y su error máximo permitido en servicio ronda ±100 g a ±300 g para cargas de 20–25 kg. Si sumas un desvío de +150 g de la cinta del aeropuerto con un desvío de -150 g de tu báscula de mano o de baño, tienes 300 gramos de diferencia real."
+      ]
+    },
+    {
+      "id": "la-regla-de-los-500-gramos-en-ida",
+      "heading": "La regla práctica de los 500 g en el vuelo de ida (y 2 kg en la vuelta)",
+      "level": 2,
+      "paragraphs": [
+        "Si tu franquicia es de 23 kg, tu objetivo real en casa debería ser 22,4 kg o 22,5 kg como máximo. Ese medio kilo de seguridad cubre tres variables invisibles: el margen combinado entre básculas, el peso de la etiqueta adhesiva y funda protectora de facturación, y la humedad que absorben las prendas en destinos tropicales o lluviosos.",
+        "En vuelos de ida con intención de hacer compras, salir con 22,9 kg es condenarse a pagar sobrepeso al volver o a reorganizar bolsas en el suelo de la terminal."
+      ],
+      "table": {
+        "caption": "Peso objetivo recomendado en casa según el límite de tu billete",
+        "headers": [
+          "Límite de la aerolínea",
+          "Tope seguro en casa (Ida)",
+          "Tope recomendado si compras (Ida)",
+          "Recargo típico por exceso"
+        ],
+        "rows": [
+          [
+            "8 kg – 10 kg (Equipaje de mano)",
+            "7,6 kg / 9,5 kg",
+            "8,5 kg (para 10 kg)",
+            "40 – 75 € en puerta de embarque"
+          ],
+          [
+            "15 kg – 20 kg (Facturada low-cost)",
+            "14,5 kg / 19,5 kg",
+            "13,0 kg / 18,0 kg",
+            "12 – 20 € por cada kg extra"
+          ],
+          [
+            "23 kg (Estándar internacional)",
+            "22,5 kg",
+            "20,5 – 21,0 kg",
+            "60 – 100 € tarifa fija 23–32 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pesar-bien-con-bascula-colgante-y-de-bano",
+      "heading": "Cómo pesar la maleta sin errores de técnica en casa",
+      "level": 2,
+      "paragraphs": [
+        "Tanto las básculas colgantes de mano como las básculas de baño introducen errores si se usan con prisas. Con una báscula colgante, levantar una maleta de 23 kg con un brazo estirado hace que la inercia del tirón inicial dispare la lectura 1 o 2 kg arriba; levántala con dos manos de forma suave, mantenla completamente quieta suspendida en vertical y espera al pitido del bloqueo Hold.",
+        "Si usas una báscula de baño doméstica, evita apoyar la maleta directamente sobre el cristal porque las ruedas concentran la carga en cuatro puntos y pueden marcar mal o rayar el vidrio. Es mucho más preciso pesarte tú solo, luego pesarte abrazando la maleta y restar tu peso."
+      ],
+      "callout": {
+        "label": "Truco de Viajero",
+        "text": "Cuando te peses con la maleta en brazos sobre la báscula de baño, comprueba que el peso combinado no supere la capacidad máxima (150–180 kg) y que la báscula esté sobre baldosa dura, nunca sobre moqueta de hotel."
+      }
+    },
+    {
+      "id": "que-hacer-en-la-cinta-si-marca-de-mas",
+      "heading": "Qué revisar en el mostrador si la cinta marca un peso sospechoso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aceptar un recargo por 300 gramos de exceso, echa un vistazo rápido a dos detalles en el mostrador de facturación: asegúrate de que la cinta esté a cero antes de subir tu maleta (a veces queda un bulto previo rozando o la cinta en movimiento) y verifica que la maleta no toque la pared lateral metálica del foso.",
+        "Si el exceso es real por 0,5–1 kg, pasa un abrigo grueso, unas botas o un cargador pesado a tu mochila personal de cabina bajo el asiento."
+      ],
+      "bullets": [
+        "Lleva siempre tu báscula de equipaje (~90 g) dentro del bolsillo exterior para el regreso.",
+        "Recuerda que las aerolíneas nunca permiten compensar una maleta de 24 kg con otra de 22 kg salvo tarifas específicas de grupo.",
+        "El límite absoluto de seguridad laboral por bulto individual en casi todos los aeropuertos es de 32 kg."
+      ]
+    },
+    {
+      "id": "calibracion-y-pilas-antes-del-viaje",
+      "heading": "Comprobación rápida de tu báscula de equipaje antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "Una pila CR2032 medio agotada tras un año guardada en el cajón puede hacer que la báscula de mano se apague a mitad de la pesada o marque errático. Antes de un viaje largo, cuelga una garrafa de agua de 5 litros (aproximadamente 5,05–5,15 kg incluyendo el plástico) para verificar en tres segundos que tu báscula de equipaje responde dentro de ±100 g."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Las aerolíneas perdonan 200 o 300 gramos por encima de 23 kg?",
+      "answer": "En aerolíneas tradicionales (Iberia, Air Europa, LATAM, Lufthansa) a veces toleran hasta 23,3–23,5 kg a criterio del agente de mostrador, pero en aerolíneas low-cost (Ryanair, Vueling, Wizz Air, Volaris) los sistemas automáticos cobran el recargo en cuanto marca 23,1 kg. No confíes en la cortesía."
+    },
+    {
+      "question": "¿Es más exacta una báscula colgante de gancho o una báscula de baño?",
+      "answer": "Para maletas de 10 a 23 kg ambas tienen un error parecido (±100 g) si se usan bien. La colgante de mano gana por portabilidad para el vuelo de regreso en el hotel."
+    },
+    {
+      "question": "¿Puede fallar la báscula de equipaje si la maleta roza mis piernas al levantarla?",
+      "answer": "Sí. Si la maleta apoya contra tu rodilla o muslo mientras la sostienes en el aire, parte del peso se transfiere a tu pierna y la báscula marcará entre 1 y 3 kg menos de lo real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

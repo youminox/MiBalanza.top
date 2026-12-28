@@ -1,0 +1,182 @@
+{
+  "id": 184,
+  "slug": "unidades-tradicionales-peso-arroba-quintal-libra-latam-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Arroba, Quintal y Libra: Unidades Comerciales en España y Latam",
+  "metaDescription": "Equivalencias exactas en kilogramos entre la arroba castellana (11.502 kg), la arroba colombiana (12.5 kg), el quintal y la libra española frente a la inglesa.",
+  "primaryKeyword": "cuanto pesa una arroba un quintal y una libra comercial",
+  "secondaryKeywords": [
+    "cuanto pesa una arroba un quintal y una libra comercial",
+    "cuanto pesa una arroba un quintal y una libra comercial guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Rhino BAR-8X",
+    "Baxtran BFN Homologada"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Histórica y Comercial",
+    "maxCapacity": "15 kg – 300 kg",
+    "division": "2 g – 50 g",
+    "calibrationOrLegal": "Conversión a Sistema Internacional (kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1066,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En comercio agrícola y mercados de España y Latinoamérica conviven distintas definiciones tradicionales: la arroba castellana histórica equivale a 11,502 kg (25 libras castellanas de 460,09 g), mientras que en Colombia, Perú y Ecuador la arroba comercial estándar equivale a 12,5 kg (25 libras métricas de 500 g). El quintal equivale a 4 arrobas (46 kg en el sistema castellano o 50 kg en el métrico latinoamericano, y 100 kg en el quintal métrico europeo).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Rhino BAR-8X Báscula Comercial 40 kg (kg / lb)",
+      "badge": "Doble Unidad kg / lb",
+      "bestFor": "Comercios y mercados agrícolas que necesitan alternar rápidamente entre kilogramos y libras",
+      "capacityMax": "40 kg (88 lb)",
+      "precisionDivision": "2 g / 5 g",
+      "platformSize": "32 × 23 cm (acero inoxidable)",
+      "powerOrConnectivity": "Batería recargable 300 h + AC",
+      "priceRange": "55–80 €/$",
+      "keySpecs": [
+        "Conversión rápida en pantalla entre kilogramos (kg) y libras avoirdupois (lb)",
+        "Capacidad de 40 kg suficiente para pesar 3 arrobas seguidas",
+        "Doble pantalla LED para vendedor y comprador",
+        "Plato de acero inoxidable desmontable"
+      ],
+      "pros": [
+        "Ideal en mercados donde los clientes siguen pidiendo por libras o cuartos de arroba",
+        "Autonomía de 300 horas sin cables"
+      ],
+      "cons": [
+        "Las básculas digitales usan libra inglesa (453,59 g), no libra métrica de 500 g",
+        "En la UE no cuenta con verificación CE-M"
+      ],
+      "analysis": "Aunque las leyes metrológicas modernas exigen el uso oficial del kilogramo, en ferias agrícolas y tiendas de abarrotes de Latinoamérica la gente sigue comprando por libras, arrobas y quintales. Una báscula versátil como la Rhino BAR-8X soporta hasta 40 kg con plato inoxidable, permitiendo pesar en kilogramos exactos para luego convertir sin error a arrobas de 12,5 kg (25 libras métricas) o libras inglesas.",
+      "queryES": "Rhino BAR-8X bascula comercial 40 kg",
+      "queryUS": "Rhino BAR-8X commercial digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-el-peso-entre-espana-y-latam",
+      "heading": "Por qué una arroba o una libra no pesan lo mismo en todos los países",
+      "level": 2,
+      "paragraphs": [
+        "Antes de la adopción del Sistema Métrico Decimal en el siglo XIX, España y sus territorios americanos utilizaban el sistema de pesos castellano, donde 1 libra equivalía a 460,093 gramos, 1 arroba equivalía a 25 libras (11,502 kg) y 1 quintal equivalía a 4 arrobas (46,009 kg).",
+        "Con la llegada del kilogramo, muchos países adaptaron sus unidades tradicionales redondeándolas al sistema métrico (por ejemplo, creando la 'libra métrica' de 500 gramos exactos en Colombia o Ecuador), mientras que otros países influenciados por el comercio con Estados Unidos adoptaron la libra inglesa avoirdupois de 453,592 gramos (donde 25 lb = 11,34 kg)."
+      ]
+    },
+    {
+      "id": "tabla-equivalencias-arroba-quintal-libra",
+      "heading": "Tabla completa de equivalencias en kilogramos por región",
+      "level": 2,
+      "paragraphs": [
+        "Consulta esta tabla antes de fijar precios por saco o configurar tu balanza comercial, ya que confundir una arroba de 11,5 kg con una de 12,5 kg supone casi un 9 % de diferencia en el margen comercial:"
+      ],
+      "table": {
+        "caption": "Equivalencias reales en kilogramos de libra, arroba y quintal según zona geográfica",
+        "headers": [
+          "Unidad",
+          "España (Castellana histórica)",
+          "Colombia / Ecuador / Perú (Métrica)",
+          "Sistema Anglosajón (EE. UU. / Caribe)"
+        ],
+        "rows": [
+          [
+            "1 Libra (lb)",
+            "0,460 kg (460,09 g)",
+            "0,500 kg (500 g exactos)",
+            "0,4536 kg (453,59 g)"
+          ],
+          [
+            "1 Arroba (@ = 25 lb)",
+            "11,502 kg",
+            "12,500 kg",
+            "11,340 kg"
+          ],
+          [
+            "1 Quintal (qq = 4 @ = 100 lb)",
+            "46,009 kg",
+            "50,000 kg (o 46 kg en café/azúcar)",
+            "45,359 kg (short cwt)"
+          ],
+          [
+            "1 Quintal Métrico (q)",
+            "100,000 kg (Europa)",
+            "100,000 kg",
+            "—"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-con-el-boton-lb-en-basculas-digitales",
+      "heading": "El error oculto del botón 'lb' en las balanzas digitales de cocina y comercio",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una tienda en Colombia, Ecuador o Perú donde vendes 'una libra de arroz' esperando entregar 500 gramos, NUNCA pulses el botón 'lb' de una báscula digital moderna. Todas las básculas electrónicas fabricadas en el mundo programan la unidad 'lb' como la libra inglesa internacional de 453,59 gramos.",
+        "Si pesas '1.00 lb' en la pantalla digital creyendo que es una libra comercial de 500 g, estarás entregando 46,4 gramos de menos en cada venta. Para vender por libras métricas de 500 g o arrobas de 12,5 kg, mantén siempre la báscula configurada en kilogramos (kg) y pesa 0,500 kg o 12,500 kg."
+      ],
+      "callout": {
+        "label": "Alerta en Café y Cacao",
+        "text": "En el comercio internacional de café verde y cacao en Centroamérica y Sudamérica, el 'quintal' de exportación suele seguir fijado en 46 kg (100 libras españolas) o 60 kg (saco estándar brasileño/OIC), independientemente del quintal métrico de 50 kg usado en el mercado interno."
+      }
+    },
+    {
+      "id": "unidades-locales-en-espana-onza-libra-quintal",
+      "heading": "Qué queda de estas unidades hoy en España",
+      "level": 2,
+      "paragraphs": [
+        "En España, la venta al público por peso está estrictamente regulada en kilogramos y gramos desde la implantación del Sistema Internacional y las directivas europeas. Sin embargo, términos como 'arroba' (11,5 kg) siguen escuchándose en zonas rurales de Castilla, Andalucía o Aragón al hablar de cosechas de patata, aceituna o vino (donde la arroba de líquido variaba según provincia, en torno a 16,13 litros en Castilla).",
+        "Asimismo, el 'quintal métrico' (100 kg) sigue utilizándose con frecuencia en estadísticas agrarias de cereal y maquinaria agrícola."
+      ],
+      "bullets": [
+        "1 tonelada métrica (t) = 10 quintales métricos = 1.000 kg.",
+        "En España, la 'libra carnicera' antigua equivalía a 36 onzas en algunas regiones, pero hoy está totalmente en desuso."
+      ]
+    },
+    {
+      "id": "como-programar-precios-si-tu-balanza-solo-muestra-kg",
+      "heading": "Cómo calcular precios por arroba o libra usando una balanza en kg",
+      "level": 2,
+      "paragraphs": [
+        "Si tu balanza comercial solo calcula importe por kilogramo (como exige la normativa CE-M), divide el precio de la arroba entre sus kilos exactos para introducir el precio unitario correcto. Por ejemplo, si la arroba de 12,5 kg cuesta 25 $, el precio por kilo a teclear en la balanza es 2,00 $/kg; y si vendes por libra métrica de 500 g, simplemente multiplica por 2 el precio de la libra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué unidad debe soportar tu báscula según tu país",
+    "paragraphs": [
+      "Si operas en España o la Unión Europea, tu balanza de mostrador debe mostrar obligatoriamente kilogramos (kg) y gramos (g) y contar con verificación CE-M.",
+      "Si trabajas en México, Centroamérica o EE. UU., donde la libra avoirdupois (453,59 g) es habitual en muchos productos, busca básculas con cambio rápido kg/lb. Y en países andinos donde la 'libra' equivale a 500 g, trabaja siempre en modo kilogramos (0,500 kg)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos kilos tiene una arroba en Colombia y Ecuador?",
+      "answer": "En Colombia, Ecuador y gran parte de la zona andina, la arroba comercial equivale exactamente a 12,5 kilogramos (25 libras de 500 gramos cada una)."
+    },
+    {
+      "question": "¿Cuántos kilos tiene un quintal de cemento o de arroz?",
+      "answer": "Depende del país y el sector: en Latinoamérica el quintal comercial agrícola suele ser de 46 kg (100 libras castellanas) o de 50 kg (100 libras métricas de 500 g, como los sacos de 50 kg). En Europa, un quintal métrico equivale siempre a 100 kg."
+    },
+    {
+      "question": "¿Por qué en México o EE. UU. una libra pesa 453 gramos y no 500?",
+      "answer": "Porque utilizan la libra internacional avoirdupois (0,453592 kg = 16 onzas), heredada del sistema imperial británico, a diferencia de la libra métrica de 500 g adoptada informalmente en países andinos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

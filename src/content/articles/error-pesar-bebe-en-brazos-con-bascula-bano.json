@@ -1,0 +1,170 @@
+{
+  "id": 204,
+  "slug": "error-pesar-bebe-en-brazos-con-bascula-bano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "¿Es Fiable Pesar a un Bebé en Brazos con una Báscula de Baño?",
+  "metaDescription": "Por qué el redondeo de 100 g en una báscula de adultos impide detectar ganancias semanales de 150 g en recién nacidos y cuándo sí sirve en niños mayores.",
+  "primaryKeyword": "es fiable pesar a un bebe en brazos con bascula de bano",
+  "secondaryKeywords": [
+    "es fiable pesar a un bebe en brazos con bascula de bano",
+    "es fiable pesar a un bebe en brazos con bascula de bano guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Metrología Pediátrica",
+    "maxCapacity": "20 – 150 kg",
+    "division": "5 g vs 100 g",
+    "calibrationOrLegal": "Control de peso en recién nacidos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1046,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pesar a un recién nacido en brazos sobre una báscula de baño para adultos no es fiable. La mayoría de básculas de baño tienen divisiones de 100 gramos (0,1 kg) y un margen de error acumulado de ±100–200 g al sumar dos pesadas, suficiente para enmascarar por completo la ganancia semanal normal de un lactante (150–200 g). Solo es aceptable de forma orientativa en niños mayores de 18 meses.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80",
+      "badge": "Pediátrica Precisión 5 g",
+      "bestFor": "Controlar el peso real de recién nacidos y lactantes con pasos de 5 gramos",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm",
+      "powerOrConnectivity": "2× AA · Función Hold y Tara",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Resolución de 5 gramos para detectar avances semanales reales",
+        "Superficie curvada ergonómica",
+        "Botón Hold para fijar el peso aunque el bebé se mueva"
+      ],
+      "pros": [
+        "Elimina el error de redondeo y oscilación de las básculas de baño",
+        "Muy fácil de tarar con una muselina tibia"
+      ],
+      "cons": [
+        "Limitada a 20 kg de carga máxima"
+      ],
+      "analysis": "Si necesitas vigilar la curva de peso de un recién nacido en casa, una báscula dedicada de 5 gramos como la Beurer BY 80 aporta tranquilidad real: detecta sin dudas si el bebé ha ganado 140 g esta semana, algo imposible de distinguir con una báscula de adultos.",
+      "queryES": "Beurer BY 80 bascula bebe",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-problema-matematico-del-redondeo",
+      "heading": "El problema matemático del redondeo de 100 g en dos pesadas seguidas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas el truco de pesarte primero tú solo (por ejemplo, 70,0 kg) y luego volverte a subir con el bebé en brazos (73,6 kg), estás realizando una resta de dos mediciones independientes. Si tu báscula de baño tiene una división estándar de 100 gramos (0,1 kg), cada lectura redondea hacia arriba o hacia abajo hasta ±50 g.",
+        "Al restar dos mediciones, los errores no se cancelan: pueden sumarse en sentido contrario. Además, sostener a un bebé de 3,5 kg cambia tu centro de gravedad sobre las cuatro patas de la báscula, introduciendo fácilmente otros 100 gramos de oscilación. El resultado final puede variar ±200 gramos en la misma mañana."
+      ]
+    },
+    {
+      "id": "por-que-200g-importan-en-lactantes",
+      "heading": "Por qué un error de 200 gramos es crítico en las primeras semanas de vida",
+      "level": 2,
+      "paragraphs": [
+        "Un recién nacido sano gana de media entre 150 y 210 gramos por semana durante el primer trimestre. Si tu método de pesaje en brazos tiene una incertidumbre de ±200 gramos, es estadísticamente ciego ante el crecimiento semanal: el bebé puede haber engordado 180 g reales y la resta marcarte exactamente lo mismo que el lunes pasado (o incluso 100 g menos), generando una alarma innecesaria sobre la lactancia."
+      ],
+      "table": {
+        "caption": "Comparativa de error entre báscula de baño en brazos y báscula pediátrica",
+        "headers": [
+          "Método de pesaje",
+          "Resolución",
+          "Error típico acumulado",
+          "Fiabilidad en recién nacido (3,5 kg)"
+        ],
+        "rows": [
+          [
+            "Báscula de baño estándar (en brazos)",
+            "100 g (0,1 kg)",
+            "±150 g a ±250 g",
+            "Muy baja (oculta el crecimiento semanal)"
+          ],
+          [
+            "Báscula de baño de 50 g (en brazos)",
+            "50 g (0,05 kg)",
+            "±100 g a ±150 g",
+            "Insuficiente para lactantes"
+          ],
+          [
+            "Báscula pediátrica dedicada",
+            "5 g (0,005 kg)",
+            "±5 g a ±10 g",
+            "Alta (precisión clínica doméstica)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-del-software-zero-tracking",
+      "heading": "El 'zero tracking' y la memoria de las básculas inteligentes",
+      "level": 2,
+      "paragraphs": [
+        "Muchas básculas digitales de baño modernas incorporan un algoritmo llamado 'stickiness' o memoria rápida: si detectan un peso muy cercano al último registro guardado en menos de 10 minutos (dentro de ±200 g), muestran el mismo número exacto para dar sensación de precisión al usuario adulto.",
+        "Al pesarte tú y luego subir con un bebé muy pequeño o un gato de 3 kg, o al repetir la prueba varias veces para comprobar, ese software puede confundir el registro y deformar la resta."
+      ]
+    },
+    {
+      "id": "cuando-si-es-valido-el-metodo-en-brazos",
+      "heading": "Cuándo sí puedes usar el método en brazos sin problema",
+      "level": 2,
+      "paragraphs": [
+        "A partir de los 12–18 meses, cuando el niño pesa entre 10 y 13 kg y su ritmo de crecimiento mensual se estabiliza (ganando unos 150–250 g al mes en lugar de por semana), una precisión de ±100 g ya resulta perfectamente válida para saber si va en su percentil habitual o para calcular dosis de medicamentos infantiles como el ibuprofeno o paracetamol."
+      ],
+      "bullets": [
+        "De 0 a 6 meses: usa báscula pediátrica de 5 g o el control de tu centro de salud.",
+        "De 6 a 12 meses: sigue siendo preferible bandeja de 5–10 g si hay seguimiento médico.",
+        "Más de 18 meses: el pesaje en brazos en báscula de baño (idealmente de 50 g) es orientativo y suficiente."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Si usas una báscula de baño de 50 g con un niño mayor en brazos, bájate primero y espera a que la pantalla se apague del todo entre tu pesaje solo y el pesaje con el niño para evitar el bloqueo de memoria."
+      }
+    },
+    {
+      "id": "alternativa-economica-si-no-quieres-trastos",
+      "heading": "Cómo evitar acumular trastos si no quieres una báscula solo para bebés",
+      "level": 2,
+      "paragraphs": [
+        "Si te frena comprar una báscula pediátrica porque solo se aprovecha durante el primer año, la solución práctica son las básculas evolutivas 3 en 1 con bandeja desmontable (como la Momcozy de 150 kg). Pesan de 5 en 5 gramos hasta los 20 kg mientras el bebé es pequeño y luego se convierten en una báscula de baño convencional de 50 g para toda la familia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para padres primerizos",
+    "paragraphs": [
+      "No intentes evaluar la eficacia de la lactancia materna pesando a un recién nacido en brazos sobre la báscula de baño del cuarto de baño. Si el pediatra pide seguimiento semanal en casa, invierte en una báscula pediátrica de 5 gramos (o evolutiva desmontable) y pesa al bebé siempre una vez por semana, desnudo y antes de la toma."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el 'Modo Bebé' que traen algunas apps de básculas inteligentes (Renpho, Xiaomi)?",
+      "answer": "Ese modo automatiza la resta entre tu peso y tu peso con el bebé en brazos, evitando que tengas que hacer cuentas mentales y guardando el perfil del niño. Sin embargo, no mejora la resolución física del sensor (sigue siendo de 50 o 100 g), por lo que no sustituye a una báscula de 5 g en recién nacidos."
+    },
+    {
+      "question": "¿Puedo pesar a un recién nacido en una balanza de cocina de 5 kg?",
+      "answer": "Técnicamente tienen precisión de 1 gramo, pero su plataforma es diminuta e inestable para un bebé y carecen de función Hold para fijar el peso cuando se mueve. No es seguro ni cómodo para el lactante."
+    },
+    {
+      "question": "¿Con qué frecuencia es sano pesar a un bebé en casa?",
+      "answer": "Una vez por semana (o cada 15 días tras el primer mes) es suficiente en bebés sanos. Pesarlo antes y después de cada toma diaria suele generar estrés innecesario salvo indicación médica expresa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

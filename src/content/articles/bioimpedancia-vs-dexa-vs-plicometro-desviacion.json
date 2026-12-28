@@ -1,0 +1,177 @@
+{
+  "id": 96,
+  "slug": "bioimpedancia-vs-dexa-vs-plicometro-desviacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Bioimpedancia vs DEXA vs Plicómetro: Cuánto Error Tiene tu Báscula",
+  "metaDescription": "Comparamos el margen de desviación documentado entre básculas domésticas BIA, densitometría DEXA y pliegues cutáneos con antropometrista.",
+  "primaryKeyword": "bioimpedancia vs dexa vs plicometro precision",
+  "secondaryKeywords": [
+    "bioimpedancia vs dexa vs plicometro precision",
+    "bioimpedancia vs dexa vs plicometro precision guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart / Xiaomi S400"
+  ],
+  "scaleSpecBadge": {
+    "category": "Fisiología y Composición Corporal",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "50 g (peso) / ±2–4 % (grasa)",
+    "calibrationOrLegal": "Comparativa vs DEXA clínico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Frente a una densitometría DEXA (referencia clínica con error de ±1–2 %), una báscula doméstica de bioimpedancia (BIA) presenta un margen de error absoluto de ±2 % a ±5 % en porcentaje de grasa corporal, mientras que un plicómetro manejado por un antropometrista ISAK se sitúa entre ±2 % y ±3,5 %. La ventaja de la báscula BIA no es el dato absoluto de un día, sino su alta repetibilidad para medir tendencias semanales en casa.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400 (Doble Frecuencia BIA)",
+      "badge": "Menor Sesgo por Hidratación",
+      "bestFor": "Seguimiento semanal de tendencia corporal en casa sin gastar 100 €",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Bioimpedancia eléctrica de doble frecuencia (baja y alta)",
+        "25 métricas corporales incluyendo grasa visceral y masa muscular",
+        "Plataforma amplia de 30 × 30 cm",
+        "Sincronización con Xiaomi Home"
+      ],
+      "pros": [
+        "La doble frecuencia reduce el ruido por retención de líquidos frente a modelos monofrecuencia",
+        "Coste muy bajo comparado con una sola sesión privada de escáner DEXA"
+      ],
+      "cons": [
+        "Sigue extrapolando el tronco a partir de la impedancia de las piernas",
+        "No sustituye a una valoración antropométrica clínica en deportistas de élite"
+      ],
+      "analysis": "Si entiendes las limitaciones estadísticas de la bioimpedancia de cuatro electrodos en los pies, la Xiaomi S400 aporta un avance técnico real en gama económica gracias a su doble frecuencia. Al separar mejor el agua extracelular de la intracelular, suaviza los picos artificiales de grasa corporal provocados por una cena salada o un entrenamiento intenso.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ningun-metodo-mide-grasa-directamente",
+      "heading": "Por qué ningún método no invasivo mide la grasa de forma directa al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "La única forma de conocer la masa grasa exacta de un organismo con error cercano a cero es la disección química, obviamente inviable en personas vivas. Todos los métodos médicos y deportivos —incluidos el DEXA, el plicómetro y la bioimpedancia— son métodos indirectos que miden una propiedad física (atenuación de rayos X, grosor del pliegue subcutáneo o resistencia eléctrica) y la traducen mediante ecuaciones matemáticas.",
+        "Comprender esto evita frustraciones habituales al estrenar una báscula inteligente: que tu báscula marque un 19,5 % de grasa y un plicómetro marque un 16,8 % no significa necesariamente que la báscula esté rota, sino que ambos modelos matemáticos calibraron sus ecuaciones con poblaciones distintas."
+      ]
+    },
+    {
+      "id": "como-funciona-dexa-plicometro-y-bia",
+      "heading": "DEXA, plicómetro (ISAK) y bioimpedancia (BIA): qué mide cada uno",
+      "level": 2,
+      "paragraphs": [
+        "La densitometría ósea de cuerpo completo (DEXA) utiliza dos haces de rayos X de baja energía para diferenciar tres compartimentos: tejido óseo, tejido magro y tejido graso, ofreciendo además un mapa regional por brazos, piernas y tronco. Es el estándar de referencia en investigación clínica.",
+        "La antropometría con plicómetro (adipómetro) mide en milímetros el grosor de la grasa subcutánea en 6 u 8 puntos anatómicos. Es muy fiable en manos de un técnico certificado ISAK, pero no mide directamente la grasa visceral interna. Por último, la bioimpedancia (BIA) de las básculas domésticas envía una microcorriente por los pies y estima el agua corporal total para deducir masa libre de grasa y, por diferencia con el peso, la masa grasa."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-desviacion-real",
+      "heading": "Tabla comparativa: margen de error documentado, coste y frecuencia de uso",
+      "level": 2,
+      "paragraphs": [
+        "En estudios de validación científica que enfrentan básculas BIA domésticas contra escáneres DEXA, las desviaciones individuales suelen moverse entre 2 y 5 puntos porcentuales, ampliándose en personas muy delgadas, atletas con mucha masa muscular o personas con obesidad severa:"
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre DEXA, Plicómetro y Báscula de Bioimpedancia",
+        "headers": [
+          "Método",
+          "Error típico vs referencia",
+          "Qué mide directamente",
+          "Frecuencia recomendada"
+        ],
+        "rows": [
+          [
+            "DEXA (Clínica / Hospital)",
+            "±1,0 % – 2,0 %",
+            "Atenuación de rayos X (hueso, magro, grasa)",
+            "Cada 4–6 meses (coste 60–120 €)"
+          ],
+          [
+            "Plicómetro (Antropometrista ISAK)",
+            "±2,0 % – 3,5 %",
+            "Pliegues cutáneos en mm (grasa subcutánea)",
+            "Cada 4–8 semanas"
+          ],
+          [
+            "Báscula BIA 4 electrodos (pies)",
+            "±2,5 % – 5,0 %",
+            "Impedancia eléctrica del tren inferior",
+            "Diaria / semanal (media móvil)"
+          ],
+          [
+            "Báscula BIA 8 electrodos (pies + manos)",
+            "±2,0 % – 3,5 %",
+            "Impedancia segmentaria (brazos, tronco, piernas)",
+            "Diaria / semanal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-punto-ciego-de-la-hidratacion-en-basculas",
+      "heading": "El mayor enemigo de la bioimpedancia: cambios de agua y glucógeno",
+      "level": 2,
+      "paragraphs": [
+        "Como la báscula BIA deduce la masa magra midiendo el agua conductora del cuerpo, cualquier variación aguda de hidratación engaña al algoritmo. Si te pesas deshidratado tras correr una hora, la corriente encuentra más resistencia y la báscula interpreta que has ganado 1,5 % de grasa en una tarde, algo fisiológicamente imposible.",
+        "De igual modo, cenar tarde con mucha sal o iniciar una dieta cetogénica (que vacía glucógeno y agua muscular) altera temporalmente la impedancia. Por eso los modelos con doble frecuencia o multifrecuencia son más estables que los básicos."
+      ],
+      "callout": {
+        "label": "Consejo de Seguimiento",
+        "text": "No mires el porcentaje de grasa de un martes aislado. Calcula la media de tus pesajes de lunes a domingo en ayunas y compárala con la media de hace cuatro semanas: en tendencia, una buena báscula BIA es extraordinariamente consistente."
+      }
+    },
+    {
+      "id": "como-combinar-los-tres-metodos",
+      "heading": "La estrategia inteligente: cómo combinar báscula diaria y referencia externa",
+      "level": 2,
+      "paragraphs": [
+        "La combinación más práctica para cualquier persona que entrena o cuida su salud es usar la báscula de bioimpedancia en casa para registrar la curva semanal de peso y tendencia (sin obsesionarse con el número absoluto) y acompañarla con una cinta métrica de cintura cada 15 días.",
+        "Si deseas conocer tu cifra clínica real con precisión milimétrica, realiza un escáner DEXA o una valoración con plicómetro ISAK cada seis meses como punto de calibración de tu progreso."
+      ],
+      "bullets": [
+        "Pésate siempre en ayunas, sin ropa y tras ir al baño.",
+        "Activa el 'Modo Atleta' solo si superas 10 horas semanales de entrenamiento intenso.",
+        "Evita pesarte justo después de ducharte con agua muy caliente o tras entrenar."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula inteligente marca distinto si tengo las manos o los pies muy secos?",
+      "answer": "La piel seca de los talones actúa como aislante eléctrico y eleva artificialmente la resistencia medida, haciendo que la báscula sobrestime el porcentaje de grasa corporal o muestre error de lectura. Limpia las plantas con una toalla húmeda y sécalas ligeramente antes de subir."
+    },
+    {
+      "question": "¿Son mucho más precisas las básculas de 8 electrodos con manillar que las de 4 electrodos?",
+      "answer": "Sí en personas con distribución corporal atípica (por ejemplo, tren superior muy musculado y piernas delgadas), porque miden la impedancia de brazos y tronco por separado en lugar de extrapolarlo todo desde las piernas."
+    },
+    {
+      "question": "¿Puede un plicómetro barato de plástico de 10 euros dar mejor dato que una báscula?",
+      "answer": "El plicómetro en sí puede ser barato, pero la fiabilidad depende un 90 % de la técnica del evaluador. Medirse los propios pliegues sin formación ISAK suele introducir más error que una báscula de bioimpedancia bien utilizada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

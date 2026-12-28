@@ -1,0 +1,172 @@
+{
+  "id": 166,
+  "slug": "certificaciones-oiml-r76-ntep-nsf-balanzas-profesionales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Certificaciones OIML R76, NTEP y NSF en Balanzas Profesionales",
+  "metaDescription": "Guía clara de qué avala cada norma internacional (metrología europea, comercio en EE. UU. e higiene alimentaria) antes de comprar equipamiento industrial.",
+  "primaryKeyword": "que significan certificaciones oiml r76 ntep y nsf en balanzas",
+  "secondaryKeywords": [
+    "que significan certificaciones oiml r76 ntep y nsf en balanzas",
+    "que significan certificaciones oiml r76 ntep y nsf en balanzas guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN / Ohaus Valor NSF"
+  ],
+  "scaleSpecBadge": {
+    "category": "Normativa Internacional",
+    "maxCapacity": "1 kg – 5.000 kg",
+    "division": "Clases I, II, III, IIII",
+    "calibrationOrLegal": "OIML R76 · NTEP · NSF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1007,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "OIML R76 es la norma internacional (y base de la Directiva europea 2014/31/UE) que regula los requisitos metrológicos de balanzas no automáticas; NTEP es la certificación equivalente en Estados Unidos ('Legal for Trade'); y NSF (normalmente NSF/ANSI 2 o 3) certifica el diseño higiénico y seguridad alimentaria de materiales en contacto con comida, no su precisión de pesaje.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Ohaus Valor 4000 (Certificada NTEP / NSF Alimentaria IPX8)",
+      "badge": "Estándar Higiene + Legal",
+      "bestFor": "Cocinas industriales, plantas procesadoras de alimentos y comercios exigentes",
+      "capacityMax": "1,5 kg – 15 kg",
+      "precisionDivision": "0,2 g – 2 g",
+      "platformSize": "19 × 24 cm (Acero inox)",
+      "powerOrConnectivity": "Red + Batería recargable 50 h",
+      "priceRange": "290–390 €/$",
+      "keySpecs": [
+        "Certificación sanitaria NSF para contacto directo con alimentos",
+        "Aprobación metrológica NTEP / OIML (según versión regional)",
+        "Protección IPX8 sumergible con teclado resistente a cuchillos",
+        "Sensor infrarrojo sin contacto para tarar con manos manchadas"
+      ],
+      "pros": [
+        "Reúne en un mismo equipo seguridad alimentaria NSF y validez metrológica",
+        "Tiempo de estabilización inferior a 0,5 segundos"
+      ],
+      "cons": [
+        "Precio profesional muy superior a básculas de acero domésticas",
+        "Requiere elegir la versión regional correcta (CE+M para Europa vs NTEP para EE. UU.)"
+      ],
+      "analysis": "Un error muy común en compras industriales es confundir certificaciones sanitarias con certificaciones de precisión. La serie Ohaus Valor 4000 ejemplifica la diferencia: su sello NSF garantiza que no tiene grietas donde crezcan bacterias y que el acero es apto para alimentos, mientras que su versión homologada OIML/NTEP autoriza su uso para transacciones comerciales.",
+      "queryES": "Ohaus Valor 4000 balanza alimentaria inoxidable",
+      "queryUS": "Ohaus Valor 4000 NTEP NSF food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-oiml-r76-y-como-se-aplica-en-europa-y-latam",
+      "heading": "OIML R76: la columna vertebral de la metrología legal en Europa y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "La Organización Internacional de Metrología Legal (OIML) publica la recomendación R76 para instrumentos de pesaje de funcionamiento no automático (aquellos donde un operario coloca la carga sobre el plato). Esta norma establece las cuatro clases de exactitud (I Especial, II Fina, III Media para comercio e industria, y IIII Ordinaria), los errores máximos permitidos (EMP) y los ensayos de inmunidad electromagnética y temperatura.",
+        "En la Unión Europea, la Directiva 2014/31/UE (NAWI) adopta los criterios de la OIML R76: cualquier balanza que luce el marcado CE + M cumple OIML R76. En Latinoamérica, normas nacionales como la NOM-010-SCFI mexicana o los reglamentos de INACAL en Perú y la SIC en Colombia también se basan directamente en OIML R76."
+      ]
+    },
+    {
+      "id": "que-es-ntep-y-por-que-importa-en-eeuu",
+      "heading": "NTEP ('Legal for Trade'): el equivalente obligatorio en Estados Unidos",
+      "level": 2,
+      "paragraphs": [
+        "Si operas un negocio en Estados Unidos o Puerto Rico, el sello europeo CE + M no tiene validez legal. Allí rige el programa NTEP (National Type Evaluation Program), gestionado por el NCWM (National Conference on Weights and Measures) bajo el Manual 44 del NIST.",
+        "Para vender por peso en EE. UU. debes buscar un equipo con Certificado de Conformidad NTEP (CC Number) y la etiqueta visible 'Legal for Trade' junto con la clasificación Class III."
+      ]
+    },
+    {
+      "id": "nsf-no-mide-precision-mide-higiene",
+      "heading": "NSF: por qué esta certificación trata de higiene alimentaria y no de gramos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores ven el logotipo azul de NSF (National Sanitation Foundation) y asumen que la balanza es 'de grado médico' o 'homologada para cobrar'. En realidad, NSF evalúa exclusivamente el diseño sanitario y la inocuidad de los materiales en cocinas comerciales, carnicerías e industria alimentaria.",
+        "Una balanza certificada NSF tiene esquinas redondeadas fáciles de desinfectar, platos de acero inoxidable AISI 304/316 que no liberan metales pesados y juntas selladas donde no se acumulan restos orgánicos ni bacterias, pero podría no estar homologada metrológicamente si carece de OIML/NTEP."
+      ],
+      "table": {
+        "caption": "Diferencias esenciales entre OIML R76, NTEP y NSF",
+        "headers": [
+          "Certificación",
+          "Ámbito geográfico",
+          "Qué garantiza exactamente",
+          "¿Autoriza a vender por peso?"
+        ],
+        "rows": [
+          [
+            "OIML R76 (CE + M)",
+            "Unión Europea / Internacional / Latam",
+            "Exactitud metrológica, precintos y estabilidad",
+            "Sí (con verificación CE + M / local)"
+          ],
+          [
+            "NTEP (Handbook 44)",
+            "Estados Unidos",
+            "Exactitud comercial y diseño antifraude",
+            "Sí (Legal for Trade en EE. UU.)"
+          ],
+          [
+            "NSF / ANSI",
+            "Global (estándar EE. UU. / hostelería)",
+            "Higiene, limpieza fácil y materiales atóxicos",
+            "No por sí sola (solo avala seguridad alimentaria)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "otras-siglas-frecuentes-en-fichas-tecnicas",
+      "heading": "Otras siglas que verás en fichas profesionales: ISO 17025, ATEX y IP",
+      "level": 2,
+      "paragraphs": [
+        "Además de OIML, NTEP y NSF, en el catálogo industrial aparecen otras tres acreditaciones clave que conviene no mezclar:",
+        "Un certificado de calibración ISO/IEC 17025 (ENAC en España, EMA en México) acredita la trazabilidad de las pesadas en laboratorio o control de calidad ISO 9001, pero no convierte a una balanza en legal para comercio si no tiene examen de modelo. La certificación ATEX exige protección antichispas en atmósferas explosivas (harinas finas, disolventes, gas), y el código IP (IP65–IP69K) define la estanqueidad frente a polvo y agua."
+      ],
+      "callout": {
+        "label": "Consejo de Compra B2B",
+        "text": "Antes de comprar una balanza profesional importada de EE. UU. para usarla en España o viceversa, verifica que la homologación coincida con tu país: una báscula NTEP sin marcado europeo CE + M no supera una inspección de consumo en España."
+      }
+    },
+    {
+      "id": "como-verificar-si-un-certificado-es-real",
+      "heading": "Cómo comprobar que una certificación anunciada es auténtica",
+      "level": 2,
+      "paragraphs": [
+        "En marketplaces aparecen ocasionalmente equipos que listan 'OIML / NTEP' en la descripción de marketing cuando en realidad solo su célula de carga interna tiene certificado OIML R60, pero el conjunto completo de la báscula no ha pasado la aprobación OIML R76.",
+        "Exige siempre el número de Certificado de Examen de Tipo (UE) o el número de Certificado NTEP (formato XX-XXX) y comprueba que figure físicamente en la placa remachada del equipo."
+      ],
+      "bullets": [
+        "OIML R60 certifica únicamente el sensor (célula de carga) suelto.",
+        "OIML R76 certifica la balanza completa lista para operar.",
+        "Solicita la Declaración de Conformidad UE en PDF al vendedor antes de facturar."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Una balanza con certificado de calibración ENAC / ISO 17025 sirve para vender al público?",
+      "answer": "No necesariamente. El certificado ISO 17025 demuestra qué error exacto tiene esa unidad en ese momento frente a pesas patrón, algo exigido en auditorías de calidad ISO 9001. Para vender al público necesitas obligatoriamente la homologación legal CE + M (o NOM/INACAL/NTEP)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre OIML R60 y OIML R76?",
+      "answer": "OIML R60 regula exclusivamente las células de carga como componente individual, mientras que OIML R76 regula el instrumento de pesaje completo (plataforma + célula + indicador + software)."
+    },
+    {
+      "question": "¿Es obligatorio el sello NSF en un restaurante o carnicería en España?",
+      "answer": "En Europa no es legalmente obligatorio el sello americano NSF, pero sí cumplir la normativa de higiene alimentaria (materiales aptos para contacto con alimentos como acero inoxidable AISI 304). El sello NSF es una garantía extra muy valorada en auditorías APPCC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

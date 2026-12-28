@@ -1,0 +1,204 @@
+{
+  "id": 110,
+  "slug": "pesar-liquidos-ml-vs-gramos-densidad-leche-aceite",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Mililitros vs Gramos en Cocina: Cuándo 1 ml NO Es 1 Gramo",
+  "metaDescription": "Tabla de densidades culinarias reales (agua 1.00, leche 1.03, aceite 0.92, nata 0.99, miel 1.42) para usar el modo ml de tu balanza con rigor.",
+  "primaryKeyword": "1 ml es igual a 1 gramo diferencia agua leche aceite",
+  "secondaryKeywords": [
+    "1 ml es igual a 1 gramo diferencia agua leche aceite",
+    "1 ml es igual a 1 gramo diferencia agua leche aceite guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Física Culinaria y Repostería",
+    "maxCapacity": "5 kg – 8 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Densidad ρ = masa / volumen"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1116,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "1 mililitro solo equivale exactamente a 1 gramo en el caso del agua pura (densidad 1,00 g/ml). En el resto de líquidos de cocina la masa cambia según su densidad: 100 ml de aceite de oliva pesan unos 92 gramos (0,92 g/ml), 100 ml de leche entera pesan 103 gramos (1,03 g/ml) y 100 ml de miel pesan 142 gramos (1,42 g/ml). El botón 'ml' de la mayoría de balanzas de cocina simplemente asume densidad 1,00 o 1,03.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015 Balanza Digital de Cocina (con modo g / ml / leche)",
+      "badge": "Multifunción Culinaria",
+      "bestFor": "Cocineros y aficionados a la repostería que alternan ingredientes secos y líquidos en el mismo bol",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g / 1 ml",
+      "platformSize": "18 × 14 cm (acero inoxidable)",
+      "powerOrConnectivity": "2× AAA · Pantalla retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Conversión rápida entre gramos (g), mililitros de agua y mililitros de leche",
+        "División de 1 gramo para medir dosis exactas de aceite, leche o jarabes",
+        "Función TARE para ir añadiendo líquidos directamente al bol de mezcla",
+        "Superficie de acero inoxidable fácil de limpiar ante salpicaduras"
+      ],
+      "pros": [
+        "Evita ensuciar jarras medidoras gracias a la tara directa en el bol",
+        "Incluye modo específico calibrado para densidad de leche (1,03)",
+        "Precisión estable de 1 g en todo el rango habitual de repostería"
+      ],
+      "cons": [
+        "No tiene modo específico para aceite o miel (hay que usar gramos)",
+        "No es sumergible"
+      ],
+      "analysis": "Pesar líquidos directamente en el bol sobre una balanza digital como la Etekcity EK6015 es mucho más exacto que mirar las rayas de una jarra medidora, donde el menisco y la inclinación introducen errores del 5 % al 10 %. Aunque este modelo incluye un práctico selector específico para leche y agua, trabajar siempre en gramos aplicando la densidad correcta te da precisión absoluta en aceites, siropes y cremas.",
+      "queryES": "Etekcity EK6015 balanza cocina digital ml leche",
+      "queryUS": "Etekcity EK6015 digital kitchen scale ml milk"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-balanza-no-mide-volumen",
+      "heading": "Por qué una balanza mide masa y qué hace realmente el botón 'ml'",
+      "level": 2,
+      "paragraphs": [
+        "Una balanza electrónica mide fuerza gravitatoria (masa en gramos) mediante una célula de carga; físicamente no tiene forma de saber qué volumen ocupa un líquido ni qué ingrediente estás vertiendo. Cuando pulsas la tecla 'UNIT' o 'MODE' y seleccionas 'ml', el microprocesador de la balanza simplemente aplica un multiplicador fijo.",
+        "En las balanzas más básicas, 1 ml mostrado equivale exactamente a 1 g (densidad 1,00 del agua). Algunos modelos avanzados incorporan dos modos separados: 'Water ml' (factor 1,00) y 'Milk ml' (factor 1,03). Si usas el modo 'ml' de agua para medir 200 ml de miel o 200 ml de aceite de oliva, cometerás un error enorme en tu receta."
+      ]
+    },
+    {
+      "id": "tabla-densidades-culinarias-reales",
+      "heading": "Tabla de densidades reales: cuánto pesan 100 ml de cada líquido",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de densidades culinarias a temperatura ambiente (20 °C) para convertir cualquier receta expresada en mililitros a gramos exactos sobre tu balanza:"
+      ],
+      "table": {
+        "caption": "Densidad aproximada (g/ml) y peso equivalente de 100 ml y 250 ml en líquidos habituales",
+        "headers": [
+          "Líquido / Ingrediente",
+          "Densidad (g/ml)",
+          "Peso de 100 ml",
+          "Peso de 250 ml (1 taza)"
+        ],
+        "rows": [
+          [
+            "Agua",
+            "1,00 g/ml",
+            "100 g",
+            "250 g"
+          ],
+          [
+            "Aceite de oliva / girasol",
+            "0,91 – 0,92 g/ml",
+            "92 g",
+            "230 g"
+          ],
+          [
+            "Alcohol etílico / licores secos",
+            "0,79 – 0,95 g/ml",
+            "79 – 95 g",
+            "198 – 238 g"
+          ],
+          [
+            "Nata líquida (35 % MG)",
+            "0,99 g/ml",
+            "99 g",
+            "248 g"
+          ],
+          [
+            "Leche entera / semidesnatada",
+            "1,03 g/ml",
+            "103 g",
+            "258 g"
+          ],
+          [
+            "Huevo entero batido",
+            "1,03 g/ml",
+            "103 g",
+            "258 g"
+          ],
+          [
+            "Sirope de arce / glucosa ligera",
+            "1,32 – 1,37 g/ml",
+            "135 g",
+            "338 g"
+          ],
+          [
+            "Miel de abeja",
+            "1,40 – 1,44 g/ml",
+            "142 g",
+            "355 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-en-reposteria-panaderia-y-salsas",
+      "heading": "Cuándo importa esta diferencia en panadería y repostería",
+      "level": 2,
+      "paragraphs": [
+        "En un guiso o una sopa casera, confundir 100 ml de aceite con 100 g (una diferencia de 8 gramos) apenas altera el resultado. Sin embargo, en pastelería técnica, bizcochos de aceite, macarons o panadería de alta hidratación, las proporciones entre grasa, agua y azúcar determinan la textura final.",
+        "Por ejemplo, si una receta pide 150 ml de miel (213 gramos reales) y tú viertes solo 150 gramos guiándote por el modo 'ml' de la balanza, estarás añadiendo un 30 % menos de dulzor y humedad de lo previsto. Al revés, si pide 200 ml de aceite (184 gramos) y echas 200 gramos, tendrás un exceso graso del 9 %."
+      ],
+      "callout": {
+        "label": "Consejo de Pastelero",
+        "text": "Olvídate del botón 'ml' y deja tu balanza fija en gramos (g). Pesar es siempre más limpio y repetible que usar jarras graduadas, y solo necesitas recordar tres cifras: agua/nata = 1,00, leche = 1,03 y aceite = 0,92."
+      }
+    },
+    {
+      "id": "por-que-es-mejor-pesar-en-gramos-que-usar-jarras",
+      "heading": "Por qué pesar líquidos en balanza es más preciso que una jarra medidora",
+      "level": 2,
+      "paragraphs": [
+        "Aunque parezca contradictorio usar una balanza para medir volumen, las jarras medidoras domésticas de plástico o vidrio tienen tolerancias de impresión de ±5 % a ±10 %, además de que obligan a agacharse al nivel de la encimera para leer el menisco del líquido.",
+        "Además, los líquidos viscosos como el aceite, la leche condensada o la miel se quedan pegados en las paredes de la jarra al volcarlos, perdiendo hasta 10 o 15 gramos en el trasvase. Si taras directamente el bol mezclador sobre la balanza, el 100 % de lo que pesas se queda dentro de tu receta."
+      ]
+    },
+    {
+      "id": "efecto-de-la-temperatura-en-la-densidad",
+      "heading": "Cómo afecta la temperatura a la densidad de aceites y lácteos",
+      "level": 2,
+      "paragraphs": [
+        "La densidad de los líquidos disminuye ligeramente al calentarse porque se dilatan. En cocina doméstica este efecto es mínimo en agua o leche (menos de un 1 % entre frío de nevera y templado), pero es más visible en mantequilla derretida o grasas saturadas.",
+        "En la práctica diaria, aplicar los factores de la tabla anterior (0,92 para aceites, 1,03 para leche y 1,42 para miel) te sitúa dentro de un margen de error inferior al 1 %, muy por encima de la precisión de cualquier taza o jarra medidora."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en una balanza de cocina si pesas muchos líquidos",
+    "paragraphs": [
+      "Elige una balanza con plataforma de acero inoxidable sellada o con botones táctiles planos para que una salpicadura de aceite o leche no se cuele en la electrónica.",
+      "Si trabajas con masas grandes de panadería o salsas en ollas pesadas, busca una capacidad de 5 kg a 8 kg (como la MyWeigh KD-8000) con división constante de 1 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué algunas balanzas tienen modo 'ml agua' y 'ml leche'?",
+      "answer": "Porque la leche tiene una densidad media de 1,03 g/ml debido a sus proteínas, lactosa y grasas. Ese modo divide el peso medido por 1,03 para mostrar los mililitros aproximados de leche con mayor exactitud que el modo agua."
+    },
+    {
+      "question": "¿Cuánto pesan 100 ml de aceite de oliva virgen extra?",
+      "answer": "Aproximadamente 92 gramos (su densidad oscila entre 0,915 y 0,920 g/ml según la temperatura). Por eso el aceite flota sobre el agua."
+    },
+    {
+      "question": "¿En las recetas de cocina americana (cups) conviene convertir a gramos?",
+      "answer": "Sí, siempre. Una taza ('cup') equivale a 236–240 ml, pero su peso en gramos cambia radicalmente según el ingrediente: 240 g en agua, unos 220 g en aceite y apenas 125–140 g en harina tamizada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

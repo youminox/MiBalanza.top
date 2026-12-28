@@ -1,0 +1,240 @@
+{
+  "id": 74,
+  "slug": "como-pesar-perro-gato-en-casa-trucos-inquietos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Cómo Pesar a tu Perro o Gato en Casa (Trucos para Inquietos)",
+  "metaDescription": "Método del transportín tarado para gatos, pesaje en brazos para cachorros, premios en plataforma baja para perros grandes y margen de error de cada técnica.",
+  "primaryKeyword": "como pesar a un perro o gato en casa facilmente",
+  "secondaryKeywords": [
+    "como pesar a un perro o gato en casa facilmente",
+    "como pesar a un perro o gato en casa facilmente guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80",
+    "Steinberg Systems SBS-PF-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Guía Práctica · Pesaje Veterinario Doméstico",
+    "maxCapacity": "20 kg (cachorros/gatos) · 100–300 kg (perros grandes)",
+    "division": "5 g – 50 g según equipo",
+    "calibrationOrLegal": "Uso doméstico · Técnica de Tara y Hold"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1301,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar a un gato o cachorro inquieto con máxima precisión en casa, mete al animal en su transportín tras tarar la caja vacía sobre una báscula pediátrica o de plataforma (error menor a 10–50 g). Si es un perro mediano, usa el método en brazos sobre una báscula de baño restando tu peso; y para perros grandes de más de 25 kg, utiliza una plataforma baja de acero con refuerzo positivo y premio.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos caseros para pesar perros y gatos según tamaño y margen de error",
+    "headers": [
+      "Método de pesaje",
+      "Ideal para",
+      "Báscula necesaria",
+      "Margen de error real"
+    ],
+    "rows": [
+      [
+        "Bandeja pediátrica con función Hold",
+        "Gatitos, cachorros y razas toy (<15 kg)",
+        "Báscula de bebés / mascotas (5 g)",
+        "±5 g – 15 g (muy alta precisión)"
+      ],
+      [
+        "Transportín tarado en plataforma",
+        "Gatos adultos y conejos nerviosos",
+        "Báscula de plataforma o cocina grande",
+        "±10 g – 50 g"
+      ],
+      [
+        "En brazos sobre báscula de baño",
+        "Perros pequeños y medianos (5–25 kg)",
+        "Báscula de baño digital (50–100 g)",
+        "±150 g – 400 g (por doble redondeo)"
+      ],
+      [
+        "Plataforma baja + premio (Sentado)",
+        "Perros grandes y gigantes (>25 kg)",
+        "Plataforma veterinaria o almacén 100–300 kg",
+        "±50 g – 100 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer BY 80",
+      "badge": "Ideal para Gatos y Cachorros",
+      "bestFor": "Control de dosis antiparasitarias, gatitos lactantes y perros toy",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm",
+      "powerOrConnectivity": "2× pilas AA",
+      "priceRange": "48–62 €/$",
+      "keySpecs": [
+        "División de 5 g ideal para animales de menos de 5 kg",
+        "Función Hold antimovimiento automática y manual",
+        "Función Tara para descontar manta o transportín ligero"
+      ],
+      "pros": [
+        "Detecta pérdidas de peso de 50–100 g en gatos antes de que sean visibles",
+        "El botón Hold promedia el peso aunque el animal se mueva"
+      ],
+      "cons": [
+        "Limitada a 20 kg y superficie de 55 cm de largo"
+      ],
+      "analysis": "En gatos adultos de 4 kg, perder 300 gramos supone casi un 8 % de su masa corporal, un signo clínico relevante que una báscula de baño de adultos apenas distingue. La Beurer BY 80 aporta resolución de 5 gramos y bloqueo Hold para pesarlos con precisión.",
+      "queryES": "Beurer BY 80 bascula bebes mascotas",
+      "queryUS": "Beurer BY 80 digital baby pet scale"
+    },
+    {
+      "name": "Steinberg Systems SBS-PF-300",
+      "badge": "Ideal para Perros Grandes",
+      "bestFor": "Perros de 25 a 80 kg (pastor alemán, labrador, mastín)",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "40 × 50 cm",
+      "powerOrConnectivity": "Batería recargable + Red",
+      "priceRange": "135–175 €",
+      "keySpecs": [
+        "Plato de acero inoxidable a ras de suelo",
+        "Capacidad hasta 300 kg",
+        "Pantalla LED en columna"
+      ],
+      "pros": [
+        "El perro sube sin miedo al estar cerca del suelo",
+        "Soporta perfectamente perros grandes sentados"
+      ],
+      "cons": [
+        "El metal frío puede intimidar al principio (pon una alfombrilla y tárala)"
+      ],
+      "analysis": "Levantar en brazos a un perro de 38 kg para subirlo a una báscula de baño es peligroso para tu espalda y para el animal. Una plataforma baja de 40 × 50 cm permite que el perro se siente encima por su propio pie tras tarar una alfombrilla antideslizante.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma 300 kg",
+      "queryUS": "Steinberg Systems platform scale 300kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metodo-transportin-tarado-gatos",
+      "heading": "El método del transportín tarado: el truco infalible para gatos",
+      "level": 2,
+      "paragraphs": [
+        "Intentar que un gato adulto se quede quieto cuatro segundos sobre una báscula plana suele terminar en arañazos o lecturas inválidas. La solución más limpia y sin estrés consiste en aprovechar su propio transportín habitual.",
+        "Coloca el transportín vacío (con su empapador o mantita dentro) sobre la báscula, enciéndela y pulsa TARE hasta que marque 0,000 kg (o anota el peso exacto de la caja). Después, introduce al gato tranquilamente, cierra la puerta y vuelve a colocar el conjunto sobre la báscula: la diferencia es el peso neto exacto de tu gato sin que haya podido saltar."
+      ],
+      "bullets": [
+        "Si usas una báscula de cocina grande o pediátrica, asegúrate de que la base del transportín no tape la pantalla.",
+        "Comprueba que ninguna esquina del transportín roce la pared o un mueble."
+      ]
+    },
+    {
+      "id": "pesaje-en-brazos-calculo-error",
+      "heading": "El método en brazos en la báscula de baño y su error real",
+      "level": 2,
+      "paragraphs": [
+        "Es la técnica más extendida cuando solo tienes una báscula de baño doméstica: primero te pesas tú solo (por ejemplo, 74,2 kg), bajas, coges a tu perro en brazos y vuelves a subir (86,7 kg). Restando ambas cifras obtienes 12,5 kg.",
+        "Sin embargo, este método arrastra un error metrológico doble. La mayoría de básculas de baño tienen una división de 100 gramos (0,1 kg) y un algoritmo de memoria que 'suaviza' variaciones menores de 200 gramos si te pesas dos veces seguidas en menos de un minuto. Por eso funciona bien para perros medianos de 10 a 25 kg (donde 200 g de error son asumibles), pero resulta impreciso para un chihuahua o un gato de 3 kg."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si usas una báscula de baño con memoria automática, pésate primero con una mochila de 5 kg para 'romper' la memoria repetitiva de la báscula, o espera 2 minutos entre tu pesada solo y la pesada con el perro."
+      }
+    },
+    {
+      "id": "truco-alfombrilla-perros-grandes",
+      "heading": "Cómo enseñar a un perro grande a subirse a una plataforma sin miedo",
+      "level": 2,
+      "paragraphs": [
+        "Los perros de razas grandes suelen desconfiar de las superficies metálicas frías o que suenan hueco al pisar. Si tienes una plataforma veterinaria o de almacén, cubre el acero inoxidable con una alfombrilla de goma fina o una toalla antideslizante antes de encender la báscula para que se tare automáticamente.",
+        "Durante las dos primeras sesiones, deja la báscula apagada en el pasillo y lanza trocitos de premio sobre la alfombrilla para que asocie el plato con algo positivo. Cuando suba las cuatro patas sin dudar, pídele que se siente ('sit') y mantén la orden dos segundos mientras bloqueas la lectura."
+      ]
+    },
+    {
+      "id": "cuando-importa-el-gramo-medicacion",
+      "heading": "Cuándo necesitas precisión de 5–10 gramos (antiparasitarios y cachorros)",
+      "level": 2,
+      "paragraphs": [
+        "En perros adultos de 30 kg, una desviación de 200 gramos rara vez cambia nada. Pero en cachorros lactantes, gatitos neonatos o aves exóticas, ganar o perder 15 gramos en 48 horas marca la diferencia entre una evolución sana y una deshidratación incipiente.",
+        "También es determinante al calcular dosis exactas de antiparasitarios internos, antibióticos líquidos o anestésicos veterinarios. Para cualquier mascota por debajo de los 5 kg, evita el método en brazos sobre báscula de baño y utiliza una báscula de cocina de hasta 10–15 kg con un bol grande o una báscula pediátrica de 5 g."
+      ]
+    },
+    {
+      "id": "checklist-condiciones-comparables",
+      "heading": "Checklist para que las pesadas mensuales sean comparables",
+      "level": 2,
+      "paragraphs": [
+        "El peso de un animal fluctúa a lo largo del día tras comer, beber agua o hacer deposiciones. Para saber si tu mascota está ganando o perdiendo grasa de verdad, sigue siempre el mismo protocolo: pésala a la misma hora del día (idealmente por la mañana antes de su primera ración), sin collar pesado ni arnés, y siempre sobre el mismo suelo duro (baldosa o tarima firme, nunca sobre alfombras gruesas)."
+      ],
+      "table": {
+        "caption": "Frecuencia recomendada de pesaje según etapa y salud de la mascota",
+        "headers": [
+          "Perfil de mascota",
+          "Frecuencia sugerida",
+          "Variación de alerta",
+          "División recomendada"
+        ],
+        "rows": [
+          [
+            "Cachorros y gatitos (<3 meses)",
+            "Diaria o cada 2 días",
+            "Estancamiento >48 h",
+            "1 g – 5 g"
+          ],
+          [
+            "Gatos adultos sanos",
+            "Mensual",
+            "Cambio >5 % en un mes",
+            "5 g – 10 g"
+          ],
+          [
+            "Perros en dieta de adelgazamiento",
+            "Quincenal",
+            "Meta 1–2 % semanal",
+            "50 g – 100 g"
+          ],
+          [
+            "Perros senior o renales",
+            "Semanal",
+            "Pérdida progresiva >3 %",
+            "20 g – 100 g"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula elegir si tienes mascotas en casa",
+    "paragraphs": [
+      "Si convives con gatos, conejos o perros de menos de 15 kg, una báscula pediátrica con función Hold como la Beurer BY 80 es la herramienta más cómoda y exacta que puedes tener en casa. Si además quieres aprovecharla para pesar ingredientes en cocina o paquetes, una báscula de plataforma mediana de 15–30 kg con división de 5 g también cumple.",
+      "Para hogares con perros grandes de más de 25 kg —especialmente si necesitan control veterinario frecuente por artrosis o dieta—, una plataforma baja de acero con alfombrilla tarada te evitará lesiones de espalda y ofrecerá lecturas consistentes todo el año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula de baño da un peso distinto si me peso con mi perro justo después de pesarme solo?",
+      "answer": "Muchas básculas de baño digitales incluyen una función de 'memoria rápida' que redondea o repite el último peso guardado si detecta un valor similar o si no se reinician bien tras bajarse. Además, suman el error de dos lecturas consecutivas (±100 g cada una)."
+    },
+    {
+      "question": "¿Puedo usar una báscula de cocina para pesar a un gatito o cachorro pequeño?",
+      "answer": "Sí, siempre que el animal pese menos que la capacidad máxima de la báscula (habitualmente 5 kg o 10 kg) y coloques encima una caja o bol amplio tarado a cero antes de meter al cachorro."
+    },
+    {
+      "question": "¿Cómo peso a un perro que tiene pánico a subirse a la báscula?",
+      "answer": "Coloca la báscula apagada en el suelo durante varios días, cúbrela con una toalla o alfombrilla familiar para que no sienta el frío ni el brillo del metal o cristal, y prémialo cada vez que ponga las patas encima antes de intentar encenderla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 141,
+  "slug": "eufy-smart-scale-p2-pro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Eufy Smart Scale P2 Pro: Análisis Wi-Fi e Impermeable IPX5",
+  "metaDescription": "Análisis de la Eufy P2 Pro de Anker: resistencia al agua IPX5, medición de ritmo cardíaco, avatar 3D, sincronización Wi-Fi y comparativa en Amazon.",
+  "primaryKeyword": "eufy smart scale p2 pro analisis",
+  "secondaryKeywords": [
+    "bascula eufy p2 pro impermeable ipx5",
+    "eufy p2 pro wifi bluetooth",
+    "eufy smart scale opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Smart Scale P2 Pro",
+    "Eufy Smart Scale P3",
+    "Renpho Elis 1 (ES-CS20M)"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas Inteligentes de Baño",
+    "maxCapacity": "180 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Wi-Fi + Bluetooth · Certificación IPX5"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "8 min de lectura",
+  "wordCount": 1500,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy Smart Scale P2 Pro (de Anker) es una báscula inteligente de bioimpedancia que destaca por su doble conectividad Wi-Fi y Bluetooth, certificación impermeable IPX5 para baños húmedos, revestimiento ITO sin electrodos metálicos fríos y medición de frecuencia cardíaca. Ofrece precisión de 50 g hasta 180 kg y sincronización automática con Apple Health, Google Fit y Fitbit sin necesidad de llevar el móvil al baño.",
+  "comparisonTable": {
+    "caption": "Eufy Smart Scale P2 Pro frente a Eufy P3 y Renpho Elis 1",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Resistencia Agua",
+      "División / Cap.",
+      "Diferencial Clave"
+    ],
+    "rows": [
+      [
+        "Eufy Smart Scale P2 Pro",
+        "Wi-Fi + Bluetooth",
+        "IPX5 (lavable/salpicaduras)",
+        "50 g / 180 kg",
+        "Ritmo cardíaco, revestimiento ITO y Wi-Fi económico"
+      ],
+      [
+        "Eufy Smart Scale P3",
+        "Wi-Fi + Bluetooth",
+        "IPX5",
+        "50 g / 180 kg",
+        "Pantalla TFT a color con gráficos en la propia báscula"
+      ],
+      [
+        "Renpho Elis 1 (ES-CS20M)",
+        "Solo Bluetooth",
+        "Sin certificación IP",
+        "50 g / 180 kg",
+        "Precio muy bajo, requiere abrir la app cerca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Smart Scale P2 Pro",
+      "badge": "Protagonista Analizada",
+      "bestFor": "Usuarios que quieren sincronización Wi-Fi automática sin abrir el móvil y un baño libre de humedad",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Wi-Fi 2.4 GHz + Bluetooth · 4× pilas AAA",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "16 métricas corporales incluyendo frecuencia cardíaca en reposo",
+        "Superficie conductora de óxido de indio y estaño (ITO) de borde a borde",
+        "Resistencia al agua IPX5 contra salpicaduras de ducha",
+        "Modo Bebé, Modo Mascota y Modo Atleta en la app EufyLife"
+      ],
+      "pros": [
+        "Sube los datos a la nube por Wi-Fi automáticamente sin llevar el teléfono",
+        "Superficie ITO uniforme que permite pisar sin alinear los pies en placas metálicas",
+        "Certificación IPX5 real muy útil en baños pequeños junto a la ducha"
+      ],
+      "cons": [
+        "Solo compatible con redes Wi-Fi de 2.4 GHz (no 5 GHz)",
+        "El avatar 3D de la app es más visual que científicamente exacto"
+      ],
+      "analysis": "La Eufy Smart Scale P2 Pro ocupa el punto dulce de las básculas conectadas de gama media. A diferencia de modelos Bluetooth económicos como la Renpho Elis 1, aquí no tienes que desbloquear el móvil cada mañana: te pesas, la báscula identifica tu perfil y envía el registro por Wi-Fi a tu cuenta EufyLife (y de ahí a Apple Health o Google Fit). El recubrimiento transparente ITO sustituye las cuatro chapas metálicas tradicionales, haciendo la pisada más cálida y menos restrictiva para pies grandes. Su resistencia IPX5 protege la electrónica interna frente al vapor intenso y salpicaduras directas del lavado del suelo.",
+      "queryES": "Eufy Smart Scale P2 Pro bascula wifi",
+      "queryUS": "Eufy Smart Scale P2 Pro Wi-Fi Bluetooth"
+    },
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Hermana Mayor con Pantalla TFT",
+      "bestFor": "Quienes prefieren ver la evolución de peso y grasa directamente en el cristal sin mirar la app",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32.5 × 32.5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× pilas AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Pantalla TFT a color integrada con gráficas de tendencia",
+        "Plataforma más ancha (32.5 × 32.5 cm) para mayor estabilidad",
+        "Mismas 16 métricas con frecuencia cardíaca y revestimiento ITO",
+        "Certificación IPX5"
+      ],
+      "pros": [
+        "Muestra tendencias, porcentaje de grasa y emojis de progreso en la propia báscula",
+        "Base bastante más amplia para tallas de pie grandes (44+)"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la P2 Pro en ofertas habituales",
+        "Consume pilas AAA algo más rápido por la pantalla a color"
+      ],
+      "analysis": "La Eufy P3 parte de la misma tecnología de sensores que la P2 Pro pero añade una pantalla TFT a color capaz de mostrar gráficos de evolución sin tocar el teléfono, además de crecer hasta 32.5 cm de ancho. Si encuentras la P2 Pro en oferta por 45-50 euros, ofrece prácticamente la misma precisión metrológica por mucho menos dinero.",
+      "queryES": "Eufy Smart Scale P3 bascula",
+      "queryUS": "Eufy Smart Scale P3 smart scale"
+    },
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Alternativa Económica Bluetooth",
+      "bestFor": "Presupuestos ajustados que no les importa abrir la app en el móvil al pesarse",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× pilas AAA",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "13 métricas de composición corporal",
+        "Sincronización rápida con app Renpho Health, Apple Health y Google Fit",
+        "División de 50 g con cuatro sensores de alta sensibilidad",
+        "Auto-calibración por pisada"
+      ],
+      "pros": [
+        "Cuesta aproximadamente la mitad que la Eufy P2 Pro",
+        "Aplicación muy pulida y estable con millones de usuarios"
+      ],
+      "cons": [
+        "Sin Wi-Fi: requiere tener el móvil cerca con la app abierta o sincronizar después",
+        "Electrodos metálicos tradicionales y sin certificación impermeable IPX5"
+      ],
+      "analysis": "La Renpho Elis 1 es la rival directa por precio si decides prescindir del Wi-Fi y de la protección IPX5. En peso bruto (kilogramos) ofrece la misma exactitud de 50 gramos, pero obliga a depender del Bluetooth del teléfono para registrar el histórico diario.",
+      "queryES": "Renpho bascula inteligente ES-CS20M",
+      "queryUS": "Renpho Elis 1 smart scale Bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "revestimiento-ito-e-impermeabilidad-ipx5",
+      "heading": "Revestimiento ITO y certificación IPX5: ventajas prácticas en el baño",
+      "level": 2,
+      "paragraphs": [
+        "El primer cambio que notas al pisar la Eufy Smart Scale P2 Pro es visual y táctil: no tiene las cuatro placas metálicas de acero inoxidable habituales en las básculas de bioimpedancia. En su lugar utiliza una película transparente conductora de óxido de indio y estaño (ITO) depositada sobre toda la superficie del cristal templado.",
+        "Esto aporta dos ventajas reales: por un lado, puedes colocar los pies de forma natural sin buscar exactamente dónde están los electrodos (muy útil si calzas un 44 o más); por otro, el cristal no transmite ese golpe de frío metálico en invierno. Además, su sellado IPX5 protege la placa electrónica frente a chorros de agua suaves y condensación continua en baños sin ventana."
+      ],
+      "bullets": [
+        "Superficie de 28 × 28 cm con esquinas redondeadas para evitar golpes.",
+        "Pantalla LED oculta bajo el cristal que solo se ilumina al subir."
+      ]
+    },
+    {
+      "id": "precision-peso-bioimpedancia-y-ritmo-cardiaco",
+      "heading": "Precisión en peso (50 g), bioimpedancia monofrecuencia y pulso cardíaco",
+      "level": 2,
+      "paragraphs": [
+        "En mediciones repetidas consecutivas sobre suelo cerámico nivelado, la Eufy P2 Pro clava el peso corporal con una repetibilidad dentro de sus 50 gramos de división. Incluye un sensor de alta sensibilidad capaz de detectar cargas desde 100 gramos (aunque la lectura estable para adultos arranca a partir de 3 kg).",
+        "Respecto a las 16 métricas de composición corporal, hay que ser transparentes: utiliza bioimpedancia (BIA) monofrecuencia a través de los pies, igual que el resto de básculas domésticas de su precio. Esto significa que el porcentaje de grasa corporal y masa muscular sirve muy bien para seguir tendencias semanales bajo las mismas condiciones de hidratación, pero no sustituye a una densitometría DEXA clínica. La medición de ritmo cardíaco en reposo requiere permanecer quieto unos 5 segundos extra tras mostrar el peso."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para que la bioimpedancia de la Eufy P2 Pro sea consistente semana tras semana, pésate siempre descalzo, con las plantas secas y a la misma hora (idealmente por la mañana en ayunas tras ir al baño)."
+      }
+    },
+    {
+      "id": "conectividad-wifi-bluetooth-y-app-eufylife",
+      "heading": "Wi-Fi frente a Bluetooth y experiencia con la app EufyLife",
+      "level": 2,
+      "paragraphs": [
+        "La presencia de Wi-Fi marca una gran diferencia en el uso cotidiano: una vez configurada la red de 2.4 GHz desde la app EufyLife, la báscula trabaja de forma autónoma. Si viven varias personas en casa con pesos distintos (diferencia superior a 2-3 kg), reconoce automáticamente quién se ha subido y envía el dato a su perfil privado.",
+        "La aplicación EufyLife permite generar un avatar 3D introduciendo manualmente medidas de cintura, pecho y brazos, y sincroniza bidireccionalmente con Apple Health, Google Fit y Fitbit. Incluye también un modo específico para pesar bebés o mascotas en brazos (restándote tu peso automáticamente) y un modo Atleta ajustado para personas con alta densidad muscular."
+      ]
+    },
+    {
+      "id": "pilas-y-estabilidad-suelo",
+      "heading": "Autonomía de las 4 pilas AAA y precauciones de colocación",
+      "level": 2,
+      "paragraphs": [
+        "Al incorporar módulo Wi-Fi, el consumo energético es ligeramente mayor que en una báscula Bluetooth básica, aunque las 4 pilas AAA incluidas suelen durar entre 6 y 9 meses con un uso diario de dos personas.",
+        "Como cualquier báscula de cuatro sensores en las patas, exige apoyarse sobre suelo duro y plano. Si la colocas sobre una alfombrilla de baño blanda, el peso puede variar entre 1 y 3 kg y los sensores de bioimpedancia fallarán al estabilizarse."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar la Eufy Smart Scale P2 Pro",
+    "paragraphs": [
+      "La Eufy Smart Scale P2 Pro es una de las opciones más completas de Amazon si buscas una báscula inteligente fiable por debajo de 60 euros y quieres olvidarte de llevar el teléfono al baño cada mañana. Su combinación de Wi-Fi automático, sellado IPX5 y cristal ITO sin chapas metálicas la sitúa un peldaño por encima de las básculas Bluetooth económicas.",
+      "Si tu prioridad es ahorrar al máximo y no te importa abrir la app al pesarte, la Renpho Elis 1 te dará la misma precisión de 50 gramos en peso por la mitad de precio. Y si tienes pies muy grandes o quieres ver gráficas directamente en la báscula sin mirar el móvil, valora subir a la Eufy Smart Scale P3."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Eufy Smart Scale P2 Pro con redes Wi-Fi de 5 GHz?",
+      "answer": "No, el chip Wi-Fi integrado solo es compatible con redes de 2.4 GHz (habitual en casi todos los dispositivos de hogar inteligente). Si tu router usa un único nombre para 2.4 y 5 GHz, asegúrate de que la banda de 2.4 GHz esté activa durante la vinculación inicial."
+    },
+    {
+      "question": "¿Se puede usar la Eufy P2 Pro si tengo marcapasos o estoy embarazada?",
+      "answer": "Por precaución médica, las personas con marcapasos u otros implantes electrónicos deben activar el 'Modo Simple' (Solo Peso) en la app o evitar el uso de bioimpedancia. En mujeres embarazadas también se recomienda desactivar la medición BIA y consultar únicamente el peso corporal."
+    },
+    {
+      "question": "¿Cómo se limpia la superficie impermeable IPX5 de la Eufy P2 Pro?",
+      "answer": "Gracias a la certificación IPX5 puedes limpiarla con un paño húmedo y jabón neutro o incluso enjuagar salpicaduras superficiales sin miedo a dañar la electrónica, aunque nunca debes sumergir la báscula completa en agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

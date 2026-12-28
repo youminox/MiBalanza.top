@@ -1,0 +1,203 @@
+{
+  "id": 300,
+  "slug": "omron-bf511-vs-renpho-morphoscan",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Omron BF511 vs Renpho MorphoScan: ¿Clínica o Conectada?",
+  "metaDescription": "Enfrentamos la fiabilidad médica sin app de Omron BF511 frente a la app moderna y 50 métricas de Renpho MorphoScan de 8 electrodos.",
+  "primaryKeyword": "omron bf511 vs renpho morphoscan",
+  "secondaryKeywords": [
+    "comparativa omron vs renpho 8 sensores",
+    "omron bf511 o renpho con manillar",
+    "bascula clinica vs app"
+  ],
+  "amazonBrandsModels": [
+    "Omron BF511",
+    "Renpho MorphoScan"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa 8 Electrodos con Maneral",
+    "maxCapacity": "150 kg vs 180 kg",
+    "division": "100 g vs 50 g",
+    "calibrationOrLegal": "Producto sanitario vs App conectada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Omron BF511 como la Renpho MorphoScan utilizan 8 electrodos (pies y maneral manual) para medir cuerpo completo, pero responden a filosofías opuestas. La Omron BF511 (~80 €/$) es un producto sanitario validado clínicamente y muy usado en consultas médicas, aunque sin Bluetooth ni app móvil. La Renpho MorphoScan (~95–120 €/$) ofrece división más fina de 50 gramos, hasta 180 kg, batería USB-C y gráficos segmentados automáticos en la app Renpho Health.",
+  "comparisonTable": {
+    "caption": "Omron BF511 frente a Renpho MorphoScan parámetro a parámetro",
+    "headers": [
+      "Parámetro técnico",
+      "Omron BF511",
+      "Renpho MorphoScan"
+    ],
+    "rows": [
+      [
+        "Electrodos",
+        "8 (4 pies + 4 maneral)",
+        "8 (4 pies ITO/metal + 4 maneral)"
+      ],
+      [
+        "Conectividad / App",
+        "Ninguna (100 % manual)",
+        "Bluetooth (App Renpho Health)"
+      ],
+      [
+        "División / Capacidad máx.",
+        "100 g / 150 kg",
+        "50 g / 180 kg"
+      ],
+      [
+        "Métricas en app/pantalla",
+        "6 métricas clínicas esenciales",
+        "Hasta 50 indicadores (incl. segmentación)"
+      ],
+      [
+        "Validación médica",
+        "Producto sanitario certificado",
+        "Uso bienestar doméstico"
+      ],
+      [
+        "Alimentación",
+        "4× AA estándar",
+        "Batería recargable USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Omron BF511",
+      "badge": "Ganadora en Rigor Clínico",
+      "bestFor": "Consultas de nutrición, fisioterapia, usuarios mayores o quienes buscan validación médica sin apps",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30,3 × 32,7 cm (con mango retráctil)",
+      "powerOrConnectivity": "Sin Bluetooth ni Wi-Fi · 4× AA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Producto sanitario validado clínicamente (apto desde los 6 años de edad)",
+        "Sistema tetra-polar de 8 sensores (4 podales + 4 en empuñadura)",
+        "Mide grasa corporal %, músculo esquelético %, grasa visceral, IMC y metabolismo basal",
+        "4 memorias de usuario + modo invitado"
+      ],
+      "pros": [
+        "Ecuaciones clínicas contrastadas frente a DEXA y resonancia magnética",
+        "No requiere teléfono móvil ni crear cuentas en la nube",
+        "Disponible en azul claro o turquesa con botones físicos claros"
+      ],
+      "cons": [
+        "Obliga a anotar manualmente cada pesaje si quieres ver gráficas de evolución",
+        "Tope de 150 kg y división de 100 g"
+      ],
+      "analysis": "La Omron BF511 es probablemente el monitor de composición corporal doméstico más presente en consultas de nutricionistas y farmacias europeas. Su prestigio no viene del marketing, sino de su certificación como producto sanitario con algoritmos validados clínicamente desde los 6 hasta los 80 años. Al sujetar el maneral con los brazos extendidos a 90 grados, la corriente atraviesa todo el tronco y las extremidades, evitando la extrapolación ciega de las básculas solo podales. Sus cifras son sobrias y realistas: seis parámetros claros que aparecen en la pantalla del mando sin adornos. Su gran pega en 2026–2027 es la ausencia total de Bluetooth para volcar los datos al teléfono.",
+      "queryES": "Omron BF511 monitor composicion corporal",
+      "queryUS": "Omron HBF-514C full body composition monitor"
+    },
+    {
+      "name": "Renpho MorphoScan",
+      "badge": "Ganadora en Conectividad y Ergonomía",
+      "bestFor": "Deportistas domésticos, usuarios de Apple Salud y quienes quieren análisis segmentado automático en el móvil",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32 × 32 cm (con maneral retráctil)",
+      "powerOrConnectivity": "Bluetooth (Renpho Health) · Batería USB-C",
+      "priceRange": "90–125 €/$",
+      "keySpecs": [
+        "8 electrodos con maneral retráctil y pantalla integrada en la base/mando",
+        "Bioimpedancia de doble frecuencia con análisis segmentado (brazos, piernas y tronco)",
+        "División fina de 50 g hasta 180 kg de capacidad",
+        "Sincronización automática con Renpho Health, Apple Salud y Google Fit"
+      ],
+      "pros": [
+        "Volcado instantáneo de gráficas segmentadas en el móvil sin anotar nada",
+        "Mayor capacidad (180 kg) y mejor resolución de peso (50 g vs 100 g)",
+        "Batería recargable por USB-C muy cómoda"
+      ],
+      "cons": [
+        "Carece de certificación como producto sanitario médico",
+        "Algunas de las '50 métricas' de la app son redundantes o derivadas"
+      ],
+      "analysis": "La Renpho MorphoScan lleva el formato de 8 electrodos con maneral al terreno conectado moderno a un precio muy inferior al de la Withings Body Scan (~400 €). Frente a la veterana Omron BF511, mejora el hardware básico en tres puntos prácticos: soporta hasta 180 kg, mide el peso en incrementos de 50 gramos y recarga su batería mediante USB-C. En software, la app Renpho Health genera un mapa corporal segmentado diferenciando masa grasa y muscular en brazo izquierdo, brazo derecho, pierna izquierda, pierna derecha y torso, sincronizando automáticamente con Apple Salud y Google Fit. Eso sí, sus ecuaciones están orientadas al bienestar general y no cuentan con la validación clínica sanitaria de Omron.",
+      "queryES": "Renpho MorphoScan bascula 8 electrodos",
+      "queryUS": "Renpho MorphoScan 8 electrode smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "validacion-medica-omron-vs-app-renpho",
+      "heading": "Certificación sanitaria de Omron frente a la experiencia conectada de Renpho",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de fondo entre ambos equipos es regulatoria y científica. La Omron BF511 es un dispositivo médico clase IIa validado frente a métodos hospitalarios de referencia (DEXA y resonancia magnética) y homologado incluso para población infantil desde los 6 años.",
+        "La Renpho MorphoScan es un dispositivo de bienestar doméstico. Aunque emplea bioimpedancia de doble frecuencia y 8 electrodos reales que mejoran muchísimo frente a una báscula podal de 25 euros, sus 50 indicadores sirven para seguir tendencias personales en el móvil, no para diagnóstico clínico."
+      ]
+    },
+    {
+      "id": "precision-peso-50g-vs-100g-y-180kg",
+      "heading": "Capacidad (150 kg vs 180 kg), división (100 g vs 50 g) y alimentación",
+      "level": 2,
+      "paragraphs": [
+        "En el pesaje puro, la Renpho MorphoScan es más moderna: ofrece incrementos de 50 gramos frente a los 100 gramos de la Omron, y amplía el techo hasta 180 kg (fundamental para atletas pesados o usuarios de más de 140 kg).",
+        "También cambia la alimentación: Omron confía en 4 pilas AA estándar fáciles de reemplazar en cualquier lugar, mientras que Renpho integra batería recargable por USB-C."
+      ]
+    },
+    {
+      "id": "comodidad-de-uso-diario-y-registro",
+      "heading": "Rutina diaria: anotar en libreta frente a abrir Renpho Health",
+      "level": 2,
+      "paragraphs": [
+        "Si te pesas una vez por semana en consulta o anotando el dato en tu diario de entrenamiento, la Omron BF511 es rapidísima: subes, estiras los brazos 10 segundos y lees los seis valores en el mando. Pero si te pesas cada mañana y quieres ver curvas de 90 días en Apple Salud o Google Fit, acabarás agradeciendo la automatización Bluetooth de la Renpho MorphoScan."
+      ],
+      "callout": {
+        "label": "Consejo de Medición 8 Electrodos",
+        "text": "En ambas básculas debes sujetar el maneral con los brazos completamente estirados en ángulo de 90 grados respecto al torso y sin que los brazos rocen los costados ni las piernas se toquen entre sí; si los muslos o axilas se tocan, la corriente toma un atajo y falsea la segmentación."
+      }
+    },
+    {
+      "id": "veredicto-segun-perfil-usuario",
+      "heading": "Veredicto final: cuál elegir según tu objetivo",
+      "level": 2,
+      "paragraphs": [
+        "Elige la Omron BF511 si eres profesional de la salud, quieres usarla con niños desde 6 años, desconfías de las apps en la nube o priorizas ecuaciones médicas validadas sobre la conectividad.",
+        "Elige la Renpho MorphoScan si entrenas en el gimnasio, quieres comparar simetría muscular entre brazos y piernas, necesitas 50 g de división o hasta 180 kg, y valoras tener todo tu historial sincronizado automáticamente en el teléfono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Omron BF511 y Renpho MorphoScan",
+    "paragraphs": [
+      "Ambas básculas representan un salto técnico enorme respecto a las básculas inteligentes baratas de 4 electrodos, ya que miden directamente el tren superior y el tronco gracias al maneral manual. La decisión se reduce a elegir entre rigor sanitario offline o comodidad digital conectada.",
+      "Si vas a seguir tu recomposición corporal semana a semana desde el móvil y quieres integración con Apple Salud o Google Fit sin gastar los 400 euros de una Withings Body Scan, la Renpho MorphoScan es la compra más práctica. En cambio, para uso en consulta nutricional, seguimiento familiar con niños o personas que prefieren cero aplicaciones y respaldo de producto sanitario certificado, la Omron BF511 sigue siendo imbatible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Renpho MorphoScan mide lo mismo que una Tanita profesional o InBody?",
+      "answer": "Comparte el principio físico de los 8 electrodos y la doble frecuencia para segmentar extremidades y tronco, pero sus algoritmos domésticos no sustituyen a un equipo médico InBody o Tanita profesional de varios miles de euros. Es muy útil para tendencias relativas en casa."
+    },
+    {
+      "question": "¿Por qué la Omron BF511 no tiene Bluetooth?",
+      "answer": "Porque es un diseño veterano orientado a consultas clínicas y hogares que prefieren lectura directa en pantalla sin emparejamientos. Si buscas Bluetooth dentro de Omron, existe la Omron Viva (HBF-222T), aunque solo tiene 4 electrodos en los pies."
+    },
+    {
+      "question": "¿Se pueden usar estas básculas de 8 electrodos con marcapasos?",
+      "answer": "No. Al hacer circular una microcorriente eléctrica entre los brazos, el pecho y las piernas, las básculas de 8 electrodos están estrictamente contraindicadas en personas con marcapasos, desfibriladores implantados u otros dispositivos electrónicos médicos activos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

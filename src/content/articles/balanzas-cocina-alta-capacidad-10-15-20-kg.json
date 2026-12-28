@@ -1,0 +1,292 @@
+{
+  "id": 233,
+  "slug": "balanzas-cocina-alta-capacidad-10-15-20-kg",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Balanzas de Cocina de Alta Capacidad (10 kg, 15 kg y 20 kg)",
+  "metaDescription": "Las mejores balanzas de cocina extra-fuertes para ollas pesadas, lotes de panadería y conservas manteniendo división exacta de 1 gramo.",
+  "primaryKeyword": "balanzas de cocina de 10 kg 15 kg y 20 kg",
+  "secondaryKeywords": [
+    "bascula cocina gran capacidad ollas",
+    "bascula cocina 15 kg precisa 1g",
+    "bascula conservas mermeladas"
+  ],
+  "amazonBrandsModels": [
+    "Soehnle Page Profi 300",
+    "Beurer KS 34 XL",
+    "Zwilling Enfinigy",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Cocina Alta Capacidad",
+    "maxCapacity": "8 kg – 20 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Superficie XXL / Función Hold"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Soehnle Page Profi 300 (20 kg × 1 g) es la mejor balanza de cocina de alta capacidad gracias a su amplia plataforma de vidrio de 27 × 20 cm y su función Hold para leer pesos aunque una olla tape la pantalla. Si prefieres batería recargable USB-C hasta 10 kg, destaca la Zwilling Enfinigy; para panadería profesional hasta 8 kg, la MyWeigh KD-8000 sigue siendo insustituible.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores balanzas de cocina de 8 kg a 20 kg en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Tamaño plataforma",
+      "Función clave",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Soehnle Page Profi 300",
+        "20 kg / 1 g",
+        "27 × 20 cm",
+        "Función Hold (10 s)",
+        "35–45 €/$"
+      ],
+      [
+        "Beurer KS 34 XL",
+        "15 kg / 1 g",
+        "20 × 26,3 cm",
+        "Hold automático",
+        "30–40 €/$"
+      ],
+      [
+        "Zwilling Enfinigy",
+        "10 kg / 1 g",
+        "24,5 × 18,8 cm",
+        "Batería USB recargable",
+        "39–49 €/$"
+      ],
+      [
+        "MyWeigh KD-8000",
+        "8 kg / 1 g",
+        "17,5 × 17,5 cm",
+        "Porcentaje panadero + AC",
+        "60–75 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soehnle Page Profi 300",
+      "badge": "Mejor 20 kg Calidad-Precio",
+      "bestFor": "Conservas caseras, ollas de caldo, mermeladas y batch cooking familiar",
+      "capacityMax": "20 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "27 × 20 cm",
+      "powerOrConnectivity": "3× AAA · Función Hold",
+      "priceRange": "35–45 €/$",
+      "keySpecs": [
+        "Capacidad líder de 20 kg con resolución de 1 g en todo el rango",
+        "Función Hold que congela el peso durante 10 segundos tras retirar el bulto",
+        "Superficie extragrande de vidrio de seguridad sin juntas",
+        "Sensor táctil suave y patas antideslizantes de alta adherencia"
+      ],
+      "pros": [
+        "Soporta ollas enormes de acero o hierro fundido sin saturarse",
+        "La función Hold resuelve el problema de leer el peso bajo cajas o cazuelas anchas",
+        "Limpieza en segundos con un paño húmedo"
+      ],
+      "cons": [
+        "Menor sensibilidad en cargas diminutas por debajo de 3–4 g",
+        "Requiere un espacio más ancho en el armario para guardarla"
+      ],
+      "analysis": "La Soehnle Page Profi 300 demuestra que subir hasta 20 kg no obliga a perder el escalón de 1 gramo. Su generosa placa de 27 × 20 cm ofrece un apoyo estable para cazuelas anchas, cubetas Gastronorm o cajas de fruta de temporada para hacer mermelada. Cuando un recipiente tapa por completo la pantalla frontal, basta esperar un instante a que pite la función Hold y retirar la olla: el peso exacto queda congelado 10 segundos en pantalla.",
+      "queryES": "Soehnle Page Profi 300 bascula 20 kg",
+      "queryUS": "Soehnle Page Profi 300 digital scale"
+    },
+    {
+      "name": "Beurer KS 34 XL",
+      "badge": "Mejor 15 kg con Hold",
+      "bestFor": "Cocinas medianas que buscan 15 kg y pantalla LED oculta elegante",
+      "capacityMax": "15 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "20 × 26,3 cm",
+      "powerOrConnectivity": "4× AAA · Hold automático",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Capacidad máxima de 15 kg con división de 1 g",
+        "Pantalla Magic LED blanca que solo se ilumina al encender la báscula",
+        "Función Hold automática para objetos voluminosos",
+        "Superficie de vidrio de fácil limpieza"
+      ],
+      "pros": [
+        "Estética muy limpia en vidrio negro/plateado con dígitos grandes",
+        "15 kg sobrados para la mayoría de ollas domésticas y envíos postales",
+        "Precio habitualmente algo inferior al de la Soehnle"
+      ],
+      "cons": [
+        "El vidrio oscuro muestra huellas dactilares con rapidez",
+        "Usa 4 pilas AAA frente a las 3 de la Soehnle"
+      ],
+      "analysis": "La Beurer KS 34 XL es la rival directa de la Soehnle Page Profi 300 en el segmento alemán de alta capacidad. Con 15 kg de techo, función Hold y una pantalla LED blanca de gran contraste que desaparece cuando está apagada, resulta comodísima tanto para pesar lotes de comida como para comprobar paquetes antes de llevarlos a Correos.",
+      "queryES": "Beurer KS 34 XL bascula cocina 15 kg",
+      "queryUS": "Beurer KS 34 XL kitchen scale"
+    },
+    {
+      "name": "Zwilling Enfinigy",
+      "badge": "Mejor 10 kg Recargable USB",
+      "bestFor": "Quienes quieren olvidarse de las pilas y no superan los 10 kg",
+      "capacityMax": "10 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "24,5 × 18,8 cm",
+      "powerOrConnectivity": "Batería Li-ion USB · Táctil",
+      "priceRange": "39–49 €/$",
+      "keySpecs": [
+        "Capacidad de 10 kg × 1 g (el doble que una báscula estándar)",
+        "Batería integrada recargable por cable USB",
+        "Superficie continua de vidrio templado sin botones físicos",
+        "Grosor ultradelgado de 2 cm"
+      ],
+      "pros": [
+        "Cero pilas desechables y carga rápida por USB",
+        "Excelente equilibrio entre capacidad ampliada (10 kg) y tamaño compacto",
+        "Acabado prémium fácil de guardar en vertical"
+      ],
+      "cons": [
+        "No incluye función Hold para objetos que tapen el visor",
+        "Los controles táctiles exigen dedos secos"
+      ],
+      "analysis": "Si 5 kg se te quedan cortos cuando apoyas el bol de la batidora pero 20 kg te parecen excesivos, la Zwilling Enfinigy de 10 kg da en el clavo. Su diseño delgado con batería recargable USB la hace mucho más manejable en cocinas con poco espacio que las plataformas XL de 15–20 kg.",
+      "queryES": "Zwilling Enfinigy bascula cocina 10 kg",
+      "queryUS": "Zwilling Enfinigy digital kitchen scale"
+    },
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Especialista en Panadería (8 kg)",
+      "bestFor": "Panaderos de masa madre y obradores domésticos",
+      "capacityMax": "8 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "17,5 × 17,5 cm",
+      "powerOrConnectivity": "3× AA · Adaptador AC opcional",
+      "priceRange": "60–75 €/$",
+      "keySpecs": [
+        "Capacidad de 8 kg con división de 1 g y modo porcentaje panadero",
+        "Cubierta transparente lavable contra harina y líquidos",
+        "Apagado automático desactivable",
+        "Calibración manual con pesa de 5 kg"
+      ],
+      "pros": [
+        "Pantalla inclinada que facilita la lectura bajo boles de amasado",
+        "Construcción muy resistente pensada para uso intensivo",
+        "Única de la lista con cálculo nativo de porcentaje panadero"
+      ],
+      "cons": [
+        "Formato voluminoso de casi 10 cm de alto",
+        "Menor capacidad máxima (8 kg) que Soehnle o Beurer"
+      ],
+      "analysis": "La MyWeigh KD-8000 no busca batir récords de kilos, sino ofrecer los 8 kg justos que necesita un panadero junto a funciones específicas de obrador como el porcentaje panadero y la cubierta anti-harina.",
+      "queryES": "MyWeigh KD-8000 balanza panaderia",
+      "queryUS": "MyWeigh KD-8000 baker scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-se-queda-corta-una-bascula-5kg",
+      "heading": "Por qué una báscula estándar de 5 kg se queda corta antes de lo que crees",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, cinco kilos parecen muchísima comida. Sin embargo, el peso bruto en la cocina incluye el recipiente: un bol de acero inoxidable de una amasadora de pie pesa alrededor de 1,5 kg, una cazuela de hierro fundido esmaltado (cocotte) supera fácilmente los 4 kg vacía, y una olla de caldo o mermelada llena rebasa los 6–8 kg.",
+        "Cuando apoyas una carga superior a 5 kg en una báscula doméstica estándar, aparece el mensaje de error 'Err' o 'O-Ld' (sobrecarga) y corres el riesgo de dañar permanentemente la célula de carga. Subir a 10, 15 o 20 kg te permite trabajar directamente dentro de tus ollas y cubetas sin trasvasar ingredientes."
+      ],
+      "bullets": [
+        "Conservas y mermeladas: pesar 4 kg de fruta + 2,5 kg de azúcar + olla de acero = ~8,5 kg.",
+        "Batch cooking semanal: ollas grandes de legumbres, caldos o guisos superan los 6 kg.",
+        "Doble uso doméstico: las de 15–20 kg sirven también para pesar cajas de paquetería o maletas de mano."
+      ]
+    },
+    {
+      "id": "funcion-hold-imprescindible-en-ollas-anchas",
+      "heading": "La función Hold: el detalle clave cuando el recipiente tapa la pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar una báscula de 15 o 20 kg, la superficie de la plataforma es más ancha, pero una olla de 30 cm de diámetro o una caja de cartón seguirán tapando el visor LCD frontal si no tomas precauciones. Aquí es donde la función Hold de modelos como la Soehnle Page Profi 300 y la Beurer KS 34 XL marca la diferencia.",
+        "Con el modo Hold activo, colocas la olla o la caja encima, esperas un par de segundos a que el peso estabilice, la retiras de la plataforma y el número exacto permanece congelado en pantalla durante varios segundos para que puedas anotarlo cómodamente."
+      ],
+      "table": {
+        "caption": "Capacidad recomendada según tu uso principal en cocina y hogar",
+        "headers": [
+          "Capacidad",
+          "Peso bruto típico",
+          "Uso ideal"
+        ],
+        "rows": [
+          [
+            "8 kg – 10 kg",
+            "Boles de amasado, batidoras, panadería (2–4 hogazas)",
+            "Panadería avanzada, repostería y cocinas modernas"
+          ],
+          [
+            "15 kg",
+            "Ollas medianas-grandes, cestas de fruta, paquetes",
+            "Conservas caseras, cocina familiar y envíos"
+          ],
+          [
+            "20 kg",
+            "Ollas XXL, sacos de harina, garrafas, fermentación",
+            "Elaboración de mermeladas, cerveza casera y lotes grandes"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si vas a pesar una olla templada sobre una báscula de vidrio de alta capacidad, intercala siempre un salvamanteles de corcho o silicona y pulsa TARE antes de añadir los ingredientes: protegerás las células de carga del choque térmico."
+      }
+    },
+    {
+      "id": "precision-en-pesos-bajos-vs-altos",
+      "heading": "¿Pierden precisión en gramos bajos las básculas de 15 o 20 kg?",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual es si una báscula de 20 kg × 1 g mide igual de bien 10 gramos que una de 5 kg × 1 g. En el tramo medio y alto (de 20 g en adelante) la exactitud es prácticamente idéntica, con tolerancias de ±1 a ±2 g. No obstante, al trabajar con 20.000 divisiones en lugar de 5.000, el umbral mínimo de arranque en vacío suele ser ligeramente menos sensible (necesita unos 4–5 g para despertar desde cero).",
+        "Por eso, si haces conservas o embutidos caseros donde necesitas medir 15 g de sal de curado o 2 g de ácido cítrico, conviene usar la plataforma de 20 kg para la carne o fruta y apoyarte en una minibalanza de 0,1 g para los aditivos."
+      ]
+    },
+    {
+      "id": "almacenamiento-y-superficie-vidrio",
+      "heading": "Tamaño de almacenamiento y resistencia del vidrio de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Las plataformas XL de 27 × 20 cm ofrecen una estabilidad fantástica sobre la encimera, pero ocupan más espacio que una báscula compacta de 18 × 14 cm. Antes de elegir un modelo de 15 o 20 kg, comprueba el ancho libre del cajón o estante donde piensas guardarla.",
+        "El vidrio templado de seguridad resiste perfectamente el peso estático de 20 kg, pero sigue siendo sensible a golpes secos en los cantos laterales. Apóyala siempre sobre una superficie totalmente plana para que sus cuatro patas trabajen por igual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula de alta capacidad elegir según tu caso",
+    "paragraphs": [
+      "Si buscas la máxima capacidad y versatilidad para conservas, ollas grandes, fermentados o paquetería doméstica, la Soehnle Page Profi 300 (20 kg × 1 g) es la ganadora indiscutible gracias a su plataforma XXL y su función Hold.",
+      "Si te basta con 15 kg y te atrae una estética más sobria con pantalla LED oculta, la Beurer KS 34 XL cumple igual de bien a un precio ligeramente inferior. Para quienes prefieren olvidarse de las pilas con 10 kg recargables por USB, la Zwilling Enfinigy es la más elegante; y para panaderos de masa madre, la MyWeigh KD-8000 (8 kg) sigue siendo la herramienta más especializada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una báscula de cocina de 20 kg mide realmente de 1 en 1 gramo?",
+      "answer": "Sí, modelos como la Soehnle Page Profi 300 mantienen una división de pantalla de 1 g hasta los 20.000 g. Solo ten en cuenta que para despertar desde cero en vacío suelen requerir unos 4–5 g iniciales."
+    },
+    {
+      "question": "¿Puedo pesar una olla caliente recién quitada del fuego sobre una báscula de vidrio?",
+      "answer": "Nunca directamente. El calor intenso puede dañar el adhesivo de los sensores o provocar lecturas erráticas por dilatación térmica. Usa siempre un salvamanteles ligero entre la olla y la báscula y pulsa tara."
+    },
+    {
+      "question": "¿Sirve una báscula de cocina de 20 kg para pesar maletas o paquetes de envío?",
+      "answer": "Sí, de hecho es una de sus grandes ventajas. Gracias a la función Hold de modelos como la Soehnle Page Profi 300 o la Beurer KS 34 XL, puedes apoyar una caja grande o una maleta de cabina y leer el peso tras retirarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

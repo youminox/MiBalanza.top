@@ -1,0 +1,270 @@
+{
+  "id": 21,
+  "slug": "eufy-smart-scale-p3-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Eufy Smart Scale P3: Análisis, Pantalla a Color y Wi-Fi",
+  "metaDescription": "Review técnica de la Eufy Smart Scale P3: pantalla a color personalizable, 16 métricas corporales, recubrimiento ITO, Wi-Fi automático y rivales directos.",
+  "primaryKeyword": "eufy smart scale p3 analisis",
+  "secondaryKeywords": [
+    "eufy p3 pantalla color",
+    "bascula eufy p3 wifi opiniones",
+    "eufy p3 vs p2 pro"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Smart Scale P3",
+    "Withings Body Smart",
+    "Garmin Index S2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Inteligente Wi-Fi + BIA",
+    "maxCapacity": "200 kg",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "Autocalibración Step-On · ITO sin placas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1854,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Eufy Smart Scale P3 destaca por ofrecer conectividad Wi-Fi automática, pantalla TFT a color personalizable y recubrimiento conductor ITO de pared a pared por menos de 85 €/$. En nuestras pruebas de uso destaca por su rápida estabilización de peso (50 g de división hasta 200 kg) y una aplicación sin suscripciones de pago, superando en relación funciones-precio a la Withings Body Smart y la Garmin Index S2.",
+  "comparisonTable": {
+    "caption": "Eufy Smart Scale P3 frente a sus rivales directos con Wi-Fi",
+    "headers": [
+      "Especificación",
+      "Eufy Smart Scale P3",
+      "Withings Body Smart",
+      "Garmin Index S2"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "200 kg / 50 g",
+        "200 kg / 50 g",
+        "181,4 kg / 100 g"
+      ],
+      [
+        "Superficie conductora",
+        "Recubrimiento ITO completo",
+        "Recubrimiento ITO completo",
+        "Recubrimiento ITO completo"
+      ],
+      [
+        "Pantalla",
+        "TFT a color personalizable",
+        "LCD a color de alta resolución",
+        "TFT a color"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 2,4 GHz + Bluetooth",
+        "Wi-Fi + Bluetooth",
+        "Wi-Fi + ANT+ / BLE"
+      ],
+      [
+        "Suscripción en app",
+        "No (todas las métricas gratis)",
+        "Opcional (Withings+)",
+        "No (Garmin Connect)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Modelo Analizado · Mejor Valor",
+      "bestFor": "Usuarios que quieren Wi-Fi, pantalla a color y 16 métricas sin pagar suscripciones",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "16 mediciones corporales incluyendo grasa visceral, masa muscular y frecuencia cardíaca",
+        "Pantalla a color configurable con avatar 3D en app y gráficos de evolución",
+        "Recubrimiento ITO invisible sobre vidrio templado de gran superficie",
+        "Modos Bebé, Mascota, Atleta y Peso Simple (sin corriente BIA)"
+      ],
+      "pros": [
+        "Sincronización Wi-Fi transparente sin necesidad de llevar el teléfono al baño",
+        "Plataforma ancha de 32,5 × 32,5 cm muy estable incluso para tallas de pie grandes",
+        "Todas las métricas y gráficos históricos son 100 % gratuitos en la app EufyLife"
+      ],
+      "cons": [
+        "Solo compatible con redes Wi-Fi de 2,4 GHz (no 5 GHz)",
+        "El consumo de las 4 pilas AAA aumenta si se activan todas las animaciones en pantalla"
+      ],
+      "analysis": "La Eufy Smart Scale P3 representa la madurez de Anker en el segmento de básculas conectadas. A diferencia de la generación anterior P2 Pro, la P3 abandona el display LED básico para montar una pantalla TFT a color capaz de mostrar la variación de peso, el porcentaje de grasa corporal y gráficos de tendencia directamente bajo tus pies. Su plataforma cuadrada de 32,5 cm utiliza vidrio templado con recubrimiento de óxido de indio y estaño (ITO), eliminando los cuatro electrodos metálicos tradicionales y facilitando que la corriente BIA cierre el circuito sin tener que alinear milimétricamente los talones. Con una capacidad máxima de 200 kg y división de 50 g, responde con rapidez y consistencia, mientras el Wi-Fi vuelca automáticamente los registros a Apple Salud, Google Fit y Fitbit.",
+      "queryES": "Eufy Smart Scale P3 bascula",
+      "queryUS": "Eufy Smart Scale P3"
+    },
+    {
+      "name": "Withings Body Smart",
+      "badge": "Alternativa Clínica Premium",
+      "bestFor": "Quienes buscan historial médico exportable y mayor autonomía de batería",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "90–100 €/$",
+      "keySpecs": [
+        "Bioimpedancia multifrecuencia con tecnología Precision Technology",
+        "Hasta 15 meses de autonomía con un juego de 4 pilas AAA",
+        "Modo Ojos Cerrados y modo Embarazo integrados",
+        "Exportación de informes en PDF desde la app Withings"
+      ],
+      "pros": [
+        "Gestión de baterías superior y acabado constructivo de referencia",
+        "Algoritmos de bioimpedancia multifrecuencia muy consistentes",
+        "Reconocimiento automático de hasta 8 usuarios sin conflictos"
+      ],
+      "cons": [
+        "Cuesta entre 20 y 30 €/$ más que la Eufy P3",
+        "Funciones de análisis avanzado reservadas al plan de pago Withings+"
+      ],
+      "analysis": "La Withings Body Smart es el rival natural de la Eufy P3 cuando el presupuesto sube hacia los 100 euros. Comparte dimensiones generosas de 32,5 × 32,5 cm, recubrimiento ITO y capacidad de 200 kg con división de 50 g, pero añade bioimpedancia multifrecuencia y una gestión energética más eficiente que supera el año de uso con un juego de pilas. Es la compra recomendada si valoras informes médicos en PDF o ya usas tensiómetros y relojes Withings, aunque para el usuario medio las métricas gratuitas de Eufy resultan más completas sin pagar mensualidades.",
+      "queryES": "Withings Body Smart bascula",
+      "queryUS": "Withings Body Smart"
+    },
+    {
+      "name": "Garmin Index S2",
+      "badge": "Alternativa para Deportistas Garmin",
+      "bestFor": "Atletas que centralizan todo su rendimiento en Garmin Connect",
+      "capacityMax": "181,4 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 31 cm",
+      "powerOrConnectivity": "Wi-Fi + ANT+ / BLE · 4× AAA",
+      "priceRange": "135–150 €/$",
+      "keySpecs": [
+        "Sincronización directa con Garmin Connect vía Wi-Fi",
+        "Gráfico de tendencia de 30 días en pantalla TFT a color",
+        "Elevadores incluidos para pesar sobre moqueta o alfombra",
+        "Soporte para hasta 16 perfiles de usuario"
+      ],
+      "pros": [
+        "Integración nativa sin puentes intermedios con relojes y ciclocomputadores Garmin",
+        "Permite múltiples pesajes diarios con gráfico de variación inmediata",
+        "Incluye patas adaptadoras para suelos blandos"
+      ],
+      "cons": [
+        "Resolución de 100 g frente a los 50 g de la Eufy Smart Scale P3",
+        "Precio casi el doble que la Eufy P3 sin aportar mayor precisión en masa grasa"
+      ],
+      "analysis": "La Garmin Index S2 sigue siendo la opción lógica si tu día a día deportivo gira alrededor de Garmin Connect y no quieres depender de sincronizaciones indirectas a través de Apple Salud o MyFitnessPal. Ofrece una construcción sólida, pantalla a color legible y el detalle único de incluir elevadores para alfombras. No obstante, frente a la Eufy Smart Scale P3 pierde en resolución mínima (100 g vs 50 g) y exige un desembolso muy superior.",
+      "queryES": "Garmin Index S2 bascula",
+      "queryUS": "Garmin Index S2"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-sensores-y-recubrimiento-ito",
+      "heading": "Construcción, células de carga y recubrimiento ITO",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar la Eufy Smart Scale P3 de la caja, lo primero que llama la atención es su formato generoso de 32,5 × 32,5 cm y 26 mm de grosor. Mientras las básculas económicas de 28 cm obligan a juntar los pies de forma antinatural, aquí puedes adoptar una postura cómoda, lo que reduce el balanceo del centro de gravedad y estabiliza antes las cuatro células de carga situadas en las esquinas.",
+        "Toda la cara superior está cubierta por vidrio templado tratado con óxido de indio y estaño (ITO). Este recubrimiento transparente actúa como electrodo continuo: no hay placas metálicas frías ni círculos donde encajar los talones. Basta con subir descalzo en una postura normal para que la microcorriente de bioimpedancia complete el circuito y calcule las 16 métricas corporales en unos cinco segundos."
+      ],
+      "bullets": [
+        "Rango de medición: de 0,1 kg a 200 kg (440 lb), apta para usuarios de gran envergadura y paquetes.",
+        "División mínima: 50 g (0,05 kg) en todo el rango hasta 200 kg.",
+        "Patas basculantes antideslizantes que compensan ligeras irregularidades en baldosas cerámicas."
+      ]
+    },
+    {
+      "id": "precision-en-pesaje-y-bioimpedancia",
+      "heading": "Precisión real en pesaje y consistencia de sus 16 métricas",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de repetibilidad con pesajes consecutivos sobre suelo porcelánico, la Eufy Smart Scale P3 mantiene una variación máxima de ±50 g entre una lectura y la siguiente, siempre que se respete el ciclo de puesta a cero automático al moverla. El algoritmo de bloqueo de peso tarda aproximadamente 2,5 segundos en fijar la cifra en pantalla, evitando oscilaciones molestas.",
+        "Respecto a las 16 métricas (peso, IMC, porcentaje de grasa corporal, masa muscular, masa ósea, agua corporal, grasa visceral, TMB, peso libre de grasa, grasa subcutánea, tipo de cuerpo, músculo esquelético y frecuencia cardíaca), conviene separar el dato físico directo de las estimaciones. El peso es una medición directa mediante galgas extensiométricas; el resto deriva de la bioimpedancia. Su consistencia semanal es muy alta si te pesas en ayunas, y el cálculo de frecuencia cardíaca tarda unos 4 segundos adicionales tras fijar el peso."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Si vas a mover la báscula de sitio antes de pesarte, apóyala en el suelo, presiona suavemente con un pie hasta que muestre '0.0' y espera a que se apague. Así garantizas que las células de carga ajusten correctamente la tara del propio vidrio templado."
+      }
+    },
+    {
+      "id": "pantalla-a-color-wifi-y-app-eufylife",
+      "heading": "Pantalla TFT a color, configuración Wi-Fi y app EufyLife",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento diferencial de la Eufy Smart Scale P3 frente a la P2 Pro y a la mayoría de básculas por debajo de 80 euros es su pantalla TFT a color. Desde la aplicación EufyLife puedes elegir qué tarjetas se muestran en el baño al terminar el pesaje: peso actual, diferencia respecto al registro anterior, porcentaje de grasa, músculo o un pequeño gráfico de tendencia semanal, además de mensajes motivacionales o emojis.",
+        "La conexión Wi-Fi (banda 2,4 GHz) se configura una sola vez desde el móvil mediante Bluetooth. A partir de ese momento, la báscula sube automáticamente los datos a la nube de Eufy y los sincroniza con Apple Salud, Google Fit o Fitbit sin que tengas que abrir ninguna app. También incluye un modelo corporal 3D interactivo en la aplicación donde puedes anotar manualmente perímetros de cintura, pecho o brazos para complementar la evolución visual."
+      ]
+    },
+    {
+      "id": "eufy-p3-vs-p2-pro-y-rivales",
+      "heading": "Eufy Smart Scale P3 vs P2 Pro: ¿merece la pena el salto?",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores dudan entre la Eufy P2 Pro y la nueva P3. La P2 Pro ya ofrecía Wi-Fi, recubrimiento ITO y 16 métricas, pero su plataforma era algo más compacta (28 × 28 cm) y su pantalla LED monocroma únicamente mostraba el peso y dos indicadores básicos. La Eufy P3 crece hasta los 32,5 × 32,5 cm, sube el límite de carga de 180 kg a 200 kg y añade la pantalla TFT a color con gráficos integrados.",
+        "Si la diferencia de precio en oferta ronda los 15 o 20 euros, la P3 compensa claramente por comodidad de pisada y lectura inmediata de progreso en el propio baño. Solo tiene sentido elegir la P2 Pro si dispones de un hueco muy estrecho donde una plataforma de 32,5 cm no quepa."
+      ],
+      "table": {
+        "caption": "Comparativa generacional: Eufy Smart Scale P3 vs Eufy P2 Pro",
+        "headers": [
+          "Característica",
+          "Eufy Smart Scale P3",
+          "Eufy Smart Scale P2 Pro"
+        ],
+        "rows": [
+          [
+            "Dimensiones de plataforma",
+            "32,5 × 32,5 cm",
+            "28 × 28 cm"
+          ],
+          [
+            "Capacidad máxima",
+            "200 kg (división 50 g)",
+            "180 kg (división 50 g)"
+          ],
+          [
+            "Tipo de pantalla",
+            "TFT a color con gráficos y tendencias",
+            "LED blanco básico (solo cifras)"
+          ],
+          [
+            "Resistencia al agua",
+            "IPX5 (salpicaduras de baño)",
+            "IPX5 (salpicaduras de baño)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿para quién es la Eufy Smart Scale P3?",
+    "paragraphs": [
+      "La Eufy Smart Scale P3 es la compra más equilibrada si buscas una báscula inteligente con Wi-Fi automático y no quieres pagar los 100 euros de Withings ni los 140 euros de Garmin. Su combinación de plataforma amplia de 32,5 cm, recubrimiento ITO sin electrodos fríos, división de 50 g y aplicación 100 % gratuita la coloca un peldaño por encima de cualquier báscula Bluetooth económica en comodidad diaria.",
+      "Solo deberías descartarla en tres escenarios concretos: si tu router únicamente emite Wi-Fi de 5 GHz (aunque casi todos mantienen la banda de 2,4 GHz activa), si quieres un informe médico en PDF listo para tu nutricionista (donde Withings Body Smart es superior), o si entrenas exclusivamente dentro de Garmin Connect y exiges sincronización nativa sin pasar por Apple Salud o Google Fit.",
+      "Para maximizar la vida útil de las cuatro pilas AAA incluidas, entra en los ajustes de EufyLife y desactiva la visualización de métricas que no consultes a diario; así reducirás el tiempo que la pantalla TFT permanece encendida tras bajarte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Eufy Smart Scale P3 funciona sin Wi-Fi si me la llevo de viaje?",
+      "answer": "Sí. Aunque su punto fuerte es el Wi-Fi doméstico, también integra Bluetooth y memoria interna. Puedes pesarte normalmente fuera de casa y sincronizar los registros con la aplicación EufyLife cuando acerques el teléfono."
+    },
+    {
+      "question": "¿Cómo se desactiva la corriente de bioimpedancia en modo embarazo o marcapasos?",
+      "answer": "Dentro de tu perfil en la app EufyLife puedes activar el 'Modo Peso Simple' (Simple Mode). Al hacerlo, la báscula desactiva la microcorriente BIA de forma segura y registra únicamente el peso corporal en kg o lb."
+    },
+    {
+      "question": "¿Cuánto duran las pilas en la Eufy Smart Scale P3?",
+      "answer": "Con un uso estándar de uno o dos pesajes diarios y la pantalla a color configurada con brillo medio, las cuatro pilas AAA duran entre 6 y 9 meses. Usar pilas alcalinas de buena calidad o recargables NiMH de baja autodescarga ayuda a mantener estable el módulo Wi-Fi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

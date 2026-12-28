@@ -1,0 +1,164 @@
+{
+  "id": 136,
+  "slug": "cuidar-bateria-interna-balanza-comercial-plomo-litio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Cómo Cuidar la Batería de tu Balanza Comercial para que Dure Años",
+  "metaDescription": "Por qué dejar descargada una batería de plomo-ácido de 4V/6V la mata en semanas, ciclos de recarga ideales y cómo reemplazarla fácilmente.",
+  "primaryKeyword": "como cuidar la bateria de una balanza comercial digital",
+  "secondaryKeywords": [
+    "como cuidar la bateria de una balanza comercial digital",
+    "como cuidar la bateria de una balanza comercial digital guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Camry ACS-30",
+    "Batería Plomo-Ácido 4V 4Ah / 6V 4.5Ah"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas Comerciales",
+    "maxCapacity": "15 – 300 kg",
+    "division": "Mantenimiento eléctrico 4V / 6V",
+    "calibrationOrLegal": "No afecta a la calibración ni al precinto en modelos con trampilla"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de balanzas comerciales usan baterías selladas de plomo-ácido (AGM) de 4V o 6V que se sulfatan de forma irreversible si se guardan descargadas durante más de dos o tres semanas. Para que duren de 3 a 5 años, recárgalas antes de que bajen del 20 %, evita dejarlas enchufadas 24/7 si el cargador no corta en flotación y haz una recarga completa cada 30 días cuando el equipo esté parado.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Camry ACS-30",
+      "badge": "Ejemplo Estándar 4V/6V",
+      "bestFor": "Mostradores y puestos móviles que alternan uso con cable AC y batería interna",
+      "capacityMax": "30 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "33 × 23 cm",
+      "powerOrConnectivity": "AC 220V/110V · Batería interna recargable",
+      "priceRange": "42–60 €/$",
+      "keySpecs": [
+        "Batería interna recargable de 4V 4Ah con acceso inferior",
+        "Indicador de carga baja en el visor frontal",
+        "Autonomía de 40 a 60 horas con uso moderado",
+        "Alimentación directa desde red eléctrica sin descargar la batería"
+      ],
+      "pros": [
+        "Reemplazo de batería económico (menos de 15 €/$) con terminales Faston estándar",
+        "Trabaja sin problema enchufada durante toda la jornada"
+      ],
+      "cons": [
+        "Sin corte automático sofisticado: no conviene dejarla enchufada semanas enteras apagada",
+        "El brillo LED máximo consume la batería el doble de rápido que el modo LCD"
+      ],
+      "analysis": "Equipos como la Camry ACS-30 o las básculas comerciales de plataforma de 40 a 300 kg comparten la misma arquitectura de batería interna de plomo-ácido sellada. Conocer sus hábitos de carga evita tener que abrir el equipo cada año por falta de retención.",
+      "queryES": "bateria 4v 4ah balanza digital",
+      "queryUS": "4V 4Ah sealed lead acid battery digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plomo-acido-vs-litio-en-balanzas",
+      "heading": "Baterías de plomo-ácido (4V/6V) frente a litio en balanzas comerciales",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los teléfonos móviles o las balanzas de café modernas con batería de iones de litio, casi todas las balanzas comerciales de mostrador y plataformas industriales económicas siguen montando baterías AGM de plomo-ácido selladas (generalmente de 4V 4Ah, 6V 4.5Ah o 6V 10Ah). Los fabricantes las eligen porque soportan bien las variaciones de temperatura de un mercado al aire libre, son muy baratas y no requieren circuitos BMS complejos.",
+        "Sin embargo, su química es opuesta a la del litio en un punto crítico: la sulfatación. Si dejas una batería de plomo-ácido descargada en el almacén durante un mes, los cristales de sulfato de plomo endurecen sobre las placas internas y la batería pierde para siempre su capacidad de aceptar carga, aunque tenga apenas seis meses de uso."
+      ],
+      "bullets": [
+        "Las baterías de plomo-ácido prefieren mantenerse siempre cerca del 100 % de carga.",
+        "Las de litio (menos comunes, en equipos portátiles USB-C) sufren si se guardan al 100 % con calor; su almacenamiento ideal es al 50-60 %."
+      ]
+    },
+    {
+      "id": "reglas-oro-carga-y-almacenamiento",
+      "heading": "Cinco hábitos para alargar la vida útil de la batería de 1 año a más de 4 años",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar una rutina básica de carga en tu negocio marca la diferencia entre cambiar la batería cada temporada o olvidarte de ella durante años. Muchas averías que parecen fallos de la placa base (pantalla que parpadea al poner peso o reinicios continuos) son en realidad baterías agotadas que caen por debajo de su voltaje nominal.",
+        "Cuando el indicador de batería baja (Lo-Bat) aparezca en el visor, conecta el cable de corriente esa misma tarde durante 8 a 12 horas seguidas. Nunca esperes a que la balanza se apague por completo en mitad de una venta."
+      ],
+      "table": {
+        "caption": "Guía rápida de mantenimiento según tipo de batería y uso",
+        "headers": [
+          "Escenario de uso",
+          "Batería Plomo-Ácido (4V / 6V)",
+          "Batería Iones de Litio (3.7V / 7.4V)"
+        ],
+        "rows": [
+          [
+            "Uso diario con enchufe cerca",
+            "Desenchufar tras cargar 10h; recargar cada 3–4 días",
+            "Puede cargarse parcialmente sin efecto memoria"
+          ],
+          [
+            "Puesto ambulante sin corriente",
+            "Cargar al volver a casa antes de bajar del 20 %",
+            "Evitar descargas completas a 0 %"
+          ],
+          [
+            "Guardada en almacén por temporada",
+            "Cargar al 100 % antes de guardar y recargar cada 30 días",
+            "Guardar al 50–60 % de carga en lugar fresco"
+          ],
+          [
+            "Vida útil esperada bien cuidada",
+            "3 a 5 años (300–500 ciclos)",
+            "4 a 6 años (500–800 ciclos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-dejarla-enchufada-siempre",
+      "heading": "¿Es malo dejar la balanza comercial enchufada las 24 horas?",
+      "level": 2,
+      "paragraphs": [
+        "Depende de la calidad del circuito de carga interno. Las balanzas comerciales homologadas de gama media y alta incorporan reguladores inteligentes de carga en flotación que cortan o reducen la corriente al llegar a 4.5V o 6.9V, por lo que pueden permanecer enchufadas todo el año.",
+        "En cambio, los modelos económicos de mostrador suelen llevar un transformador simple de carga constante. Si los dejas enchufados día y noche con el interruptor encendido o apagado durante meses, la batería se sobrecalienta, se hincha ligeramente y acaba secando su electrolito interno en menos de un año. La regla práctica es cargarla durante la noche o una jornada laboral completa y desconectar el cable cuando el piloto pase a verde."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu balanza funciona bien conectada a la red eléctrica pero se apaga al instante en cuanto desenchufas el cable, la batería está muerta o el fusible interno del circuito de carga se ha fundido."
+      }
+    },
+    {
+      "id": "como-reemplazar-bateria-sin-romper-precinto",
+      "heading": "Cómo sustituir la batería interna en 10 minutos (y cuidado con el precinto legal)",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar la batería de una balanza comercial es una operación sencilla que cuesta entre 10 y 20 euros en repuestos estándar. Antes de tocar ningún tornillo, comprueba si tu equipo tiene verificación metrológica CE-M con precinto de plomo o pegatina destructible en la carcasa principal.",
+        "Las buenas balanzas homologadas incluyen una trampilla independiente en la base inferior dedicada exclusivamente a la batería, lo que te permite abrirla, anotar el voltaje y amperaje (por ejemplo 6V 4.5Ah), desconectar los dos terminales Faston (rojo al positivo +, negro al negativo -) y montar la nueva sin romper el precinto metrológico. Si la balanza está precintada sin trampilla separada, debes acudir a un servicio técnico autorizado para no invalidar la verificación legal."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi balanza marca números locos o se reinicia cuando está con batería?",
+      "answer": "Cuando una batería de plomo-ácido está sulfatada o descargada por debajo de su umbral mínimo, no entrega corriente estable al amplificador de la célula de carga. Esto provoca lecturas erráticas o reinicios al pulsar el teclado. Prueba a enchufarla a la corriente; si estabiliza de inmediato, necesitas cambiar la batería."
+    },
+    {
+      "question": "¿Puedo poner una batería de más amperios (Ah) para que dure más?",
+      "answer": "Sí, siempre que respetes exactamente el mismo voltaje (4V con 4V, o 6V con 6V) y las dimensiones físicas quepan en el hueco interno. Pasar por ejemplo de 4Ah a 4.5Ah o 5Ah aumentará ligeramente la autonomía sin dañar la electrónica."
+    },
+    {
+      "question": "¿Se pierde la calibración de la balanza al desconectar la batería?",
+      "answer": "No. Los parámetros de calibración y la configuración de fábrica se almacenan en una memoria no volátil (EEPROM) de la placa base, por lo que puedes cambiar la batería sin necesidad de recalibrar el equipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

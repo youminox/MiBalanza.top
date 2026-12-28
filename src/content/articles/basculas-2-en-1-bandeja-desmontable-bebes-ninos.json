@@ -1,0 +1,288 @@
+{
+  "id": 155,
+  "slug": "basculas-2-en-1-bandeja-desmontable-bebes-ninos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Básculas 2 en 1 con Bandeja Desmontable para Bebés y Niños",
+  "metaDescription": "Comparamos básculas evolutivas que no quedan inútiles tras el primer año: pasan de cuna pediátrica precisa a báscula infantil y familiar.",
+  "primaryKeyword": "basculas 2 en 1 para bebes y ninos con bandeja desmontable",
+  "secondaryKeywords": [
+    "bascula bebe evolutiva 150 kg",
+    "bascula lactante y niño pequeño",
+    "pesas bebes desmontables"
+  ],
+  "amazonBrandsModels": [
+    "Momcozy Baby Scale",
+    "Salter 914",
+    "Seca 354",
+    "Greater Goods Grow Smart"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Evolutiva Bebé y Niño",
+    "maxCapacity": "20 kg – 150 kg",
+    "division": "5 g (bebé) / 50 g (adulto)",
+    "calibrationOrLegal": "Uso pediátrico doméstico y clínico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1741,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas 2 en 1 con bandeja desmontable evitan que el equipo quede obsoleto cuando el bebé empieza a caminar. Para uso familiar evolutivo de hasta 120–150 kg, la Momcozy Baby Scale y la Greater Goods Grow Smart ofrecen 5 gramos de resolución en lactantes y se transforman en báscula de pie para niños y adultos. Si buscas precisión clínica pediátrica con función de ingesta de leche materna hasta 20 kg, la Seca 354 es la referencia profesional, mientras que la Salter 914 destaca por su sencillez y ligereza.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas 2 en 1 con bandeja desmontable para bebés y niños",
+    "headers": [
+      "Modelo",
+      "Capacidad máx. (sin bandeja)",
+      "División bebé",
+      "Sistema de bloqueo cuna",
+      "Uso tras los 2 años"
+    ],
+    "rows": [
+      [
+        "Momcozy Baby Scale",
+        "120 kg (o 150 kg según rev.)",
+        "5 g",
+        "Anclaje giratorio seguro",
+        "Báscula de pie infantil y adulto + cinta"
+      ],
+      [
+        "Greater Goods Grow Smart",
+        "150 kg (330 lb)",
+        "5 g (< 20 kg) / 50 g",
+        "Deslizamiento y clic firme",
+        "Báscula de baño familiar completa"
+      ],
+      [
+        "Salter 914",
+        "20 kg",
+        "5 g",
+        "Base encajable en plataforma",
+        "Báscula infantil de pie (hasta 20 kg)"
+      ],
+      [
+        "Seca 354",
+        "20 kg",
+        "10 g (< 10 kg) / 20 g",
+        "Desbloqueo mecánico con botón",
+        "Báscula pediátrica de pie clínica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Momcozy Baby Scale",
+      "badge": "Mejor Evolutiva Multi-Uso",
+      "bestFor": "Familias que quieren medir peso y altura del bebé y reutilizar la base durante años",
+      "capacityMax": "120 kg (264 lb)",
+      "precisionDivision": "5 g (bebés) · 50 g (adultos)",
+      "platformSize": "Bandeja curva 65 cm + base compacta",
+      "powerOrConnectivity": "Sin app · 3× AAA (o USB según lote)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Bandeja desmontable en dos piezas con regla impresa hasta 70 cm",
+        "Modo Hold estable que congela la lectura aunque el bebé patalee",
+        "Capacidad alta sin bandeja para pesar niños mayores, adultos y mascotas",
+        "Pantalla LED grande giratoria para leer de frente o de pie"
+      ],
+      "pros": [
+        "Excelente aprovechamiento a largo plazo más allá del primer año",
+        "La bandeja se desmonta en dos mitades para guardarla ocupando muy poco espacio",
+        "Buena precisión de 5 gramos para el seguimiento de lactancia"
+      ],
+      "cons": [
+        "La unión central de la bandeja en dos piezas requiere asegurarse de que encaje bien al montarla",
+        "No incluye conectividad Bluetooth con historial en app"
+      ],
+      "analysis": "La Momcozy Baby Scale soluciona dos problemas habituales de las básculas pediátricas tradicionales: el enorme espacio que ocupa la cuna cuando ya no la usas y la limitación de 20 kilos. Su bandeja se divide en dos piezas encajables que caben en cualquier armario, dejando debajo una báscula de suelo funcional hasta 120 kg con división de 50 g. Para recién nacidos trabaja en incrementos de 5 gramos e incluye algoritmo Hold estabilizador y una escala métrica grabada en la propia cuna para controlar también la longitud.",
+      "queryES": "Momcozy bascula bebe 2 en 1",
+      "queryUS": "Momcozy baby scale removable tray"
+    },
+    {
+      "name": "Greater Goods Grow Smart",
+      "badge": "Mejor Rango Familiar (150 kg)",
+      "bestFor": "Padres que buscan una sola báscula para lactantes, niños y adultos en el baño",
+      "capacityMax": "150 kg (330 lb)",
+      "precisionDivision": "5 g (< 20 kg) · 50 g (> 20 kg)",
+      "platformSize": "Bandeja ergonómica + base cristal/ABS",
+      "powerOrConnectivity": "Sin app · 3× AAA",
+      "priceRange": "48–68 €/$",
+      "keySpecs": [
+        "Multi-intervalo: 5 g para bebés y mascotas pequeñas, 50 g hasta 150 kg",
+        "Bandeja amplia con bordes elevados de seguridad",
+        "Función Tara para descontar mantitas o toallas",
+        "Pantalla retroiluminada de alto contraste"
+      ],
+      "pros": [
+        "Soporta hasta 150 kg, sirviendo como báscula de baño definitiva para toda la familia",
+        "Muy estable cuando se retira la bandeja"
+      ],
+      "cons": [
+        "La bandeja de una sola pieza ocupa más espacio al guardarla que la Momcozy",
+        "Menos distribuida en Amazon España que Salter o Seca"
+      ],
+      "analysis": "La propuesta de Greater Goods lleva el concepto 2 en 1 hasta los 150 kg de capacidad máxima. Durante los primeros meses ofrece pasos de 5 gramos ideales para controlar la ganancia ponderal semanal del recién nacido con la función Tara para mantitas; cuando el niño cumple dos o tres años, retiras la cuna y te queda una báscula doméstica de 50 gramos de división totalmente funcional para toda la familia.",
+      "queryES": "Greater Goods bascula bebe 2 en 1",
+      "queryUS": "Greater Goods Grow with Me baby scale"
+    },
+    {
+      "name": "Salter 914",
+      "badge": "Mejor Económica Ligera",
+      "bestFor": "Bebés y niños pequeños hasta 20 kg con presupuesto ajustado",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 32 cm con bandeja",
+      "powerOrConnectivity": "Sin app · 2× AAA",
+      "priceRange": "38–52 €/$",
+      "keySpecs": [
+        "Conversión rápida de bandeja para bebé a plataforma para niño de pie",
+        "Resolución de 5 gramos hasta los 20 kg",
+        "Diseño ligero y compacto fácil de mover",
+        "Función Hold y Tara"
+      ],
+      "pros": [
+        "Marca británica clásica con buena repetibilidad en los primeros 20 kg",
+        "Muy ligera y económica"
+      ],
+      "cons": [
+        "Limitada a 20 kg: cuando el niño supera ese peso (aprox. 4–5 años) deja de servir",
+        "Pantalla LCD sin retroiluminación"
+      ],
+      "analysis": "La Salter 914 es una veterana muy popular en Europa por su sencillez y fiabilidad en 5 gramos. Aunque se anuncia como 2 en 1 porque permite retirar la bandeja para que el niño se suba de pie entre los 18 meses y los 4 años, su techo de 20 kg impide aprovecharla para adultos.",
+      "queryES": "Salter 914 bascula bebe 2 en 1",
+      "queryUS": "Salter 914 baby toddler scale"
+    },
+    {
+      "name": "Seca 354",
+      "badge": "Referencia Clínica Pediátrica",
+      "bestFor": "Matronas, consultoras de lactancia y padres que exigen ingeniería médica alemana",
+      "capacityMax": "20 kg",
+      "precisionDivision": "10 g (< 10 kg) · 20 g (10–20 kg)",
+      "platformSize": "55,2 × 33 cm",
+      "powerOrConnectivity": "Sin app · 6× AA",
+      "priceRange": "195–260 €/$",
+      "keySpecs": [
+        "Función BMIF (Breast-Milk-Intake-Function) para calcular leche ingerida en la toma",
+        "Bloqueo mecánico de seguridad entre bandeja y base mediante botón",
+        "Certificación médica robusta con materiales fáciles de desinfectar",
+        "Disponible en versión homologada Clase III según variante"
+      ],
+      "pros": [
+        "Cero oscilaciones falsas: la fijación mecánica entre cuna y báscula es sólida como una roca",
+        "La función BMIF resta automáticamente el peso previo a la toma para dar los gramos exactos de leche"
+      ],
+      "cons": [
+        "Precio profesional cuatro veces superior al de modelos domésticos",
+        "Limitada a 20 kg máximos"
+      ],
+      "analysis": "La Seca 354 es la báscula portátil que utilizan miles de pediatras y asesoras de lactancia en visitas a domicilio. Su sistema de acoplamiento mecánico mediante botón de seguridad evita cualquier holgura entre la cuna y las celdas de carga, y su función BMIF automatiza el doble pesaje (antes y después de mamar) con rigor clínico.",
+      "queryES": "Seca 354 bascula bebe pediatrica",
+      "queryUS": "Seca 354 baby floor scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dos-tipos-de-basculas-2-en-1",
+      "heading": "Dos conceptos de '2 en 1': hasta 20 kg (solo infantil) frente a 120–150 kg (familiar)",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar una báscula evolutiva con bandeja desmontable es fundamental distinguir entre dos familias de producto que comparten el mismo nombre comercial. Por un lado están las básculas pediátricas 2 en 1 clásicas (como la Salter 914 o la Seca 354), cuyo límite máximo sigue siendo de 20 kg: quitas la cuna para que un niño de 2 a 4 años se pese de pie, pero después quedan guardadas.",
+        "Por otro lado, los modelos multi-intervalo modernos (como la Momcozy Baby Scale o la Greater Goods Grow Smart) combinan celdas de carga capaces de soportar 120 o 150 kg manteniendo 5 gramos de división por debajo de los 20 kilos. Así, la misma base te acompaña durante décadas como báscula de baño familiar."
+      ],
+      "bullets": [
+        "Si ya tienes una buena báscula de baño para adultos, una de 20 kg te basta y suele ser más compacta.",
+        "Si buscas amortizar una sola compra en casa, elige una multi-intervalo de 120–150 kg."
+      ]
+    },
+    {
+      "id": "seguridad-mecanica-anclaje-bandeja",
+      "heading": "Seguridad mecánica del anclaje: por qué no debe bailar la cuna",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un lactante de 6 meses empieza a girar o impulsarse con los talones, una bandeja mal sujeta sobre la base puede volcar o transmitir fuerzas laterales que bloquean la lectura. En una buena báscula 2 en 1, la cuna debe encajar con un mecanismo de clic o giro positivo que impida deslizamientos horizontales.",
+        "Además, las celdas de carga de las cuatro esquinas deben quedar protegidas si el bebé carga todo su peso en un extremo de la bandeja. Modelos como la Seca 354 o la Momcozy reparten bien el momento flector sobre la plataforma inferior."
+      ],
+      "callout": {
+        "label": "Seguridad Infantil",
+        "text": "Coloca siempre la báscula de bebé sobre el suelo firme o una mesa muy ancha, nunca en el borde de un cambiador estrecho. Mantén una mano a pocos centímetros del bebé durante todo el pesaje."
+      }
+    },
+    {
+      "id": "resolucion-5g-vs-10g-lactancia",
+      "heading": "División de 5 g frente a 10 g: qué necesitas para controlar la lactancia",
+      "level": 2,
+      "paragraphs": [
+        "En las primeras semanas de vida, las revisiones pediátricas suelen esperar ganancias de unos 150 a 200 gramos por semana (20–30 g al día). Con una báscula de 5 gramos de división (como Momcozy, Greater Goods o Salter), puedes observar esa progresión cada 3 o 4 días sin confundirla con el error del aparato.",
+        "Sin embargo, pesar al bebé antes y después de cada toma para calcular mililitros de leche materna requiere mucha cautela en casa: un pañal húmedo o el movimiento del niño pueden introducir variaciones de 10–15 gramos. Si necesitas hacer ese control estricto por indicación médica, la función BMIF de la Seca 354 es la más fiable."
+      ],
+      "table": {
+        "caption": "Frecuencia recomendada y margen de error esperado en el pesaje infantil",
+        "headers": [
+          "Edad del bebé / niño",
+          "Frecuencia sugerida en casa",
+          "División adecuada"
+        ],
+        "rows": [
+          [
+            "0 – 3 meses (lactante)",
+            "1 vez por semana (salvo pauta médica)",
+            "5 g – 10 g"
+          ],
+          [
+            "3 – 12 meses",
+            "Cada 2 – 4 semanas",
+            "5 g – 10 g"
+          ],
+          [
+            "1 – 4 años (de pie sin bandeja)",
+            "Mensual o trimestral",
+            "10 g – 50 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funcion-tara-mantita-y-algoritmo-hold",
+      "heading": "Función Tara para la mantita y algoritmo Hold anti-movimiento",
+      "level": 2,
+      "paragraphs": [
+        "Apoyar a un recién nacido desnudo sobre plástico frío provoca que llore y se mueva sin parar, haciendo imposible fijar el peso. La solución práctica es colocar primero una muselina o toalla fina templada sobre la bandeja, pulsar el botón TARE para devolver la pantalla a 0,000 kg y acostar después al bebé.",
+        "Igualmente imprescindible es el modo Hold (retención automática o manual): el microprocesador promedia varias muestras por segundo para filtrar el pataleo y congela la cifra en pantalla con un pitido o icono."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la mejor báscula 2 en 1 para tu bebé y tu hogar",
+    "paragraphs": [
+      "Si quieres una báscula que no acabe olvidada en el trastero al año y medio, apuesta por un modelo multi-intervalo de alta capacidad como la Momcozy Baby Scale (120 kg) o la Greater Goods Grow Smart (150 kg). Ambas miden en pasos de 5 gramos mientras tu hijo cabe en la bandeja y se convierten después en básculas de baño precisas para niños y adultos.",
+      "Por el contrario, si prefieres una cuna lo más ligera posible solo para los primeros años a bajo coste, la Salter 914 cumple perfectamente hasta los 20 kilos. Y si eres profesional de la pediatría o necesitas el máximo rigor clínico en asesoría de lactancia, la Seca 354 juega en otra liga constructiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿A partir de qué edad se quita la bandeja en una báscula 2 en 1?",
+      "answer": "Se recomienda retirar la bandeja cuando el niño ya se mantiene de pie con seguridad sin ayuda (normalmente entre los 15 y 24 meses) o cuando su longitud supera cómodamente el largo de la cuna y tiende a intentar bajarse."
+    },
+    {
+      "question": "¿Es normal que la báscula marque diferente si el bebé se mueve mucho?",
+      "answer": "Sí. Cualquier movimiento brusco genera aceleraciones verticales que alteran temporalmente la lectura de las celdas de carga. Utiliza una muselina tibia tarada previamente para calmar al bebé y espera a que el indicador Hold bloquee el promedio."
+    },
+    {
+      "question": "¿Puedo usar una báscula 2 en 1 de bebés para pesar a mi perro o gato?",
+      "answer": "Perfectamente. De hecho, los modelos de 5 g de división con bandeja desmontable como la Momcozy o la Greater Goods son excelentes para controlar la medicación o dieta de gatos, conejos y perros pequeños y medianos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

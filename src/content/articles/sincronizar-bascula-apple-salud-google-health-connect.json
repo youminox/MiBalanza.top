@@ -1,0 +1,238 @@
+{
+  "id": 250,
+  "slug": "sincronizar-bascula-apple-salud-google-health-connect",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Cómo Sincronizar tu Báscula con Apple Salud y Health Connect",
+  "metaDescription": "Guía paso a paso para vincular Renpho Health, Zepp Life, Mi Fitness, Withings y VeSync con Apple Health, Google Health Connect, Samsung Health y MyFitnessPal.",
+  "primaryKeyword": "como sincronizar bascula inteligente con apple salud y google fit",
+  "secondaryKeywords": [
+    "como sincronizar bascula inteligente con apple salud y google fit",
+    "como sincronizar bascula inteligente con apple salud y google fit guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Smart Scale P3",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Guía de Conectividad · Salud Digital",
+    "maxCapacity": "180 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Apple HealthKit · Google Health Connect"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1271,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas inteligentes nunca se conectan directamente a Apple Salud ni a Google Health Connect desde los ajustes del sistema: siempre requieren usar la aplicación puente del fabricante (Renpho Health, VeSync/EufyLife, Withings, Mi Fitness o Zepp Life) y concederle permisos de escritura. En Android moderno (Android 14+), Google Fit ha sido sustituido como repositorio central por Health Connect.",
+  "comparisonTable": {
+    "caption": "Compatibilidad oficial de las principales apps de básculas con plataformas de salud",
+    "headers": [
+      "Marca / App puente",
+      "Apple Salud (iOS)",
+      "Health Connect (Android)",
+      "Samsung Health / Garmin / MyFitnessPal"
+    ],
+    "rows": [
+      [
+        "Renpho (Renpho Health)",
+        "Sí (Peso, % Grasa, IMC)",
+        "Sí (nativo en Android)",
+        "Samsung Health, Fitbit, MyFitnessPal"
+      ],
+      [
+        "Eufy (EufyLife)",
+        "Sí (Peso, % Grasa, Masa magra)",
+        "Sí (vía Health Connect / Fit)",
+        "Fitbit"
+      ],
+      [
+        "Withings (Withings App)",
+        "Sí (muy completa)",
+        "Sí",
+        "MyFitnessPal, Strava, Nike Run"
+      ],
+      [
+        "Xiaomi (Mi Fitness / Zepp Life)",
+        "Sí (Peso, % Grasa)",
+        "Sí (Mi Fitness integra Health Connect)",
+        "Strava / Google Fit (según versión)"
+      ],
+      [
+        "Garmin (Garmin Connect)",
+        "Sí (solo lectura/escritura básica)",
+        "Limitado (ecosistema cerrado)",
+        "MyFitnessPal (nativo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Sincronización Wi-Fi sin Abrir App",
+      "bestFor": "Quienes quieren subir a la báscula y ver el peso en Apple Salud sin llevar el móvil",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · EufyLife",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Volcado automático por Wi-Fi a la nube Eufy",
+        "Integración directa con Apple HealthKit y Google Fit/Health Connect",
+        "Recubrimiento ITO completo y pantalla a color"
+      ],
+      "pros": [
+        "No necesitas abrir la app cada mañana para que se suba el peso"
+      ],
+      "cons": [
+        "Para ver el dato en Apple Salud debes abrir EufyLife ocasionalmente en segundo plano"
+      ],
+      "analysis": "Las básculas con Wi-Fi como la Eufy Smart Scale P3 evitan tener que entrar al baño con el teléfono en la mano: la medición sube al servidor y se sincroniza con Apple Salud o Health Connect en cuanto tu app puente se actualiza.",
+      "queryES": "Eufy Smart Scale P3 bascula wifi",
+      "queryUS": "Eufy Smart Scale P3 WiFi"
+    },
+    {
+      "name": "Renpho Elis 1",
+      "badge": "Mejor Compatibilidad Multiplataforma",
+      "bestFor": "Usuarios de Samsung Health, MyFitnessPal, Fitbit y Apple Salud",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · Renpho Health",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Una de las apps con más integraciones de terceros",
+        "Compatible con Apple Salud, Health Connect y Samsung Health",
+        "Múltiples usuarios ilimitados"
+      ],
+      "pros": [
+        "Configuración rápida en menos de 2 minutos"
+      ],
+      "cons": [
+        "Al ser Bluetooth, requiere tener la app abierta cerca al pesarse"
+      ],
+      "analysis": "Pese a su precio económico, Renpho mantiene una de las aplicaciones mejor integradas del mercado tanto en iOS como en Android 14/15 con Health Connect.",
+      "queryES": "Renpho Elis 1 bascula inteligente",
+      "queryUS": "Renpho smart scale Elis 1"
+    }
+  ],
+  "sections": [
+    {
+      "id": "paso-a-paso-apple-salud-ios",
+      "heading": "Cómo vincular tu báscula con Apple Salud (iPhone) sin errores",
+      "level": 2,
+      "paragraphs": [
+        "En iOS, el permiso puede concederse desde la app de la báscula o desde la app Salud de Apple. Lo más limpio es hacerlo desde la app del fabricante: entra en Ajustes o Perfil dentro de Renpho Health, Withings, EufyLife o Mi Fitness, busca el apartado 'Aplicaciones de terceros' o 'Apple Salud' y pulsa Activar.",
+        "Se abrirá una ventana nativa de Apple HealthKit. Pulsa 'Activar todas' (o selecciona Peso, Índice de Masa Corporal, Porcentaje de Grasa Corporal y Masa Corporal Magra) y confirma en 'Permitir'. Si ya tenías una app anterior enviando peso (por ejemplo, MyFitnessPal), entra en Salud > Explorar > Medidas corporales > Peso > Fuentes de datos y acceso, y arrastra la app de tu báscula arriba del todo para que tenga prioridad."
+      ],
+      "bullets": [
+        "Apple Salud solo recibe los datos cuando la app puente se abre o se ejecuta en segundo plano.",
+        "Activa 'Actualización en segundo plano' en Ajustes de iOS para la app de tu báscula."
+      ]
+    },
+    {
+      "id": "transicion-google-fit-a-health-connect",
+      "heading": "Android moderno: adiós Google Fit, hola Google Health Connect",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace poco, todas las básculas en Android sincronizaban directamente con Google Fit. Sin embargo, Google ha unificado el intercambio de datos de salud en Health Connect (integrado de serie en Ajustes > Seguridad y privacidad > Privacidad > Health Connect en Android 14 y posteriores, o descargable desde Play Store en Android 13).",
+        "Para que tu peso llegue a Google Fit, Samsung Health o MyFitnessPal en Android actual, debes vincular primero la app de tu báscula (Renpho, Mi Fitness, Withings) con Health Connect dándole permiso de 'Escritura' en Peso y Grasa corporal, y después dar permiso de 'Lectura' a Google Fit o Samsung Health dentro de Health Connect."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si ves tus pesos duplicados en Apple Salud o Samsung Health, es porque tanto la app de la báscula como una app intermedia (como MyFitnessPal) están escribiendo el mismo registro. Desactiva la escritura en la app secundaria."
+      }
+    },
+    {
+      "id": "particularidad-samsung-health-y-garmin",
+      "heading": "Casos especiales: Samsung Health y el ecosistema cerrado de Garmin",
+      "level": 2,
+      "paragraphs": [
+        "Samsung Health solía ser muy restrictivo con básculas de terceros, pero gracias a Health Connect ahora acepta lecturas de peso y grasa corporal de Renpho, Withings y Xiaomi sin trucos complejos. Asegúrate de activar 'Sincronizar con Health Connect' dentro de Ajustes de Samsung Health.",
+        "El caso de Garmin Connect es distinto: Garmin no lee el peso desde Apple Salud ni desde Health Connect para proteger las métricas de su propia báscula Garmin Index S2. Si usas un reloj Garmin y una báscula Renpho o Withings, el puente clásico es vincular ambas cuentas a MyFitnessPal (gratuita) para que el peso viaje de la báscula a MyFitnessPal y de ahí a Garmin Connect."
+      ],
+      "table": {
+        "caption": "Solución rápida según el destino final de tus datos de peso",
+        "headers": [
+          "Quiero ver mi peso en...",
+          "Ruta recomendada",
+          "¿Requiere app intermedia?"
+        ],
+        "rows": [
+          [
+            "Apple Salud (iPhone)",
+            "App Báscula -> Apple HealthKit",
+            "No (directo)"
+          ],
+          [
+            "Google Fit / Samsung Health",
+            "App Báscula -> Health Connect -> Fit/Samsung",
+            "No (Health Connect es del sistema)"
+          ],
+          [
+            "Garmin Connect (sin báscula Garmin)",
+            "App Báscula -> MyFitnessPal -> Garmin",
+            "Sí (MyFitnessPal gratuita)"
+          ],
+          [
+            "Strava (para actualizar FTP/W/kg)",
+            "Withings -> Strava (nativo) o vía Apple Salud",
+            "Depende de la marca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "problemas-frecuentes-permisos",
+      "heading": "Qué hacer si conectaste todo pero el peso no aparece en Apple Salud",
+      "level": 2,
+      "paragraphs": [
+        "Si ya concediste los permisos pero Apple Salud sigue vacío, verifica tres puntos: primero, comprueba que dentro de tu perfil en la app de la báscula no estés en 'Modo Invitado' (las pesadas de invitado no se exportan por privacidad). Segundo, realiza una nueva medición: muchas apps solo envían pesos nuevos a partir del momento en que activas la sincronización, no el historial antiguo. Tercero, revisa en Salud > Acceso a datos que los interruptores de 'Permitir escribir' estén en verde."
+      ]
+    },
+    {
+      "id": "privacidad-y-cuentas-multiples",
+      "heading": "Cómo evitar que el peso de tu pareja acabe en tu Apple Salud",
+      "level": 2,
+      "paragraphs": [
+        "En hogares compartidos, el problema más común es que las pesadas de otra persona se suban a tu gráfica personal. Si tu báscula es Wi-Fi con reconocimiento automático, asegúrate de crear perfiles separados con correos distintos en sus respectivos teléfonos (invitando al otro miembro como 'Miembro de familia'), o pesaos con la app correspondiente abierta en cada móvil si el peso de ambos es muy parecido (diferencia menor a 2 kg)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula elegir según tu ecosistema móvil",
+    "paragraphs": [
+      "Si usas iPhone y Apple Watch, prácticamente cualquier báscula reconocida (Eufy, Withings, Renpho, Xiaomi) sincroniza bien con Apple Salud; elige Wi-Fi como la Eufy P3 si no quieres llevar el teléfono al baño.",
+      "Si usas Android con Samsung Health, prioriza marcas que ya soportan Health Connect de forma nativa como Renpho o Withings. Y si toda tu vida deportiva gira en torno a Garmin Connect y quieres cero puentes externos, la Garmin Index S2 sigue siendo la única opción directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no puedo emparejar mi báscula directamente desde Ajustes > Bluetooth del móvil?",
+      "answer": "Las básculas inteligentes usan Bluetooth Low Energy (BLE) gestionado directamente por la aplicación del fabricante, no emparejamiento clásico de audio. Debes abrir la app (Renpho, EufyLife, Mi Fitness) con el Bluetooth y la ubicación activados."
+    },
+    {
+      "question": "¿Se borran mis datos si cambio de iPhone a Android?",
+      "answer": "No si creaste una cuenta en la nube del fabricante (Renpho, Withings, Eufy, Xiaomi). Al iniciar sesión en el teléfono nuevo, tu historial de peso vuelve a descargarse y podrás volver a vincularlo con Health Connect o Apple Salud."
+    },
+    {
+      "question": "¿Cómo sincronizo una báscula Renpho o Withings con Garmin Connect?",
+      "answer": "Garmin no importa peso desde Apple Salud ni Health Connect. La solución gratuita estándar es conectar tu app de báscula a una cuenta de MyFitnessPal y luego vincular MyFitnessPal con Garmin Connect."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

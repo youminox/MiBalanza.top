@@ -1,0 +1,189 @@
+{
+  "id": 94,
+  "slug": "pesar-levadura-seca-sal-fina-bajo-3-gramos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Pesar Levadura Seca y Sal (< 3 g): Por Qué Falla tu Báscula de 1 g",
+  "metaDescription": "Qué es la zona muerta de arranque en básculas de cocina de 5 kg, el truco de la precarga de 50 g y cuándo necesitas una balanza de 0.1 g.",
+  "primaryKeyword": "como pesar 1 gramo o 2 gramos de levadura sin bascula precision",
+  "secondaryKeywords": [
+    "como pesar 1 gramo o 2 gramos de levadura sin bascula precision",
+    "como pesar 1 gramo o 2 gramos de levadura sin bascula precision guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Panadería y Precisión",
+    "maxCapacity": "500 g – 5,000 g",
+    "division": "0.1 g (recomendada) vs 1 g (estándar)",
+    "calibrationOrLegal": "Umbral mínimo de arranque y función Zero-Tracking"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1235,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas de cocina estándar de 5 kg (división 1 g) fallan al pesar 1 o 2 gramos de levadura seca o sal porque incorporan un filtro electrónico llamado 'zero-tracking' (zona muerta de arranque) que ignora pesos inferiores a 3–5 gramos para evitar oscilaciones por aire. Para esquivar este fallo sin comprar otra balanza, utiliza el truco de la precarga: coloca un objeto de ~50 g sin pulsar Tara y suma la dosis exacta encima, o da el salto a una balanza de 0.1 g si horneas pan de masa madre o fermentaciones largas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Precisión Real 0.1 g",
+      "bestFor": "Panaderos caseros que miden 0.5–3 g de levadura seca, sal fina, mejorantes o agar-agar junto con agua hasta 2 kg",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "15.2 × 13.0 cm",
+      "powerOrConnectivity": "USB-C recargable",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución de 0.1 g desde 0.5 g hasta 2,000 g",
+        "Respuesta electrónica inmediata al espolvorear gramos",
+        "Almohadilla de silicona protectora lavable",
+        "Batería interna recargable sin pilas desechables"
+      ],
+      "pros": [
+        "Permite medir 1.2 g o 1.5 g de levadura seca con total repetibilidad",
+        "Sirve tanto para café de especialidad como para panadería de precisión"
+      ],
+      "cons": [
+        "Capacidad limitada a 2 kg (no sirve para pesar un bol entero con 3 kg de masa)",
+        "Botones táctiles sensibles si cae harina húmeda encima"
+      ],
+      "analysis": "Aunque es famosa en el mundo barista, la Timemore Black Mirror Basic 2 resuelve de raíz el problema de las microdosis en panadería y cocina molecular. Frente a una báscula de 5 kg y 1 g de división, sus saltos de 0.1 g te garantizan que 1.5 g de levadura seca instantánea sean siempre 1.5 g y nunca 0.8 g o 2.4 g redondeados.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza 0.1g",
+      "queryUS": "Timemore Black Mirror Basic 2 0.1g scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-bascula-cocina-bajo-3-gramos",
+      "heading": "Qué es la 'zona muerta' (zero-tracking) en básculas de cocina de 5 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has intentado pesar 1 o 2 gramos de levadura seca instantánea sobre una báscula digital convencional de cocina (de 5 kg de capacidad y 1 g de división), habrás visto un comportamiento desconcertante: vas echando levadura poco a poco, la pantalla sigue marcando '0 g' y, de repente, salta directamente a '4 g' o '5 g' cuando ya te has pasado de dosis.",
+        "Este fenómeno no es una avería, sino una función de software programada de fábrica llamada seguimiento de cero (zero-tracking). Como una célula de carga diseñada para soportar 5,000 gramos sufre pequeñas derivas eléctricas por corrientes de aire, vibraciones de la encimera o cambios de temperatura, el microprocesador ignora cualquier incremento muy lento o inferior a 3–5 gramos cuando parte desde cero para que el usuario vea un '0 g' estable y limpio."
+      ],
+      "bullets": [
+        "En fermentaciones largas de pizza napolitana o pan rústico (24–48 horas en frío), pasarse de 1 g a 3 g de levadura triplica la velocidad de fermentación y sobrefermenta la masa.",
+        "Además del arranque muerto, una báscula de 1 g redondea hacia arriba o abajo: '2 g' en pantalla pueden ser realmente 1.51 g o 2.49 g (más de un 60 % de diferencia relativa)."
+      ]
+    },
+    {
+      "id": "truco-precarga-50g-sin-tara",
+      "heading": "El truco de la precarga de 50 g (sin pulsar Tara) para despertar el sensor",
+      "level": 2,
+      "paragraphs": [
+        "Puedes esquivar el filtro zero-tracking de casi cualquier báscula digital de cocina aplicando el método de precarga sin tarar. En lugar de poner un cuenco pequeño sobre la báscula y pulsar TARA para volver a cero (lo que reactiva la zona muerta en 0 g), coloca un objeto de peso estable —por ejemplo, una cuchara sopera metálica o un platito que marque exactamente 54 g— y NO pulses Tara.",
+        "Al haber ya 54 gramos sobre la célula de carga, el sensor ha salido de su zona muerta de arranque y está midiendo de forma activa. Si ahora añades levadura seca sobre el platito hasta que la pantalla cambie de 54 g a 56 g, habrás medido aproximadamente 2 gramos reales con mucha mayor sensibilidad que partiendo desde cero. Eso sí, el límite de redondeo de ±0.5 g propio de una pantalla sin decimales seguirá existiendo."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si añades el polvo muy despacio grano a grano, incluso con precarga algunas básculas baratas filtran cambios lentos. Es preferible echar la dosis de un golpe en el platito precargado o utilizar una cucharilla medidora calibrada."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-cucharas-y-precision",
+      "heading": "Comparativa de métodos para medir 1 a 3 gramos en cocina y panadería",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no dispones de una balanza de 0.1 g a mano, combinar el truco de precarga con cucharas medidoras estandarizadas (rasas, nunca colmadas) reduce drásticamente el error en panadería casera."
+      ],
+      "table": {
+        "caption": "Peso aproximado en cucharas medidoras rasas frente a balanza de 0.1 g",
+        "headers": [
+          "Ingrediente",
+          "1/4 cucharadita (1.25 ml)",
+          "1/2 cucharadita (2.5 ml)",
+          "1 cucharadita (5 ml)",
+          "Balanza recomendada"
+        ],
+        "rows": [
+          [
+            "Levadura seca instantánea",
+            "0.8 – 0.9 g",
+            "1.6 – 1.8 g",
+            "3.2 – 3.5 g",
+            "0.1 g (ej. Timemore / bolsillo)"
+          ],
+          [
+            "Sal fina de mesa",
+            "1.5 g",
+            "3.0 g",
+            "6.0 g",
+            "0.1 g o precarga 50 g"
+          ],
+          [
+            "Sal marina gruesa",
+            "1.2 g",
+            "2.4 g",
+            "4.8 g",
+            "0.1 g (varía por grano)"
+          ],
+          [
+            "Bicarbonato sódico",
+            "1.2 g",
+            "2.4 g",
+            "4.8 g",
+            "0.1 g / 1 g con precarga"
+          ],
+          [
+            "Agar-agar en polvo",
+            "0.7 g",
+            "1.4 g",
+            "2.8 g",
+            "0.1 g obligatoria"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-dilucion-agua-para-microdosis",
+      "heading": "El método de la dilución en agua para dosis inferiores a 1 gramo",
+      "level": 2,
+      "paragraphs": [
+        "Si una receta profesional pide 0.5 gramos de levadura fresca o seca y solo tienes una báscula de 1 gramo, existe una técnica de laboratorio culinario infalible: la dilución proporcional. Pesa 5 gramos de levadura (rango donde tu báscula de 1 g ya responde con precisión aceptable) y disuélvelos completamente en 100 gramos de agua templada de la propia receta.",
+        "Ahora tienes una solución homogénea al 5 %. Si pesas exactamente 10 gramos de esa agua con levadura (usando la función Tara en tu mezcla) y los añades a la masa, estarás incorporando exactamente 0.5 gramos de levadura sin haber necesitado una balanza de decimales."
+      ]
+    },
+    {
+      "id": "cuando-comprar-balanza-01g",
+      "heading": "Cuándo compensa tener una segunda balanza de 0.1 g en la cocina",
+      "level": 2,
+      "paragraphs": [
+        "Si haces pan semanalmente, elaboras pizzas de larga fermentación, preparas café de filtro o experimentas con texturizantes (xantana, agar-agar, pectina) y curados de embutidos con nitritos, depender de trucos de precarga acaba siendo incómodo.",
+        "Tener una pequeña balanza de 0.1 g (ya sea una de bolsillo de 500 g por unos 15 euros o una balanza de barista de 2 kg como la Timemore Black Mirror) complementa perfectamente a tu báscula principal de 5 kg o 8 kg: usas la grande para la harina y el agua, y la de 0.1 g para sal, levadura y especias."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula de cocina marca 0 g cuando pongo un sobre entero de levadura?",
+      "answer": "Un sobre estándar de levadura seca pesa entre 5.5 y 7 gramos, por lo que debería marcarlo al apoyarlo. Si sigue marcando 0 g, probablemente las pilas están gastadas o estás apoyando el sobre de forma muy lenta sobre una superficie blanda que activa el filtro zero-tracking."
+    },
+    {
+      "question": "¿Es mejor pesar en una balanza de 0.1 g o de 0.01 g para panadería?",
+      "answer": "Para panadería, repostería y cocina diaria una balanza de 0.1 g es la ideal: tiene suficiente capacidad (500 g a 2,000 g) para apoyar un cuenco pequeño y una respuesta rápida. Las de 0.01 g suelen tener platos minúsculos y son demasiado sensibles a corrientes de aire en la cocina."
+    },
+    {
+      "question": "¿El truco de la precarga de 50 g funciona en todas las básculas digitales?",
+      "answer": "Funciona en la gran mayoría de básculas de cocina de galga extensiométrica porque saca al sensor del umbral mínimo de activación en cero, aunque algunas básculas muy económicas siguen aplicando un filtro de estabilidad ante añadidos lentos menores de 1 gramo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": 84,
+  "slug": "retencion-molino-cafe-single-dosing-balanza-01g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Single Dosing y Retención del Molino: Pesar Entrada y Salida",
+  "metaDescription": "Cómo pesar granos antes y después de moler al 0.1 g, técnica RDT con gotas de agua para reducir estática y evitar restos de café rancio.",
+  "primaryKeyword": "como medir retencion molino cafe single dosing",
+  "secondaryKeywords": [
+    "como medir retencion molino cafe single dosing",
+    "como medir retencion molino cafe single dosing guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Molinos Single Dose y Barista",
+    "maxCapacity": "500 – 2.000 g",
+    "division": "0,1 g (0,01 g opcional)",
+    "calibrationOrLegal": "Control de dosis entrada/salida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la retención de tu molino de café en single dosing, pesa exactamente los granos enteros antes de moler (por ejemplo, 18,0 g) en una balanza de 0,1 g y vuelve a pesar el café molido que cae en el vaso dosificador. Si entran 18,0 g y salen 17,6 g, tienes 0,4 g de retención. Aplicar la técnica RDT (rociar 1–2 gotas de agua antes de moler) elimina la estática y reduce la retención a menos de 0,1 g.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Compacta para Vaso Dosificador",
+      "bestFor": "Pesar la dosis en grano, aplicar RDT y comprobar la salida en portafiltro con 0,1 g",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9,0 × 1,9 cm",
+      "powerOrConnectivity": "Batería USB-C · Pantalla LED",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g estable para dosis de 15–20 g",
+        "Tamaño reducido ideal junto al molino y bajo el portafiltro",
+        "Carga rápida USB-C y almohadilla térmica de silicona"
+      ],
+      "pros": [
+        "Permite pesar entrada y salida con la misma balanza que usas para extraer",
+        "Ocupa muy poco espacio junto a molinos single dose como DF64 o Niche Zero"
+      ],
+      "cons": [
+        "Plataforma justa para vasos dosificadores muy anchos"
+      ],
+      "analysis": "En el flujo de trabajo single dosing necesitas una balanza rápida de 0,1 g que pueda vivir permanentemente junto al molino sin estorbar. La SearchPean Tiny 2S cabe tanto al lado de la tolva para pesar 18,0 g en seco como sobre la bandeja de goteo para verificar el rendimiento líquido.",
+      "queryES": "SearchPean Tiny 2S mini bascula espresso",
+      "queryUS": "SearchPean Tiny 2S mini coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-retencion-temporal-vs-permanente",
+      "heading": "Retención permanente frente a retención temporal (intercambio) en molinos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando mueles café en un molino doméstico tradicional con tolva llena, parte del café molido se queda atrapado en los recovecos de la cámara de molienda, alrededor del tornillo inferior o pegado al conducto de salida por electricidad estática.",
+        "Conviene distinguir dos conceptos clave. La retención permanente es el café que rellena los huecos muertos internos la primera vez que usas un molino limpio y ya no sale nunca salvo que lo abras con un pincel. La retención temporal (o intercambio) es mucho más molesta: son esos 0,5 a 2 gramos del café de ayer que se quedan en el conducto y caen hoy mezclados con tu café fresco cuando mueles la siguiente dosis."
+      ]
+    },
+    {
+      "id": "protocolo-medir-retencion-balanza",
+      "heading": "Protocolo en 4 pasos para medir la retención real de tu molino al 0,1 g",
+      "level": 2,
+      "paragraphs": [
+        "Para saber si tu molino retiene 0,1 g o 1,5 g, ejecuta esta prueba con una balanza de 0,1 g después de haber pasado al menos dos dosis previas (para que los huecos permanentes ya estén llenos):"
+      ],
+      "bullets": [
+        "1. Coloca el vaso dosificador limpio sobre la balanza y pulsa Tara (0.0 g).",
+        "2. Pesa exactamente 18,0 g de café en grano entero.",
+        "3. Vierte los granos en el molino en marcha y recoge todo el café molido en el mismo vaso tarado.",
+        "4. Vuelve a colocar el vaso sobre la balanza: la diferencia respecto a 18,0 g es tu retención neta de esa tirada."
+      ]
+    },
+    {
+      "id": "tecnica-rdt-para-eliminar-estatica",
+      "heading": "Técnica RDT (Ross Droplet Technique): cómo 0,1 g de agua eliminan la estática",
+      "level": 2,
+      "paragraphs": [
+        "Al friccionar granos tostados secos entre muelas de acero o cerámica a altas revoluciones, se genera carga electrostática que hace que las partículas finas y la cascarilla ('chaff') se peguen literalmente a las paredes del conducto metálico o plástico del molino.",
+        "La técnica RDT consiste en aplicar una cantidad mínima de humedad sobre los granos enteros justo antes de molerlos: una sola pulverización con un atomizador pequeño o la punta del dedo mojada removida en el vaso dosificador (alrededor de 0,05 a 0,15 g de agua). Esa película microscópica disipa la estática al instante, haciendo que los 18,0 g salgan íntegros y sin grumos volando por la encimera."
+      ],
+      "table": {
+        "caption": "Impacto medido en balanza (0,1 g) con y sin RDT en molinos single dose",
+        "headers": [
+          "Escenario de molienda",
+          "Entrada (grano)",
+          "Salida (molido)",
+          "Retención / Variación"
+        ],
+        "rows": [
+          [
+            "Sin RDT y sin fuelle (bellows)",
+            "18,0 g",
+            "17,3 – 17,7 g",
+            "0,3 – 0,7 g retenidos por estática"
+          ],
+          [
+            "Con RDT (1 pulverización) sin fuelle",
+            "18,0 g",
+            "17,8 – 18,0 g",
+            "0,0 – 0,2 g"
+          ],
+          [
+            "Con RDT + fuelle de silicona",
+            "18,0 g",
+            "17,9 – 18,0 g",
+            "≤ 0,1 g (retención casi cero)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-medio-gramo-en-espresso",
+      "heading": "Por qué 0,5 g de retención arruinan la calibración de tu espresso",
+      "level": 2,
+      "paragraphs": [
+        "Si pesas 18,0 g de grano, pero tu molino retiene 0,6 g y solo caen 17,4 g en el portafiltro (o peor aún, caen 17,4 g hoy y mañana caen 18,6 g porque se soltó el tapón anterior), el tiempo de extracción de tu espresso oscilará entre 22 y 34 segundos sin que hayas tocado el molino.",
+        "Además, esos restos retenidos en contacto con el aire se oxidan en pocas horas, aportando notas rancias y amargas al primer café de la mañana. Pesar la salida directamente en el vaso dosificador antes de pasar el café al portafiltro garantiza que siempre trabajas con 18,0 g reales."
+      ],
+      "callout": {
+        "label": "Precaución con RDT",
+        "text": "Usa solo una gota o una pulverización muy fina de agua sobre los granos en el vaso, nunca mojes directamente las muelas del molino. Algunos fabricantes con muelas de acero al carbono no inoxidable recomiendan moderación con la humedad."
+      }
+    },
+    {
+      "id": "fuelle-y-limpieza-periodica",
+      "heading": "Fuelles de silicona (bellows) y purga al cambiar de café",
+      "level": 2,
+      "paragraphs": [
+        "Muchos molinos single dose modernos (como los DF54, DF64 o Eureka Mignon Single Dose) incluyen un fuelle de silicona en la tolva superior. Al presionarlo un par de veces al final de la molienda, el chorro de aire expulsa los últimos 0,2–0,4 gramos atrapados en la cámara.",
+        "Si cambias de un café descafeinado a un Etiopía de filtro o ajustas mucho la molienda de grueso a fino, recuerda purgar 2 o 3 gramos del nuevo grano antes de pesar tu dosis definitiva en la balanza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza usar en tu estación single dose",
+    "paragraphs": [
+      "Cualquier balanza de café de 0,1 g con botón de Tara rápido sirve perfectamente para pesar entrada y salida. Si además quieres medir en el mismo equipo la extracción de espresso, elige una mini balanza compacta como la SearchPean Tiny 2S o la Timemore Black Mirror Nano para ahorrar espacio en la barra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El agua del RDT cambia el peso final del café molido?",
+      "answer": "Una pulverización estándar añade entre 0,05 y 0,10 gramos de agua a los granos, una cantidad tan mínima que apenas equivale a una décima de gramo en la balanza y se disipa parcialmente con el calor de la fricción al moler."
+    },
+    {
+      "question": "¿Necesito una balanza de 0,01 g para pesar granos de café?",
+      "answer": "No es necesaria. Un solo grano de café tostado pesa alrededor de 0,12 a 0,18 gramos, por lo que una balanza de 0,1 g tiene la resolución exacta para ajustar grano a grano hasta clavar los 18,0 g."
+    },
+    {
+      "question": "¿Por qué a veces salen 18,2 g cuando solo metí 18,0 g?",
+      "answer": "Significa que el molino tenía café retenido de la molienda anterior (retención de intercambio) y al empujar con los granos nuevos, o al dar un golpe al conducto, ha caído ese excedente acumulado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

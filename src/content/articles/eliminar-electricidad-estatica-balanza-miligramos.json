@@ -1,0 +1,177 @@
+{
+  "id": 162,
+  "slug": "eliminar-electricidad-estatica-balanza-miligramos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Eliminar la Electricidad Estática en Balanzas de 0.001 g",
+  "metaDescription": "Por qué los botes plásticos y polvos finos vuelven loca a una miligramera y cómo estabilizar tus lecturas usando platillos metálicos y control de humedad.",
+  "primaryKeyword": "como eliminar electricidad estatica en balanza 0.001g",
+  "secondaryKeywords": [
+    "como eliminar electricidad estatica en balanza 0.001g",
+    "como eliminar electricidad estatica en balanza 0.001g guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología en Miligramos",
+    "maxCapacity": "20 g – 200 g",
+    "division": "0,001 g (1 mg) / 0,0001 g",
+    "calibrationOrLegal": "Control electrostático y humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 948,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La electricidad estática genera fuerzas de atracción o repulsión entre el recipiente de plástico y el chasis de una balanza de 0,001 g, haciendo que la lectura baile sin parar o derive varios miligramos. Para eliminarla, sustituye los botes plásticos por platillos metálicos de aluminio o papel de aluminio, mantén la humedad relativa entre 45 % y 60 % y descarga el recipiente tocando un objeto metálico conectado a tierra.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 (con platillos metálicos y pinzas)",
+      "badge": "Estable en Miligramos",
+      "bestFor": "Dosificación de suplementos, joyería y laboratorio con control de estática",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Ø 5 cm con cortavientos",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Incluye platillo metálico de pesaje conductor (antiestático frente al plástico)",
+        "Cubierta cortavientos abatible",
+        "Dos pesas patrón de 10 g y pinzas incluidas",
+        "Resolución de 0,001 g"
+      ],
+      "pros": [
+        "El platillo metálico incluido reduce drásticamente las derivas electrostáticas",
+        "Viene lista para calibrar con dos pesas de 10 g"
+      ],
+      "cons": [
+        "Capacidad limitada a 20 g totales",
+        "Exige mesa firme libre de vibraciones"
+      ],
+      "analysis": "Cuando trabajas con resoluciones de 1 mg, el mayor culpable de que los dígitos suban o bajen sin motivo suele ser el propio recipiente plástico desechable cargado de estática. Usar el platillo metálico conductor que acompaña a equipos como la Smart Weigh GEM20 corta de raíz la acumulación de carga frente a las barquillas de poliestireno.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-estatica-engana-a-una-miligramera",
+      "heading": "Por qué una carga electrostática hace bailar los miligramos",
+      "level": 2,
+      "paragraphs": [
+        "En una balanza de cocina de 1 g o de 0,1 g nunca notarás la electricidad estática porque las fuerzas electrostáticas son diminutas. Sin embargo, cuando pasas a una balanza miligramera (0,001 g) o analítica (0,0001 g), esas fuerzas invisibles equivalen fácilmente a entre 5 mg y 50 mg de empuje o atracción.",
+        "Si colocas una barquilla de pesaje de plástico cargada por fricción sobre el platillo, la carga eléctrica del plástico induce una carga opuesta en la carcasa plástica o el vidrio del cortavientos. El resultado es un campo de atracción o repulsión que tira del platillo hacia arriba o hacia abajo y provoca una deriva continua que nunca termina de estabilizarse."
+      ]
+    },
+    {
+      "id": "fuentes-habituales-de-estatica",
+      "heading": "Los 4 focos principales de estática en tu mesa de pesaje",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar a la célula de carga de tu balanza, identifica si estás introduciendo cargas eléctricas de forma involuntaria con el material auxiliar o la ropa:"
+      ],
+      "bullets": [
+        "Barquillas y botes de plástico (polipropileno/poliestireno): se cargan al rozar entre sí dentro de la bolsa.",
+        "Aire seco de invierno (< 35 % de humedad relativa): la calefacción impide que las cargas se disipen por el aire.",
+        "Polvos finos y micronizados: al agitar o verter con cuchara plástica generan efecto triboeléctrico.",
+        "Ropa sintética y guantes de látex o nitrilo sin toma a tierra."
+      ]
+    },
+    {
+      "id": "soluciones-practicas-caseras-y-de-laboratorio",
+      "heading": "Cómo eliminar la estática paso a paso (métodos caseros y profesionales)",
+      "level": 2,
+      "paragraphs": [
+        "En laboratorios farmacéuticos se utilizan ionizadores de aire de varios cientos de euros que neutralizan iones positivos y negativos en segundos. En casa o en un taller pequeño puedes lograr el mismo efecto estabilizador con medidas físicas muy económicas."
+      ],
+      "table": {
+        "caption": "Soluciones efectivas para neutralizar electricidad estática en balanzas de 0,001 g",
+        "headers": [
+          "Medida antiestática",
+          "Coste aprox.",
+          "Eficacia real",
+          "Aplicación recomendada"
+        ],
+        "rows": [
+          [
+            "Platillo metálico o papel de aluminio",
+            "0 €",
+            "Muy alta",
+            "Sustituir barquillas de plástico por metal conductor"
+          ],
+          [
+            "Papel de pesaje encerado (glassine)",
+            "5–10 €",
+            "Alta",
+            "Ideal para polvos finos sin usar plástico"
+          ],
+          [
+            "Humidificador ambiental (45–55 % HR)",
+            "20–40 €",
+            "Alta",
+            "Habitaciones secas con calefacción en invierno"
+          ],
+          [
+            "Ionizador de sobremesa / pistola antiestática",
+            "80–300 €",
+            "Máxima",
+            "Laboratorios de 0,1 mg (0,0001 g) y uso intensivo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-de-la-toma-a-tierra-y-el-aliento",
+      "heading": "El truco rápido del metal conectado a tierra y la descarga previa",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas usar obligatoriamente un vial de plástico o vidrio seco, toca primero un grifo metálico o el chasis metálico de un aparato enchufado para descargar tu propio cuerpo, y pasa ligeramente el exterior del bote por un paño antiestático (como los de secadora o limpieza de pantallas) o sobre un recipiente con agua tibia para que una microcapa de humedad disipe la carga superficial.",
+        "También ayuda colocar un trozo de papel de aluminio doblado bajo la balanza conectado a la carcasa metálica de una regleta con toma de tierra, evitando que la base plástica de la miligramera acumule potencial eléctrico."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca frotes la tapa transparente del cortavientos de tu balanza con un paño seco justo antes de pesar: el roce carga el acrílico con miles de voltios de estática que atraerán el platillo hacia arriba."
+      }
+    },
+    {
+      "id": "como-distinguir-estatica-de-averia",
+      "heading": "Cómo saber si es electricidad estática o una célula de carga dañada",
+      "level": 2,
+      "paragraphs": [
+        "Realiza esta prueba sencilla de diagnóstico: retira cualquier recipiente plástico, cierra el cortavientos y coloca una pesa metálica de 10 g en el centro del platillo. Si la lectura se clava en 10,000 g sin oscilar, la célula de carga está sana y el problema era 100 % estática del recipiente o del polvo.",
+        "Si incluso con la pesa metálica y el cortavientos cerrado la cifra sube o baja de forma errática sin parar, revisa las pilas o repite la calibración tras 15 minutos de calentamiento."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué al quitar una barquilla de plástico la pantalla no vuelve a 0,000 g?",
+      "answer": "La carga electrostática acumulada en la barquilla puede inducir una carga residual temporal en el platillo o en el aire dentro del cortavientos. Usa recipientes de aluminio o papel encerado glassine y espera dos segundos antes de pulsar TARE."
+    },
+    {
+      "question": "¿Sirve limpiar el platillo con alcohol isopropílico para quitar la estática?",
+      "answer": "El alcohol limpia grasas, pero al evaporarse rápido seca aún más la superficie y puede aumentar la estática en piezas plásticas. Para descargar plásticos es más efectivo un paño ligeramente humedecido en agua o una lámina antiestática."
+    },
+    {
+      "question": "¿Las balanzas de 0,01 g también sufren este problema?",
+      "answer": "Casi nunca de forma visible, porque 10 mg (0,01 g) requieren una carga electrostática muy intensa para mover el último dígito. Es un fenómeno típico de balanzas de 0,001 g y 0,0001 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

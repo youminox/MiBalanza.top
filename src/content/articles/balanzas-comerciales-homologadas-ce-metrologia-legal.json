@@ -1,0 +1,264 @@
+{
+  "id": 211,
+  "slug": "balanzas-comerciales-homologadas-ce-metrologia-legal",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Balanzas Comerciales Homologadas CE (Metrología Legal)",
+  "metaDescription": "Selección de balanzas verificadas Clase III con Marcado CE + M para cumplir con la inspección de consumo en fruterías, panaderías y mercados.",
+  "primaryKeyword": "balanzas comerciales homologadas ce",
+  "secondaryKeywords": [
+    "bascula verificada venta al publico",
+    "comprar balanza homologada m verde",
+    "balanza legal fruteria españa"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada CE",
+    "Baxtran PTI Ticket Homologada",
+    "Epelsa Serie K",
+    "Kern RPB Homologada"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Legal Clase III (UE)",
+    "maxCapacity": "15 kg – 30 kg",
+    "division": "5 g / 10 g (e = d)",
+    "calibrationOrLegal": "Marcado CE + M (Directiva 2014/31/UE)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1547,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para vender al peso directamente al público en España y la Unión Europea, la ley exige una balanza verificada Clase III con el marcado CE + la letra 'M' en un recuadro junto al año de verificación (Directiva 2014/31/UE). Para mostradores sencillos sin ticket destaca la Baxtran BFN Homologada CE; si necesitas emitir ticket en tienda la Baxtran PTI Ticket es la referencia económica; en carnicerías de alto volumen sobresale la Epelsa Serie K, y en conexión TPV la Kern RPB.",
+  "comparisonTable": {
+    "caption": "Comparativa de balanzas comerciales homologadas CE-M para venta al público",
+    "headers": [
+      "Modelo Homologado",
+      "Capacidad y División (e)",
+      "Impresora / TPV",
+      "Formato",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Baxtran BFN Homologada CE",
+        "15 / 30 kg (5 / 10 g)",
+        "Sin impresora",
+        "Sin torre o con columna",
+        "Fruterías, mercadillos y tiendas de barrio"
+      ],
+      [
+        "Baxtran PTI Ticket Homologada",
+        "15 / 30 kg (5 / 10 g)",
+        "Impresora térmica de tickets",
+        "Sobremesa o con torre",
+        "Panaderías, charcuterías y comercios con ticket"
+      ],
+      [
+        "Epelsa Serie K",
+        "15 / 30 kg (multirango 5/10 g)",
+        "Ticket / Etiqueta / Ethernet según ver.",
+        "Profesional con columna",
+        "Supermercados, carnicerías y pescaderías"
+      ],
+      [
+        "Kern RPB Homologada",
+        "6 / 15 / 30 kg (2 / 5 / 10 g)",
+        "RS-232 / USB opcional",
+        "Compacta peso-precio",
+        "Comercios integrados con TPV o farmacias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baxtran BFN Homologada CE",
+      "badge": "Mejor Calidad-Precio CE-M",
+      "bestFor": "Fruterías, tiendas a granel, herbolarios y mercados ambulantes que no requieren ticket impreso",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g (15 kg) / 10 g (30 kg)",
+      "platformSize": "23 × 30 cm (acero inoxidable)",
+      "powerOrConnectivity": "Batería interna recargable + Alimentador AC",
+      "priceRange": "130–185 €/$",
+      "keySpecs": [
+        "Verificación metrológica CE-M Clase III incluida de fábrica",
+        "Doble display LCD retroiluminado (comprador y vendedor)",
+        "Teclado de membrana resistente a salpicaduras con PLU directos",
+        "Batería interna de larga duración para puestos sin enchufe"
+      ],
+      "pros": [
+        "Precio muy accesible para ser un instrumento legal verificado con precinto",
+        "Disponible en versión plana (sin torre) y versión con columna alta",
+        "Cumple con las inspecciones de Consumo e Industria en España"
+      ],
+      "cons": [
+        "Carcasa exterior en plástico ABS (no acero inoxidable integral)",
+        "No imprime tickets ni etiquetas adhesivas"
+      ],
+      "analysis": "La Baxtran BFN es la puerta de entrada legal más vendida para pequeños comercios en España. Mucha gente cae en la trampa de comprar una báscula genérica de 40 euros en Amazon que solo lleva el marcado CE de seguridad eléctrica, exponiéndose a multas graves en una inspección de metrología legal. La Baxtran BFN llega con su verificación metrológica CE-M de primera puesta en marcha realizada, precinto físico y certificado de conformidad. Su plato de acero inoxidable de 23 × 30 cm, su doble pantalla para operador y cliente y su batería recargable la hacen perfecta para fruterías, mercadillos y tiendas de frutos secos.",
+      "queryES": "Baxtran BFN bascula comercial homologada CE-M",
+      "queryUS": "Baxtran BFN legal for trade scale"
+    },
+    {
+      "name": "Baxtran PTI Ticket Homologada",
+      "badge": "Con Impresora de Tickets",
+      "bestFor": "Charcuterías, panaderías y tiendas de alimentación que entregan comprobante de compra",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "23 × 30 cm (aprox.)",
+      "powerOrConnectivity": "Batería recargable + Red AC · Impresora térmica integrada",
+      "priceRange": "280–360 €/$",
+      "keySpecs": [
+        "Homologación CE-M Clase III lista para venta al público",
+        "Impresora térmica rápida de tickets (papel 57 mm) integrada",
+        "Cabecera de ticket programable (CIF, nombre de tienda, dirección)",
+        "Gestión de múltiples vendedores y totales diarios"
+      ],
+      "pros": [
+        "Permite emitir ticket detallado con peso, precio/kg e importe sin TPV externo",
+        "Muy económica frente a balanzas etiquetadoras de gama alta"
+      ],
+      "cons": [
+        "Imprime en papel de ticket continuo, no etiquetas autoadhesivas",
+        "Programación inicial de textos desde el teclado algo lenta sin software PC"
+      ],
+      "analysis": "Cuando tu negocio necesita entregar ticket al cliente con el desglose de productos pesados (por ejemplo, una charcutería o pollería sin caja TPV táctil), la Baxtran PTI Ticket homologada resuelve ambas necesidades en un solo equipo legal. Permite trabajar con varios dependientes en paralelo, acumular líneas en un mismo ticket y sacar cierres de caja al final del día.",
+      "queryES": "Baxtran PTI bascula ticket homologada CE",
+      "queryUS": "Baxtran PTI ticket printing commercial scale"
+    },
+    {
+      "name": "Epelsa Serie K",
+      "badge": "Estándar Supermercados",
+      "bestFor": "Carnicerías, pescaderías y tiendas con alto volumen de clientes",
+      "capacityMax": "15 / 30 kg (multirango 6/15 kg o 15/30 kg)",
+      "precisionDivision": "2/5 g o 5/10 g",
+      "platformSize": "36 × 26 cm (acero inoxidable amplio)",
+      "powerOrConnectivity": "Red AC (batería opcional según versión) · Ethernet / RS-232",
+      "priceRange": "450–850 €/$",
+      "keySpecs": [
+        "Fabricación española reconocida en grandes cadenas de alimentación",
+        "Teclado de gran durabilidad con decenas de PLU directos",
+        "Versiones disponibles con ticket, etiqueta adhesiva y conexión Ethernet",
+        "Verificación metrológica oficial CE-M"
+      ],
+      "pros": [
+        "Fiabilidad mecánica extrema para miles de pesajes diarios",
+        "Amplia red de servicio técnico oficial en toda España para reverificaciones"
+      ],
+      "cons": [
+        "Inversión notablemente superior a Baxtran de entrada"
+      ],
+      "analysis": "Epelsa es sinónimo de mostrador profesional en España. La Serie K ofrece un plato más ancho, displays gráficos retroiluminados de altísima visibilidad y teclados preparados para el ritmo frenético de una pescadería o carnicería de mercado municipal. Además, contar con servicio técnico oficial cercano facilita las verificaciones periódicas obligatorias.",
+      "queryES": "Epelsa Serie K bascula comercial homologada",
+      "queryUS": "Epelsa commercial legal scale"
+    },
+    {
+      "name": "Kern RPB Homologada",
+      "badge": "Precisión Alemana + TPV",
+      "bestFor": "Tiendas conectadas a TPV, herbolarios y comercios que buscan 2 g de división",
+      "capacityMax": "6 / 15 / 30 kg",
+      "precisionDivision": "2 g / 5 g / 10 g",
+      "platformSize": "20,4 × 26,3 cm",
+      "powerOrConnectivity": "Adaptador AC + Batería opcional · RS-232",
+      "priceRange": "220–320 €/$",
+      "keySpecs": [
+        "Marca alemana Kern con verificación CE-M de fábrica",
+        "Modelo de 6 kg con división fina de 2 gramos para productos caros",
+        "Tres pantallas retroiluminadas (peso, precio unitario, total)",
+        "Interfaz de datos opcional para conexión TPV"
+      ],
+      "pros": [
+        "Opción de 6 kg × 2 g ideal para té, café, especias o bombones a granel",
+        "Calidad de fabricación alemana muy estable"
+      ],
+      "cons": [
+        "Plataforma algo más compacta que Epelsa"
+      ],
+      "analysis": "La Kern RPB homologada es la mejor alternativa si vendes productos de precio elevado por kilo (como té a granel, especias selectas o bombones) donde una división de 5 o 10 gramos resulta demasiado gruesa. Su versión verificada de 6 kg ofrece saltos legales de 2 gramos con todo el respaldo metrológico de Kern & Sohn.",
+      "queryES": "Kern RPB bascula comercial homologada",
+      "queryUS": "Kern RPB legal for trade scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ce-electrico-vs-ce-m-metrologico",
+      "heading": "El error más caro: confundir el 'CE' eléctrico con el 'CE + M' metrológico",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las básculas chinas de 35 euros que aparecen en Amazon llevan impreso el logotipo 'CE'. Sin embargo, ese marcado básico únicamente certifica que el cargador o la electrónica cumplen normas de seguridad eléctrica y compatibilidad electromagnética; NO autoriza a utilizar la báscula para vender productos al peso.",
+        "Para que una balanza sea legal en transacciones comerciales en España y la Unión Europea (Directiva 2014/31/UE sobre instrumentos de pesaje de funcionamiento no automático), debe llevar junto al marcado CE un rectángulo con la letra 'M' mayúscula y los dos últimos dígitos del año de verificación (por ejemplo, CE M26), además del número del organismo notificado y un precinto físico inviolable."
+      ],
+      "bullets": [
+        "CE solo: ilegal para venta al público (solo válido para uso interno de cocina o almacén).",
+        "CE + M + año + precinto: obligatorio para fruterías, carnicerías, mercados y tiendas a granel.",
+        "Multas por usar báscula no homologada: pueden superar los 600–3.000 € en inspecciones de Consumo."
+      ]
+    },
+    {
+      "id": "que-significa-clase-iii-y-multirango",
+      "heading": "Qué significa Clase III y cómo elegir entre 15 kg (5 g) y 30 kg (10 g)",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas comerciales de tienda pertenecen a la Clase III (precisión media). La normativa obliga a que tengan al menos 3.000 divisiones verificadas ('e'). Por eso una balanza homologada de 15 kg tiene una división legal de 5 gramos (15.000 g ÷ 3.000 = 5 g) y una de 30 kg tiene una división de 10 gramos.",
+        "Algunos modelos avanzados como Epelsa o Baxtran ofrecen formato multirango: trabajan en pasos de 2 g hasta 6 kg y pasan automáticamente a 5 g entre 6 y 15 kg, combinando finura en pesos pequeños con capacidad para cajas."
+      ]
+    },
+    {
+      "id": "verificacion-periodica-y-mantenimiento-legal",
+      "heading": "Verificación periódica obligatoria tras la compra",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una balanza homologada CE-M cubre la puesta en servicio inicial. Posteriormente, según la normativa española (Orden ICT/155/2020), los instrumentos en servicio deben someterse a verificación periódica cada dos años a través de un Organismo Autorizado de Verificación Metrológica (OAVM) de tu comunidad autónoma, así como verificación tras cualquier reparación que rompa el precinto."
+      ],
+      "callout": {
+        "label": "Importante antes de Comprar",
+        "text": "Si compras una balanza homologada por internet, asegúrate de que el vendedor incluye el Certificado de Conformidad CE-M y realiza la declaración de primera puesta en marcha con el año en curso antes de enviártela."
+      }
+    },
+    {
+      "id": "documentacion-obligatoria-en-inspeccion-consumo",
+      "heading": "Documentación que te pedirá una inspección de Consumo o Metrología",
+      "level": 2,
+      "paragraphs": [
+        "Tener la pegatina verde con la letra M en el lateral de la balanza es solo la mitad del cumplimiento legal. Durante una inspección rutinaria en fruterías, carnicerías o tiendas a granel, el inspector suele solicitar la Declaración de Conformidad UE emitida por el fabricante y comprobar que los precintos físicos o electrónicos de calibración no hayan sido manipulados.",
+        "Guarda siempre una copia impresa o en PDF de esa declaración junto a la factura de compra y el último certificado de verificación periódica."
+      ],
+      "callout": {
+        "label": "Multa Evitable",
+        "text": "Comprar una balanza barata sin CE-M y pensar en homologarla después es inviable: los laboratorios metrológicos solo verifican modelos que ya cuentan con aprobación de tipo de fábrica."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu balanza homologada CE-M según tu tienda",
+    "paragraphs": [
+      "Si solo necesitas pesar y mostrar el importe en pantalla (frutería pequeña, puesto de mercado), la Baxtran BFN homologada es la solución más económica y legal. Si entregas ticket de papel al cliente, sube a la Baxtran PTI Ticket. Para productos de alto valor por kilo, elige la Kern RPB de 6 kg × 2 g, y para alto volumen en carnicería o supermercado, apuesta por Epelsa Serie K."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una báscula no homologada si solo vendo paquetes cerrados a precio fijo?",
+      "answer": "Si pesas internamente en la trastienda para controlar raciones o envíos de paquetería que no se facturan por kilo al cliente final, puedes usar una báscula sin CE-M. En cuanto el precio que paga el cliente dependa del peso medido, la homologación CE-M es obligatoria."
+    },
+    {
+      "question": "¿Qué ocurre si rompo el precinto de plástico o plomo de la balanza?",
+      "answer": "La balanza pierde automáticamente su validez legal ante cualquier inspección y queda prohibida para la venta al público hasta que un reparador autorizado la ajuste y un organismo metrológico vuelva a precintarla."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre una balanza con torre y sin torre?",
+      "answer": "Ambas tienen exactamente el mismo peso legal y pantallas para operador y cliente. La versión con torre eleva el visor del cliente por encima de cajas o mostradores bajos; la versión sin torre es más compacta y fácil de transportar en mercadillos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

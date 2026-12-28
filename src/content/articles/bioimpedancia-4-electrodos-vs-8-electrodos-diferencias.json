@@ -1,0 +1,230 @@
+{
+  "id": 80,
+  "slug": "bioimpedancia-4-electrodos-vs-8-electrodos-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Bioimpedancia de 4 Electrodos vs 8 Electrodos: Diferencia Real",
+  "metaDescription": "Analizamos qué mide la corriente pies-pies frente al circuito completo pies-manos y cuánta precisión extra aporta el manillar en personas con distinto reparto corporal.",
+  "primaryKeyword": "diferencia entre bascula 4 electrodos y 8 electrodos",
+  "secondaryKeywords": [
+    "diferencia entre bascula 4 electrodos y 8 electrodos",
+    "diferencia entre bascula 4 electrodos y 8 electrodos guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Renpho MorphoScan",
+    "Tanita BC-545N"
+  ],
+  "scaleSpecBadge": {
+    "category": "Guía Técnica · Bioimpedancia Eléctrica (BIA)",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Circuito pies-pies (4) vs Segmentado pies-manos (8)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1287,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula de 4 electrodos (solo pies) envía una corriente eléctrica débil de una pierna a la otra y estima el resto del cuerpo mediante fórmulas estadísticas, ignorando lo que ocurre en brazos y abdomen. En cambio, una báscula de 8 electrodos (pies y manillar de manos) mide directamente el tronco y las extremidades superiores, eliminando sesgos graves en personas con distinta proporción corporal o entrenamiento específico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre básculas de bioimpedancia de 4 y 8 electrodos",
+    "headers": [
+      "Parámetro técnico",
+      "4 Electrodos (Solo pies)",
+      "8 Electrodos (Pies + Manillar)"
+    ],
+    "rows": [
+      [
+        "Recorrido de la corriente",
+        "Arco inferior (pie izquierdo -> pelvis -> pie derecho)",
+        "Circuito completo (manos, brazos, tronco y piernas)"
+      ],
+      [
+        "Medición del tren superior",
+        "No la mide; la extrapola por edad, sexo y altura",
+        "Sí, mide directamente brazos y tronco"
+      ],
+      [
+        "Desglose segmentado",
+        "Imposible (solo porcentaje global)",
+        "Sí en modelos segmentados (5 zonas independientes)"
+      ],
+      [
+        "Tiempo de medición",
+        "Muy rápido (3–5 segundos)",
+        "Algo más lento (12–20 segundos sujetando mango)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "20 – 90 €/$",
+        "85 – 220 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renpho MorphoScan",
+      "badge": "8 Electrodos con App",
+      "bestFor": "Usuarios de gimnasio y deportistas que quieren análisis segmentado y móvil",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "34 × 32 cm",
+      "powerOrConnectivity": "Bluetooth + USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "8 electrodos con doble frecuencia (20/100 kHz)",
+        "Desglose muscular y graso por brazo, pierna y tronco en la app",
+        "División de 50 g"
+      ],
+      "pros": [
+        "Elimina el sesgo de piernas con un presupuesto accesible",
+        "Sincronización automática y batería USB-C"
+      ],
+      "cons": [
+        "Requiere sacar el manillar 15 segundos en cada pesada"
+      ],
+      "analysis": "Para quienes entrenan fuerza o tienen grasa localizada en el abdomen pero piernas delgadas, la Renpho MorphoScan aporta la lectura directa del tren superior que le falta a cualquier báscula convencional de 4 electrodos.",
+      "queryES": "Renpho MorphoScan bascula 8 electrodos",
+      "queryUS": "Renpho MorphoScan 8 electrode scale"
+    },
+    {
+      "name": "Tanita BC-545N",
+      "badge": "8 Electrodos Referencia Clínica",
+      "bestFor": "Entrenadores, fisioterapeutas y seguimiento sin app móvil",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 32 cm",
+      "powerOrConnectivity": "4× AA (pantalla integrada en mando)",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "8 electrodos segmentados con pantalla a color en el manillar",
+        "Modo Atleta dedicado",
+        "Memoria interna de 1 año"
+      ],
+      "pros": [
+        "Ecuaciones japonesas muy consistentes sin depender de smartphone"
+      ],
+      "cons": [
+        "Sin Bluetooth y precio cercano al doble que Renpho"
+      ],
+      "analysis": "La Tanita BC-545N es la alternativa clásica si prefieres consultar tus cinco segmentos corporales directamente en el visor del mango con la fiabilidad histórica de Tanita.",
+      "queryES": "Tanita BC-545N analizador corporal",
+      "queryUS": "Tanita BC-545N segmental scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-circuito-pies-vs-manos",
+      "heading": "Física básica: por qué la electricidad busca el camino más corto",
+      "level": 2,
+      "paragraphs": [
+        "La bioimpedancia eléctrica (BIA) funciona midiendo la oposición (impedancia) que ofrecen los tejidos del cuerpo al paso de una microcorriente alterna imperceptible. El tejido muscular contiene mucha agua y electrolitos, por lo que conduce muy bien la electricidad; el tejido adiposo (grasa) es casi anhidro y actúa como un aislante con alta resistencia.",
+        "En una báscula de 4 electrodos (dos para el talón y dos para el metatarso), la corriente entra por un pie, sube por esa pierna hasta la pelvis y baja por la otra pierna. Por pura física eléctrica, la corriente jamás sube hasta el pecho ni los brazos. Por tanto, la báscula deduce tu grasa total asumiendo que tu torso y tus brazos tienen la misma proporción media que las personas de tu edad, sexo y estatura en su base de datos."
+      ],
+      "bullets": [
+        "El músculo es un buen conductor eléctrico (~73 % agua).",
+        "La grasa opone mucha resistencia eléctrica al paso de la corriente."
+      ]
+    },
+    {
+      "id": "el-sesgo-en-morfologias-reales",
+      "heading": "Dónde falla la báscula de 4 electrodos: morfología 'manzana', 'pera' y atletas",
+      "level": 2,
+      "paragraphs": [
+        "Esta limitación física provoca errores sistemáticos en tres perfiles muy frecuentes. El primero es la morfología 'manzana' (piernas relativamente delgadas y acumulación de grasa visceral en el abdomen): una báscula de 4 electrodos ve unas piernas con poca grasa y subestima peligrosamente el porcentaje graso total.",
+        "El segundo caso es el opuesto: personas con morfología 'pera' o ciclistas con piernas muy desarrolladas y torso fino, donde el sistema de pies puede sobreestimar la grasa del tren superior. El tercer caso son quienes entrenan hipertrofia de torso o natación, ya que el crecimiento muscular en espalda y brazos es completamente invisible para los electrodos del suelo."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Ni las básculas de 4 ni las de 8 electrodos deben usarse si llevas un marcapasos u otro implante electrónico médico activo, ya que emiten microcorrientes alternas a través del organismo."
+      }
+    },
+    {
+      "id": "como-segmentan-las-de-8-electrodos",
+      "heading": "Cómo logra medir por separado cada extremidad una báscula de 8 electrodos",
+      "level": 2,
+      "paragraphs": [
+        "Al añadir cuatro electrodos en las manos (dos en las palmas y dos en los pulgares), la báscula dispone de ocho puntos de inyección y lectura de voltaje. Mediante conmutación electrónica interna, el aparato realiza cinco mediciones secuenciales en pocos segundos.",
+        "Por ejemplo, para medir únicamente el brazo derecho, inyecta corriente entre la mano derecha y el pie derecho, y mide la caída de tensión entre la mano derecha y la mano izquierda (que actúa como referencia de voltaje en el hombro). Repitiendo esta matriz tetrapolar entre las cuatro extremidades, aísla la impedancia real de cada brazo, cada pierna y el cilindro del tronco."
+      ],
+      "table": {
+        "caption": "Matriz de medición aproximada en sistemas segmentados de 8 electrodos",
+        "headers": [
+          "Segmento analizado",
+          "Circuito de medición",
+          "Ventaja frente a 4 electrodos"
+        ],
+        "rows": [
+          [
+            "Brazo izquierdo / derecho",
+            "Mano correspondiente + referencia mano opuesta",
+            "Mide hipertrofia real y asimetrías de brazos"
+          ],
+          [
+            "Pierna izquierda / derecha",
+            "Pie correspondiente + referencia pie opuesto",
+            "Detecta recuperación muscular tras lesión de rodilla"
+          ],
+          [
+            "Tronco (pecho y abdomen)",
+            "Diferencia entre circuito pies-manos y extremidades",
+            "Evalúa grasa central y visceral con mayor rigor"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frecuencia-unica-vs-doble-frecuencia",
+      "heading": "El otro factor oculto: frecuencia única (50 kHz) vs. doble o multifrecuencia",
+      "level": 2,
+      "paragraphs": [
+        "Además del número de electrodos, importa cuántas frecuencias utiliza la báscula. Las básculas económicas de 4 electrodos trabajan a una sola frecuencia (50 kHz). Los modelos avanzados de 8 electrodos (como Tanita BC-545N o Renpho MorphoScan) emplean doble frecuencia (por ejemplo, 20 kHz y 100 kHz).",
+        "Las frecuencias bajas rodean las células (midiendo agua extracelular), mientras que las frecuencias altas penetran las membranas celulares (midiendo agua intracelular). Esto ayuda a distinguir si un aumento de peso de 1 kg se debe a retención de líquidos puntual o a ganancia real de masa muscular."
+      ]
+    },
+    {
+      "id": "cuando-basta-con-4-electrodos",
+      "heading": "Cuándo te basta con 4 electrodos y cuándo dar el salto a 8",
+      "level": 2,
+      "paragraphs": [
+        "No todo el mundo necesita un manillar con cables en el baño. Si tienes una complexión proporcionada, tu objetivo es simplemente controlar el peso general y observar tendencias a largo plazo en 5 segundos cada mañana, una buena báscula Wi-Fi de 4 electrodos (como Eufy P3, Withings o Xiaomi S400) es más rápida y cómoda.",
+        "En cambio, si entrenas fuerza en serio, estás en proceso de recomposición corporal, presentas grasa abdominal localizada o necesitas vigilar asimetrías musculares tras una lesión, dar el salto a 8 electrodos segmentados aporta un nivel de información que los 4 electrodos no pueden ofrecer."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir entre 4 y 8 electrodos",
+    "paragraphs": [
+      "Elige 4 electrodos si priorizas velocidad de uso (subir y bajar en 3 segundos), estética minimalista en el baño y sincronización Wi-Fi automática sin cables.",
+      "Elige 8 electrodos segmentados (como Renpho MorphoScan con app o Tanita BC-545N sin app) si te importa medir directamente el tren superior y el tronco, o si tu morfología física no encaja en el promedio estadístico estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una báscula de 8 electrodos es igual de exacta que una prueba DEXA?",
+      "answer": "No. La densitometría DEXA es el estándar médico de referencia. Una báscula de 8 electrodos de consumo sigue teniendo un margen de error de 2 a 3 % frente a DEXA, pero reduce enormemente los errores de extrapolación respecto a las básculas de 4 electrodos."
+    },
+    {
+      "question": "¿Por qué cambia tanto el porcentaje de grasa entre la mañana y la noche en ambas básculas?",
+      "answer": "Porque la bioimpedancia depende del nivel de hidratación y de los alimentos en el estómago. Por la noche estás más deshidratado o con distinta distribución de líquidos en las piernas, lo que altera la resistencia eléctrica. Pésate siempre por la mañana en ayunas."
+    },
+    {
+      "question": "¿Todas las básculas con manillar de 8 electrodos muestran brazos y piernas por separado?",
+      "answer": "No todas. Algunos modelos como la Omron BF511 usan 8 electrodos para medir el cuerpo completo con mayor rigor que una de 4, pero solo muestran un porcentaje global. Para ver extremidades por separado necesitas modelos segmentados como Tanita BC-545N o Renpho MorphoScan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

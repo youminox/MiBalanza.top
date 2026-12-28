@@ -1,0 +1,259 @@
+{
+  "id": 4,
+  "slug": "xiaomi-body-composition-scale-s400-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Xiaomi Body Composition Scale S400: Análisis Doble Frecuencia",
+  "metaDescription": "Probamos la Xiaomi S400 de doble frecuencia (50/250 kHz): 25 parámetros corporales, pulso cardíaco estático, pros, contras y comparativa en Amazon.",
+  "primaryKeyword": "xiaomi body composition scale s400 analisis",
+  "secondaryKeywords": [
+    "xiaomi s400 doble frecuencia",
+    "bascula xiaomi s400 opiniones",
+    "xiaomi s400 mi home app"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Renpho Elis 1 (ES-CS20M)",
+    "Huawei Scale 3"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula BIA Doble Frecuencia",
+    "maxCapacity": "150 kg",
+    "division": "100 g",
+    "calibrationOrLegal": "BIA Dual 50 kHz / 250 kHz"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1588,
+  "requiresImage": true,
+  "image": "/images/articles/xiaomi-body-composition-scale-s400-analisis.webp",
+  "imageAlt": "Báscula inteligente Xiaomi Body Composition Scale S400 de cristal templado blanco con electrodos circulares sobre suelo beige",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Xiaomi Body Composition Scale S400 democratiza la bioimpedancia de doble frecuencia (50 kHz y 250 kHz) en la gama económica, logrando estimaciones de grasa y agua corporal más consistentes que las básculas básicas de frecuencia única. Suma medición de frecuencia cardíaca estática y 25 indicadores en la app Xiaomi Home, aunque su límite de 150 kg, su división de 100 g y la ausencia de Wi-Fi la dejan un paso por detrás de modelos deportivos dedicados.",
+  "comparisonTable": {
+    "caption": "Xiaomi Body Composition Scale S400 frente a sus competidoras directas",
+    "headers": [
+      "Modelo",
+      "Frecuencia BIA",
+      "Conectividad",
+      "División",
+      "Capacidad máx."
+    ],
+    "rows": [
+      [
+        "Xiaomi Body Composition Scale S400",
+        "Doble (50 / 250 kHz)",
+        "Bluetooth 5.0 (Mi Home)",
+        "100 g",
+        "150 kg"
+      ],
+      [
+        "Renpho Elis 1 (ES-CS20M)",
+        "Simple (50 kHz)",
+        "Bluetooth (Renpho Health)",
+        "50 g",
+        "180 kg"
+      ],
+      [
+        "Huawei Scale 3",
+        "Simple (50 kHz)",
+        "Wi-Fi + Bluetooth",
+        "100 g",
+        "150 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios del ecosistema Xiaomi que buscan mayor rigor en bioimpedancia por menos de 40 €/$",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Bioimpedancia eléctrica de doble frecuencia (50 kHz + 250 kHz)",
+        "25 indicadores de composición corporal en Xiaomi Home",
+        "Medición de frecuencia cardíaca estática en pantalla",
+        "Modos de pesaje para objetos pequeños (desde 0,1 kg) y bebés"
+      ],
+      "pros": [
+        "Doble frecuencia BIA real, muy poco habitual en este rango de precio",
+        "Diseño minimalista en blanco puro con electrodos discretos y superficie de 30 × 30 cm",
+        "Mide objetos pequeños desde 100 gramos y pulsaciones en reposo"
+      ],
+      "cons": [
+        "Capacidad máxima limitada a 150 kg y resolución de 100 g",
+        "Sin Wi-Fi integrado: depende del Bluetooth y de la app Xiaomi Home"
+      ],
+      "analysis": "Con la S400, Xiaomi corrige una de las carencias históricas de las básculas baratas: la dependencia de una única onda de 50 kHz. Al alternar señales de baja frecuencia (50 kHz, que recorren el líquido extracelular) y alta frecuencia (250 kHz, capaces de atravesar las membranas celulares para evaluar el fluido intracelular), la S400 reduce el ruido estadístico provocado por una cena salada o un día de menor hidratación. En uso cotidiano, la plataforma de 30 × 30 cm resulta más cómoda que los modelos compactos de 28 cm y sus electrodos circulares pasan casi inadvertidos en el baño. Su punto más mejorable es que la sincronización recae íntegramente en Bluetooth 5.0 dentro de Xiaomi Home —una app pensada para domótica general más que para salud avanzada— y que su escala de peso salta de 100 en 100 gramos.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Alternativa Más Económica",
+      "bestFor": "Quienes priorizan división de 50 g, hasta 180 kg de carga y app 100% dedicada a salud",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "20–29 €/$",
+      "keySpecs": [
+        "Resolución más fina de 50 gramos",
+        "Capacidad superior de 180 kg",
+        "App Renpho Health especializada con exportación directa",
+        "4 electrodos de acero inoxidable"
+      ],
+      "pros": [
+        "Más barata y con mayor margen de carga (180 kg)",
+        "Aplicación más ágil y clara para revisar gráficas de peso"
+      ],
+      "cons": [
+        "Bioimpedancia monofrecuencia menos robusta ante cambios de hidratación",
+        "Plataforma más estrecha de 28 × 28 cm"
+      ],
+      "analysis": "Si no te obsesiona el análisis de agua intracelular y prefieres una báscula que marque saltos de 50 gramos con una aplicación dedicada exclusivamente a bienestar, la Renpho Elis 1 sigue siendo una compra más económica y con mayor límite de peso.",
+      "queryES": "Renpho Elis 1 ES-CS20M bascula",
+      "queryUS": "Renpho Elis 1 ES-CS20M smart scale"
+    },
+    {
+      "name": "Huawei Scale 3",
+      "badge": "Alternativa con Wi-Fi",
+      "bestFor": "Usuarios que quieren subir los datos por Wi-Fi sin llevar el teléfono al baño",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Wi-Fi 2,4 GHz + Bluetooth · 4× AAA",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Doble conectividad Wi-Fi y Bluetooth",
+        "Algoritmo HUAWEI TruFit de composición corporal",
+        "Detección inteligente de usuario sin abrir la app",
+        "Medición de frecuencia cardíaca en reposo"
+      ],
+      "pros": [
+        "Sincronización automática vía Wi-Fi tras cada pesaje",
+        "App Huawei Health muy completa en métricas deportivas"
+      ],
+      "cons": [
+        "La instalación de Huawei Health en Android fuera de su tienda requiere pasos extra",
+        "Solo 1 frecuencia BIA (50 kHz)"
+      ],
+      "analysis": "La Huawei Scale 3 compite directamente por diseño y rango de 150 kg con la Xiaomi S400. Pierde la doble frecuencia BIA, pero gana conectividad Wi-Fi real para olvidarte del móvil en el baño, algo muy valorado en hogares con varios miembros.",
+      "queryES": "Huawei Scale 3 bascula inteligente",
+      "queryUS": "Huawei Scale 3 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-doble-frecuencia-s400",
+      "heading": "Por qué importa la doble frecuencia (50 kHz y 250 kHz) en la Xiaomi S400",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las básculas inteligentes por debajo de los 50 euros utilizan bioimpedancia monofrecuencia a 50 kHz. A esa frecuencia, la corriente eléctrica circula fundamentalmente por el espacio extracelular y apenas penetra la membrana de las células musculares, obligando al software a estimar la masa magra mediante fórmulas estadísticas.",
+        "La Xiaomi Body Composition Scale S400 introduce un generador de doble frecuencia (50 kHz y 250 kHz). Al combinar la impedancia de baja frecuencia con la de alta frecuencia, el sistema distingue mejor entre agua extracelular e intracelular, acercando la consistencia de sus cálculos de grasa corporal y músculo esquelético a los equipos semiprofesionales."
+      ],
+      "callout": {
+        "label": "Nota Metrológica",
+        "text": "Aunque la S400 emplea doble frecuencia, sigue siendo una báscula de 4 electrodos podales (solo mide de pie a pie). El tren superior se sigue estimando por modelo matemático, por lo que no equivale a una Tanita o InBody de 8 electrodos con manerales."
+      }
+    },
+    {
+      "id": "diseno-electrodos-y-precision-peso",
+      "heading": "Diseño, plataforma de 30 × 30 cm y precisión real de pesaje",
+      "level": 2,
+      "paragraphs": [
+        "Estéticamente, la S400 abandona los antiguos botones circulares metálicos de la Mi Body Composition Scale 2 para adoptar electrodos planos mucho más discretos sobre un cristal templado blanco de 30 × 30 cm. Sus patas antideslizantes de gran diámetro estabilizan bien el conjunto sobre gres o tarima.",
+        "En pruebas de pesaje puro, su sensor de galga extensiométrica ofrece una división de 100 gramos (0,1 kg) entre 5 y 150 kg, y cuenta con un modo de baja carga capaz de pesar objetos desde 0,1 kg hasta 5 kg en escalones de 50 gramos. El primer pesaje tras mover la báscula requiere igualmente el clásico paso previo de ajuste a cero."
+      ],
+      "table": {
+        "caption": "Especificaciones de precisión y rangos de la Xiaomi S400",
+        "headers": [
+          "Rango de carga",
+          "División (d)",
+          "Tolerancia típica esperada"
+        ],
+        "rows": [
+          [
+            "0,1 kg – 5 kg (objetos)",
+            "50 g",
+            "±100 g"
+          ],
+          [
+            "5 kg – 50 kg",
+            "100 g",
+            "±200 g"
+          ],
+          [
+            "50 kg – 100 kg",
+            "100 g",
+            "±300 g"
+          ],
+          [
+            "100 kg – 150 kg",
+            "100 g",
+            "±400 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pulso-cardiaco-y-25-metricas",
+      "heading": "Medición de frecuencia cardíaca estática y las 25 métricas corporales",
+      "level": 2,
+      "paragraphs": [
+        "Una función heredada de gamas superiores es el sensor de frecuencia cardíaca estática. Si permaneces quieto unos segundos tras fijar el peso, la pantalla muestra tus latidos por minuto (lpm). No sustituye a un pulsómetro de pecho ni a un reloj deportivo durante el ejercicio, pero permite detectar si tu pulso en reposo matutino sube de forma inusual por falta de descanso o estrés.",
+        "Respecto a las 25 métricas corporales (IMC, grasa corporal, masa muscular, agua, proteínas, masa ósea, grasa visceral, tasa metabólica basal, relación cintura-cadera estimada, etc.), conviene centrarse en cuatro: peso, porcentaje de grasa, masa muscular y grasa visceral. El resto son derivaciones matemáticas que aportan poco valor adicional al seguimiento semanal."
+      ],
+      "bullets": [
+        "Tiempo total de medición completa (peso + BIA dual + pulso): entre 8 y 12 segundos descalzo.",
+        "Almacenamiento offline de hasta 36 registros para sincronizar después.",
+        "Compatible con hasta 36 perfiles distintos dentro de la cuenta."
+      ]
+    },
+    {
+      "id": "app-xiaomi-home-y-limitaciones",
+      "heading": "Ecosistema Xiaomi Home, conectividad Bluetooth y puntos mejorables",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de generaciones anteriores que usaban Zepp Life (antes Mi Fit), la Xiaomi S400 se gestiona desde la aplicación Xiaomi Home (Mi Home). La ventaja es centralizar la báscula junto a otros dispositivos del hogar; el inconveniente es que su interfaz de salud resulta menos intuitiva y más lenta de abrir que la de Renpho o Withings, además de no incluir Wi-Fi para volcar el pesaje en la nube de forma autónoma.",
+        "Otro detalle a considerar antes de comprar es su tope de 150 kg. Si en casa hay personas que superan los 135–140 kg o entrenan fuerza con peso corporal elevado, es preferible optar por una báscula tarada a 180 kg para trabajar con mayor margen de seguridad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo conviene comprar la Xiaomi Body Composition Scale S400",
+    "paragraphs": [
+      "La Xiaomi S400 es la compra más inteligente si quieres dar el salto a la bioimpedancia de doble frecuencia sin pagar los 90 o 100 euros que cuestan las básculas Wi-Fi de gama alta. Para deportistas recreativos, personas en recomposición corporal o usuarios que ya tienen abierta la app Xiaomi Home en su teléfono, ofrece un nivel de consistencia en grasa y músculo difícil de igualar en la franja de los 30–38 euros o dólares.",
+      "En cambio, te conviene mirar alternativas si buscas alguno de estos tres requisitos: primero, si necesitas capacidad superior a 150 kg o lectura de 50 g en peso corporal, donde la Renpho Elis 1 encaja mejor; segundo, si quieres olvidarte de abrir el móvil en el baño gracias al Wi-Fi automático, terreno donde brillan la Huawei Scale 3 o la Withings Body Smart; y tercero, si utilizas exclusivamente Apple Salud o Garmin Connect y no quieres depender de puentes de software de terceros."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Xiaomi S400 funciona con la app Zepp Life o solo con Xiaomi Home?",
+      "answer": "La Xiaomi Body Composition Scale S400 funciona exclusivamente con la aplicación Xiaomi Home (Mi Home) mediante Bluetooth 5.0. No es compatible con la antigua app Zepp Life (Mi Fit), por lo que deberás vincularla en Xiaomi Home para ver las 25 métricas."
+    },
+    {
+      "question": "¿Qué aporta realmente la doble frecuencia 50/250 kHz frente a una báscula normal?",
+      "answer": "Al medir con dos frecuencias eléctricas distintas, la báscula evalúa tanto el agua fuera de las células como el líquido intracelular. Esto reduce las falsas variaciones de porcentaje de grasa causadas por pequeños cambios de hidratación diaria frente a los modelos monofrecuencia de 50 kHz."
+    },
+    {
+      "question": "¿Trae pilas incluidas y cuánto duran?",
+      "answer": "La S400 utiliza 3 pilas AAA estándar (en la mayoría de distribuciones europeas vienen incluidas, aunque conviene revisar la caja al recibirla). Con un uso diario de una o dos personas, la autonomía media ronda entre 6 y 10 meses dependiendo de si activas siempre la medición de pulso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "withings-body-smart-analisis"
+  ]
+}

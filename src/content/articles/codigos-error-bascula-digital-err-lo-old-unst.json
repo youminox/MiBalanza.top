@@ -1,0 +1,195 @@
+{
+  "id": 39,
+  "slug": "codigos-error-bascula-digital-err-lo-old-unst",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Códigos de Error en Básculas Digitales (Err, Lo, O-Ld, UnSt)",
+  "metaDescription": "Tabla completa para diagnosticar y reparar los códigos Err, Err2, Lo, O-Ld, C y UnSt en básculas de baño, cocina y precisión sin tirarla a la basura.",
+  "primaryKeyword": "que significa err lo o-ld unst en bascula digital",
+  "secondaryKeywords": [
+    "que significa err lo o-ld unst en bascula digital",
+    "que significa err lo o-ld unst en bascula digital guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity Báscula Cocina Acero 5kg",
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Diagnóstico y Reparación",
+    "maxCapacity": "Todas las básculas digitales",
+    "division": "Baño, Cocina y Precisión",
+    "calibrationOrLegal": "Códigos de fallo estándar en galgas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1294,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una báscula digital muestra códigos como Lo, Err, O-Ld o UnSt, rara vez significa que el equipo esté roto de forma irreversible. 'Lo' indica batería baja; 'O-Ld' o 'Err' señalan sobrecarga por encima de su capacidad máxima; 'UnSt' alerta de superficie inestable o vibración; y 'Err2' en básculas de baño suele deberse a pies secos que impiden medir la bioimpedancia. La mayoría se corrige cambiando pilas, nivelando el apoyo o recalibrando.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity Báscula de Cocina Digital 5 kg (Acero Inox)",
+      "badge": "Reemplazo Fiable para Cocina",
+      "bestFor": "Sustituir básculas domésticas con sensor dañado por sobrecarga o humedad",
+      "capacityMax": "5000 g",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Plataforma de acero inoxidable fácil de limpiar",
+        "Aviso claro de batería baja (Lo) y sobrecarga (Err)",
+        "Célula de carga protegida frente a salpicaduras cotidianas"
+      ],
+      "pros": [
+        "Muy económica y con buena estabilidad de cero",
+        "Fácil lectura en pantalla LCD retroiluminada"
+      ],
+      "cons": [
+        "División de 1 g (no apta para café espresso ni joyería)"
+      ],
+      "analysis": "Si tras probar un cambio de pilas y limpieza tu vieja báscula de cocina sigue mostrando 'O-Ld' en vacío porque sufrió un golpe o sobrecarga permanente en la galga extensiométrica, no merece la pena reparar el sensor. Modelos como la Etekcity de acero inoxidable ofrecen recambio inmediato y fiable por menos de 20 euros.",
+      "queryES": "Etekcity bascula cocina acero inoxidable 5kg",
+      "queryUS": "Etekcity food kitchen scale stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-completa-codigos-error-basculas",
+      "heading": "Tabla maestra de códigos de error en básculas de baño, cocina y precisión",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante utiliza abreviaturas ligeramente distintas según el tamaño del display de siete segmentos, casi todas las básculas digitales modernas comparten un lenguaje de diagnóstico común para proteger la célula de carga y avisar al usuario.",
+        "Identificar exactamente qué significa cada sigla evita tirar a la basura básculas perfectamente funcionales que solo necesitaban un reset de pilas o cambiar de ubicación en el suelo."
+      ],
+      "table": {
+        "caption": "Significado y solución rápida de los códigos más habituales en básculas digitales",
+        "headers": [
+          "Código en Pantalla",
+          "Significado Técnico",
+          "Causa Más Frecuente",
+          "Solución Recomendada"
+        ],
+        "rows": [
+          [
+            "Lo / bAtt",
+            "Batería baja (Low Battery)",
+            "Pilas gastadas o voltaje insuficiente",
+            "Sustituir pilas por unas nuevas (alcalinas) o recargar USB"
+          ],
+          [
+            "O-Ld / O_Ld / EEEE",
+            "Sobrecarga (Overload)",
+            "Peso superior al límite o plato atascado",
+            "Retirar el objeto; revisar si hay suciedad bajo el plato"
+          ],
+          [
+            "Err / Er",
+            "Error de lectura o sobrecarga",
+            "Exceso de peso o fallo de arranque en cero",
+            "Encender sin nada encima sobre superficie plana"
+          ],
+          [
+            "UnSt",
+            "Inestabilidad (Unstable)",
+            "Suelo blando, vibración o corriente de aire",
+            "Mover a suelo duro/rígido y cerrar cortavientos"
+          ],
+          [
+            "Err2 / ErrL (Baño)",
+            "Fallo de circuito bioimpedancia",
+            "Pies demasiado secos o calcetines puestos",
+            "Subir descalzo con plantas ligeramente humedecidas"
+          ],
+          [
+            "C / CAL",
+            "Modo de calibración o reinicio",
+            "Pérdida de punto cero tras golpe o cambio pilas",
+            "Dejar estabilizar o completar rutina con pesa patrón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "solucion-error-lo-y-baterias-falsas",
+      "heading": "Código Lo: por qué falla incluso con pilas recién puestas",
+      "level": 2,
+      "paragraphs": [
+        "El aviso 'Lo' indica que la tensión de alimentación ha caído por debajo del umbral mínimo necesario para excitar el puente de Wheatstone de la célula de carga. Cuando la pila está débil, el microprocesador bloquea el pesaje para evitar mostrar cifras falsas.",
+        "Si acabas de cambiar las pilas y sigue saliendo 'Lo', revisa dos detalles: primero, no utilices pilas recargables NiMH de 1.2V en básculas diseñadas para 1.5V (dos pilas recargables suman 2.4V en lugar de 3.0V y disparan la alerta de batería baja); segundo, limpia los contactos metálicos del compartimento si ves polvo blanco o sulfatación."
+      ]
+    },
+    {
+      "id": "solucion-o-ld-sobrecarga-y-sensor-atascado",
+      "heading": "Código O-Ld o EEEE sin peso encima: cómo diagnosticar el sensor",
+      "level": 2,
+      "paragraphs": [
+        "Ver 'O-Ld' (Overload) cuando pones una olla de 7 kg en una báscula de 5 kg es normal. El problema surge cuando la pantalla muestra 'O-Ld' o 'EEEE' nada más encenderla sin tener nada encima. Esto ocurre por dos motivos: o bien algo está rozando físicamente bajo la plataforma de pesaje (una miga, un cable doblado o una pata hundida), o bien la galga extensiométrica sufrió una deformación permanente por un golpe fuerte.",
+        "Para comprobar si es recuperable, retira las pilas durante 5 minutos para descargar los condensadores, da la vuelta a la báscula y sopla o limpia con un pincel las rendijas entre el plato y la carcasa. Si al encenderla de nuevo en una mesa plana vuelve a marcar 'O-Ld' al instante, lamentablemente la célula de carga está dañada mecánicamente."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca apiles objetos pesados encima de tu báscula de cocina o miligramera cuando esté guardada en un cajón. Aunque esté apagada, la presión constante de más del 100 % de su capacidad fatiga el aluminio de la célula de carga y provoca errores permanentes de cero."
+      }
+    },
+    {
+      "id": "solucion-unst-y-errores-bioimpedancia",
+      "heading": "Códigos UnSt y Err2 en básculas de precisión y baño",
+      "level": 2,
+      "paragraphs": [
+        "El código 'UnSt' (Unstable) es habitual en balanzas de precisión de 0.01 g y 0.001 g durante la fase de puesta a cero al encender. Significa que el sensor detecta movimiento continuo y no puede fijar la referencia de 0.000 g. Suele solucionarse apartando la balanza de ventiladores, cerrando la tapa cortavientos y colocándola sobre una mesa firme que no vibre al teclear.",
+        "Por su parte, en básculas inteligentes de baño, códigos como 'Err2' o mostrar el peso normal pero guiones '--' en el porcentaje de grasa corporal indican que la señal eléctrica de bioimpedancia no logra cerrar el circuito entre ambos pies. Asegúrate de subir descalzo, con las plantas limpias y sin crema hidratante ni sequedad extrema, tocando los cuatro electrodos metálicos o la superficie conductora ITO."
+      ]
+    },
+    {
+      "id": "como-hacer-reset-fabrica-bascula",
+      "heading": "Cómo hacer un reinicio limpio en cualquier báscula digital",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una báscula muestra lecturas erráticas o el código 'C' tras moverla de sitio (especialmente las básculas de baño que almacenan el último peso en memoria), un reinicio completo suele devolverla a la normalidad:",
+        "Retira las pilas durante al menos 2 minutos, vuelve a colocarlas sobre una baldosa firme (nunca sobre alfombra), presiona suavemente el centro de la plataforma con un pie hasta que aparezca '0.0' y espera a que se apague sola sin subirte. Esa primera autocalibración de vacío reajusta la tara interna de la plataforma."
+      ],
+      "bullets": [
+        "En básculas de baño, repite el reinicio de vacío cada vez que muevas la báscula de habitación.",
+        "En básculas de bolsillo, si tras el reset sigue desviada, ejecuta la rutina CAL con pesa patrón.",
+        "Si un código de error aparece tras caer líquido dentro de la pantalla, apágala, retira las pilas y déjala secar 48 horas en lugar ventilado antes de volver a encenderla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo intentar reparar y cuándo sustituir la báscula",
+    "paragraphs": [
+      "El 80 % de los avisos 'Lo', 'UnSt', 'C' y 'Err2' se resuelven en dos minutos cambiando a pilas alcalinas nuevas de 1.5V, nivelando las patas sobre un suelo rígido o limpiando los electrodos y ranuras del plato.",
+      "Solo debes plantearte sustituir el equipo cuando aparezca 'O-Ld' o 'EEEE' de forma permanente en vacío tras limpiar y resetear las pilas, o cuando la pantalla muestre segmentos rotos tras una filtración de agua en la placa lógica. En esos casos, el coste de la célula de carga o de la mano de obra supera ampliamente el precio de una báscula nueva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué significa 'Lo' en una báscula digital?",
+      "answer": "'Lo' es la abreviatura de 'Low Battery' (batería baja). Indica que las pilas o la batería interna ya no entregan suficiente voltaje para alimentar el sensor con precisión y deben sustituirse por pilas nuevas de 1.5V o recargarse por USB."
+    },
+    {
+      "question": "¿Por qué mi báscula de baño marca 'C' después de pesarme?",
+      "answer": "La letra 'C' significa 'Calibrate' o reinicio del punto cero. Suele aparecer si te bajas bruscamente, si la báscula está apoyada sobre una superficie irregular o si se ha movido de sitio. Espera a que se apague, colócala en suelo plano y vuelve a encenderla sin peso encima hasta ver 0.0."
+    },
+    {
+      "question": "¿Tiene arreglo una balanza que marca 'O-Ld' sin nada encima?",
+      "answer": "Solo si se debe a suciedad atascada bajo el plato de pesaje o a un fallo temporal que desaparece al quitar las pilas unos minutos. Si tras limpiar y reiniciar sigue marcando 'O-Ld' en vacío, el sensor de galga extensiométrica ha sufrido una deformación irreversible por sobrecarga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

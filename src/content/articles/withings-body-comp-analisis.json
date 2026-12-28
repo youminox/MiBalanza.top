@@ -1,0 +1,227 @@
+{
+  "id": 109,
+  "slug": "withings-body-comp-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Withings Body Comp: Análisis de Edad Vascular y Nervios",
+  "metaDescription": "Análisis completo de la Withings Body Comp: velocidad de onda del pulso, puntuación de salud nerviosa electrodérmica, composición corporal y Wi-Fi.",
+  "primaryKeyword": "withings body comp analisis",
+  "secondaryKeywords": [
+    "withings body comp salud vascular",
+    "bascula withings edad vascular",
+    "withings body comp opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Comp",
+    "Withings Body Smart",
+    "Withings Body Scan"
+  ],
+  "scaleSpecBadge": {
+    "category": "Salud Conectada y Bioimpedancia Avanzada",
+    "maxCapacity": "200 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Wi-Fi + Edad Vascular + Salud Nerviosa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Withings Body Comp (50 g de precisión hasta 200 kg) es la báscula inteligente de gama alta enfocada en biomarcadores cardiovasculares y metabólicos: combina bioimpedancia multifrecuencia (grasa visceral, músculo, agua y hueso), velocidad de onda del pulso (Edad Vascular) y actividad electrodérmica en los pies (Puntuación de Salud Nerviosa). Su sincronización Wi-Fi automática y pantalla a color la sitúan un escalón por encima de las básculas Bluetooth económicas, aunque exige suscripción Withings+ para desbloquear programas avanzados.",
+  "comparisonTable": {
+    "caption": "Gama Withings comparada: Body Comp frente a Body Smart y Body Scan",
+    "headers": [
+      "Modelo",
+      "Precisión / Tope",
+      "Métricas cardiovasculares / nervios",
+      "Bioimpedancia",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Withings Body Comp",
+        "50 g / 200 kg",
+        "Edad Vascular + Salud Nerviosa",
+        "Multifrecuencia (4 electrodos)",
+        "180–210 €/$"
+      ],
+      [
+        "Withings Body Smart",
+        "50 g / 200 kg",
+        "Frecuencia cardíaca de pie (sin EDA)",
+        "Multifrecuencia (4 electrodos)",
+        "90–100 €/$"
+      ],
+      [
+        "Withings Body Scan",
+        "50 g / 200 kg",
+        "ECG 6 derivaciones + Edad Vascular + Nervios",
+        "Segmental (manillar retráctil)",
+        "380–400 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Comp Báscula Inteligente Wi-Fi",
+      "badge": "Protagonista · Salud Vascular",
+      "bestFor": "Usuarios centrados en prevención cardiovascular, seguimiento metabólico de largo plazo y ecosistema Apple/Google",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm (cristal ITO sin electrodos metálicos visibles)",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× pilas AAA (15 meses autonomía)",
+      "priceRange": "180–210 €/$",
+      "keySpecs": [
+        "Velocidad de Onda del Pulso (PWV) y cálculo de Edad Vascular",
+        "Puntuación de Salud Nerviosa mediante respuesta electrodérmica plantar",
+        "Bioimpedancia multifrecuencia con grasa visceral, masa muscular y masa ósea",
+        "Pantalla LCD a color de alta resolución con previsión meteorológica y tendencia"
+      ],
+      "pros": [
+        "Sincronización Wi-Fi transparente sin necesidad de llevar el móvil al baño",
+        "Superficie ITO uniforme muy cómoda y fácil de limpiar",
+        "División de 50 gramos con excelente repetibilidad hasta 200 kg"
+      ],
+      "cons": [
+        "Precio elevado frente a básculas de bioimpedancia convencionales",
+        "Funciones de coaching y métricas guiadas requieren suscripción Withings+"
+      ],
+      "analysis": "La Withings Body Comp ocupa el punto dulce de la gama alta de salud conectada: añade la medición de Edad Vascular (mediante velocidad de onda del pulso) y la puntuación de Salud Nerviosa de las plantas de los pies sin llegar a los casi 400 euros de la Body Scan con manillar. Su plataforma con recubrimiento ITO elimina las placas metálicas frías y la conectividad Wi-Fi hace que pesarse cada mañana sea totalmente automático.",
+      "queryES": "Withings Body Comp bascula inteligente",
+      "queryUS": "Withings Body Comp smart scale"
+    },
+    {
+      "name": "Withings Body Smart",
+      "badge": "Alternativa Calidad-Precio",
+      "bestFor": "Quienes buscan la experiencia Wi-Fi y bioimpedancia multifrecuencia de Withings a mitad de precio",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "90–100 €/$",
+      "keySpecs": [
+        "Misma precisión de 50 g y bioimpedancia multifrecuencia que la Body Comp",
+        "Pantalla a color de alta resolución",
+        "Modo Embarazo, Bebé y Atleta incluidos",
+        "Sincronización automática con Apple Salud, Strava y Garmin"
+      ],
+      "pros": [
+        "Cuesta prácticamente la mitad que la Body Comp",
+        "Mantiene el Wi-Fi automático y la grasa visceral"
+      ],
+      "cons": [
+        "No mide Edad Vascular ni Salud Nerviosa electrodérmica",
+        "Tampoco incluye el cable de carga USB-C de la Body Scan"
+      ],
+      "analysis": "Si no necesitas específicamente el seguimiento de la rigidez arterial (Edad Vascular) ni la puntuación electrodérmica plantar, la Withings Body Smart te ofrece exactamente el mismo chasis, la misma precisión de 50 gramos, el Wi-Fi automático y la bioimpedancia multifrecuencia por unos 100 euros menos.",
+      "queryES": "Withings Body Smart bascula",
+      "queryUS": "Withings Body Smart scale"
+    },
+    {
+      "name": "Withings Body Scan",
+      "badge": "Alternativa Clínica Segmental",
+      "bestFor": "Deportistas avanzados o usuarios que quieren electrocardiograma (ECG) y análisis por extremidades",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "35,7 × 32,5 cm (con manillar retráctil)",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · Batería recargable USB-C",
+      "priceRange": "380–400 €/$",
+      "keySpecs": [
+        "Manillar retráctil con electrodos para bioimpedancia segmental (brazos, piernas y torso)",
+        "Electrocardiograma de 6 derivaciones integrado",
+        "Edad Vascular y Salud Nerviosa incluidas",
+        "Batería recargable por USB-C (hasta 1 año)"
+      ],
+      "pros": [
+        "Análisis segmental mucho más preciso para musculación y asimetrías",
+        "Detección de fibrilación auricular mediante ECG"
+      ],
+      "cons": [
+        "Precio muy alto (casi el doble que la Body Comp)",
+        "Exige sujetar el manillar en cada pesada completa"
+      ],
+      "analysis": "La Body Scan es el buque insignia de Withings para quien busca análisis segmental real con 8 electrodos y ECG de 6 derivaciones. Para el usuario general centrado en salud cardiovascular preventiva, la Body Comp ofrece las dos métricas médicas estrella (vascular y nerviosa) en un formato plano mucho más cómodo.",
+      "queryES": "Withings Body Scan bascula",
+      "queryUS": "Withings Body Scan smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ito-y-pantalla-color",
+      "heading": "Cristal ITO sin electrodos metálicos y pantalla a color Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las básculas económicas con cuatro parches metálicos fríos, la Withings Body Comp emplea una lámina de vidrio templado recubierta de óxido de indio y estaño (ITO) conductor invisible. Eso permite que toda la superficie de 32,5 × 32,5 cm sea uniforme, estética y fácil de limpiar sin juntas donde se acumule suciedad.",
+        "La pantalla LCD a color integrada muestra el peso con 50 gramos de división, la tendencia de los últimos 8 días, el porcentaje de grasa corporal y, si la vinculas por Wi-Fi, hasta la previsión del tiempo local y la calidad del aire para planificar tu entrenamiento."
+      ]
+    },
+    {
+      "id": "edad-vascular-y-salud-nerviosa-como-funcionan",
+      "heading": "Qué miden realmente la Edad Vascular y la Salud Nerviosa",
+      "level": 2,
+      "paragraphs": [
+        "El principal argumento técnico de la Body Comp frente a básculas de 30 euros reside en dos biomarcadores poco comunes en el baño doméstico:",
+        "1. Edad Vascular (Velocidad de Onda del Pulso): la báscula mide el tiempo que tarda la onda de presión sanguínea en viajar desde el latido cardíaco hasta los capilares de los pies. Unas arterias más elásticas transmiten la onda de forma más lenta y saludable, estimando una edad vascular comparable a tu edad cronológica."
+      ],
+      "bullets": [
+        "Puntuación de Salud Nerviosa (EDA): aplica una microcorriente imperceptible para estimular brevemente las glándulas sudoríparas de las plantas de los pies, evaluando la integridad de las fibras nerviosas pequeñas (un indicador temprano relevante en control metabólico y neuropatías).",
+        "Bioimpedancia multifrecuencia: combina frecuencias bajas y altas para distinguir mejor el agua intracelular de la extracelular y estimar grasa visceral, músculo y masa ósea."
+      ]
+    },
+    {
+      "id": "precision-peso-repetibilidad-y-app-withings",
+      "heading": "Precisión de pesaje (50 g), modos especiales y ecosistema Withings",
+      "level": 2,
+      "paragraphs": [
+        "En repetibilidad pura de peso corporal, la Withings Body Comp es excelente: ofrece divisiones de 50 gramos y tecnología Position Control en pantalla (flechas guía en las esquinas para centrar tu peso y evitar errores por inclinación). Reconoce automáticamente hasta 8 usuarios distintos y sube cada medición por Wi-Fi en segundos sin tener que abrir el teléfono.",
+        "Incluye modos específicos para Embarazo (desactiva la bioimpedancia y sigue el rango saludable), Modo Bebé (te pesas con el bebé en brazos y resta tu peso) y Modo Ojos Cerrados (oculta el número en pantalla para quienes prefieren centrarse en la tendencia en la app sin obsesionarse con el dato diario)."
+      ],
+      "callout": {
+        "label": "Nota sobre Withings+",
+        "text": "Todas las mediciones principales (peso, grasa, músculo, Edad Vascular y Salud Nerviosa) se consultan gratis en la app Withings y se sincronizan con Apple Salud o Google Fit. La suscripción opcional Withings+ solo añade planes de hábitos y biblioteca de contenidos."
+      }
+    },
+    {
+      "id": "para-quien-vale-la-pena-y-alternativas",
+      "heading": "Para quién merece la pena pagar el salto a la Body Comp",
+      "level": 2,
+      "paragraphs": [
+        "Pagar alrededor de 190–200 euros por una báscula tiene sentido si valoras la comodidad absoluta del Wi-Fi automático, la durabilidad de un producto con soporte de firmware largo y el seguimiento preventivo de la salud vascular y nerviosa. Si solo quieres controlar tu peso y porcentaje de grasa corporal con la misma app y precisión de 50 g, la Withings Body Smart hace ese trabajo por la mitad de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar la Withings Body Comp",
+    "paragraphs": [
+      "Asegúrate de tener buena cobertura Wi-Fi de 2,4 GHz en tu cuarto de baño para aprovechar la sincronización automática sin depender del móvil. Si el suelo del baño tiene baldosas muy irregulares, utiliza las patas incluidas o colócala sobre una baldosa plana.",
+      "Recuerda que los valores de Edad Vascular y Salud Nerviosa requieren varios días de mediciones consecutivas descalzo (con los pies limpios y ligeramente hidratados) para establecer tu línea base personal en la aplicación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio pagar la suscripción Withings+ para usar la báscula?",
+      "answer": "No. Todas las métricas físicas —peso, composición corporal, frecuencia cardíaca, Edad Vascular y Salud Nerviosa— funcionan y se guardan gratis en la aplicación Withings sin suscripción."
+    },
+    {
+      "question": "¿Se puede usar si llevo marcapasos o estoy embarazada?",
+      "answer": "Las personas con marcapasos u otros implantes electrónicos médicos NO deben usar la bioimpedancia; Withings permite activar el modo solo peso. En embarazo se recomienda activar el 'Modo Embarazo' para desactivar la corriente eléctrica."
+    },
+    {
+      "question": "¿Cuántos usuarios reconoce automáticamente?",
+      "answer": "Reconoce hasta 8 usuarios diferentes de forma automática por su rango de peso e historial. Si dos personas pesan casi igual, muestra ambos nombres en pantalla para elegir inclinándose hacia un lado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

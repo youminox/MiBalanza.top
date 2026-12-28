@@ -1,0 +1,267 @@
+{
+  "id": 97,
+  "slug": "wacaco-exagram-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Wacaco Exagram y Exagram Pro: Análisis Portátil de Viaje",
+  "metaDescription": "Review de la balanza compacta Wacaco Exagram para viajeros y usuarios de Picopresso/AeroPress: precisión de 0.1 g, funda protectora y comparativa con SearchPean.",
+  "primaryKeyword": "wacaco exagram analisis",
+  "secondaryKeywords": [
+    "balanza cafe viaje wacaco exagram pro",
+    "wacaco exagram opiniones",
+    "mini balanza cafe portatil"
+  ],
+  "amazonBrandsModels": [
+    "Wacaco Exagram",
+    "Wacaco Exagram Pro",
+    "SearchPean Tiny 2S"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista Portátil",
+    "maxCapacity": "2 kg",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Temporizador + Funda de viaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Wacaco Exagram (y su versión mejorada Exagram Pro) es la balanza portátil de 0,1 g más práctica para viajar con AeroPress, Picopresso o V60 gracias a su tamaño de bolsillo y su carcasa rígida protectora. La Exagram estándar usa 2 pilas AAA y ofrece lo esencial, mientras que la Exagram Pro añade batería USB-C, modo de ratio automático y medición de flujo (g/s), compitiendo directamente con la SearchPean Tiny 2S.",
+  "comparisonTable": {
+    "caption": "Wacaco Exagram vs Wacaco Exagram Pro vs SearchPean Tiny 2S",
+    "headers": [
+      "Característica",
+      "Wacaco Exagram",
+      "Wacaco Exagram Pro",
+      "SearchPean Tiny 2S"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "2.000 g / 0,1 g",
+        "2.000 g / 0,1 g",
+        "2.000 g / 0,1 g"
+      ],
+      [
+        "Dimensiones",
+        "12,4 × 7,7 × 2,4 cm",
+        "9,3 × 9,0 × 2,1 cm",
+        "9,5 × 9,0 × 1,9 cm"
+      ],
+      [
+        "Alimentación",
+        "2× pilas AAA",
+        "USB-C recargable (700 mAh)",
+        "USB-C recargable (800 mAh)"
+      ],
+      [
+        "Auto-timer y tasa flujo",
+        "Timer manual / sin g/s",
+        "Auto-timer + Ratio + g/s",
+        "Auto-timer (sin g/s)"
+      ],
+      [
+        "Funda rígida de viaje",
+        "Incluida (tapa protectora)",
+        "Estuche rígido incluido",
+        "No incluida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wacaco Exagram",
+      "badge": "Modelo Analizado · Viaje Clásico",
+      "bestFor": "Viajeros con AeroPress o Picopresso que prefieren pilas AAA y funda protectora rígida",
+      "capacityMax": "2 kg",
+      "precisionDivision": "0,1 g",
+      "platformSize": "12,4 × 7,7 cm",
+      "powerOrConnectivity": "2× AAA · Apagado automático",
+      "priceRange": "38–48 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g hasta 2 kg con plato de acero inoxidable",
+        "Almohadilla de silicona térmica removible",
+        "Temporizador integrado junto al display LCD retroiluminado",
+        "Carcasa rígida de transporte que protege la célula de carga en mochilas"
+      ],
+      "pros": [
+        "Estuche protector incluido: evita aplastar el sensor dentro del equipaje",
+        "Funciona con 2 pilas AAA fáciles de conseguir en cualquier aeropuerto o camping",
+        "Formato alargado perfecto para vasos estrechos de Picopresso o AeroPress"
+      ],
+      "cons": [
+        "Sin batería recargable USB-C ni temporizador automático por primera gota",
+        "Algo estrecha (7,7 cm) para jarras Chemex o servidores V60 anchos"
+      ],
+      "analysis": "Llevar una balanza de precisión en una mochila de viaje suele acabar con la célula de carga doblada por la presión del equipaje. Wacaco diseñó la Exagram pensando exactamente en ese problema: su formato de bolsillo viene acompañado de una funda rígida a medida y una almohadilla de silicona que resiste el calor directo. Sus 0,1 g de división y el cronómetro lateral permiten repetir recetas de AeroPress, V60 de 1 taza o Picopresso en cualquier habitación de hotel, aunque su versión básica prescinde de carga USB-C y modos automáticos.",
+      "queryES": "Wacaco Exagram bascula cafe",
+      "queryUS": "Wacaco Exagram coffee scale"
+    },
+    {
+      "name": "Wacaco Exagram Pro",
+      "badge": "Evolución Pro USB-C",
+      "bestFor": "Baristas viajeros y usuarios de espresso que quieren auto-timer, ratio y g/s",
+      "capacityMax": "2 kg",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,3 × 9,0 cm",
+      "powerOrConnectivity": "USB-C recargable · 700 mAh",
+      "priceRange": "55–68 €/$",
+      "keySpecs": [
+        "Formato cuadrado ultra compacto de 9,3 × 9 cm para bandejas espresso",
+        "Modo Espresso automático, Modo Pour-Over (con ratio) y Modo Estándar",
+        "Indicador de tasa de flujo (g/s) en tiempo real",
+        "Estuche rígido de viaje + alfombrilla de silicona incluidos"
+      ],
+      "pros": [
+        "Batería USB-C, temporizador automático y cálculo de ratio en un tamaño diminuto",
+        "Mantiene el estuche rígido protector de Wacaco"
+      ],
+      "cons": [
+        "Precio notablemente superior a la Exagram estándar",
+        "Superficie de 9 × 9 cm justa para jarras de filtro de más de 500 ml"
+      ],
+      "analysis": "La Wacaco Exagram Pro corrige todas las carencias de la primera generación: pasa a un diseño cuadrado de 9,3 × 9 cm que encaja sobre la bandeja de cualquier cafetera espresso, incorpora batería USB-C y suma medición de flujo en g/s y cálculo automático de ratio café/agua. Si el presupuesto alcanza, es la versión más completa.",
+      "queryES": "Wacaco Exagram Pro bascula",
+      "queryUS": "Wacaco Exagram Pro scale"
+    },
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Alternativa Económica Espresso",
+      "bestFor": "Uso fijo en máquina espresso doméstica sin necesidad de estuche de viaje",
+      "capacityMax": "2 kg",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9,0 cm",
+      "powerOrConnectivity": "USB-C recargable",
+      "priceRange": "32–45 €/$",
+      "keySpecs": [
+        "Tamaño mini de 9,5 × 9 cm",
+        "Auto-tara y cronómetro automático al detectar la primera gota",
+        "Carga USB-C y protector de silicona",
+        "Latencia reducida para cortar shots de espresso"
+      ],
+      "pros": [
+        "Cuesta menos que la Exagram Pro ofreciendo USB-C y auto-timer",
+        "Muy rápida en barra doméstica"
+      ],
+      "cons": [
+        "No incluye funda rígida para transportar en mochila",
+        "Sin lectura de tasa de flujo en g/s"
+      ],
+      "analysis": "Si tu balanza no va a salir de la cocina y solo buscas un tamaño mínimo para tu cafetera espresso con carga USB-C y temporizador automático, la SearchPean Tiny 2S ofrece una relación prestaciones-precio difícil de superar.",
+      "queryES": "SearchPean Tiny 2S bascula espresso",
+      "queryUS": "SearchPean Tiny 2S espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-portatil-y-proteccion-en-mochila",
+      "heading": "Portabilidad real: por qué la funda rígida marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "El principal enemigo de las balanzas de 0,1 g no es el agua, sino el transporte. Una presión continua de 3 o 4 kg dentro de una maleta comprime la galga extensiométrica contra el tope mecánico y provoca errores de cero o lecturas erráticas.",
+        "Tanto la Wacaco Exagram como la Exagram Pro atacan este problema desde el diseño: ambas incluyen una funda/carcasa rígida que aísla por completo el platillo de pesaje frente a golpes y compresiones. En la Exagram original, además, la funda sirve como bandeja auxiliar para pesar los granos de café antes de molerlos."
+      ],
+      "bullets": [
+        "Peso ligero (~115–140 g) pensado para kits de viaje con molino manual.",
+        "Superficie de acero inoxidable (Exagram) o acabado sellado IPX4/resistente a salpicaduras (Pro).",
+        "Almohadilla de silicona desmontable incluida en ambas versiones."
+      ]
+    },
+    {
+      "id": "exagram-vs-exagram-pro-cual-elegir",
+      "heading": "Wacaco Exagram vs Exagram Pro: qué aporta el salto a la versión Pro",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten nombre y enfoque viajero, son dos balanzas muy distintas por dentro. La Exagram clásica mide 12,4 × 7,7 cm (más alargada), funciona con 2 pilas AAA y ofrece lo básico: peso a 0,1 g, tara y cronómetro manual que pulsas tú al empezar a verter.",
+        "La Exagram Pro cambia a un formato cuadrado de 9,3 × 9 cm que se adapta mucho mejor a tazas de espresso y portafiltros, sustituye las pilas por batería USB-C y añade tres modos inteligentes: auto-timer en espresso, cálculo de ratio en pour-over y lectura en tiempo real de gramos por segundo (g/s)."
+      ],
+      "callout": {
+        "label": "Consejo de Viajero",
+        "text": "Si viajas a zonas remotas, camping o vuelos largos donde no quieres preocuparte por baterías descargadas, las 2 pilas AAA de la Exagram estándar tienen una ventaja práctica. Para uso mixto en casa y oficina, la Exagram Pro con USB-C es mucho más cómoda."
+      }
+    },
+    {
+      "id": "precision-y-velocidad-de-respuesta",
+      "heading": "Precisión de 0,1 g, latencia y estabilidad en superficies irregulares",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de pesaje con pesas patrón de 10 g, 50 g y 200 g, tanto la Exagram como la Exagram Pro clavan la décima de gramo (±0,1 g) desde los primeros 0,5 gramos de carga. La actualización del display es fluida al verter agua en V60 o AeroPress.",
+        "Un detalle importante al usarlas fuera de casa (sobre mesas de camping o bandejas estrechas) es comprobar que las cuatro patas de goma apoyen planas; al ser un chasis muy ligero, cualquier cable o servilleta debajo de una esquina altera la lectura."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-aeropress-picopresso-y-espresso",
+      "heading": "Compatibilidad con AeroPress, Picopresso y máquinas espresso",
+      "level": 2,
+      "paragraphs": [
+        "La Exagram original fue diseñada para encajar bajo la Wacaco Picopresso y acompañar a la AeroPress estándar. Su anchura de 7,7 cm permite sostener un vaso de espresso o la cámara de la AeroPress, aunque queda justa si presionas con fuerza encima (recuerda nunca presionar la AeroPress sobre la balanza: pesa el agua, retira de la balanza y prensa sobre la mesa).",
+        "La Exagram Pro, con sus 9,3 × 9 cm y 21 mm de grosor, es una auténtica todoterreno que cabe en las bandejas de goteo de máquinas domésticas como Breville/Sage Bambino, Gaggia Classic o Lelit Mara X."
+      ],
+      "table": {
+        "caption": "Compatibilidad práctica de Wacaco Exagram y Exagram Pro por método",
+        "headers": [
+          "Método de café",
+          "Wacaco Exagram",
+          "Wacaco Exagram Pro"
+        ],
+        "rows": [
+          [
+            "AeroPress (pesaje de agua)",
+            "Muy buena (usar sin presionar encima)",
+            "Muy buena (calcula ratio automático)"
+          ],
+          [
+            "Wacaco Picopresso / Nanopresso",
+            "Excelente (encaja con el vaso)",
+            "Excelente (auto-timer integrado)"
+          ],
+          [
+            "Máquina Espresso doméstica",
+            "Justa (algo larga con 12,4 cm)",
+            "Excelente (9,3 × 9 cm cuadrada)"
+          ],
+          [
+            "Hario V60 (1–2 tazas)",
+            "Aceptable (base algo estrecha)",
+            "Buena (incluye tasa de flujo g/s)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿Wacaco Exagram, Exagram Pro o SearchPean Tiny 2S?",
+    "paragraphs": [
+      "Elige la Wacaco Exagram estándar si tu prioridad absoluta es tener una balanza económica de viaje que funcione con pilas AAA, ocupe lo mínimo en la mochila y venga protegida por su tapa rígida para acompañar a tu AeroPress o Picopresso.",
+      "Da el salto a la Wacaco Exagram Pro si además quieres usar la balanza todos los días en tu máquina espresso de casa: el formato cuadrado de 9,3 cm, la carga USB-C, el temporizador automático y la medición de flujo g/s justifican la diferencia de precio. Por último, si no vas a viajar nunca con ella y solo la quieres fija en la bandeja de tu cafetera espresso, la SearchPean Tiny 2S te ofrece USB-C y auto-timer por menos dinero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo presionar la AeroPress directamente encima de la Wacaco Exagram?",
+      "answer": "No. La capacidad máxima de la balanza es de 2 kg (2.000 g), mientras que al presionar una AeroPress aplicas entre 10 kg y 20 kg de fuerza vertical que dañarían irremediablemente la célula de carga. Pesa el agua, retira el conjunto de la balanza y prensa sobre la encimera."
+    },
+    {
+      "question": "¿La Wacaco Exagram es resistente al agua?",
+      "answer": "Resiste salpicaduras ligeras gracias a su almohadilla de silicona protectora, pero no es sumergible ni debes lavarla bajo el grifo. Límpiala siempre con un paño húmedo bien escurrido."
+    },
+    {
+      "question": "¿La Exagram Pro cabe en la bandeja de una Gaggia Classic o Sage Bambino?",
+      "answer": "Sí. Con 9,3 × 9,0 × 2,1 cm cabe perfectamente sobre la rejilla de goteo de la gran mayoría de máquinas espresso domésticas y semiprofesionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

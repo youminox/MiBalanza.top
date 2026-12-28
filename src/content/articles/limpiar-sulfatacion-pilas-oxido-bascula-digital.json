@@ -1,0 +1,178 @@
+{
+  "id": 266,
+  "slug": "limpiar-sulfatacion-pilas-oxido-bascula-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Limpiar la Sulfatación de Pilas en una Báscula Digital",
+  "metaDescription": "Paso a paso seguro con vinagre blanco y alcohol isopropílico para rescatar contactos oxidados por pilas derramadas y recuperar tu báscula.",
+  "primaryKeyword": "como limpiar pilas sulfatadas en una bascula digital",
+  "secondaryKeywords": [
+    "como limpiar pilas sulfatadas en una bascula digital",
+    "como limpiar pilas sulfatadas en una bascula digital guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Mantenimiento y Reparación",
+    "maxCapacity": "Todo tipo de básculas",
+    "division": "Contactos 1,5V / 9V",
+    "calibrationOrLegal": "Limpieza química segura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar pilas sulfatadas en una báscula digital, retira las pilas con guantes, cepilla en seco los cristales blancos, neutraliza los restos alcalinos aplicando unas gotas de vinagre blanco o zumo de limón con un bastoncillo de algodón (verás una ligera efervescencia), limpia después con alcohol isopropílico para eliminar humedad y deja secar 30 minutos antes de colocar pilas nuevas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Alcohol Isopropílico 99,9 % + Bastoncillos de Precisión",
+      "badge": "Imprescindible en Electrónica",
+      "bestFor": "Enjuagar residuos tras neutralizar con vinagre y limpiar placas PCB sin dejar humedad",
+      "capacityMax": "500 ml / 1 L",
+      "precisionDivision": "Pureza ≥ 99,9 %",
+      "platformSize": "Botella con aplicador",
+      "powerOrConnectivity": "Evaporación rápida sin residuo",
+      "priceRange": "9–15 €/$",
+      "keySpecs": [
+        "No deja residuos minerales ni agua sobre las pistas de cobre",
+        "Seguro para plásticos ABS y contactos metálicos",
+        "Ideal para mantenimiento de miligrameras y balanzas"
+      ],
+      "pros": [
+        "Evita que el agua o el vinagre queden atrapados causando nueva oxidación",
+        "Sirve también para limpiar platillos de balanzas de precisión"
+      ],
+      "cons": [
+        "Producto inflamable: usar en zona ventilada y con pilas retiradas"
+      ],
+      "analysis": "El error más habitual al rescatar una báscula sulfatada es dejar restos de vinagre húmedo dentro del portapilas. El alcohol isopropílico al 99,9 % desplaza el agua al instante y seca en segundos dejando los contactos limpios.",
+      "queryES": "alcohol isopropilico 99.9 electronica",
+      "queryUS": "99.9% isopropyl alcohol electronics cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-ese-polvo-blanco-y-por-que-es-peligroso",
+      "heading": "Qué es la costra blanca de las pilas y por qué bloquea tu báscula",
+      "level": 2,
+      "paragraphs": [
+        "Ese polvo blanco o verdoso que aparece en los muelles cuando olvidas unas pilas alcalinas dentro de la báscula durante meses no es 'ácido de batería', aunque se le llame así coloquialmente. Las pilas alcalinas filtran hidróxido de potasio, una sustancia fuertemente alcalina (básica) que reacciona con el dióxido de carbono del aire formando cristales de carbonato de potasio.",
+        "Esta costra aislante recubre los muelles y chapitas metálicas del portapilas impidiendo que la corriente llegue a la placa base, y si avanza por los cables internos puede corroer las soldaduras de estaño hasta dejar la báscula inservible."
+      ],
+      "bullets": [
+        "Usa siempre guantes de nitrilo o látex y evita tocarte los ojos: el hidróxido de potasio es cáustico e irrita la piel.",
+        "Si la báscula es comercial homologada con precinto oficial, nunca abras la carcasa principal para limpiar cables internos: romperías el precinto legal."
+      ]
+    },
+    {
+      "id": "paso-a-paso-limpieza-con-vinagre-y-alcohol",
+      "heading": "Protocolo paso a paso para limpiar el compartimento sin dañar la electrónica",
+      "level": 2,
+      "paragraphs": [
+        "Como el residuo de las pilas alcalinas es una base química, necesitas un ácido suave para neutralizarlo antes de limpiar. Sigue este orden exacto:"
+      ],
+      "table": {
+        "caption": "Guía rápida de limpieza según el tipo de pila derramada",
+        "headers": [
+          "Fase del proceso",
+          "Producto recomendado",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "1. Retirada inicial",
+            "Guantes + cepillo de dientes seco",
+            "Eliminar el grueso de cristales sueltos boca abajo para que no caigan dentro"
+          ],
+          [
+            "2. Neutralización (pila alcalina)",
+            "Vinagre blanco de limpieza o zumo de limón",
+            "Disolver y neutralizar el hidróxido de potasio (reacción efervescente)"
+          ],
+          [
+            "3. Neutralización (pila salina zinc-carbono)",
+            "Pasta suave de bicarbonato sódico + agua",
+            "Neutralizar el electrolito ligeramente ácido de pilas salinas"
+          ],
+          [
+            "4. Enjuague electrónico",
+            "Alcohol isopropílico 99 %",
+            "Retirar restos de vinagre y humedad sin dejar residuos"
+          ],
+          [
+            "5. Recuperación de contacto",
+            "Lija muy fina (grano 600–1000) o goma de borrar",
+            "Pulir la capa oxidada oscura del muelle hasta ver metal brillante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pulir-muelles-sin-quitar-el-niquelado",
+      "heading": "Cómo pulir los muelles oxidados sin arruinar el recubrimiento",
+      "level": 2,
+      "paragraphs": [
+        "Una vez neutralizado el polvo blanco con vinagre y limpiado con alcohol isopropílico, es frecuente que el muelle quede oscurecido o con tono cobrizo/verdoso. Esa fina capa de óxido ofrece resistencia eléctrica y puede provocar errores 'Lo' incluso con pilas nuevas.",
+        "Evita raspar con destornilladores agresivos o lijas gruesas que arrancan el baño de níquel y dejan el acero expuesto a oxidarse el doble de rápido. Pasa primero una goma de borrar lápiz firme sobre las chapitas planas o da unas pasadas muy suaves con lija al agua de grano 800–1000 hasta recuperar el brillo metálico."
+      ],
+      "callout": {
+        "label": "Secado Obligatorio",
+        "text": "Coloca la báscula boca abajo o de lado durante al menos 30 minutos tras limpiar con alcohol isopropílico antes de insertar pilas nuevas. Nunca la pongas sobre radiadores ni uses secador con aire muy caliente sobre la pantalla LCD."
+      }
+    },
+    {
+      "id": "cuando-el-oxido-ha-entrado-en-la-placa",
+      "heading": "Señales de que la sulfatación ha alcanzado la placa base",
+      "level": 2,
+      "paragraphs": [
+        "Si tras limpiar perfectamente los muelles y probar con pilas alcalinas nuevas de 1,5 V la báscula sigue sin encender, es posible que el líquido corrosivo haya viajado por capilaridad a través del cable negro (negativo) hasta las pistas de la placa PCB.",
+        "En básculas no precintadas (cocina, baño, bolsillo), puedes retirar los tornillos inferiores con cuidado de no tirar de los cables finos de la celda de carga. Si ves manchas verdes en las soldaduras del cable de alimentación, límpialas con alcohol isopropílico y un cepillo suave; si la pista de cobre se ha desintegrado, lamentablemente el coste de reparar suele superar el de una báscula nueva."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-ocurrir",
+      "heading": "Cómo prevenir futuras fugas de pilas en tus básculas",
+      "level": 2,
+      "paragraphs": [
+        "Las fugas ocurren casi siempre por tres motivos: dejar pilas descargadas dentro durante meses, usar pilas salinas baratas de zinc-carbono o someter la báscula a cambios bruscos de humedad en el baño.",
+        "Si tienes una báscula que solo usas cada varios meses (como la de equipaje antes de viajar), saca al menos una pila cuando la guardes o instala pilas de litio de 1,5 V, que prácticamente nunca sufren fugas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Alternativas si tu báscula ya no resucita tras la sulfatación",
+    "paragraphs": [
+      "Si la corrosión destruyó el portapilas o la placa de tu balanza y te toca renovarla, aprovecha para evitar el problema de raíz en el futuro: para cocina o café, los modelos recargables por USB-C (como Timemore o Etekcity USB) eliminan las pilas desechables.",
+      "Si prefieres seguir usando pilas AAA/AA en básculas de baño o laboratorio portátil, acostúmbrate a cambiarlas en cuanto aparezca el primer aviso 'Lo' en pantalla y nunca dejes pilas gastadas en el compartimento."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar WD-40 para limpiar las pilas sulfatadas de una báscula?",
+      "answer": "No es recomendable. El WD-40 tradicional es un aceite penetrante que deja una película grasa capaz de atraer polvo y aislar contactos de bajo voltaje. Utiliza primero vinagre para neutralizar y termina con alcohol isopropílico o un limpiador de contactos residuo cero."
+    },
+    {
+      "question": "¿Por qué no debo usar agua del grifo para enjuagar el portapilas?",
+      "answer": "El agua del grifo contiene sales minerales conductoras y tarda mucho en evaporarse si se cuela bajo los plásticos, acelerando la oxidación interna. El alcohol isopropílico al 99 % limpia sin dejar minerales y se evapora en segundos."
+    },
+    {
+      "question": "¿Hay que recalibrar la báscula después de limpiar los contactos?",
+      "answer": "Por lo general no hace falta si no manipulaste la celda de carga ni sus tornillos. Aun así, tras montar las pilas nuevas conviene comprobar la lectura con una pesa patrón o un peso conocido para verificar que el cero y la medición son estables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

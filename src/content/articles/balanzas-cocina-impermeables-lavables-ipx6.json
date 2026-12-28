@@ -1,0 +1,285 @@
+{
+  "id": 257,
+  "slug": "balanzas-cocina-impermeables-lavables-ipx6",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Balanzas de Cocina Impermeables y Lavables (IPX6 / IP67)",
+  "metaDescription": "Selección de balanzas de cocina selladas contra líquidos, harinas y lavado bajo el grifo en Amazon para cocinas exigentes y obradores.",
+  "primaryKeyword": "balanzas de cocina impermeables lavables",
+  "secondaryKeywords": [
+    "bascula cocina resistente al agua ipx6",
+    "balanza cocina acero lavable",
+    "bascula cocina profesional sellada"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity Waterproof IPX6",
+    "Taylor Precision Waterproof",
+    "Ohaus Valor 2000",
+    "Escali Arti"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza de Cocina Impermeable",
+    "maxCapacity": "5 kg – 15 kg",
+    "division": "1 g (o 0,5 g en Valor 2000)",
+    "calibrationOrLegal": "Certificación IPX6 / IP67 / IP68"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si buscas una báscula de cocina que sobreviva a derrames de aceite, masa pegajosa y lavado directo bajo el grifo, la Etekcity Waterproof IPX6 ofrece la mejor relación calidad-precio para el hogar (5 kg / 1 g con carga USB). Para uso intensivo en restaurantes u obradores que requieren lavado diario con manguera y desinfectante, la Ohaus Valor 2000 (IP68) es el estándar profesional indiscutible.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores balanzas de cocina impermeables en Amazon",
+    "headers": [
+      "Modelo",
+      "Certificación IP",
+      "Capacidad / División",
+      "Alimentación",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Etekcity Waterproof IPX6",
+        "IPX6 (chorros de agua)",
+        "5 kg / 1 g",
+        "Batería USB-C o AAA (según versión)",
+        "Cocina doméstica diaria y repostería"
+      ],
+      [
+        "Taylor Precision Waterproof",
+        "Resistente a salpicaduras / sellada",
+        "5 kg / 1 g (11 lb)",
+        "2× pilas AAA",
+        "Cocinas domésticas y control de porciones"
+      ],
+      [
+        "Ohaus Valor 2000",
+        "IP68 (sumergible/lavable)",
+        "1,5 a 30 kg / 0,5–5 g",
+        "Batería recargable + AC",
+        "Obradores, pastelerías y restaurantes"
+      ],
+      [
+        "Escali Arti",
+        "Superficie sellada de vidrio",
+        "7 kg / 1 g (15 lb)",
+        "2× pilas CR2032",
+        "Cocinas familiares y boles anchos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity Waterproof IPX6",
+      "badge": "Mejor Calidad-Precio Doméstica",
+      "bestFor": "Hogares con mucha cocina diaria, salsas, masa madre y limpieza rápida bajo el grifo",
+      "capacityMax": "5 kg (11 lb)",
+      "precisionDivision": "1 g",
+      "platformSize": "21 × 16 cm",
+      "powerOrConnectivity": "USB recargable (según edición) / Pilas selladas",
+      "priceRange": "24–34 €/$",
+      "keySpecs": [
+        "Protección IPX6 contra chorros de agua directos bajo el grifo",
+        "Plato de acero inoxidable grado alimentario 304",
+        "Pantalla LED oculta de alto contraste",
+        "Lectura en g, oz, lb:oz, ml (agua y leche)"
+      ],
+      "pros": [
+        "Puedes aclararla directamente bajo el fregadero tras pesar carne, pescado o masa",
+        "Coste muy razonable frente a básculas profesionales IP68",
+        "El acero 304 no retiene olores de ajo ni pescado"
+      ],
+      "cons": [
+        "No es sumergible ni apta para lavavajillas (agua caliente a presión)",
+        "Botones táctiles sensibles si cae un chorro directo estando encendida"
+      ],
+      "analysis": "La mayoría de básculas de cocina de 12 € mueren de la misma forma: se derrama leche, caldo o huevo batido por el borde del plato y en dos semanas la placa base se sulfata. La Etekcity Waterproof IPX6 sella el compartimento electrónico y las juntas de la carcasa para soportar chorros de agua directos del grifo sin miedo. Su plato en acero inoxidable AISI 304 se desengrasa fácilmente con una esponja jabonosa y agua tibia, convirtiéndola en una compañera ideal para quienes amasan pan o cocinan a diario.",
+      "queryES": "Etekcity bascula cocina impermeable IPX6",
+      "queryUS": "Etekcity waterproof digital kitchen scale IPX6"
+    },
+    {
+      "name": "Taylor Precision Waterproof",
+      "badge": "Clásica Sellada de Cocina",
+      "bestFor": "Cocinas estadounidenses y domésticas que buscan sencillez y durabilidad",
+      "capacityMax": "5 kg (11 lb)",
+      "precisionDivision": "1 g (0,1 oz)",
+      "platformSize": "18 × 18 cm",
+      "powerOrConnectivity": "2× pilas AAA con tapa sellada",
+      "priceRange": "28–40 €/$",
+      "keySpecs": [
+        "Junta tórica de goma en el compartimento de pilas",
+        "Botones táctiles sellados bajo lámina continua",
+        "Plato de acero inoxidable desmontable",
+        "Función tara y apagado automático"
+      ],
+      "pros": [
+        "Marca estadounidense histórica muy fiable en metrología alimentaria",
+        "Muy fácil de limpiar tras salpicaduras de aceites o salsas"
+      ],
+      "cons": [
+        "Menor disponibilidad en Amazon España que en Amazon USA",
+        "No soporta inmersión total"
+      ],
+      "analysis": "Taylor es un referente clásico en termómetros y básculas culinarias en Norteamérica. Su modelo impermeable incorpora una carcasa sellada y tapa de pilas con junta de goma que frena la entrada de humedad y vapor en cocinas calurosas. Aunque su diseño es más tradicional que el de Etekcity, ofrece una respuesta constante a 1 gramo y soporta el uso diario sin flaquear.",
+      "queryES": "Taylor Precision bascula cocina impermeable",
+      "queryUS": "Taylor Precision waterproof digital kitchen scale"
+    },
+    {
+      "name": "Ohaus Valor 2000",
+      "badge": "Estándar Profesional IP68",
+      "bestFor": "Restaurantes, pastelerías, heladerías y cocinas industriales",
+      "capacityMax": "1,5 kg / 3 kg / 6 kg / 15 kg / 30 kg",
+      "precisionDivision": "0,5 g / 1 g / 2 g / 5 g",
+      "platformSize": "19 × 24,2 cm",
+      "powerOrConnectivity": "Adaptador AC + Batería interna 50 h",
+      "priceRange": "290–390 €/$",
+      "keySpecs": [
+        "Certificación IP68: electrónica encapsulada resistente a inmersión y baldeo",
+        "Estabilización ultrarrápida (<0,5 s) para trabajo en cadena",
+        "Teclado de policarbonato resistente a cuchillos y grasas",
+        "Doble display LED frontal y trasero"
+      ],
+      "pros": [
+        "Prácticamente indestructible en entornos húmedos, salinos o con harina",
+        "Apta para seguridad alimentaria NSF en hostelería",
+        "El doble display permite trabajar a dos operarios a la vez"
+      ],
+      "cons": [
+        "Precio profesional de ~300 €/$",
+        "Tamaño más voluminoso para una cocina doméstica pequeña"
+      ],
+      "analysis": "Si has fundido tres básculas domésticas en tu pastelería o restaurante en un solo año, la Ohaus Valor 2000 se amortiza sola. Su diseño Flow-Thru canaliza el agua a través de drenajes internos mientras los circuitos electrónicos permanecen sellados herméticamente (IP68). Además, responde en menos de medio segundo, eliminando tiempos muertos cuando emplatas o porcionas decenas de raciones seguidas.",
+      "queryES": "Ohaus Valor 2000 bascula cocina profesional IP68",
+      "queryUS": "Ohaus Valor 2000 waterproof food scale"
+    },
+    {
+      "name": "Escali Arti",
+      "badge": "Mayor Capacidad Vidrio Sellado (7 kg)",
+      "bestFor": "Quienes buscan superficie de vidrio lisa fácil de pasar un paño y 7 kg de aguante",
+      "capacityMax": "7 kg (15 lb)",
+      "precisionDivision": "1 g (0,1 oz)",
+      "platformSize": "23 × 16,5 cm",
+      "powerOrConnectivity": "2× pilas CR2032",
+      "priceRange": "32–44 €/$",
+      "keySpecs": [
+        "Superficie superior continua de cristal resistente a líquidos",
+        "Capacidad ampliada de 7 kg (15 lb)",
+        "Función Hold para bloquear peso con ollas grandes"
+      ],
+      "pros": [
+        "Sin ranuras superiores donde se cuele harina o líquido",
+        "Función Hold muy útil si un recipiente ancho tapa la pantalla"
+      ],
+      "cons": [
+        "Resistente a derrames superiores, pero no sumergible bajo el grifo como una IPX6/IP68"
+      ],
+      "analysis": "Aunque la Escali Arti no tiene certificación IP68 para meterla bajo el chorro del grifo, su lámina continua de vidrio templado sella la cara superior frente a derrames habituales de masa o líquidos y eleva la capacidad hasta los 7 kg con función Hold.",
+      "queryES": "Escali Arti bascula cocina cristal 7 kg",
+      "queryUS": "Escali Arti glass digital food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ipx4-ipx6-ip67-ip68-cocina",
+      "heading": "Qué significan IPX4, IPX6, IP67 e IP68 a la hora de fregar tu báscula",
+      "level": 2,
+      "paragraphs": [
+        "No todas las básculas anunciadas como 'resistentes al agua' soportan lo mismo. El código IP (Ingress Protection) define exactamente cuánta agua entra en la carcasa. Una báscula IPX4 solo tolera salpicaduras suaves y debe limpiarse con un paño húmedo.",
+        "Una certificación IPX6 (como la Etekcity Waterproof) garantiza que puedes enjuagar la báscula directamente bajo el chorro del grifo para quitar restos de masa o pescado, siempre sin sumergirla en el fregadero lleno. Por último, IP67 e IP68 (como la Ohaus Valor 2000) certifican estanqueidad total frente a inmersión temporal o lavado intensivo."
+      ],
+      "table": {
+        "caption": "Guía de resistencia al agua en básculas de cocina",
+        "headers": [
+          "Grado IP",
+          "Qué resiste realmente",
+          "¿Se puede meter bajo el grifo?",
+          "¿Apta para lavavajillas?"
+        ],
+        "rows": [
+          [
+            "Sin IP / IPX4",
+            "Salpicaduras accidentales leves",
+            "No (riesgo de sulfatar la placa)",
+            "No"
+          ],
+          [
+            "IPX6",
+            "Chorros de agua potentes desde cualquier ángulo",
+            "Sí (enjuague directo bajo el grifo)",
+            "No"
+          ],
+          [
+            "IP67 / IP68",
+            "Inmersión y lavado continuo en obrador",
+            "Sí, incluso lavado intensivo",
+            "No (calor y detergentes dañan juntas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-nunca-al-lavavajillas",
+      "heading": "Por qué ninguna báscula electrónica impermeable debe entrar al lavavajillas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en modelos profesionales IP68, meter la báscula entera al lavavajillas es un error fatal. Los ciclos de lavado alcanzan entre 60 °C y 75 °C con detergentes alcalinos agresivos y vapor a presión: ese calor dilata las juntas de silicona, degrada la batería interna y puede despegar las galgas extensométricas del bloque de aluminio.",
+        "Si quieres lavar en lavavajillas, elige una báscula que tenga plato superior de acero inoxidable desmontable (como OXO o modelos comerciales) y mete únicamente la bandeja metálica."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu báscula IPX6 tiene puerto de carga USB-C, asegúrate siempre de cerrar firmemente el tapón de goma protector antes de acercarla al fregadero."
+      }
+    },
+    {
+      "id": "acero-inoxidable-vs-cristal-sellado",
+      "heading": "Acero inoxidable sellado vs. cristal templado continuo",
+      "level": 2,
+      "paragraphs": [
+        "Para cocinas húmedas, el acero inoxidable 304 ofrece la ventaja de ser irrompible si se cae una olla encima y no resbalar tanto cuando apoyas boles mojados. El cristal templado continuo, por su parte, carece de juntas metálicas alrededor de la pantalla y resulta más fácil de limpiar de una sola pasada cuando trabajas con harinas secas o aceites."
+      ]
+    },
+    {
+      "id": "cuidados-post-lavado-bateria",
+      "heading": "Cómo secar y guardar una báscula impermeable tras lavarla",
+      "level": 2,
+      "paragraphs": [
+        "Tras enjuagar una báscula IPX6 bajo el grifo, sacúdela suavemente para evacuar el agua que pueda quedar retenida bajo las patas de goma o en los orificios de drenaje inferiores, y sécala con un paño de cocina antes de guardarla en un cajón cerrado. Guardar un equipo mojado en un cajón sin ventilación favorece el moho en las gomas de apoyo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu báscula impermeable según tu cocina",
+    "paragraphs": [
+      "Para una cocina doméstica exigente donde haces pan, salsas, marinados o pesas pescado fresco, la Etekcity Waterproof IPX6 (~25–30 €) te da lavado seguro bajo el grifo, acero inoxidable 304 y precisión de 1 gramo a un precio muy razonable.",
+      "Si equipas un obrador de pastelería, una cocina profesional de restaurante o una sala de elaboración alimentaria, invierte directamente en una Ohaus Valor 2000 IP68: su velocidad de lectura y resistencia a lavados diarios la convierten en una herramienta de trabajo para años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sumergir en el fregadero una báscula de cocina IPX6?",
+      "answer": "No. La certificación IPX6 protege frente a chorros de agua directos (como aclararla bajo el grifo), pero no frente a inmersión bajo el agua. Para sumergirla necesitas certificación IP67 o IP68."
+    },
+    {
+      "question": "¿Qué hago si entra agua en una báscula de cocina que no era impermeable?",
+      "answer": "Retira inmediatamente las pilas, no la enciendas para evitar cortocircuitos, sécala con papel absorbente y déjala 48 horas en un lugar seco y ventilado (nunca sobre un radiador caliente) antes de volver a probarla."
+    },
+    {
+      "question": "¿Las básculas impermeables pierden precisión por las juntas de goma?",
+      "answer": "No. Las células de carga selladas mantienen la misma resolución de 1 gramo (o 0,5 g en modelos profesionales) que las básculas abiertas convencionales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

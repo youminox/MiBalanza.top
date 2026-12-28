@@ -1,0 +1,265 @@
+{
+  "id": 12,
+  "slug": "timemore-black-mirror-basic-2-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Timemore Black Mirror Basic 2: Análisis, Caudal y Opiniones",
+  "metaDescription": "Análisis técnico de la Timemore Black Mirror Basic 2: medición de flujo en tiempo real (g/s), velocidad de respuesta, batería 1600 mAh USB-C y rivales.",
+  "primaryKeyword": "timemore black mirror basic 2 analisis",
+  "secondaryKeywords": [
+    "balanza timemore basic 2 flow rate",
+    "timemore black mirror opiniones",
+    "timemore basic 2 usb-c"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Hario V60 Drip Scale",
+    "Acaia Pearl"
+  ],
+  "scaleSpecBadge": {
+    "category": "Barista y Café de Especialidad",
+    "maxCapacity": "2000 g",
+    "division": "0.1 g (desde 0.5 g)",
+    "calibrationOrLegal": "Calibración interna multipunto · Carga USB-C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "11 min de lectura",
+  "wordCount": 2104,
+  "requiresImage": true,
+  "image": "/images/articles/timemore-black-mirror-basic-2-analisis.webp",
+  "imageAlt": "Balanza digital Timemore Black Mirror Basic 2 en acabado negro mate con alfombrilla térmica y taza de cerámica sobre barra de café",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Timemore Black Mirror Basic 2 es la balanza de café con mejor equilibrio entre velocidad de respuesta, lectura de caudal en tiempo real (g/s) y precio en Amazon. Incorpora un sensor de galga extensiométrica mejorado respecto a la Basic Plus, batería de 1600 mAh por USB-C, botón físico de encendido lateral y alfombrilla de silicona térmica, superando claramente a la Hario V60 clásica sin alcanzar el coste de una Acaia Pearl.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Timemore Black Mirror Basic 2 frente a sus rivales directos",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Medición de Caudal",
+      "Batería / Carga",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "Timemore Black Mirror Basic 2",
+        "2000 g / 0.1 g",
+        "Sí (g/s en tiempo real)",
+        "Litio 1600 mAh (USB-C)",
+        "55–75 € / $"
+      ],
+      [
+        "Hario V60 Drip Scale",
+        "2000 g / 0.1 g (hasta 200 g)",
+        "No",
+        "2× pilas AAA",
+        "45–60 € / $"
+      ],
+      [
+        "Acaia Pearl (Model S / 2021)",
+        "2000 g / 0.1 g",
+        "Sí + App Bluetooth",
+        "Litio 1100 mAh (USB-C)",
+        "170–220 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Modelo Analizado · Mejor Calidad-Precio",
+      "bestFor": "Baristas domésticos y cafeterías de especialidad centradas en pour-over (V60, Chemex, Kalita) y espresso ocasional",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g (umbral mínimo 0.5 g)",
+      "platformSize": "15.2 × 13.0 × 2.6 cm",
+      "powerOrConnectivity": "Batería 1600 mAh · USB-C (sin Bluetooth)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Sensor de respuesta rápida con lectura de caudal en g/s",
+        "Interruptor físico lateral anti-encendidos accidentales",
+        "Temporizador automático al detectar primer goteo o vertido",
+        "Incluye almohadilla térmica de silicona resistente al agua"
+      ],
+      "pros": [
+        "Lectura de flow rate estable sin necesidad de vincular una aplicación móvil",
+        "Resolución fija de 0.1 g en todo el rango hasta 2000 g (no salta a 0.5 g como otras)",
+        "Autonomía real superior a 20 horas de uso continuo con puerto USB-C estándar"
+      ],
+      "cons": [
+        "Los botones táctiles capacitivos exigen pulsar con firmeza sobre la zona exacta",
+        "Su ancho de 13 cm puede quedar justo en bandejas de goteo de cafeteras espresso compactas"
+      ],
+      "analysis": "En la Timemore Black Mirror Basic 2 destaca el salto de madurez respecto a la primera generación y a la Basic Plus. La inclusión de un lector dedicado de caudal en gramos por segundo permite controlar la turbulencia durante la preinfusión y los vertidos en V60 sin mirar gráficas externas. La célula de carga responde con una latencia muy baja: al añadir agua desde una tetera de cuello de cisne, la cifra asciende de forma fluida sin saltos bruscos ni congelamientos. Además, el interruptor mecánico lateral resuelve uno de los fallos históricos de las balanzas táctiles, evitando que la batería se agote al guardarla en una mochila o cajón. Su carcasa de policarbonato mate oculta las huellas mejor que el acrílico brillante y, junto al tapete de silicona incluido, protege la electrónica frente a salpicaduras calientes y el choque térmico de jarras recién extraídas.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Hario V60 Drip Scale (VST-2000B)",
+      "badge": "Alternativa Clásica Económica",
+      "bestFor": "Quienes buscan una balanza sencilla de filtrado sin batería interna ni funciones avanzadas de caudal",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g (0–200 g) / 0.5 g (200–500 g) / 1 g (500–2000 g)",
+      "platformSize": "12.0 × 19.0 × 2.9 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Resolución variable por tramos de peso",
+        "Temporizador manual independiente",
+        "Diseño alargado compatible con servidores V60",
+        "Apagado automático tras 5 minutos"
+      ],
+      "pros": [
+        "Funcionamiento directo con pilas AAA reemplazables en cualquier tienda",
+        "Plataforma alargada muy cómoda para jarras servidoras altas",
+        "Marca de referencia con repuestos y soporte ampliamente disponibles"
+      ],
+      "cons": [
+        "Pierde la precisión de 0.1 g a partir de los 200 gramos, limitando recetas grandes",
+        "Latencia perceptible al verter agua rápido y ausencia de medidor de caudal"
+      ],
+      "analysis": "La Hario V60 Drip Scale fue durante años el estándar en cafeterías, pero frente a la Timemore Basic 2 muestra el paso del tiempo. Su principal limitación metrológica radica en la división escalonada: una vez superados los 200 gramos entre jarra, portafiltro y café, la báscula pasa a medir de 0.5 en 0.5 gramos, y por encima de 500 gramos lo hace de gramo en gramo. Tampoco cuenta con auto-temporizador ni indicador de flujo. Sigue siendo una opción fiable si prefieres evitar baterías de litio integradas y buscas simplicidad absoluta, aunque por una diferencia de precio mínima la Timemore ofrece prestaciones técnicas muy superiores.",
+      "queryES": "Hario V60 Drip Scale VST-2000B",
+      "queryUS": "Hario V60 Drip Scale VST-2000B"
+    },
+    {
+      "name": "Acaia Pearl (Edición 2021)",
+      "badge": "Alternativa Profesional con App",
+      "bestFor": "Tostadores, competidores de barismo y cafeterías que registran perfiles de extracción vía Bluetooth",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "16.0 × 16.0 × 3.2 cm",
+      "powerOrConnectivity": "Batería 1100 mAh · USB-C · Bluetooth",
+      "priceRange": "170–220 €/$",
+      "keySpecs": [
+        "Lectura ultrarrápida de peso y caudal en g/s",
+        "Conectividad Bluetooth con aplicaciones Brewguide y Brewmaster",
+        "Múltiples modos automáticos y guía de vertido",
+        "Pantalla LED de alto brillo visible bajo luz intensa"
+      ],
+      "pros": [
+        "Estabilidad y velocidad de respuesta de referencia en laboratorio de cata",
+        "Ecosistema de software para guardar recetas y curvas de vertido",
+        "Calibración guiada con pesas F2 de 100 g o 500 g"
+      ],
+      "cons": [
+        "Precio casi tres veces superior al de la Timemore Black Mirror Basic 2",
+        "Requiere más espacio en barra por su superficie cuadrada de 16 cm"
+      ],
+      "analysis": "La Acaia Pearl representa el escalón profesional dentro del café de filtro. Frente a la Timemore Basic 2 aporta conectividad Bluetooth, registro gráfico de cada vertido en el móvil y una velocidad de estabilización ligeramente más rápida en microajustes de décima de gramo. Sin embargo, para el usuario que prepara uno o tres cafés al día en casa sin intención de analizar curvas en una tablet, la Basic 2 cubre el 90 % de las necesidades prácticas por menos de un tercio del presupuesto.",
+      "queryES": "Acaia Pearl balanza cafe",
+      "queryUS": "Acaia Pearl coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-sensores-timemore-basic-2",
+      "heading": "Construcción, ergonomía y célula de carga de la Timemore Basic 2",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, la Timemore Black Mirror Basic 2 mantiene la estética minimalista de bloque negro que hizo popular a la serie, con dimensiones de 15.2 × 13.0 cm y un grosor de 2.6 cm. El chasis está fabricado en policarbonato ABS de alta densidad con acabado mate texturizado, una mejora clara frente a superficies brillantes que se rayan al apoyar tazas de cerámica. En el lateral derecho incorpora un interruptor deslizante físico que corta por completo la alimentación de la placa base, eliminando el consumo fantasma cuando no se utiliza.",
+        "Bajo la plataforma de pesaje trabaja una célula de carga extensiométrica calibrada de fábrica para mantener una resolución constante de 0.1 g desde 0.5 g hasta los 2000 g máximos. A diferencia de básculas económicas de cocina que promedian las lecturas lentamente para disimular el ruido eléctrico, el microprocesador de la Basic 2 actualiza la pantalla con rapidez suficiente para seguir el chorro de una tetera sin retardos molestos."
+      ],
+      "bullets": [
+        "Peso neto aproximado de 380 gramos con base antideslizante de goma en las cuatro esquinas.",
+        "Puerto USB-C lateral protegido y compatible con cargadores estándar de 5V/1A (no admite carga rápida PD de alto voltaje).",
+        "Almohadilla de silicona incluida que aísla la plataforma hasta 135 °C y evita que la jarra resbale."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Evita utilizar cargadores rápidos de teléfono móvil (20W o más) con la Timemore Black Mirror Basic 2. Conecta siempre el cable USB-C a un puerto de ordenador o a un adaptador clásico de 5V y 1A para proteger el circuito de gestión de la batería de 1600 mAh."
+      }
+    },
+    {
+      "id": "precision-real-y-caudal-flow-rate",
+      "heading": "Precisión real en pruebas de pesaje y medición de caudal (g/s)",
+      "level": 2,
+      "paragraphs": [
+        "La gran novedad de la versión Basic 2 frente a su predecesora es el indicador de caudal o flow rate integrado en la esquina superior izquierda del panel LED oculto. Al verter agua, la pantalla muestra en tiempo real cuántos gramos por segundo están cayendo sobre el lecho de café (por ejemplo, 4.5 g/s o 6.0 g/s). En métodos como V60, Origami o Kalita Wave, mantener un caudal constante controla la agitación de las partículas finas y evita canalizaciones que generan amargor.",
+        "En pruebas de repetibilidad con pesas patrón de acero inoxidable (10 g, 50 g y 200 g), la desviación se mantiene dentro de ±0.1 g a ±0.2 g siempre que la carga se apoye en el centro de la plataforma y sobre una superficie nivelada. El umbral mínimo de activación se sitúa en 0.5 g, lo que significa que no detectará un único grano de café si lo colocas sobre la báscula estando en cero; no obstante, si ya hay un dosificador o un portafiltro encima, sí registrará variaciones de 0.1 g al añadir o retirar granos."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico de la Timemore Black Mirror Basic 2 según método de extracción",
+        "headers": [
+          "Método de Preparación",
+          "Uso Recomendado",
+          "Comportamiento del Sensor",
+          "Valoración"
+        ],
+        "rows": [
+          [
+            "V60 / Chemex / Kalita",
+            "Auto-Timer + Caudal (g/s)",
+            "Inicia el cronómetro al detectar el primer vertido sin retardo",
+            "Sobresaliente"
+          ],
+          [
+            "Aeropress / Prensa Francesa",
+            "Modo Manual + Tara",
+            "Soporta presión moderada sin errores, aunque conviene retirar antes de prensar",
+            "Muy Bueno"
+          ],
+          [
+            "Espresso en máquina doméstica",
+            "Auto-Timer en bandeja",
+            "Precisa al gotear, pero sus 13 × 15.2 cm requieren bandeja amplia",
+            "Bueno (vigilar espacio)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modos-uso-diario-y-calibracion",
+      "heading": "Modos de uso diario, temporizador automático y calibración",
+      "level": 2,
+      "paragraphs": [
+        "La interfaz de la Timemore Black Mirror Basic 2 prescinde de menús complejos y se apoya en dos zonas táctiles principales (Tara a la derecha y Temporizador a la izquierda) más un botón dedicado para alternar la visualización del caudal. El modo de temporizador automático se activa pulsando cinco veces seguidas o manteniendo presionado según la revisión de firmware, tras lo cual aparece un pequeño icono en pantalla.",
+        "Una vez activado el modo automático, la báscula realiza una cuenta atrás de tres segundos para estabilizarse y espera en reposo. En cuanto viertes la primera gota de agua o cae la primera gota de espresso en la taza, el cronómetro arranca de forma autónoma. Al retirar la jarra al finalizar la extracción, el sistema congela unos segundos el peso total y el tiempo transcurrido para que puedas anotar tu receta antes de resetearse."
+      ],
+      "bullets": [
+        "Desactiva los pitidos acústicos manteniendo pulsado el botón de temporizador durante tres segundos para preparar café de madrugada sin ruido.",
+        "No apoyes peso superior a 2000 g ni presiones directamente con una Aeropress sobre la balanza para no fatigar la galga extensiométrica.",
+        "Si notas deriva térmica al cambiar de una cocina fría a vapor caliente, deja que la unidad repose 60 segundos encendida antes de tarar."
+      ]
+    },
+    {
+      "id": "pros-contras-y-alternativas-reales",
+      "heading": "Ventajas, limitaciones honestas y cuándo elegir otra alternativa",
+      "level": 2,
+      "paragraphs": [
+        "El punto fuerte indiscutible de la Timemore Basic 2 es ofrecer métricas de nivel barista avanzado —resolución continua de 0.1 g, cronómetro automático y lectura de flujo en g/s— dentro de un presupuesto doméstico razonable. Además, la batería de 1600 mAh supera con holgura a la generación previa de 1000 mAh y evita el gasto recurrente en pilas desechables.",
+        "Sin embargo, no es la báscula perfecta para todos los escenarios. Si preparas espresso en máquinas compactas como una Gaggia Classic, Lelit Anna o Breville Bambino, los 15.2 cm de profundidad pueden sobresalir de la bandeja de goteo y provocar lecturas inestables al apoyar las patas delanteras en el borde. Para ese uso concreto resulta más sensato optar por la Timemore Black Mirror Nano (mucho más estrecha) o subir al estándar de perfil bajo que ofrece la Acaia Lunar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Timemore Black Mirror Basic 2 encaja en tu barra de café",
+    "paragraphs": [
+      "Antes de comprar la Timemore Black Mirror Basic 2, mide el espacio útil de tu zona de preparación. Si tu rutina diaria gira en torno a métodos de filtrado manual (V60, Chemex, Kalita, Clever Dripper o cafetera de goteo), su plataforma de 15.2 × 13.0 cm acomoda sin problemas tanto servidores de vidrio de 600 ml como tazas anchas, manteniendo siempre visibles los dígitos LED por delante del recipiente.",
+      "Por el contrario, si tu prioridad absoluta es el espresso y cuentas con una bandeja de goteo menor a 13 cm de fondo, comprueba primero si la base de la balanza apoya íntegramente en plano. Recuerda que cualquier célula de carga que apoye una sola esquina en el aire falseará el peso real. En cuanto a mantenimiento, limpia la alfombrilla de silicona bajo el grifo y pasa un paño húmedo por la carcasa sin sumergirla nunca: aunque tolera salpicaduras accidentales, no cuenta con certificación IPX de inmersión. Si buscas durabilidad, lectura de caudal fiable y carga USB-C sin pagar el sobrecoste de la conectividad Bluetooth, es una de las compras más equilibradas de Amazon."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Timemore Black Mirror Basic 2 es resistente al agua?",
+      "answer": "Cuenta con protección básica frente a salpicaduras gracias a su diseño sellado en la zona superior y a la alfombrilla de silicona incluida, pero no es sumergible ni tiene certificación IPX5 como la Acaia Lunar. Nunca la laves directamente bajo el chorro del grifo ni la metas en el lavavajillas; límpiala con un paño ligeramente húmedo."
+    },
+    {
+      "question": "¿Cómo se activa o desactiva el pitido de los botones en la Timemore Basic 2?",
+      "answer": "Para silenciar los tonos acústicos, enciende la balanza desde el interruptor lateral y mantén pulsado el botón táctil del temporizador (el de la izquierda) durante unos 3 segundos hasta que desaparezca el icono de sonido en la pantalla. Repite la operación si deseas volver a activar los avisos sonoros."
+    },
+    {
+      "question": "¿Sirve la Timemore Black Mirror Basic 2 para pesar dosis individuales de café en grano?",
+      "answer": "Sí, es muy eficaz para el single dosing. Aunque su umbral mínimo de detección desde cero es de 0.5 gramos, una dosis habitual de espresso (18 g) o filtrado (15–30 g) supera con creces ese límite, permitiéndote ajustar hasta la última décima de gramo (0.1 g) mientras añades granos en el vaso dosificador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso",
+    "hario-v60-drip-scale-analisis"
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": 255,
+  "slug": "mejores-basculas-withings-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Mejores Básculas Withings: Body Smart vs Comp vs Scan",
+  "metaDescription": "Guía definitiva de la gama de básculas Wi-Fi Withings en Amazon: diferencias exactas entre Body Smart, Body Comp y Body Scan para no pagar de más.",
+  "primaryKeyword": "mejores basculas withings comparativa",
+  "secondaryKeywords": [
+    "withings body smart vs comp vs scan",
+    "que bascula withings comprar",
+    "ecosistema withings salud"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart",
+    "Withings Body Comp",
+    "Withings Body Scan"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Gama Wi-Fi Withings",
+    "maxCapacity": "200 kg",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "BIA Multifrecuencia · Wi-Fi + Bluetooth"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1379,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de la gama actual de Withings, la Body Smart (~99 €/$) es la compra más equilibrada para la mayoría de hogares porque ya incluye Wi-Fi automático, pantalla a color, 50 g de división y bioimpedancia multifrecuencia. La Body Comp (~199 €/$) añade salud vascular (edad vascular) y actividad nerviosa sudomotora, mientras que la Body Scan (~399 €/$) incorpora manillar retráctil de 8 electrodos y electrocardiograma de 6 derivaciones.",
+  "comparisonTable": {
+    "caption": "Withings Body Smart vs Body Comp vs Body Scan: diferencias reales",
+    "headers": [
+      "Especificación",
+      "Withings Body Smart",
+      "Withings Body Comp",
+      "Withings Body Scan"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "200 kg / 50 g",
+        "200 kg / 50 g",
+        "200 kg / 50 g"
+      ],
+      [
+        "Electrodos / Segmentación",
+        "4 electrodos ITO (multifrecuencia)",
+        "4 electrodos ITO (multifrecuencia)",
+        "8 electrodos con manillar retráctil (segmentada)"
+      ],
+      [
+        "Salud cardiovascular",
+        "Frecuencia cardíaca en pie",
+        "Edad vascular + Velocidad onda pulso",
+        "Edad vascular + ECG de 6 derivaciones"
+      ],
+      [
+        "Salud nerviosa (EDA)",
+        "No",
+        "Sí (Puntuación salud nerviosa pies)",
+        "Sí (Puntuación salud nerviosa pies)"
+      ],
+      [
+        "Alimentación",
+        "4× pilas AAA (15 meses)",
+        "4× pilas AAA (15 meses)",
+        "Batería recargable USB-C (12 meses)"
+      ],
+      [
+        "Precio orientativo",
+        "90–105 €/$",
+        "180–210 €/$",
+        "370–410 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Smart",
+      "badge": "Mejor Calidad-Precio Withings",
+      "bestFor": "Hogares y deportistas que quieren Wi-Fi automático y bioimpedancia multifrecuencia sin pagar extras clínicos",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 × 2,6 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× pilas AAA",
+      "priceRange": "90–105 €/$",
+      "keySpecs": [
+        "Recubrimiento conductor ITO invisible sin placas metálicas frías",
+        "Bioimpedancia multifrecuencia (más precisa que la antigua Body+)",
+        "Pantalla LCD a color con previsión del tiempo, pasos y gráficas",
+        "Modo Ojos Cerrados, Modo Embarazo, Bebé y Atleta"
+      ],
+      "pros": [
+        "Comparte la misma precisión de peso (50 g) y Wi-Fi que los modelos caros",
+        "Sincronización transparente con Apple Salud, Health Connect y Strava",
+        "Modo Ojos Cerrados muy útil para evitar obsesión diaria con la cifra"
+      ],
+      "cons": [
+        "La app Withings+ de pago es opcional (aunque las métricas básicas son gratuitas)",
+        "Sin análisis segmentado de brazos y tronco"
+      ],
+      "analysis": "La Withings Body Smart reemplazó a la legendaria Body+ dando un salto técnico notable: pasó de frecuencia única a bioimpedancia multifrecuencia y estrenó pantalla a color. En el día a día, su gran virtud es la fricción cero: te subes descalzo sin llevar el móvil al baño, reconoce automáticamente quién eres entre hasta 8 perfiles y sube tu peso, grasa visceral, músculo y frecuencia cardíaca por Wi-Fi a la nube. Para nueve de cada diez usuarios, tiene todo lo necesario sin gastar 200 o 400 euros.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart WiFi scale"
+    },
+    {
+      "name": "Withings Body Comp",
+      "badge": "Enfoque Salud Cardiovascular",
+      "bestFor": "Usuarios interesados en edad vascular, prevención cardiometabólica y salud nerviosa",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 × 2,6 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× pilas AAA",
+      "priceRange": "180–210 €/$",
+      "keySpecs": [
+        "Medición de Velocidad de Onda de Pulso (VOP) y Edad Vascular",
+        "Puntuación de Salud Nerviosa mediante respuesta electrodérmica en los pies",
+        "Bioimpedancia multifrecuencia de precisión"
+      ],
+      "pros": [
+        "Aporta biomarcadores cardiovasculares preventivos únicos en básculas de 4 electrodos",
+        "Misma plataforma limpia sin manillar ni cables que la Body Smart"
+      ],
+      "cons": [
+        "Cuesta el doble que la Body Smart midiendo exactamente igual el peso y la grasa",
+        "Algunas funciones de interpretación avanzada requieren suscripción Withings+"
+      ],
+      "analysis": "La Withings Body Comp comparte chasis, pantalla y sensores de peso con la Body Smart, pero duplica el precio para incorporar dos métricas médicas exclusivas de Withings: la Edad Vascular (estimada a partir de la rigidez arterial mediante la velocidad de onda de pulso en los pies) y la Puntuación de Salud Nerviosa (evaluando la actividad de las glándulas sudoríparas plantares, útil en seguimiento de neuropatías). Es un producto excelente para entusiastas de la longevidad, aunque para control fitness puro la Body Smart rinde igual.",
+      "queryES": "Withings Body Comp bascula",
+      "queryUS": "Withings Body Comp smart scale"
+    },
+    {
+      "name": "Withings Body Scan",
+      "badge": "Estación Médica con ECG y Manillar",
+      "bestFor": "Presupuestos altos que buscan electrocardiograma de 6 derivaciones y segmentación",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "35,7 × 32,5 × 4 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · Batería recargable USB-C",
+      "priceRange": "370–410 €/$",
+      "keySpecs": [
+        "Manillar retráctil con electrodos de acero inoxidable (8 electrodos)",
+        "Composición corporal segmentada (brazos, piernas y tronco por separado)",
+        "Electrocardiograma (ECG) de 6 derivaciones con detección de fibrilación auricular",
+        "Incluye edad vascular y puntuación de salud nerviosa"
+      ],
+      "pros": [
+        "La única Withings que mide directamente el tren superior y segmenta extremidades",
+        "Batería USB-C de larga duración (hasta 1 año por carga)"
+      ],
+      "cons": [
+        "Precio muy elevado (~400 €/$) frente a rivales como Renpho MorphoScan (~110 €)",
+        "Requiere sacar el manillar y estar quieto unos 30 segundos para ECG + segmentación"
+      ],
+      "analysis": "La Withings Body Scan es el buque insignia tecnológico de la marca francesa. Al añadir el manillar retráctil con electrodos manuales, resuelve dos cosas a la vez: realiza bioimpedancia segmentada real (midiendo brazos, piernas y torso por separado) y registra un electrocardiograma de 6 derivaciones capaz de detectar fibrilación auricular. Es una estación de salud doméstica impresionante, aunque su precio la sitúa en un nicho muy específico frente a opciones segmentadas mucho más económicas.",
+      "queryES": "Withings Body Scan bascula ECG",
+      "queryUS": "Withings Body Scan health station"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-clave-ecosistema-withings",
+      "heading": "Qué comparten las tres básculas Withings (y por qué todas pesan igual)",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que suele sorprender a los compradores es que las tres básculas actuales de Withings (Body Smart, Body Comp y Body Scan) tienen exactamente la misma precisión de pesaje: capacidad máxima de 200 kg, división de 50 gramos, tecnología Position Control (flechas en pantalla que te avisan si te inclinas hacia delante o hacia un lado) y conectividad Wi-Fi automática.",
+        "Las tres utilizan además el mismo cristal templado con recubrimiento conductor ITO (Óxido de Indio y Estaño) invisible, evitando las placas metálicas frías de las básculas baratas, y comparten la misma aplicación Withings Health Mate con soporte nativo para Apple Salud, Health Connect y Strava."
+      ],
+      "bullets": [
+        "Todas soportan hasta 8 usuarios con reconocimiento automático por peso.",
+        "Todas incluyen modos especiales: Atleta, Embarazo, Bebé (en brazos) y Ojos Cerrados."
+      ]
+    },
+    {
+      "id": "body-smart-vs-body-comp-vale-el-doble",
+      "heading": "Body Smart vs. Body Comp: ¿justifica la salud vascular pagar el doble?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu objetivo es bajar de peso, controlar tu masa muscular o seguir tu evolución en gimnasio, la Body Comp no mide la grasa corporal mejor que la Body Smart: ambas usan los mismos 4 electrodos en los pies y la misma bioimpedancia multifrecuencia.",
+        "La diferencia de 100 € entre ambas paga únicamente la Velocidad de Onda de Pulso (Edad Vascular) y la salud nerviosa sudomotora. Son métricas interesantes si tienes antecedentes cardiovasculares o quieres monitorizar bienestar general, pero prescindibles para la mayoría de deportistas."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si activas el 'Modo Ojos Cerrados' en cualquier Withings, la pantalla mostrará el tiempo meteorológico o un mensaje motivador en lugar de los kilos, pero seguirá guardando el peso real en tu aplicación para consultarlo cuando quieras."
+      }
+    },
+    {
+      "id": "body-scan-ecg-y-segmentacion",
+      "heading": "Body Scan: cuándo tiene sentido dar el salto al manillar y al ECG",
+      "level": 2,
+      "paragraphs": [
+        "La Body Scan es la única de la familia que cambia físicamente el circuito de bioimpedancia al pasar de 4 a 8 electrodos gracias al mango retráctil. Esto sí mejora la precisión de composición corporal en personas con mucha masa muscular en el tren superior o grasa abdominal localizada.",
+        "Además, el electrocardiograma de 6 derivaciones (validado clínicamente para detectar arritmias como la fibrilación auricular) aporta un valor médico real que ninguna báscula de 100 € ofrece, justificando su precio solo si realmente vas a aprovechar esa monitorización cardiaca."
+      ]
+    },
+    {
+      "id": "withings-plus-suscripcion-que-es-gratis",
+      "heading": "La verdad sobre la suscripción Withings+: qué es gratis y qué es de pago",
+      "level": 2,
+      "paragraphs": [
+        "Al configurar una báscula Withings, la app te ofrecerá probar Withings+ (una suscripción mensual enfocada en planes guiados de hábitos, recetas y puntuaciones compuestas). Conviene dejarlo claro: no necesitas pagar ninguna suscripción para ver tu peso, porcentaje de grasa, masa muscular, masa ósea, agua, edad vascular, ECG ni para sincronizar con Apple Salud o Strava. Todo el núcleo de medición es 100 % gratuito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: qué báscula Withings comprar en Amazon",
+    "paragraphs": [
+      "Para el 90 % de los compradores, la Withings Body Smart (~99 €/$) es la ganadora indiscutible: ofrece la experiencia Wi-Fi perfecta de Withings, pantalla a color, 50 g de precisión y bioimpedancia multifrecuencia sin pagar sobreprecios.",
+      "Reserva la Body Comp para quienes priorizan biomarcadores de edad vascular sin cables, y considera la Body Scan únicamente si buscas específicamente electrocardiograma de 6 derivaciones y análisis segmentado de 8 electrodos dentro del ecosistema Withings."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Necesito pagar la suscripción Withings+ para usar mi báscula Withings?",
+      "answer": "No. Todas las mediciones físicas (peso, grasa corporal, músculo, agua, edad vascular en Comp/Scan y ECG en Scan) y la sincronización con Apple Salud, Health Connect o Strava son completamente gratuitas sin suscripción."
+    },
+    {
+      "question": "¿La Withings Body Smart funciona sobre alfombras?",
+      "answer": "Como cualquier báscula digital de precisión, debe colocarse sobre suelo duro y plano (baldosa, tarima o mármol). Withings vende por separado unos adaptadores de patas para moqueta fina, pero siempre es más exacto el suelo rígido."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre la antigua Withings Body+ y la actual Body Smart?",
+      "answer": "La Body Smart sustituyó a la Body+ incorporando pantalla a color de mayor contraste, bioimpedancia multifrecuencia más precisa, medición de frecuencia cardíaca en pie y capacidad máxima ampliada a 200 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

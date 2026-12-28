@@ -1,0 +1,189 @@
+{
+  "id": 224,
+  "slug": "vocabulario-metrologico-placa-caracteristicas-balanza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Cómo Leer la Placa Metrológica de una Balanza (Max, Min, d, e, III)",
+  "metaDescription": "Diccionario visual de las siglas obligatorias grabadas en toda balanza profesional para saber en 10 segundos si es apta para tu actividad.",
+  "primaryKeyword": "como leer la placa de caracteristicas de una balanza max min d e",
+  "secondaryKeywords": [
+    "como leer la placa de caracteristicas de una balanza max min d e",
+    "como leer la placa de caracteristicas de una balanza max min d e guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Normativa Metrológica OIML / UE",
+    "maxCapacity": "Max (Capacidad máxima)",
+    "division": "d (División real) vs e (Verificación)",
+    "calibrationOrLegal": "Clases I, II, III, IIII · Marcado CE-M"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1149,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la placa de características de toda balanza profesional aparecen cuatro parámetros clave: Max (carga máxima admisible), Min (carga mínima por debajo de la cual el error relativo supera lo permitido), d (división real o salto de lectura en pantalla) y e (escalón de verificación legal usado para homologación). La clase de precisión (I, II, III o IIII en óvalo) y el marcado CE seguido de un cuadrado con «M» y el año indican si está certificada para venta directa al público.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Balanza Comercial Homologada CE-M",
+      "badge": "Placa Legal Clase III para Comercio",
+      "bestFor": "Fruterías, carnicerías, charcuterías y venta directa por peso",
+      "capacityMax": "15 kg / 30 kg (multirrango)",
+      "precisionDivision": "e = d = 5 g / 10 g",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "AC + Batería interna · Verificación CE-M",
+      "priceRange": "130–175 €/$",
+      "keySpecs": [
+        "Placa metrológica oficial Clase III con marcado CE-M",
+        "Doble display vendedor-comprador",
+        "Verificación inicial incluida de fábrica",
+        "Plato de acero inoxidable"
+      ],
+      "pros": [
+        "Cumple íntegramente con inspecciones de metrología legal en comercio",
+        "Etiqueta clara con Max, Min, e, d y número de organismo notificado"
+      ],
+      "cons": [
+        "Más cara que una balanza de cocina no verificada"
+      ],
+      "analysis": "La Baxtran BFN es un ejemplo didáctico de cómo luce una placa metrológica legalmente completa. Al ser multirrango Clase III con verificación CE-M de serie, garantiza al inspector y al cliente que tanto «e» como «d» cumplen los errores máximos permitidos por la Directiva 2014/31/UE.",
+      "queryES": "Baxtran BFN balanza homologada",
+      "queryUS": "commercial legal for trade scale NTEP"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diccionario-siglas-placa-metrologica",
+      "heading": "Diccionario de siglas obligatorias: Max, Min, d, e y Clase",
+      "level": 2,
+      "paragraphs": [
+        "Toda balanza industrial, comercial o de laboratorio seria lleva adherida o grabada una placa de características metrológicas cerca del display o en un lateral del chasis. Leerla correctamente te evita comprar un equipo que parezca muy preciso en el catálogo pero no sirva para tu rango real de trabajo.",
+        "El error más habitual ocurre al confundir «d» (división de escala) con «e» (escalón de verificación). En balanzas comerciales Clase III suelen coincidir (d = e = 5 g), pero en balanzas analíticas de laboratorio Clase I o II «d» puede ser 10 veces más fina que «e» (por ejemplo, d = 0.001 g y e = 0.01 g), lo que significa que la última cifra decimal sirve como lectura interna pero la garantía legal recae sobre «e»."
+      ],
+      "table": {
+        "caption": "Significado técnico y legal de los símbolos en la placa de una balanza",
+        "headers": [
+          "Símbolo / Sigla",
+          "Significado técnico",
+          "Ejemplo real",
+          "Para qué te sirve saberlo"
+        ],
+        "rows": [
+          [
+            "Max",
+            "Capacidad máxima de pesaje sin sobrecarga",
+            "Max 15 kg / 30 kg",
+            "Nunca superes este límite sumando recipiente + carga"
+          ],
+          [
+            "Min",
+            "Carga mínima fiable (típicamente 20e en Clase III)",
+            "Min 100 g",
+            "Por debajo de Min el error relativo supera la norma"
+          ],
+          [
+            "d",
+            "División real (salto mínimo que ves en pantalla)",
+            "d = 5 g",
+            "Indica la resolución visual del display"
+          ],
+          [
+            "e",
+            "Escalón de verificación legal",
+            "e = 5 g (o 10 g)",
+            "Define la tolerancia legal y el cálculo de Min"
+          ],
+          [
+            "T = -...",
+            "Rango máximo de tara sustractiva",
+            "T = -15 kg",
+            "Indica cuánto peso de envase puedes tarar"
+          ],
+          [
+            "CE M27 XXXX",
+            "Marcado metrológico europeo + año + organismo",
+            "CE M26 0123",
+            "Obligatorio para cobrar al público según el peso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "clases-precision-i-ii-iii-iiii",
+      "heading": "Las cuatro clases de precisión (I, II, III y IIII) explicadas",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de un óvalo en la placa verás números romanos que clasifican el nivel de exactitud del instrumento según la recomendación internacional OIML R76:",
+        "La Clase I (Especial) corresponde a balanzas analíticas y microbalanzas de laboratorio (0.1 mg o más finas). La Clase II (Fina) abarca balanzas de precisión, farmacia magistral y joyería/compro oro. La Clase III (Media) es el estándar universal del comercio minorista (supermercados, fruterías, paquetería y medicina). Por último, la Clase IIII (Ordinaria) se reserva a básculas de gran tonelaje para camiones, ejes o chatarra."
+      ],
+      "bullets": [
+        "Clase I: más de 50,000 divisiones verificadas (laboratorio analítico).",
+        "Clase II: entre 100 y 100,000 divisiones (joyería, farmacia).",
+        "Clase III: entre 500 y 10,000 divisiones (tiendas, logística, hospitales).",
+        "Clase IIII: entre 100 y 1,000 divisiones (puentes báscula industriales)."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "En modelos multirrango (por ejemplo, Max 15/30 kg | e=5/10 g), la balanza mide de 0 a 15 kg con pasos precisos de 5 g y, al superar los 15 kg, cambia automáticamente a pasos de 10 g hasta los 30 kg, combinando sensibilidad en piezas pequeñas y capacidad en sacos grandes."
+      }
+    },
+    {
+      "id": "marcados-legales-espana-latam-eeuu",
+      "heading": "Diferencia entre placa homologada (CE-M / NTEP / NOM) y uso interno",
+      "level": 2,
+      "paragraphs": [
+        "Muchas balanzas de Amazon muestran en su etiqueta «Max 30 kg, d = 1 g», pero carecen del recuadro verde/negro con la «M» metrológica (en Europa), el certificado NTEP (en EE. UU.) o la aprobación NOM/INACAL/INTI (en Latinoamérica). Esas balanzas pueden ser excelentes para control interno de inventario, cocina o preparación de pedidos, pero es ilegal utilizarlas para calcular el precio de venta frente a un cliente."
+      ]
+    },
+    {
+      "id": "tolerancias-y-error-maximo-permitido",
+      "heading": "Error Máximo Permitido (EMP) en servicio frente a primera verificación",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una balanza comercial perfectamente homologada Clase III tiene un margen de tolerancia legal definido por la norma EN 45501 llamado Error Máximo Permitido (EMP). En primera verificación de fábrica, el error permitido es de ±0,5 e hasta 500 escalones, ±1,0 e entre 500 y 2.000 escalones, y ±1,5 e por encima de 2.000 escalones.",
+        "Cuando la balanza ya está en uso en una tienda (verificación periódica en servicio), la ley duplica esas tolerancias (±1 e, ±2 e y ±3 e respectivamente) para contemplar el desgaste mecánico natural del día a día sin penalizar al comerciante por variaciones mínimas."
+      ],
+      "bullets": [
+        "e = escalón de verificación legal impreso en la placa (ej. 5 g).",
+        "d = división real mostrada en pantalla (en comercio suele cumplirse e = d).",
+        "T = capacidad máxima de tara sustractiva (ej. T = -Max)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist en 10 segundos antes de comprar una balanza profesional",
+    "paragraphs": [
+      "Fíjate siempre en la relación entre Max y Min: si vendes especias o café en grano en bolsas de 50 g, una balanza comercial con Min = 100 g no es apta para ti aunque su Max de 15 kg te parezca cómodo; necesitarás una Clase II o un rango 3/6 kg con Min = 20 g.",
+      "Exige ver una foto real de la placa metrológica o ficha técnica con el marcado CE-M (o homologación local) si el equipo va a estar en un mostrador de cara al público."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no debo pesar un paquete de 20 g en una báscula que pone Min 100 g?",
+      "answer": "Por debajo del valor Min especificado en la placa, los errores relativos permitidos por la célula de carga superan la tolerancia metrológica de la clase III; la balanza mostrará un número, pero sin garantía legal ni metrológica."
+    },
+    {
+      "question": "¿Qué significa el año junto a la letra M en el marcado CE-M26?",
+      "answer": "Indica los dos últimos dígitos del año en que se realizó la evaluación de conformidad y verificación inicial de fábrica (en ese ejemplo, 2026), seguido del número de cuatro cifras del organismo notificado."
+    },
+    {
+      "question": "¿Es mejor que «d» y «e» sean iguales o diferentes?",
+      "answer": "En comercio minorista (frutería, carnicería) lo estándar es que d = e para total transparencia con el cliente. En laboratorio y joyería es habitual que d sea menor que e (por ejemplo, d = 0.001 g, e = 0.01 g) para tener mayor lectura de trabajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

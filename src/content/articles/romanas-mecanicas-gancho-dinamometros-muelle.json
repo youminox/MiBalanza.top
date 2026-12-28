@@ -1,0 +1,263 @@
+{
+  "id": 169,
+  "slug": "romanas-mecanicas-gancho-dinamometros-muelle",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Romanas Mecánicas de Gancho y Dinamómetros de Muelle",
+  "metaDescription": "Guía de pesas colgantes mecánicas de muelle y romanas clásicas de pilón para agricultura, campo y talleres donde no quieres depender de electrónica.",
+  "primaryKeyword": "romanas mecanicas de gancho y dinamometros de muelle",
+  "secondaryKeywords": [
+    "bascula romana tradicional hierro",
+    "dinamometro muelle 25 kg 50 kg",
+    "pesa colgante sin pilas campo"
+  ],
+  "amazonBrandsModels": [
+    "Pesola Dinamómetro Suizo",
+    "Kern HCB / CH Mecánica",
+    "Salter Brecknell ElectroSamson",
+    "Romana Acero 50 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Pesaje Colgante Sin Pilas",
+    "maxCapacity": "5 kg – 100 kg",
+    "division": "50 g – 500 g",
+    "calibrationOrLegal": "Muelle calibrado / Romana de pilón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1375,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si necesitas pesar sacos, cajas, cosechas o piezas en el campo sin depender nunca de pilas, las romanas mecánicas de hierro y los dinamómetros de muelle son indestructibles. Para máxima precisión portátil en ciencia o agricultura destaca el dinamómetro suizo Pesola; para carga bruta económica de 25–50 kg, una romana clásica de barra o reloj de muelle; y si aceptas batería por mayor legibilidad, la Salter Brecknell ElectroSamson.",
+  "comparisonTable": {
+    "caption": "Comparativa de romanas mecánicas y dinamómetros colgantes en Amazon",
+    "headers": [
+      "Modelo / Tipo",
+      "Mecanismo",
+      "Capacidad / División",
+      "Sin pilas",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Pesola Medio / Macro-Line",
+        "Dinamómetro muelle suizo",
+        "5 kg – 50 kg / 50–500 g",
+        "Sí (100 % mecánico)",
+        "45–95 €/$"
+      ],
+      [
+        "Kern CH / HCB (Mecánica/Digital)",
+        "Muelle / Gancho compacto",
+        "15 kg – 50 kg / 50–100 g",
+        "Según versión",
+        "45–75 €/$"
+      ],
+      [
+        "Romana Acero Tradicional 50 kg",
+        "Palanca y pilón deslizante",
+        "50 kg / 200–500 g",
+        "Sí (100 % mecánica)",
+        "18–30 €/$"
+      ],
+      [
+        "Salter Brecknell ElectroSamson",
+        "Dinamómetro digital de mano",
+        "25 kg – 45 kg / 20–50 g",
+        "No (pila 9V)",
+        "75–110 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pesola Dinamómetro Suizo (Serie Medio / Macro-Line)",
+      "badge": "Máxima Precisión Mecánica",
+      "bestFor": "Biología de campo, agricultura técnica, veterinaria y ensayos de tracción",
+      "capacityMax": "5 kg – 50 kg (según modelo)",
+      "precisionDivision": "0,3 % de la carga (50–500 g)",
+      "platformSize": "Tubo aluminio anodizado con gancho giratorio",
+      "powerOrConnectivity": "100 % Mecánica (muelle de precisión sin fatiga)",
+      "priceRange": "45–95 €/$",
+      "keySpecs": [
+        "Fabricación suiza con tubo de aluminio anodizado resistente a la corrosión",
+        "Tornillo superior de puesta a cero / tara de hasta el 20 %",
+        "Indicador de arrastre (marca la fuerza máxima alcanzada)",
+        "Conversión rápida a dinamómetro de tracción"
+      ],
+      "pros": [
+        "Precisión metrológica de ±0,3 % muy superior a los muelles baratos",
+        "No se oxida bajo la lluvia ni falla por frío extremo o falta de pilas"
+      ],
+      "cons": [
+        "Precio elevado para uso ocasional doméstico",
+        "La escala grabada exige buena luz para leer divisiones pequeñas"
+      ],
+      "analysis": "Pesola es el estándar mundial cuando un biólogo, veterinario o técnico agrícola necesita pesar sin electrónica en mitad del monte o bajo lluvia intensa. Su muelle interno de aleación especial apenas sufre fatiga elástica con los años, y el tornillo superior permite tarar bolsas o redes de transporte directamente en la escala.",
+      "queryES": "Pesola dinamometro bascula muelle",
+      "queryUS": "Pesola spring scale hanging"
+    },
+    {
+      "name": "Romana de Acero Tradicional de Pilón (50 kg)",
+      "badge": "Eterna y Sin Mantenimiento",
+      "bestFor": "Fincas, cosechas de aceituna o patatas, matanza tradicional y mercados rurales",
+      "capacityMax": "50 kg",
+      "precisionDivision": "200 g – 500 g",
+      "platformSize": "Barra graduada metálica + pilón",
+      "powerOrConnectivity": "100 % Mecánica (gravedad y palanca)",
+      "priceRange": "18–30 €/$",
+      "keySpecs": [
+        "Principio de palanca asimétrica con contrapeso deslizante (pilón)",
+        "No utiliza muelles que puedan estirarse ni pilas",
+        "Construcción íntegra en acero/hierro con doble escala (kg y arrobas/lb)",
+        "Gancho doble para colgar y sujetar sacos pesados"
+      ],
+      "pros": [
+        "Prácticamente inmortal: funciona igual hoy que dentro de 40 años",
+        "No sufre error por variación de gravedad local ni fatiga de muelles"
+      ],
+      "cons": [
+        "Lenta de leer (hay que equilibrar la barra moviendo el pilón a mano)",
+        "Incómoda si la carga se balancea con el viento"
+      ],
+      "analysis": "La romana clásica de pilón es un instrumento puro de comparación de masas mediante palanca. Como no depende de la elasticidad de un muelle ni de sensores electrónicos, no se descalibra jamás con los cambios de temperatura ni tras miles de pesadas de 40 kg.",
+      "queryES": "romana acero tradicional 50 kg pesas",
+      "queryUS": "traditional steelyard balance scale 50kg"
+    },
+    {
+      "name": "Kern CH / HCB (Colgante Compacta de Taller)",
+      "badge": "Fiabilidad Alemana",
+      "bestFor": "Equipaje pesado, control de taller y paquetería colgante",
+      "capacityMax": "15 kg – 50 kg",
+      "precisionDivision": "50 g – 100 g",
+      "platformSize": "Carcasa ergonómica con cinta o gancho",
+      "powerOrConnectivity": "Pila 9V o CR2032 (según versión)",
+      "priceRange": "45–75 €/$",
+      "keySpecs": [
+        "Certificación de ensayo TÜV en modelos seleccionados",
+        "Función Hold para bloquear el peso en pantalla",
+        "Gancho de acero inoxidable plegable",
+        "Muy compacta y ligera"
+      ],
+      "pros": [
+        "Control de calidad alemán muy por encima de las básculas de mano genéricas",
+        "Lectura digital directa sin tener que equilibrar barras"
+      ],
+      "cons": [
+        "Depende de batería para funcionar",
+        "Menor capacidad bruta que las grúas industriales de 300 kg"
+      ],
+      "analysis": "Aunque Kern es conocida por sus equipos digitales de precisión (serie CH y HCB), representa la alternativa moderna cuando buscas la portabilidad de una romana pero prefieres lectura instantánea digital con función Hold.",
+      "queryES": "Kern CH bascula colgante",
+      "queryUS": "Kern HCB hanging scale"
+    },
+    {
+      "name": "Salter Brecknell ElectroSamson (25 kg / 45 kg)",
+      "badge": "Híbrida Profesional",
+      "bestFor": "Pesca deportiva, caza y agricultura que necesitan lectura digital con funda",
+      "capacityMax": "25 kg / 45 kg",
+      "precisionDivision": "20 g / 50 g",
+      "platformSize": "Asa ergonómica + barra de agarre a dos manos",
+      "powerOrConnectivity": "Pila 9V incluida · Funda de cinturón",
+      "priceRange": "75–110 €/$",
+      "keySpecs": [
+        "Incluye barra metálica acolchada para sujetar con ambas manos",
+        "Memoria de tara y retención de lectura (Hold)",
+        "Funda acolchada para llevar en el cinturón",
+        "Alta precisión en peces y piezas en movimiento"
+      ],
+      "pros": [
+        "El diseño ergonómico de mano permite levantar 40 kg cómodamente",
+        "Muy rápida al estabilizar lecturas al aire libre"
+      ],
+      "cons": [
+        "No es mecánica (requiere pila alcalina de 9V)",
+        "Precio superior al de una romana tradicional"
+      ],
+      "analysis": "La Salter Brecknell ElectroSamson combina la forma clásica de un dinamómetro de mano con electrónica rápida y una funda de cinturón resistente, siendo una favorita histórica en pesca deportiva y pesaje de campo.",
+      "queryES": "Salter Brecknell ElectroSamson bascula",
+      "queryUS": "Salter Brecknell ElectroSamson digital hand held scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "romana-de-pilon-vs-dinamometro-de-muelle",
+      "heading": "Romana de pilón frente a dinamómetro de muelle: física y durabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas cuelgan la carga de un gancho inferior, funcionan bajo principios físicos opuestos. La romana tradicional de hierro es una palanca de brazos desiguales: equilibras el saco desplazando un contrapeso (pilón) hasta que la barra queda horizontal. Como compara masa contra masa, no pierde exactitud aunque pase medio siglo.",
+        "El dinamómetro de muelle (como los Pesola o las clásicas básculas de reloj con aguja) mide el estiramiento elástico de un resorte helicoidal según la ley de Hooke. Es mucho más rápido de leer —basta colgar y mirar la marca—, pero en modelos baratos de acero corriente el muelle acaba cediendo si dejas peso colgado mucho tiempo."
+      ]
+    },
+    {
+      "id": "cuando-gana-la-mecanica-a-la-electronica",
+      "heading": "Por qué seguir eligiendo pesaje mecánico en campo y talleres",
+      "level": 2,
+      "paragraphs": [
+        "En una oficina o almacén climatizado, una báscula digital gana por rapidez. Pero en el campo, en barcos pesqueros, en obras o en un remolque agrícola donde el equipo pasa meses olvidado bajo sol, polvo y humedad, las pilas se sulfatan y las pantallas LCD se vuelven negras por el frío o el calor extremo.",
+        "Una romana de acero o un dinamómetro Pesola funcionan siempre al primer intento, resisten la lluvia directa y no sufren averías por condensación."
+      ],
+      "bullets": [
+        "Cero dependencia de baterías CR2032 o pilas AA.",
+        "Inmunidad total a la humedad, barro y lluvia.",
+        "Mantenimiento prácticamente nulo más allá de limpiar el gancho."
+      ]
+    },
+    {
+      "id": "como-leer-y-tarar-un-dinamometro-o-romana",
+      "heading": "Cómo tarar un cubo o saco en una báscula mecánica",
+      "level": 2,
+      "paragraphs": [
+        "En los dinamómetros de tubo como Pesola, un tornillo moleteado en la parte superior permite desplazar la escala interna hasta alinear el cero con el cubo o bolsa vacía colgada (hasta un 20 % de la capacidad máxima).",
+        "En las romanas tradicionales o relojes de muelle sin tornillo de tara, pesa primero el saco o capazo vacío, anota su peso y réstalo al final, o utiliza el gancho doble si la romana dispone de dos escalas de carga."
+      ],
+      "callout": {
+        "label": "Consejo de Conservación",
+        "text": "Nunca dejes un saco o una pieza colgada indefinidamente de un dinamómetro de muelle para 'ir mirando': el muelle sometido a tensión continua durante días sufre fluencia elástica y pierde su cero."
+      }
+    },
+    {
+      "id": "riesgos-de-las-basculas-de-reloj-baratas",
+      "heading": "Qué evitar: básculas mecánicas de reloj de 10 euros",
+      "level": 2,
+      "paragraphs": [
+        "En bazares y plataformas online abundan básculas colgantes redondas de plástico con aguja roja por menos de 12 euros. Su engranaje interno de plástico y su muelle sin templar presentan rozamientos enormes: pueden marcar 2 kg de error en un saco de 30 kg y la aguja se queda enganchada a mitad de recorrido.",
+        "Si quieres precisión real sin pilas, invierte en un dinamómetro calibrado (Pesola) o en una romana metálica de pilón tradicional."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu báscula colgante mecánica sin equivocarte",
+    "paragraphs": [
+      "Si trabajas en biología, veterinaria de campo, apicultura o ensayos técnicos donde necesitas precisión fiable en un tubo ligero que quepa en la mochila, el dinamómetro suizo Pesola es la referencia absoluta sin competencia.",
+      "Si pesas sacos de aceituna, leña, patatas o cosechas de 20 a 50 kg y buscas una herramienta económica que sobreviva décadas en el maletero del tractor, compra una romana tradicional de acero con pilón. Y si al final prefieres lectura digital rápida para pesca o equipaje pesado, la Salter Brecknell ElectroSamson o una Kern CH te darán comodidad instantánea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia de precisión entre una romana de pilón y un dinamómetro Pesola?",
+      "answer": "El dinamómetro Pesola ofrece una precisión de ±0,3 % con lectura fina y rápida en tubos de aluminio. La romana tradicional de acero suele tener divisiones de 200 g a 500 g en 50 kg, suficiente para sacos agrícolas pero menos fina para cargas pequeñas."
+    },
+    {
+      "question": "¿Se puede homologar una romana mecánica tradicional para vender en un mercadillo?",
+      "answer": "Hoy en día prácticamente no se homologan romanas colgantes de pilón nuevas para venta directa al público bajo la normativa CE + M, que exige visores claros para el cliente y precisión Clase III electrónica."
+    },
+    {
+      "question": "¿Qué capacidad elegir para pesar maletas y bombonas de gas en el campo?",
+      "answer": "Un modelo de 50 kg (110 lb) cubre con holgura maletas facturadas (23 kg), bombonas de propano/butano llenas (~25–30 kg) y sacos agrícolas estándar sin acercarse al límite del muelle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

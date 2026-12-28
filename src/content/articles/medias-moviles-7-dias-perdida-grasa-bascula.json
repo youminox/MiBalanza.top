@@ -1,0 +1,200 @@
+{
+  "id": 278,
+  "slug": "medias-moviles-7-dias-perdida-grasa-bascula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Medias Móviles de 7 Días: Cómo Leer tu Progreso Real en Báscula",
+  "metaDescription": "Aprende a promediar tus pesajes semanales para ver la tendencia real de pérdida de grasa o volumen muscular ignorando el ruido diario del agua.",
+  "primaryKeyword": "media movil de peso 7 dias para bajar de peso",
+  "secondaryKeywords": [
+    "media movil de peso 7 dias para bajar de peso",
+    "media movil de peso 7 dias para bajar de peso guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Seguimiento de Peso y Tendencias",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Análisis estadístico de 7 días"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1085,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La media móvil de 7 días consiste en pesarte cada mañana en ayunas, sumar los últimos siete registros y dividir entre siete para obtener tu peso real estabilizado. Este sencillo promedio elimina el ruido diario provocado por retención de agua, sal, glucógeno o tránsito intestinal (±1.5 kg de oscilación normal), revelando si tu tendencia semanal de pérdida de grasa o ganancia muscular avanza en la dirección correcta.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Withings Body Smart (con Tendencia en Pantalla)",
+      "badge": "Muestra Tendencia Semanal Directa",
+      "bestFor": "Evitar la frustración de los picos diarios viendo directamente la línea de tendencia en la propia báscula y app",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32.5 × 32.5 cm",
+      "powerOrConnectivity": "4× pilas AAA · Wi-Fi + Bluetooth",
+      "priceRange": "85–100 €/$",
+      "keySpecs": [
+        "Gráfica de tendencia de los últimos 8 pesajes visible en la pantalla LCD de la báscula",
+        "Sincronización automática por Wi-Fi sin llevar el móvil",
+        "Modo 'Ojos Cerrados' opcional para ocultar el peso diario y registrar solo la tendencia en la app"
+      ],
+      "pros": [
+        "Reduce la ansiedad psicológica de los picos diarios",
+        "Registro automático impecable para calcular medias semanales"
+      ],
+      "cons": [
+        "Precio superior al de básculas Bluetooth básicas"
+      ],
+      "analysis": "La Withings Body Smart incluye un detalle brillante para quienes siguen su peso a diario: además de mostrar el número del día, dibuja una pequeña gráfica de tendencia en la pantalla e incluso permite activar el modo 'Ojos Cerrados' para que la app registre el dato y calcule tu media sin que te estreses por un pico puntual de sal.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-oscila-el-peso-de-un-dia-a-otro",
+      "heading": "Por qué puedes pesar 1 kg más hoy haciendo exactamente la misma dieta",
+      "level": 2,
+      "paragraphs": [
+        "Para ganar o perder 1 kilogramo de grasa corporal real necesitas un superávit o déficit aproximado de 7,700 kilocalorías. Es fisiológicamente imposible engordar 1 kg de grasa de la noche a la mañana por cenar una pizza o un plato de pasta.",
+        "Sin embargo, es completamente normal que la báscula suba entre 0.8 y 1.5 kg de un día para otro debido a cuatro factores temporales: almacenamiento de glucógeno muscular (cada gramo de glucógeno retiene 3 gramos de agua), ingesta de sodio, inflamación muscular tras entrenar fuerza o volumen de comida en el tracto digestivo."
+      ],
+      "table": {
+        "caption": "Ejemplo real de una semana de pérdida de grasa usando media móvil de 7 días",
+        "headers": [
+          "Día",
+          "Peso en Báscula (kg)",
+          "Qué Pasó",
+          "Media Móvil 7 Días"
+        ],
+        "rows": [
+          [
+            "Lunes",
+            "80.4 kg",
+            "Inicio de semana normal",
+            "—"
+          ],
+          [
+            "Martes",
+            "80.1 kg",
+            "Descenso habitual",
+            "—"
+          ],
+          [
+            "Miércoles",
+            "80.8 kg",
+            "Cena rica en sal / carbos (retención)",
+            "—"
+          ],
+          [
+            "Jueves",
+            "80.3 kg",
+            "Libera parte del agua",
+            "—"
+          ],
+          [
+            "Viernes",
+            "79.9 kg",
+            "Nuevo mínimo",
+            "—"
+          ],
+          [
+            "Sábado",
+            "80.2 kg",
+            "Entreno intenso piernas (inflamación)",
+            "—"
+          ],
+          [
+            "Domingo",
+            "79.7 kg",
+            "Descanso y buena hidratación",
+            "80.20 kg (Semana 1)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-la-media-movil-en-casa",
+      "heading": "Cómo calcular y comparar tu media móvil semana a semana",
+      "level": 2,
+      "paragraphs": [
+        "Si te pesas un solo día a la semana —por ejemplo, solo los viernes— y justo ese jueves cenaste fuera con más sal, creerás erróneamente que no has bajado nada en toda la semana y abandonarás la dieta.",
+        "La media móvil corrige ese sesgo: pésate cada mañana al despertar (después de ir al baño y antes de beber agua). Al terminar la Semana 1, promedia los 7 días (en el ejemplo de la tabla, 80.20 kg). En la Semana 2, sigue promediando siempre los últimos 7 días. Si la media de la Semana 2 baja a 79.75 kg, has perdido 450 gramos reales de tendencia aunque algún día suelto hayas visto 80.1 kg."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca compares el peso del miércoles con el del jueves. Compara únicamente la media móvil de esta semana contra la media móvil de la semana pasada (o hace 14 días)."
+      }
+    },
+    {
+      "id": "apps-gratuitas-que-calculan-media-movil",
+      "heading": "Aplicaciones gratuitas que calculan la media móvil automáticamente",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta usar Excel si no quieres. Aplicaciones gratuitas como Libra (Android), Happy Scale (iOS) o la propia app de básculas inteligentes como Renpho, Withings y Garmin dibujan una línea suave de tendencia encima de tus puntos diarios.",
+        "Esta curva suavizada te permite ver de un vistazo si estás en un déficit calórico real de 300–500 kcal (que suele reflejarse como un descenso de 0.3 % a 0.7 % de tu peso corporal por semana)."
+      ],
+      "bullets": [
+        "Happy Scale (iOS) y Libra (Android) se sincronizan automáticamente con Apple Salud y Google Fit.",
+        "Las básculas Bluetooth/Wi-Fi envían el dato diario sin tener que teclear nada.",
+        "En mujeres, compara siempre la media de una semana con la del mismo punto del ciclo hormonal del mes anterior."
+      ]
+    },
+    {
+      "id": "ritmo-saludable-segun-objetivo",
+      "heading": "Qué variación semanal esperar en pérdida de grasa o volumen",
+      "level": 2,
+      "paragraphs": [
+        "Una pérdida de grasa sostenible que preserve la masa muscular suele situarse entre 0.3 kg y 0.6 kg semanales en la media móvil (algo más en personas con mayor sobrepeso inicial). Si tu media móvil cae más de 1 kg por semana de forma sostenida tras las dos primeras semanas, es señal de que el déficit es demasiado agresivo.",
+        "En etapas de ganancia muscular (volumen limpio), busca que la media móvil suba muy despacio, en torno a 0.15 a 0.25 kg por semana, para minimizar la acumulación de grasa."
+      ]
+    },
+    {
+      "id": "cuando-no-conviene-pesarse-a-diario",
+      "heading": "Cuándo evitar el pesaje diario y optar por otra estrategia",
+      "level": 2,
+      "paragraphs": [
+        "El pesaje diario para calcular medias móviles funciona muy bien si tratas el número como un simple dato estadístico frío, igual que mirar la temperatura exterior. Sin embargo, si ver subir 400 gramos en la báscula te genera ansiedad, culpa o conductas restrictivas, es preferible activar el modo 'Ojos Cerrados' en básculas como Withings o espaciar los controles combinándolos con medidas de cintura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo facilitar el registro diario sin fricciones",
+    "paragraphs": [
+      "Para mantener el hábito de pesarte cada mañana durante meses, la comodidad es clave: deja la báscula siempre en el mismo sitio del baño sobre baldosa dura y utiliza una báscula Bluetooth o Wi-Fi (como Renpho Elis 1 o Withings Body Smart) que envíe el dato automáticamente a tu teléfono.",
+      "Vincula la app con Happy Scale o Libra y revisa únicamente la línea de tendencia semanal cada domingo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio pesarse los 7 días de la semana para sacar la media móvil?",
+      "answer": "No es estrictamente obligatorio: si te pesas 4 o 5 días a la semana en las mismas condiciones (en ayunas) y promedias esos registros, seguirás obteniendo una tendencia mucho más fiable que pesándote un solo día."
+    },
+    {
+      "question": "¿Por qué subo de peso justo el día después de entrenar duro en el gimnasio?",
+      "answer": "El entrenamiento intenso genera microrroturas musculares benignas que provocan una respuesta inflamatoria temporal y retención local de agua para reparar el tejido, lo que puede sumar entre 0.5 y 1 kg pasajero en la báscula."
+    },
+    {
+      "question": "¿Cuál es la mejor hora del día para pesarse y calcular la media?",
+      "answer": "Siempre por la mañana en ayunas, justo después de ir al baño y antes de desayunar o beber agua, usando la misma ropa mínima (o sin ropa) sobre el mismo punto del suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

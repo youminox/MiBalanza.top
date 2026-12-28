@@ -1,0 +1,183 @@
+{
+  "id": 70,
+  "slug": "basculas-industriales-1-celda-vs-4-celdas-caja-suma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Plataformas de 1 Celda Central vs 4 Celdas con Caja Suma",
+  "metaDescription": "Cuándo basta una plataforma monocélula (hasta 60×60 cm) y cuándo necesitas 4 celdas con caja de empalmes para palets y cargas descentradas.",
+  "primaryKeyword": "diferencia bascula industrial 1 celda de carga vs 4 celdas",
+  "secondaryKeywords": [
+    "diferencia bascula industrial 1 celda de carga vs 4 celdas",
+    "diferencia bascula industrial 1 celda de carga vs 4 celdas guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Ingeniería Industrial",
+    "maxCapacity": "30 kg – 3.000 kg",
+    "division": "5 g – 500 g",
+    "calibrationOrLegal": "Monocélula vs Multicélula con caja suma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula industrial de 1 celda central (monocélula) es más económica y suficiente para plataformas de hasta 60 × 60 cm y cargas de 30 a 300 kg. En cambio, cuando superas los 60 cm de lado, pesas palets o cargas superiores a 500 kg, necesitas obligatoriamente una plataforma de 4 celdas con caja suma para evitar errores de excentricidad y flexión estructural.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300",
+      "badge": "Recomendada Almacén 300 kg",
+      "bestFor": "Paquetería, sacos, cajas voluminosas y talleres hasta 300 kg",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "50 × 40 cm",
+      "powerOrConnectivity": "Batería recargable + AC · Visor en columna",
+      "priceRange": "95–135 €/$",
+      "keySpecs": [
+        "Plataforma de acero robusta de 50 × 40 cm con buena rigidez",
+        "Capacidad de 300 kg con salto de 50 g",
+        "Indicador digital montado en columna o pared para lectura cómoda",
+        "Batería integrada con autonomía para turnos de almacén"
+      ],
+      "pros": [
+        "Excelente equilibrio entre tamaño manejable y capacidad de 300 kg",
+        "Mantenimiento sencillo al carecer de caja de empalmes compleja",
+        "Precio muy contenido para e-commerce y logística ligera"
+      ],
+      "cons": [
+        "No es apta para transpaletas ni europalets completos",
+        "Requiere centrar razonablemente bultos pesados cerca del límite"
+      ],
+      "analysis": "La Steinberg Systems SBS-PF-300 ejemplifica el límite óptimo de una plataforma industrial compacta: con 50 × 40 cm y 300 kg cubre prácticamente cualquier caja de paquetería o bidón sin el coste ni el peso muerto de una báscula de 4 celdas para palets.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma 300 kg",
+      "queryUS": "Steinberg Systems 300 kg platform scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-monocelula-single-point",
+      "heading": "Cómo funciona una plataforma de 1 celda central (Single Point)",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de banco y paquetería hasta 50 × 50 cm o 60 × 60 cm utilizan una única célula de carga tipo 'single point' atornillada justo en el centro entre la estructura inferior (fija al suelo) y el bastidor superior (donde apoyas la caja). Esta celda está mecanizada con un doble puente que compensa internamente los momentos de torsión cuando el paquete no cae en el centro exacto.",
+        "Su gran ventaja es la simplicidad mecánica y electrónica: un solo cable sale hacia el visor digital, no hay que equilibrar esquinas con potenciómetros y el coste de fabricación es bajo. Sin embargo, si el plato supera los 60 cm de lado o recibe un impacto lateral con un palet de 600 kg, el brazo de palanca supera el límite elástico de la celda única y la deforma."
+      ],
+      "bullets": [
+        "Rango ideal: capacidades de 15 kg a 300 kg (excepcionalmente 500 kg en platos pequeños).",
+        "Tamaño máximo seguro: 60 × 60 cm.",
+        "Mantenimiento: mínimo, sin caja de conexiones expuesta a humedad."
+      ]
+    },
+    {
+      "id": "arquitectura-4-celdas-y-caja-suma",
+      "heading": "Por qué las plataformas grandes usan 4 celdas de carga y una caja suma",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitas pesar un europalet (80 × 120 cm), jaulas metálicas o contenedores de 600 kg a 3.000 kg, es imposible sostener esa superficie sobre un único punto central. La solución industrial consiste en colocar cuatro células de carga tipo barra de cortadura (shear beam) en las cuatro esquinas, apoyadas sobre patas articuladas.",
+        "Como las cuatro celdas generan cuatro señales eléctricas independientes en milivoltios (mV/V), todas se conectan en paralelo dentro de una caja suma (junction box) hermética. Esta caja combina las cuatro señales en una única salida hacia el indicador digital y permite ajustar mediante potenciómetros (trimming) pequeñas diferencias de sensibilidad entre esquinas para que un peso marque exactamente lo mismo en cualquier cuadrante."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: plataforma de 1 celda central vs 4 celdas con caja suma",
+        "headers": [
+          "Parámetro",
+          "1 Celda Central (Single Point)",
+          "4 Celdas con Caja Suma"
+        ],
+        "rows": [
+          [
+            "Tamaño habitual de plato",
+            "30 × 30 cm hasta 60 × 60 cm",
+            "80 × 80 cm hasta 150 × 150 cm (y palets)"
+          ],
+          [
+            "Capacidad máxima típica",
+            "15 kg – 300 kg",
+            "500 kg – 3.000 kg"
+          ],
+          [
+            "Resistencia a cargas descentradas",
+            "Buena hasta plato 60 × 60 cm",
+            "Excelente en toda la superficie"
+          ],
+          [
+            "Complejidad de calibración",
+            "Directa (1 punto de ajuste)",
+            "Requiere ajuste de esquinas en caja suma"
+          ],
+          [
+            "Coste de adquisición y repuestos",
+            "Bajo",
+            "Medio-Alto"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu plataforma de 4 celdas marca distinto en una esquina que en las otras tres, no recalibres primero el visor: abre la caja suma (desconectando la corriente), revisa si ha entrado humedad en los bornes o ajusta el potenciómetro correspondiente a esa esquina."
+      }
+    },
+    {
+      "id": "error-excentricidad-y-nivelacion",
+      "heading": "El error de excentricidad: qué ocurre si apoyas la carga en una esquina",
+      "level": 2,
+      "paragraphs": [
+        "En metrología industrial, la prueba de excentricidad consiste en colocar un tercio de la carga máxima en cada una de las cuatro esquinas de la plataforma y comprobar que la lectura no varía más allá de una división. En una báscula monocélula barata con chapa fina, apoyar 150 kg en un borde puede flexionar el chasis y arrojar errores de 200 o 300 gramos.",
+        "En las plataformas de 4 celdas, cada pata absorbe directamente la carga vertical de su cuadrante. Además, la nivelación del suelo es crítica: si una de las cuatro patas queda coja o sobre una junta desnivelada, esa celda recibe cero carga en reposo y provoca errores enormes hasta que la plataforma flecta bajo el peso."
+      ]
+    },
+    {
+      "id": "proteccion-ip-en-almacenes-humedos",
+      "heading": "Protección IP y el punto débil de la caja suma en entornos húmedos",
+      "level": 2,
+      "paragraphs": [
+        "Paradójicamente, el componente que más averías sufre en una báscula de 4 celdas no suelen ser las celdas de acero inoxidable, sino la caja suma. Si la báscula trabaja en un muelle de carga con lluvia, lavado a presión o industria alimentaria y la caja suma no tiene prensaestopas bien apretados y grado IP67/IP68, la condensación oxida las pistas de cobre y hace bailar los dígitos.",
+        "Por eso, si tu almacén es seco y tus bultos no superan los 250–300 kg ni los 55 cm de ancho, elegir una buena plataforma monocélula te ahorra dinero, cableado y posibles fallos por humedad en la caja de empalmes."
+      ]
+    },
+    {
+      "id": "criterio-eleccion-ecommerce-vs-logistica",
+      "heading": "Regla rápida para elegir plataforma según tu volumen de envíos",
+      "level": 2,
+      "paragraphs": [
+        "Para tiendas online de e-commerce que envían cajas de cartón con mensajería (Correos, DHL, UPS, FedEx), una plataforma de 1 celda de 40 × 50 cm y 150–300 kg de capacidad es la herramienta ideal: rápida, económica y fácil de mover bajo la mesa de empaquetado.",
+        "En cambio, en cuanto entras en logística paletizada con transpaleta manual o carretilla elevadora, salta sin dudar a una plataforma de 4 celdas de acero pintado o inoxidable con rampas de acceso o formato barra/U pesapalets."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de decisión: 1 celda o 4 celdas",
+    "paragraphs": [
+      "El tamaño del bulto y el peso máximo dictan la arquitectura correcta. Hasta 60 × 60 cm y 300 kg, una plataforma de 1 celda central como la Steinberg Systems SBS-PF-300 te ofrece la mejor relación precio-fiabilidad sin complicaciones de equilibrado.",
+      "A partir de 80 cm de lado, cargas superiores a 500 kg o uso con transpaleta, exige siempre una estructura de 4 células de carga con caja suma sellada (IP65/IP67) y patas regulables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una báscula de 1 celda de 50 × 40 cm para pesar un palet?",
+      "answer": "No es recomendable. Un europalet mide 80 × 120 cm y sobresaldría demasiado por todos los lados, generando un efecto palanca peligroso que puede doblar o romper la célula de carga central al menor golpe."
+    },
+    {
+      "question": "¿Qué es exactamente la caja suma de una báscula de 4 celdas?",
+      "answer": "Es una caja estanca situada bajo o al lateral de la plataforma donde se conectan los cables de las cuatro células de carga para sumar sus señales eléctricas en una sola línea hacia el visor, permitiendo además ajustar el equilibrio entre esquinas."
+    },
+    {
+      "question": "¿Cuál de las dos arquitecturas es más fácil de recalibrar?",
+      "answer": "La plataforma de 1 celda central es mucho más sencilla: solo requiere una masa patrón conocida siguiendo el menú del indicador. En las de 4 celdas, si una esquina marca distinto, primero hay que igualar las esquinas en la caja suma antes de calibrar el peso total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

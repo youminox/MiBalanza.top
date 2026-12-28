@@ -1,0 +1,338 @@
+{
+  "id": 35,
+  "slug": "mejores-basculas-veterinarias-perros-gatos-mascotas",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Mejores Básculas Veterinarias para Perros, Gatos y Mascotas",
+  "metaDescription": "Comparamos plataformas veterinarias antideslizantes para perros grandes (100–200 kg) y básculas de bandeja precisa (5 g) para cachorros, gatos y exóticos.",
+  "primaryKeyword": "mejores basculas veterinarias para perros y gatos",
+  "secondaryKeywords": [
+    "bascula perros grandes 100 kg 200 kg",
+    "pesa gatos cachorros casa",
+    "bascula clinica veterinaria amazon"
+  ],
+  "amazonBrandsModels": [
+    "Vevor Veterinaria Inox 200 kg",
+    "Momcozy Baby & Pet Scale",
+    "Beurer BY 80",
+    "Steinberg Veterinaria 150 kg",
+    "Salter 914"
+  ],
+  "scaleSpecBadge": {
+    "category": "Veterinaria y Mascotas",
+    "maxCapacity": "20 kg (bandeja) – 200 kg (plataforma)",
+    "division": "5 g – 50 g según formato",
+    "calibrationOrLegal": "Función Hold anti-movimiento · Uso clínico/hogar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1942,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar perros medianos y grandes (hasta 150–200 kg) con seguridad, las plataformas de acero inoxidable con alfombrilla antideslizante como la Vevor Veterinaria 200 kg y la Steinberg Veterinaria 150 kg son las opciones más robustas en Amazon. En cambio, si necesitas controlar cachorros, gatos o animales exóticos con precisión de 5 gramos, conviene una báscula de bandeja curva con función Hold como la Momcozy Baby & Pet Scale o la Beurer BY 80.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores básculas veterinarias para perros, gatos y cachorros",
+    "headers": [
+      "Modelo",
+      "Formato / Plataforma",
+      "Capacidad / División",
+      "Función Hold",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "Vevor Veterinaria Inox 200 kg",
+        "Plataforma suelo 103 × 53 cm",
+        "200 kg / 50 g (aprox.)",
+        "Sí (bloqueo estable)",
+        "95–135 € / $"
+      ],
+      [
+        "Steinberg Veterinaria 150 kg",
+        "Plataforma suelo 90 × 60 cm",
+        "150 kg / 50 g",
+        "Sí",
+        "130–180 € / $"
+      ],
+      [
+        "Momcozy Baby & Pet Scale",
+        "Bandeja curva desmontable",
+        "20 kg / 5 g",
+        "Sí (auto-estabilización)",
+        "45–65 € / $"
+      ],
+      [
+        "Beurer BY 80",
+        "Bandeja curva ergonómica",
+        "20 kg / 5 g",
+        "Sí (automática y manual)",
+        "45–60 € / $"
+      ],
+      [
+        "Salter 914",
+        "Bandeja híbrida bebés/mascotas",
+        "20 kg / 5 g",
+        "Sí",
+        "55–75 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Veterinaria Inox 200 kg",
+      "badge": "Mejor Plataforma Perros Grandes",
+      "bestFor": "Clínicas veterinarias, criadores y dueños de razas grandes o gigantes (mastín, pastor alemán, labrador)",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g (variable por tramo)",
+      "platformSize": "103 × 53 × 4 cm",
+      "powerOrConnectivity": "Adaptador AC + 4× pilas AA",
+      "priceRange": "95–135 €/$",
+      "keySpecs": [
+        "Plataforma amplia de acero inoxidable fácil de desinfectar",
+        "Indicador LCD independiente con cable extensible para pared o mesa",
+        "Función tara y bloqueo de peso estable",
+        "Patas niveladoras de goma antideslizantes"
+      ],
+      "pros": [
+        "Capacidad sobrada de 200 kg apta incluso para perros gigantes o cargas de clínica",
+        "Perfil bajo de 4 cm que facilita que perros mayores o con artrosis suban sin miedo",
+        "Pantalla separada por cable que evita que el animal pise o tape los números"
+      ],
+      "cons": [
+        "El acero inoxidable desnudo resbala si el perro tiene las patas húmedas (conviene añadir alfombrilla de goma)",
+        "Requiere espacio fijo en el suelo por su metro de longitud"
+      ],
+      "analysis": "La Vevor Veterinaria Inox 200 kg ofrece dimensiones reales de clínica a una fracción del precio de equipos médicos certificados. Sus 103 cm de largo permiten que un perro grande apoye las cuatro patas cómodamente sin quedar encogido, algo esencial para que el animal no se tense y baje de la plataforma antes de estabilizar la lectura. El visor externo conectado por cable puede fijarse a la pared a la altura de los ojos, agilizando el trabajo diario.",
+      "queryES": "Vevor bascula veterinaria perros 200 kg",
+      "queryUS": "Vevor digital pet scale 200 kg stainless steel"
+    },
+    {
+      "name": "Steinberg Veterinaria 150 kg",
+      "badge": "Más Robusta para Clínica Intensiva",
+      "bestFor": "Consultorios veterinarios, peluquerías caninas y refugios con uso continuo",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "90 × 60 cm",
+      "powerOrConnectivity": "Adaptador de red + Batería recargable",
+      "priceRange": "130–180 €/$",
+      "keySpecs": [
+        "Incluye alfombrilla de goma antideslizante desmontable",
+        "Cuatro células de carga sincronizadas en las esquinas",
+        "Indicador LED/LCD de alto contraste montable en pared",
+        "Estructura reforzada de acero inoxidable"
+      ],
+      "pros": [
+        "La alfombrilla antideslizante incluida da mucha confianza al animal al subir",
+        "Ancho generoso de 60 cm ideal para perros corpulentos",
+        "Batería interna recargable para moverla por la clínica sin cables"
+      ],
+      "cons": [
+        "Precio superior al modelo de Vevor",
+        "Peso propio elevado, menos práctica para guardar tras cada uso"
+      ],
+      "analysis": "La Steinberg Veterinaria de 150 kg destaca frente a opciones económicas por incluir de serie la alfombrilla texturizada antideslizante y ofrecer un ancho de 60 cm muy cómodo para perros que tienden a girar sobre sí mismos. Sus cuatro sensores de esquina compensan bien las cargas descentradas cuando el animal apoya más peso en las patas delanteras.",
+      "queryES": "Steinberg bascula veterinaria 150 kg",
+      "queryUS": "Steinberg Systems veterinary scale 150 kg"
+    },
+    {
+      "name": "Momcozy Baby & Pet Scale",
+      "badge": "Mejor Para Gatos y Cachorros (20 kg)",
+      "bestFor": "Dueños de gatos, cachorros recién nacidos, conejos, hurones y perros toy",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "Bandeja de 55 × 32 cm",
+      "powerOrConnectivity": "3× pilas AAA",
+      "priceRange": "45–65 €/$",
+      "keySpecs": [
+        "Bandeja curva desmontable que permite pesar en plano o en cubeta",
+        "Resolución de 5 gramos ideal para controlar ganancia diaria",
+        "Cinta métrica integrada y pantalla giratoria",
+        "Algoritmo Hold para animales inquietos"
+      ],
+      "pros": [
+        "Precisión de 5 g fundamental en camadas neonatales o gatos con dieta clínica",
+        "Se desmonta en segundos para limpiar pelos o arañazos",
+        "Pantalla retroiluminada muy legible desde cualquier ángulo"
+      ],
+      "cons": [
+        "Límite de 20 kg insuficiente para perros medianos adultos",
+        "Superficie plástica rígida que conviene cubrir con una toalla tarada"
+      ],
+      "analysis": "Aunque nació como báscula pediátrica, la Momcozy se ha convertido en una favorita de criadores de gatos y perros miniatura por su bandeja desmontable y su resolución real de 5 gramos. La posibilidad de retirar la cubeta curva y usar la base plana amplía su vida útil a medida que el cachorro crece.",
+      "queryES": "Momcozy bascula bebes mascotas 20 kg",
+      "queryUS": "Momcozy baby and pet scale"
+    },
+    {
+      "name": "Beurer BY 80",
+      "badge": "Mejor Precisión Pediátrica / Exóticos",
+      "bestFor": "Control estricto de cachorros lactantes, gatos seniors con pérdida de peso y aves o reptiles medianos",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm",
+      "powerOrConnectivity": "2× pilas AA",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Función Hold automática y manual para promediar movimiento",
+        "Bandeja cóncava ergonómica antideslizante",
+        "Función tara para descontar mantas o transportines ligeros",
+        "División fina de 5 g en todo el rango hasta 20 kg"
+      ],
+      "pros": [
+        "Algoritmo Hold muy fiable cuando el gato o cachorro se mueve",
+        "Construcción sólida de marca alemana con buena estabilidad",
+        "Fácil limpieza con paño húmedo"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación",
+        "Bandeja fija que no se convierte en plataforma plana"
+      ],
+      "analysis": "La Beurer BY 80 brilla cuando necesitas repetibilidad de 5 gramos sin saltos erráticos. Su algoritmo de bloqueo automático espera un instante de quietud relativa y fija el peso sin obligarte a sujetar al animal con las manos.",
+      "queryES": "Beurer BY 80 bascula",
+      "queryUS": "Beurer BY 80 scale"
+    },
+    {
+      "name": "Salter 914",
+      "badge": "Alternativa Versátil 2 en 1",
+      "bestFor": "Hogares con mascotas pequeñas que buscan una báscula ligera fácil de guardar en un armario",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "52 × 32 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Bandeja extraíble para pasar a báscula plana de pie",
+        "Función Hold para animales nerviosos",
+        "Lectura en kg, lb y oz",
+        "Diseño compacto y ligero"
+      ],
+      "pros": [
+        "Muy fácil de almacenar gracias a su formato delgado",
+        "Sirve tanto para un gato adulto como para un cachorro recién nacido",
+        "Marca británica con trayectoria en básculas domésticas"
+      ],
+      "cons": [
+        "Bandeja algo más estrecha que la de la Beurer BY 80",
+        "Menos robusta ante arañazos fuertes si no se coloca manta protectora"
+      ],
+      "analysis": "La Salter 914 es una solución práctica y ligera para el hogar. Al retirar la bandeja superior, la base plana sirve para perros pequeños que prefieren sentarse en lugar de tumbarse dentro de una cubeta.",
+      "queryES": "Salter 914 bascula bebes mascotas",
+      "queryUS": "Salter 914 baby and pet scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plataforma-vs-bandeja-segun-mascota",
+      "heading": "Plataforma de suelo o báscula de bandeja: qué formato necesita tu mascota",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el tipo de báscula adecuado depende directamente del tamaño y el carácter del animal. Intentar pesar un gato nervioso en una plataforma metálica fría de 100 cm suele terminar con el animal saltando antes de estabilizar el número; del mismo modo, subir un golden retriever de 32 kg en una báscula de bandeja de 20 kg es imposible y dañará el sensor.",
+        "Las básculas de bandeja (hasta 20 kg y división de 5 g) están pensadas para cachorros, gatos, conejos y razas toy. La curvatura lateral da sensación de recogimiento y permite colocar una toalla tibia previamente tarada. Las plataformas de suelo (150–200 kg y división de 50 g) son imprescindibles para perros medianos y grandes, ofreciendo un escalón bajo de apenas 4 cm que no intimida al perro."
+      ],
+      "table": {
+        "caption": "Guía de elección según especie, peso y precisión necesaria",
+        "headers": [
+          "Tipo de Mascota",
+          "Peso Habitual",
+          "División Recomendada",
+          "Formato Ideal"
+        ],
+        "rows": [
+          [
+            "Cachorros recién nacidos / Exóticos",
+            "0.1 – 3 kg",
+            "1 g – 5 g",
+            "Báscula de bandeja (Beurer BY 80 / Momcozy)"
+          ],
+          [
+            "Gatos adultos / Perros toy",
+            "3 – 12 kg",
+            "5 g",
+            "Bandeja desmontable con tara de manta"
+          ],
+          [
+            "Perros medianos y grandes",
+            "15 – 45 kg",
+            "50 g",
+            "Plataforma suelo (Steinberg 150 kg)"
+          ],
+          [
+            "Razas gigantes / Uso clínico",
+            "45 – 90+ kg",
+            "50 g",
+            "Plataforma larga 103 cm (Vevor 200 kg)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pesar-perro-o-gato-inquieto",
+      "heading": "Cómo lograr una lectura exacta con perros y gatos que no paran quietos",
+      "level": 2,
+      "paragraphs": [
+        "El mayor desafío al pesar animales no es la electrónica, sino el movimiento constante. Cada vez que un perro mueve la cola o cambia de pata, genera fuerzas dinámicas que hacen oscilar la célula de carga. Por eso la función Hold (retención de peso promedio) es el requisito técnico más importante en cualquier báscula veterinaria.",
+        "Para perros grandes sobre plataforma de acero inoxidable, el truco más eficaz es colocar una alfombrilla de goma fina o una toalla antideslizante encima y pulsar TARE antes de llamarlo. El frío del metal desnudo hace que muchos perros rechacen apoyar las patas. Con gatos, resulta muy cómodo pesar el transportín vacío o con su manta favorita, pulsar TARE, meter al gato dentro y cerrar la puerta unos segundos."
+      ],
+      "callout": {
+        "label": "Consejo Veterinario",
+        "text": "Si pesas cachorros neonatos o gatos enfermos para ajustar dosis de medicación o detectar deshidratación, hazlo siempre a la misma hora del día (preferiblemente antes de comer) y anota el peso en gramos exactos, ya que una pérdida de 50 g en un gato de 3 kg equivale casi al 2 % de su masa corporal."
+      }
+    },
+    {
+      "id": "truco-pesarse-con-mascota-en-brazos",
+      "heading": "¿Sirve una báscula de baño humana cogiendo al perro en brazos?",
+      "level": 2,
+      "paragraphs": [
+        "Pesarte tú primero en una báscula de baño doméstica y luego repetir la operación sosteniendo al perro en brazos es un recurso válido de emergencia, pero tiene dos limitaciones claras. La primera es la resolución: la mayoría de básculas de baño miden en saltos de 100 g y redondean internamente, acumulando un error potencial de ±200 a 300 g entre ambas pesadas.",
+        "La segunda limitación es física y de seguridad: levantar a un perro de 30 o 40 kg que se revuelve puede provocar lesiones lumbares al dueño o caídas al animal, especialmente si tiene dolor articular. Una plataforma veterinaria a ras de suelo elimina cualquier esfuerzo y ofrece lecturas repetibles en 50 g."
+      ],
+      "bullets": [
+        "En perros de más de 15 kg, una plataforma veterinaria evita lesiones de espalda al propietario.",
+        "En gatos de 4 kg, el error de ±200 g de una báscula de baño oculta variaciones clínicas importantes.",
+        "Las básculas con cable extensor permiten leer el peso sin agacharse frente al animal."
+      ]
+    },
+    {
+      "id": "limpieza-desinfeccion-y-mantenimiento",
+      "heading": "Higiene, desinfección y cuidado de las células de carga",
+      "level": 2,
+      "paragraphs": [
+        "En clínicas y criaderos la higiene es prioritaria para evitar contagios entre pacientes. Las plataformas de acero inoxidable como las de Vevor y Steinberg toleran limpiadores veterinarios neutros aplicados con paño húmedo, siempre evitando empapar las rendijas laterales donde se alojan las células de carga y los conectores del cable.",
+        "Para básculas de bandeja plástica como la Beurer BY 80 o la Momcozy, evita alcoholes abrasivos o lejía concentrada que amarilleen el plástico; basta agua tibia con jabón neutro o toallitas desinfectantes suaves."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la báscula veterinaria adecuada según tu caso",
+    "paragraphs": [
+      "Empieza por definir el peso del animal más grande que vas a controlar. Si tienes gatos, conejos o perros de menos de 15 kg, no compres una plataforma industrial de 200 kg: su división de 50 g es demasiado gruesa para detectar cambios sutiles en animales pequeños. Opta por una báscula de bandeja de 20 kg × 5 g como la Momcozy Baby & Pet Scale o la Beurer BY 80.",
+      "Si en cambio tienes perros medianos, grandes o gestionas una peluquería o clínica veterinaria, invierte en una plataforma de suelo con visor independiente por cable. Revisa el largo útil de la base (al menos 90 a 103 cm para que quepan las cuatro patas de un perro grande) y asegúrate de colocar una goma antideslizante si el modelo elegido trae el acero inoxidable al descubierto. Con ese sencillo ajuste tendrás mediciones rápidas, seguras y sin estrés para tu mascota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué precisión necesito para pesar un gato o un cachorro en casa?",
+      "answer": "Para gatos y cachorros lo ideal es una división de 5 gramos (0.005 kg) o mejor. Esto permite detectar variaciones semanales de 20 a 50 gramos, claves para ajustar piensos, vigilar el crecimiento en camadas o detectar pérdidas tempranas de peso por enfermedad renal o hipertiroidismo."
+    },
+    {
+      "question": "¿Cómo evitar que mi perro se resbale en una báscula veterinaria de acero inoxidable?",
+      "answer": "Coloca encima de la plataforma una alfombrilla de goma fina antideslizante o una esterilla de baño recortada a medida. Enciende la báscula con la alfombrilla ya puesta para que tare a cero automáticamente, o pulsa el botón TARE antes de subir al perro."
+    },
+    {
+      "question": "¿Las básculas veterinarias de 200 kg de Amazon vienen calibradas de fábrica?",
+      "answer": "Sí, vienen calibradas de origen para uso doméstico y seguimiento clínico habitual. Para mantener esa precisión, colócalas siempre sobre un suelo duro y nivelado (nunca sobre moqueta o césped) y ajusta las cuatro patas roscadas para que la plataforma no cojee."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso",
+    "doble-pesada-lactancia-pre-post-toma-cuando-hacerla"
+  ]
+}

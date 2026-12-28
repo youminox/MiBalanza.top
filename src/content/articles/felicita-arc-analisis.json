@@ -1,0 +1,229 @@
+{
+  "id": 129,
+  "slug": "felicita-arc-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Felicita Arc: Análisis de la Alternativa Impermeable a Acaia",
+  "metaDescription": "Analizamos la Felicita Arc de aluminio resistente al agua: modos automáticos de espresso, Bluetooth, precisión al 0.1 g y diferencias reales frente a Acaia Lunar.",
+  "primaryKeyword": "felicita arc analisis",
+  "secondaryKeywords": [
+    "balanza espresso felicita arc resistente agua",
+    "felicita arc opiniones",
+    "alternativa acaia lunar"
+  ],
+  "amazonBrandsModels": [
+    "Felicita Arc",
+    "Acaia Lunar",
+    "Timemore Black Mirror Nano"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista para Espresso",
+    "maxCapacity": "2,000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Calibración externa con pesa 100 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Felicita Arc es una balanza de aluminio resistente al agua diseñada específicamente para la bandeja de goteo de máquinas espresso, con capacidad de 2,000 g, resolución de 0.1 g, temporizador automático y conectividad Bluetooth por aproximadamente la mitad de precio que la Acaia Lunar. Ofrece excelente velocidad de respuesta y seis modos de trabajo, aunque su pantalla LED pierde algo de brillo bajo luz solar directa y su app es más básica.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Felicita Arc frente a Acaia Lunar y Timemore Black Mirror Nano",
+    "headers": [
+      "Modelo",
+      "Dimensiones (cm)",
+      "Capacidad / División",
+      "Resistencia al agua",
+      "Bluetooth / Flujo"
+    ],
+    "rows": [
+      [
+        "Felicita Arc",
+        "10.5 × 13.5 × 1.5 cm",
+        "2,000 g / 0.1 g",
+        "Sí (chasis aluminio sellado)",
+        "Sí (App Felicita / Beanconqueror)"
+      ],
+      [
+        "Acaia Lunar (2021)",
+        "10.5 × 10.5 × 1.5 cm",
+        "2,000 g / 0.1 g",
+        "Sí (IP67 anodizado)",
+        "Sí + indicador de caudal en tiempo real"
+      ],
+      [
+        "Timemore Black Mirror Nano",
+        "10.0 × 11.5 × 2.0 cm",
+        "2,000 g / 0.1 g",
+        "Solo salpicaduras (no sumergible)",
+        "No (pantalla con caudal g/s integrado)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Felicita Arc Balanza Digital Impermeable para Espresso",
+      "badge": "Mejor Alternativa a Acaia Lunar",
+      "bestFor": "Baristas domésticos y cafeterías de especialidad que buscan flujo automático",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 13.5 × 1.5 cm",
+      "powerOrConnectivity": "Bluetooth · Batería USB recargable",
+      "priceRange": "125–155 €/$",
+      "keySpecs": [
+        "Cuerpo mecanizado en aluminio resistente al agua",
+        "6 modos de extracción con autotara y auto-temporizador",
+        "Incluye pesa de calibración de 100 g y tapete de silicona",
+        "Compatible con apps de terceros como Beanconqueror"
+      ],
+      "pros": [
+        "Cuesta cerca de 100 €/$ menos que la Acaia Lunar manteniendo chasis metálico",
+        "Perfil ultrafino de 1.5 cm que deja espacio para tazas altas bajo el portafiltros",
+        "Incluye pesa de 100 g en la caja para recalibrar en casa"
+      ],
+      "cons": [
+        "Superficie ligeramente más larga (13.5 cm) que puede sobresalir en bandejas muy estrechas",
+        "La app oficial Felicita es espartana (mejor usarla con Beanconqueror)"
+      ],
+      "analysis": "Durante años, la Acaia Lunar monopolizó el segmento de balanzas impermeables de aluminio para espresso. La Felicita Arc irrumpió como su rival más serio ofreciendo una fórmula muy parecida a un precio mucho más razonable. Su chasis de aleación de aluminio soporta salpicaduras constantes de vapor, purgas de grupo y derrames accidentales de café sin que la electrónica sufra. En la práctica diaria bajo el portafiltros, la respuesta al 0.1 g es prácticamente instantánea cuando cae la primera gota de espresso, activando el temporizador automático en sus modos programables sin tener que tocar ningún botón con las manos mojadas. Además, el detalle de incluir una pesa de calibración de 100 g en el paquete evita gastar extra en mantenimiento.",
+      "queryES": "Felicita Arc balanza cafe",
+      "queryUS": "Felicita Arc coffee scale"
+    },
+    {
+      "name": "Acaia Lunar (Edición USB-C)",
+      "badge": "Referencia de Competición",
+      "bestFor": "Campeonatos, barras comerciales intensivas y flujo en tiempo real",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 10.5 × 1.5 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · USB-C · IP67",
+      "priceRange": "240–275 €/$",
+      "keySpecs": [
+        "Formato cuadrado compacto de 10.5 × 10.5 cm",
+        "Indicador LED de flujo (g/s) integrado en pantalla",
+        "Certificación IP67 real resistente a inmersión accidental",
+        "Ecosistema avanzado de apps Acaia"
+      ],
+      "pros": [
+        "Cabe en prácticamente cualquier bandeja de goteo del mercado",
+        "Respuesta ligeramente más refinada en caudal y soporte técnico de referencia"
+      ],
+      "cons": [
+        "Precio que duplica al de la Felicita Arc",
+        "No incluye pesa de calibración de serie en muchos lotes"
+      ],
+      "analysis": "La Acaia Lunar sigue siendo el estándar de oro en barras profesionales por su formato cuadrado de 10.5 cm y su medidor de caudal integrado. Sin embargo, para el 90 % de baristas domésticos, pagar más de 250 € resulta difícil de justificar cuando la Felicita Arc ofrece aluminio impermeable y precisión de 0.1 g por mucho menos.",
+      "queryES": "Acaia Lunar balanza",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Compacta Sin Bluetooth",
+      "bestFor": "Quienes no usan apps y quieren lectura directa de flujo g/s",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.0 × 11.5 × 2.0 cm",
+      "powerOrConnectivity": "Sin Bluetooth · USB-C",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Botones físicos laterales que evitan pulsaciones accidentales",
+        "Muestra peso, tiempo y flujo (g/s) simultáneamente",
+        "Formato muy compacto para espresso y V60",
+        "Batería USB-C de larga duración"
+      ],
+      "pros": [
+        "Excelente precio y lectura de caudal integrada sin necesitar móvil",
+        "Muy compacta para máquinas domésticas pequeñas"
+      ],
+      "cons": [
+        "Cuerpo acrílico menos robusto que el aluminio de Felicita",
+        "Sin Bluetooth para registrar recetas automáticamente"
+      ],
+      "analysis": "Si no te interesa conectar la balanza a Beanconqueror ni necesitas resistencia intensa al agua, la Timemore Black Mirror Nano ofrece botones físicos laterales muy cómodos y medidor de caudal integrado por menos de la mitad que Acaia.",
+      "queryES": "Timemore Black Mirror Nano",
+      "queryUS": "Timemore Black Mirror Nano scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-aluminio-impermeabilidad",
+      "heading": "Chasis de aluminio y resistencia al agua: dónde brilla la Felicita Arc",
+      "level": 2,
+      "paragraphs": [
+        "La bandeja de goteo de una máquina espresso es uno de los entornos más hostiles para una balanza electrónica: agua hirviendo, vapor a presión, restos de café ácido y vibración constante de la bomba rotativa o vibratoria. Las balanzas económicas de plástico acrílico suelen fallar a los pocos meses cuando la humedad se filtra por las juntas.",
+        "La Felicita Arc soluciona este punto crítico con un cuerpo mecanizado en aluminio anodizado negro de 1.5 cm de altura y electrónica interna sellada. Soporta salpicaduras directas y limpieza bajo chorro suave sin perder estabilidad en la célula de carga, acompañada de una alfombrilla de silicona termorresistente que aísla el aluminio del calor de la taza."
+      ],
+      "bullets": [
+        "Grosor de apenas 15 mm que maximiza la altura libre bajo portafiltros con pico doble.",
+        "Base de 10.5 × 13.5 cm ideal para portafiltros dobles o vasos medidores de espresso.",
+        "Puerto de carga protegido con tapón de goma para evitar entrada de humedad."
+      ]
+    },
+    {
+      "id": "modos-automaticos-espresso-precision",
+      "heading": "Precisión al 0.1 g y los 6 modos de extracción automática",
+      "level": 2,
+      "paragraphs": [
+        "En extracciones de espresso (por ejemplo, 18 g de café molido para obtener 36 g en taza en 28 segundos), un retraso de medio segundo en el display puede hacerte cortar el shot dos gramos tarde. La Felicita Arc actualiza la lectura al 0.1 g con gran agilidad, permitiendo clavar ratios 1:2 sin pasarse.",
+        "Integra seis modos de trabajo accesibles desde sus botones táctiles capacitivos, incluyendo modo manual clásico, auto-tara al apoyar la taza, inicio automático del cronómetro al detectar la primera gota de café y parada automática al retirar la taza. Al finalizar, mantiene unos segundos el tiempo y peso finales para que puedas anotar la receta."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Antes de colocar la Felicita Arc sobre la rejilla metálica de tu máquina espresso, asegúrate de que la rejilla no vibra ni bascula; cualquier vibración de la bomba transmitida a una rejilla floja puede disparar falsamente el temporizador automático."
+      }
+    },
+    {
+      "id": "bluetooth-beanconqueror-calibracion",
+      "heading": "Conectividad Bluetooth, app Beanconqueror y calibración con pesa de 100 g",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Felicita dispone de su propia aplicación gratuita para iOS y Android con gráficas básicas de flujo, la gran comunidad barista prefiere emparejar la Arc directamente con Beanconqueror. Esta app de código abierto reconoce la balanza al instante y permite graficar el caudal en gramos por segundo, calcular el ratio en vivo y archivar cada lote de tueste.",
+        "Un punto muy favorable frente a competidores más caros es que la caja incluye una pesa patrón metálica de 100 g. Entrando en el modo calibración con una pulsación mantenida de TARE, puedes verificar y reajustar la linealidad en 15 segundos cada pocos meses."
+      ]
+    },
+    {
+      "id": "diferencias-reales-frente-acaia-lunar",
+      "heading": "Felicita Arc vs Acaia Lunar: qué sacrificas para ahorrar más de 100 €",
+      "level": 2,
+      "paragraphs": [
+        "Puestas lado a lado sobre la misma barra, la diferencia más evidente es la huella: la Acaia Lunar es un cuadrado perfecto de 10.5 × 10.5 cm, mientras que la Felicita Arc mide 10.5 × 13.5 cm. En máquinas domésticas ultracompactas (como una Flair o bandejas muy estrechas), esos 3 cm extra de fondo pueden hacer que sobresalga ligeramente del borde.",
+        "También notarás que la Acaia Lunar muestra la tasa de flujo (g/s) directamente en la pantalla LED de la propia balanza, mientras que en la Felicita Arc necesitas mirar la app del móvil si quieres ver el caudal en vivo. En todo lo demás —precisión al 0.1 g, resistencia al agua, cuerpo metálico y modos automáticos— la Felicita Arc rinde al 95 % de la experiencia Acaia por la mitad de inversión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Felicita Arc cabe y encaja en tu barra de café",
+    "paragraphs": [
+      "Mide la profundidad útil de la bandeja de goteo de tu cafetera antes de comprar: si tienes al menos 13.5 cm de fondo plano (como en la mayoría de máquinas E61, Lelit, Rocket, Profitec o Breville/Sage de gama media-alta), la Felicita Arc asentará con total firmeza.",
+      "Si tu máquina es ultracompacta (Dedica, Bambino) o buscas gastar menos de 80 €, la Timemore Black Mirror Nano es más corta; pero si quieres chasis de aluminio sellado resistente al agua y compatibilidad Bluetooth con Beanconqueror, la Felicita Arc es la compra inteligente frente a Acaia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Felicita Arc sirve también para café de filtro (V60 o Chemex)?",
+      "answer": "Sí, su capacidad de 2,000 g permite preparar fácilmente recetas de filtro de hasta 600–800 ml con una jarra V60 encima, aunque su plataforma de 10.5 × 13.5 cm es más estrecha que la de modelos de filtro puros como la Timemore Black Mirror Basic 2."
+    },
+    {
+      "question": "¿Cómo se calibra la Felicita Arc?",
+      "answer": "Enciende la balanza, pulsa rápidamente varias veces o mantén TARE según el modo indicado en el manual hasta ver «CAL» en pantalla, confirma con TARE y coloca la pesa patrón de 100 g incluida en el centro hasta que muestre «PASS»."
+    },
+    {
+      "question": "¿Es totalmente sumergible bajo el agua?",
+      "answer": "Está diseñada con chasis sellado resistente al agua y salpicaduras habituales en la bandeja de espresso, pero el fabricante recomienda no sumergirla por completo ni meterla al lavavajillas, manteniendo siempre cerrado el tapón del puerto de carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

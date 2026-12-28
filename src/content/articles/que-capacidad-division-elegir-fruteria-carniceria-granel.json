@@ -1,0 +1,191 @@
+{
+  "id": 104,
+  "slug": "que-capacidad-division-elegir-fruteria-carniceria-granel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Capacidad y División (2 g, 5 g, 10 g) Según tu Tipo de Comercio",
+  "metaDescription": "Guía práctica para elegir entre 6 kg, 15 kg o 30 kg y doble rango según vendas especias a granel, fruta, carne, pan o helado al peso.",
+  "primaryKeyword": "que division minima elegir para balanza de fruteria o tienda granel",
+  "secondaryKeywords": [
+    "que division minima elegir para balanza de fruteria o tienda granel",
+    "que division minima elegir para balanza de fruteria o tienda granel guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Comercial (Clase III)",
+    "maxCapacity": "6 kg / 15 kg / 30 kg",
+    "division": "2 g / 5 g / 10 g (Doble rango)",
+    "calibrationOrLegal": "Verificación CE-M / NOM / INACAL"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1253,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una frutería o tienda a granel convencional, la mejor elección es una balanza comercial multirrango de 15 kg con división de 2 g hasta 6 kg y de 5 g de 6 a 15 kg (6/15 kg · 2/5 g). Si vendes especias, té o frutos secos muy caros en porciones pequeñas, elige 6 kg × 2 g (o 1 g); si despachas cajas enteras de verdura o sacos de patatas, opta por 30 kg × 5/10 g.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Balanza Comercial Homologada Doble Rango",
+      "badge": "Estándar Comercio Legal",
+      "bestFor": "Fruterías, carnicerías, pescaderías y tiendas a granel que necesitan metrología legal CE-M",
+      "capacityMax": "15 kg (multirrango 6 kg / 15 kg)",
+      "precisionDivision": "2 g (0–6 kg) / 5 g (6–15 kg)",
+      "platformSize": "30 × 23 cm (plato acero inoxidable)",
+      "powerOrConnectivity": "Batería recargable 70 h + Red eléctrica · Doble visor comprador/vendedor",
+      "priceRange": "130–170 €/$",
+      "keySpecs": [
+        "Homologación CE-M Clase III válida para venta directa al público",
+        "Doble rango automático 2 g / 5 g para no perder precisión en ventas pequeñas",
+        "Cálculo de peso, precio por kilo e importe total con memorias PLU",
+        "Doble pantalla retroiluminada para vendedor y cliente"
+      ],
+      "pros": [
+        "Cumple la normativa de metrología legal desde el primer día",
+        "El escalón de 2 g hasta 6 kg evita pérdidas de margen en productos caros",
+        "Batería interna muy útil para mercados ambulantes o cortes de luz"
+      ],
+      "cons": [
+        "No imprime tickets ni etiquetas adhesivas",
+        "Para cajas pesadas de más de 15 kg necesitarías la versión de 30 kg"
+      ],
+      "analysis": "La Baxtran BFN en configuración multirrango 6/15 kg (2/5 g) resuelve el dilema clásico del mostrador: te da la fineza de 2 gramos en el 90 % de las ventas cotidianas (bolsas de fruta, embutido o filetes) y te deja margen hasta 15 kg para sandías, melones o lotes grandes sin sobrecargar la célula de carga.",
+      "queryES": "Baxtran BFN balanza comercial homologada 15 kg",
+      "queryUS": "commercial legal for trade scale 15 kg dual range"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-3000-divisiones-clase-iii",
+      "heading": "Por qué las balanzas comerciales suelen tener 3.000 divisiones (e = d)",
+      "level": 2,
+      "paragraphs": [
+        "En metrología legal comercial (Clase III bajo norma OIML R76), la mayoría de balanzas homologadas de mostrador trabajan con un máximo de 3.000 escalones de verificación por rango. Eso explica por qué no ves balanzas comerciales legales de 30 kg con división de 1 gramo: 30.000 g / 1 g supondría 30.000 divisiones.",
+        "Por esa regla matemática, una balanza monorrango de 6 kg divide de 2 en 2 gramos (6.000 / 2 = 3.000), una de 15 kg divide de 5 en 5 gramos (15.000 / 5 = 3.000) y una de 30 kg divide de 10 en 10 gramos (30.000 / 10 = 3.000)."
+      ]
+    },
+    {
+      "id": "ventaja-del-doble-rango-multirrango",
+      "heading": "El secreto del doble rango: precisión de 2 g y capacidad de 15 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si vendes productos de precio medio-alto (como jamón ibérico, piñones, queso curado o setas) en una balanza monorrango de 30 kg × 10 g, cada salto de la pantalla equivale a 10 gramos. En un producto de 60 €/kg, un redondeo de 5 a 10 gramos representa 30 o 60 céntimos por ticket que se pierden o se cobran de más.",
+        "Las balanzas multirrango o doble intervalo solucionan este límite cambiando automáticamente la división según la carga: miden de 2 en 2 gramos desde 0 hasta 6 kg, y pasan a medir de 5 en 5 gramos entre 6 y 15 kg (o 5 g / 10 g en modelos de 15/30 kg)."
+      ]
+    },
+    {
+      "id": "tabla-capacidad-division-por-negocio",
+      "heading": "Tabla recomendada de capacidad y división según tu tipo de tienda",
+      "level": 2,
+      "paragraphs": [
+        "Elige la configuración de tu balanza según el peso medio de tu ticket y el precio por kilo de tu mercancía principal:"
+      ],
+      "table": {
+        "caption": "Configuración óptima de capacidad máxima y escalón (e) por sector comercial",
+        "headers": [
+          "Tipo de comercio",
+          "Capacidad recomendada",
+          "División (e) ideal",
+          "Motivo metrológico"
+        ],
+        "rows": [
+          [
+            "Especias, té, café, hierbas a granel",
+            "3 kg o 6 kg",
+            "1 g (hasta 3 kg) / 2 g (hasta 6 kg)",
+            "Tickets de 50–250 g con alto precio por kilo"
+          ],
+          [
+            "Heladería al peso / yogurtería / golosinas",
+            "6 kg (o 3/6 kg doble rango)",
+            "1 g / 2 g",
+            "Tarrinas pequeñas de 150–400 g donde 5 g distorsionan el cobro"
+          ],
+          [
+            "Carnicería, charcutería, quesería",
+            "15 kg (doble rango 6/15 kg)",
+            "2 g / 5 g",
+            "Cortes de 200 g a 2 kg con alta precisión y margen hasta 15 kg"
+          ],
+          [
+            "Frutería y verdulería de barrio",
+            "15 kg o 30 kg (15/30 kg)",
+            "2/5 g (hasta 15 kg) o 5/10 g (hasta 30 kg)",
+            "Sandías, bolsas grandes o cajas medianas"
+          ],
+          [
+            "Pescadería",
+            "15 kg (acero IP65/IP68)",
+            "2 g / 5 g",
+            "Piezas de 300 g a 6 kg más protección contra humedad"
+          ],
+          [
+            "Almacén mayorista / sacos de legumbres",
+            "30 kg (o plataforma 60 kg)",
+            "10 g / 20 g",
+            "Ventas por bulto de 10 a 25 kg sin riesgo de sobrecarga"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peso-minimo-legal-y-errores-al-cobrar",
+      "heading": "Qué es el peso mínimo legal (Min = 20e) y cómo afecta a tus ventas",
+      "level": 2,
+      "paragraphs": [
+        "Toda balanza homologada indica en su placa de características un valor llamado 'Min' (peso mínimo), que en Clase III equivale a 20 veces la división (20 × e). Esto significa que en una balanza de 30 kg con división de 10 g, el peso mínimo legal garantizado es de 200 gramos.",
+        "Si intentas cobrar 80 gramos de azafrán o pimienta sobre una balanza de 10 gramos de división, estás operando por debajo de su rango legal certificado: la inspección de consumo puede sancionarte y el error relativo de la venta será inaceptable. Por eso en tiendas a granel con productos muy ligeros conviene tener una segunda balanza de 3 kg o 6 kg junto a la principal de 15 o 30 kg."
+      ],
+      "callout": {
+        "label": "Regla Práctica de Mostrador",
+        "text": "Si el 80 % de tus pesadas diarias pesan menos de 4 kilos, nunca compres una balanza monorrango de 30 kg × 10 g solo 'por si acaso'. Compra una 6/15 kg (2/5 g) y disfrutarás del doble o quintuple de precisión en cada cliente."
+      }
+    },
+    {
+      "id": "tara-de-bandejas-y-envases-al-granel",
+      "heading": "Cómo influye la tara de botes y bandejas en la capacidad útil",
+      "level": 2,
+      "paragraphs": [
+        "En tiendas 'zero waste' o de venta a granel donde el cliente trae su propio tarro de cristal, el peso del envase puede consumir entre 300 gramos y 1,2 kilos de la capacidad máxima de la balanza antes de empezar a llenar.",
+        "Si usas una balanza de 3 kg y taras un tarro de 1 kg, solo te quedan 2 kg útiles antes de que salte el aviso de sobrecarga ('OL'). Ten en cuenta la tara habitual de tus bandejas de cartón, tuppers o cajas de plástico al decidir entre 6 kg y 15 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu balanza comercial",
+    "paragraphs": [
+      "Confirma primero si necesitas verificación metrológica oficial (etiqueta verde 'M' y CE en Europa, o certificado NOM/INACAL en Latinoamérica) porque vendes directamente al público por peso: una balanza no homologada puede acarrear multas en inspecciones municipales.",
+      "Después, revisa que tenga doble visor (vendedor y comprador), plato extraíble de acero inoxidable y capacidad acorde al 90 % de tus tickets diarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una balanza de cocina de 5 kg × 1 g para vender especias al público?",
+      "answer": "No. Las balanzas domésticas de cocina no cuentan con homologación metrológica legal (Clase III), no tienen doble visor obligatorio para el cliente y su uso comercial en mostrador es ilegal en España y en la mayoría de países latinoamericanos."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una balanza de 15 kg × 5 g y una de 6/15 kg × 2/5 g?",
+      "answer": "Ambas llegan a 15 kg, pero la monorrango siempre salta de 5 en 5 gramos incluso si pesas 200 gramos de jamón. La multirrango (6/15 kg) salta de 2 en 2 gramos hasta los 6 kg y solo pasa a 5 gramos entre 6 y 15 kg."
+    },
+    {
+      "question": "¿Cuánto cuesta homologar o verificar una balanza que no trae el sello de fábrica?",
+      "answer": "Por norma general, una balanza fabricada sin aprobación de modelo CE-M o sin placa metrológica no se puede legalizar a posteriori. Siempre resulta mucho más barato comprarla ya verificada de fábrica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

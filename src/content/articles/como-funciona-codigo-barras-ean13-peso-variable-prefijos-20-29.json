@@ -1,0 +1,177 @@
+{
+  "id": 88,
+  "slug": "como-funciona-codigo-barras-ean13-peso-variable-prefijos-20-29",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Cómo Codifica el Peso un Código EAN-13 (Prefijos 20–29) en TPV",
+  "metaDescription": "Estructura exacta de los 13 dígitos (prefijo, código PLU, peso o importe y dígito de control) para enlazar tu balanza etiquetadora con el lector de caja.",
+  "primaryKeyword": "como funciona codigo de barras ean-13 peso variable balanza",
+  "secondaryKeywords": [
+    "como funciona codigo de barras ean-13 peso variable balanza",
+    "como funciona codigo de barras ean-13 peso variable balanza guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Etiquetado Comercial y TPV",
+    "maxCapacity": "15 – 30 kg",
+    "division": "2 – 5 g (CE-M)",
+    "calibrationOrLegal": "Estándar GS1 / EAN-13 (20–29)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1071,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un código EAN-13 de peso variable utiliza los prefijos reservados del 20 al 29 (muy comúnmente 20, 21 o 22 en Europa y España) para indicar al TPV que no es un producto de precio fijo, sino una etiqueta generada por balanza. Sus 13 dígitos se dividen en: prefijo (2 dígitos), código de artículo PLU (5 dígitos), peso en gramos o importe en céntimos (5 dígitos) y dígito de control final (1 dígito).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Homologada CE",
+      "badge": "Comercial Homologada",
+      "bestFor": "Comercios minoristas que necesitan pesaje legal conectado a su flujo de caja",
+      "capacityMax": "15 / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "23 × 30 cm",
+      "powerOrConnectivity": "Batería interna + Alimentador · Homologada CE-M",
+      "priceRange": "130–185 €/$",
+      "keySpecs": [
+        "Verificación metrológica europea CE-M obligatoria para venta al público",
+        "Doble display peso-precio-importe",
+        "Plato de acero inoxidable"
+      ],
+      "pros": [
+        "Cumple la normativa europea para venta por peso en mostrador",
+        "Precio contenido para pequeños comercios"
+      ],
+      "cons": [
+        "Para imprimir etiquetas EAN-13 en autoservicio necesitas un modelo etiquetador superior"
+      ],
+      "analysis": "Antes de configurar códigos EAN-13 de peso variable en tu tienda, asegúrate de que la báscula que genera el pesaje cumple con la homologación legal vigente en tu país (CE-M en Europa, como la Baxtran BFN, o balanzas etiquetadoras certificadas con impresora térmica integrada).",
+      "queryES": "Baxtran BFN bascula comercial homologada",
+      "queryUS": "Baxtran BFN commercial scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-prefijos-20-29",
+      "heading": "Por qué existen los prefijos 20–29 en el estándar GS1 (EAN-13)",
+      "level": 2,
+      "paragraphs": [
+        "En un producto envasado normal de supermercado (como una botella de aceite que empieza por 84 en España o 750 en México), los 13 dígitos del código de barras identifican únicamente la marca y la referencia fija; el lector de caja busca el precio en la base de datos y cobra siempre lo mismo.",
+        "Con fruta a granel, carne al corte o queso en cuñas, cada bandeja pesa distinto. Por eso el estándar internacional GS1 reservó el rango de prefijos del 20 al 29 para uso interno de comercios y balanzas etiquetadoras. Cuando el lector láser de la caja ve un código que empieza por '20' o '22', sabe que debe trocear los dígitos centrales para leer el artículo y su peso o precio exacto."
+      ]
+    },
+    {
+      "id": "anatomia-de-los-13-digitos",
+      "heading": "Anatomía exacta de los 13 dígitos: prefijo, PLU, valor y dígito de control",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada cadena de supermercados o software TPV permite elegir entre varias plantillas, la estructura más extendida en Europa y Latinoamérica sigue el formato 2 + 5 + 5 + 1 (o 2 + 4 + 1 + 5 + 1 con dígito verificador de peso). Veamos cómo se descompone un ejemplo real:"
+      ],
+      "table": {
+        "caption": "Desglose del código EAN-13 ejemplo: 22 00145 00850 4 (Peso variable)",
+        "headers": [
+          "Posición",
+          "Dígitos ejemplo",
+          "Significado en el TPV",
+          "Notas de configuración"
+        ],
+        "rows": [
+          [
+            "Dígitos 1–2",
+            "22",
+            "Prefijo de balanza",
+            "Indica peso variable (ej. 20–29)"
+          ],
+          [
+            "Dígitos 3–7",
+            "00145",
+            "Código PLU del artículo",
+            "Debe coincidir con el ID del producto en el TPV"
+          ],
+          [
+            "Dígitos 8–12",
+            "00850",
+            "Peso (850 g = 0,850 kg) o Importe (8,50 €)",
+            "Según se configure la máscara por peso o por precio"
+          ],
+          [
+            "Dígito 13",
+            "4",
+            "Dígito de control (Checksum)",
+            "Calculado matemáticamente para evitar errores de lectura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "codificar-peso-vs-codificar-importe",
+      "heading": "¿Conviene codificar el peso (gramos) o el importe (céntimos) en la etiqueta?",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas etiquetadoras permiten elegir si los 5 dígitos de valor (posiciones 8 a 12) guardan el peso neto en gramos o el precio total en céntimos. Ambas opciones tienen ventajas operativas distintas.",
+        "Codificar el peso (por ejemplo, 00850 = 0,850 kg) es la práctica recomendada en sistemas modernos: al pasar la etiqueta por caja, el TPV multiplica esos 0,850 kg por el precio por kilo actualizado en la base de datos central y además descuenta exactamente 850 gramos del inventario del almacén. Codificar el importe (por ejemplo, 01250 = 12,50 €) sirve cuando el precio varía manualmente en el mostrador, pero impide controlar el stock en kilos desde el TPV."
+      ],
+      "bullets": [
+        "Formato por Peso (recomendado): permite centralizar ofertas y descuentos desde la oficina sin reprogramar cada balanza.",
+        "Formato por Importe: útil en pescaderías o puestos donde el vendedor aplica precios dinámicos en el momento."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-enlazar-balanza-y-tpv",
+      "heading": "Los 3 fallos típicos al enlazar una balanza etiquetadora con el lector de caja",
+      "level": 2,
+      "paragraphs": [
+        "El problema más habitual al estrenar una balanza con impresora de etiquetas ocurre cuando la balanza imprime un código de barras válido, pero la caja registradora dice 'artículo no encontrado'. Casi siempre se debe a una discrepancia de máscara entre ambos dispositivos.",
+        "Verifica que el prefijo coincida (si la balanza imprime '21' pero tu TPV espera '20', fallará), que la longitud del PLU sea la misma (4 o 5 dígitos) y que los decimales del peso o precio estén alineados (3 decimales para kilos: 00850 = 0,850 kg; 2 decimales para euros: 00850 = 8,50 €)."
+      ],
+      "callout": {
+        "label": "Consejo de Integración",
+        "text": "Anota un código de ejemplo impreso por tu balanza (por ejemplo, 1,250 kg de manzanas a 2,00 €/kg) y léelo con el escáner sobre el Bloc de Notas de Windows antes de configurar el TPV. Así verás los 13 dígitos reales sin filtros."
+      }
+    },
+    {
+      "id": "digito-de-control-y-verificacion",
+      "heading": "Cómo calcula la balanza el dígito de control final (posición 13)",
+      "level": 2,
+      "paragraphs": [
+        "El decimotercer dígito no contiene datos del producto, sino una suma de verificación matemática (algoritmo módulo 10). Se suman los dígitos en posiciones impares multiplicados por 1 y los de posiciones pares multiplicados por 3; el dígito de control es lo que falta hasta la siguiente decena.",
+        "Gracias a este cálculo automático de la balanza, si una etiqueta se arruga o se mancha de hielo en la pescadería, el lector láser rechaza la lectura errónea en lugar de cobrar 85 kg en vez de 0,850 kg."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar una balanza para tu TPV",
+    "paragraphs": [
+      "Si tu comercio necesita imprimir etiquetas EAN-13 autoadhesivas, asegúrate de que la balanza disponga de impresora térmica de etiquetas (no solo tickets de papel continuo), software de configuración de máscaras EAN-13 (prefijos 20–29) y homologación metrológica oficial (CE-M en Europa) para evitar sanciones en inspecciones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar el prefijo 20 para peso y el 21 para importe en la misma tienda?",
+      "answer": "Sí. Muchos comercios configuran el prefijo 20 (o 22) en el TPV para etiquetas de peso variable (en gramos) y el prefijo 21 (o 23) para etiquetas de importe directo en euros o dólares, evitando conflictos en caja."
+    },
+    {
+      "question": "¿Qué pasa si un producto pesa más de 99,999 kg?",
+      "answer": "Con 5 dígitos para el peso en gramos (de 00000 a 99999), el máximo codificable en un EAN-13 estándar es 99,999 kg. En balanzas comerciales minoristas de 15 o 30 kg nunca se alcanza ese límite."
+    },
+    {
+      "question": "¿Necesito contratar códigos de barras en GS1 para usar los prefijos 20–29?",
+      "answer": "No. Los prefijos del 20 al 29 están reservados precisamente para uso interno dentro de tu propio establecimiento o cadena, por lo que no requieren registro ni pago de cuotas en GS1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

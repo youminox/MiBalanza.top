@@ -1,0 +1,267 @@
+{
+  "id": 197,
+  "slug": "mejores-basculas-torrey-comercios-carnicerias",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Mejores Básculas Torrey: Carnicerías, Tiendas y Almacén",
+  "metaDescription": "Repasamos el catálogo profesional de Torrey: desde la L-PCR de mostrador hasta etiquetadoras W-Label y plataformas de piso reforzadas para alto tráfico.",
+  "primaryKeyword": "mejores basculas torrey",
+  "secondaryKeywords": [
+    "torrey l-pcr leq w-label",
+    "basculas acero inoxidable torrey",
+    "torrey para negocios"
+  ],
+  "amazonBrandsModels": [
+    "Torrey L-PCR 40",
+    "Torrey LEQ",
+    "Torrey W-Label",
+    "Torrey EQB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas Comerciales y Carnicería",
+    "maxCapacity": "20 kg – 40 kg (Mostrador) / 200 kg (Piso)",
+    "division": "2 g – 10 g (Mostrador) / 20–50 g (Piso)",
+    "calibrationOrLegal": "Aprobación NOM en México / Uso interno según región"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Torrey es una de las marcas más robustas de América para carnicerías, fruterías y almacenes gracias a sus chasis en acero inoxidable de grado alimenticio. La Torrey L-PCR 40 lidera el mostrador peso-precio de uso rudo; la LEQ ofrece control de porciones compacto en cocina; la W-Label integra impresora de etiquetas autoadhesivas con conectividad Wi-Fi; y la EQB cubre recepción de mercancía en plataforma hasta 200 kg.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama profesional Torrey para comercios y almacén",
+    "headers": [
+      "Modelo Torrey",
+      "Capacidad / División",
+      "Construcción",
+      "Función Especial",
+      "Entorno Ideal"
+    ],
+    "rows": [
+      [
+        "Torrey L-PCR 40",
+        "40 kg / 5 g",
+        "Acero inoxidable + torreta",
+        "Peso-Precio-Importe + 100 PLUs",
+        "Carnicerías, pollerías y fruterías"
+      ],
+      [
+        "Torrey LEQ",
+        "5 / 10 / 20 kg / 1–2 g",
+        "Acero inoxidable compacto",
+        "Solo peso + Tara (sin cálculo precio)",
+        "Cocinas industriales y porcionamiento"
+      ],
+      [
+        "Torrey W-Label",
+        "30 kg / 5 g – 10 g",
+        "Acero inox + impresora",
+        "Impresión etiquetas códigos de barras + Wi-Fi",
+        "Supermercados y charcutería"
+      ],
+      [
+        "Torrey EQB",
+        "100 / 200 kg / 20–50 g",
+        "Plataforma acero + torreta",
+        "Batería 100 h + puerto RS232",
+        "Recepción de canales y bodega"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Torrey L-PCR 40",
+      "badge": "Reina de Mostrador",
+      "bestFor": "Carnicerías, pescaderías, fruterías y tiendas de abarrotes con alto volumen diario",
+      "capacityMax": "40 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "36 × 28 cm",
+      "powerOrConnectivity": "Red AC · Batería recargable 100 h · RS232",
+      "priceRange": "190–260 €/$",
+      "keySpecs": [
+        "Gabinete y plato en acero inoxidable grado alimenticio",
+        "Torreta trasera con doble display para vendedor y cliente",
+        "100 memorias PLU de acceso rápido y tecla de cambio",
+        "Batería interna recargable de hasta 100 horas de autonomía"
+      ],
+      "pros": [
+        "Resiste humedad, sangre de carne y limpieza diaria mucho mejor que equipos de plástico ABS",
+        "Teclado de membrana sellado con excelente respuesta táctil",
+        "Puerto RS232 para conectar a caja registradora o punto de venta"
+      ],
+      "cons": [
+        "En España/UE no sustituye a un equipo con verificación CE-M europea salvo versiones específicas",
+        "División de 5 g menos fina que modelos de 2 g para especias caras"
+      ],
+      "analysis": "La Torrey L-PCR 40 es un clásico de los mostradores en México, Estados Unidos y Latinoamérica por una razón simple: está construida como un tanque en acero inoxidable. Mientras las básculas económicas de plástico se amarillean o agrietan con la grasa y los golpes de charolas, la L-PCR soporta jornadas intensas de carnicería y ofrece 100 horas de batería real para ferias o cortes de luz.",
+      "queryES": "Torrey L-PCR 40 bascula comercial",
+      "queryUS": "Torrey L-PCR 40 digital price computing scale"
+    },
+    {
+      "name": "Torrey LEQ",
+      "badge": "Mejor Porcionadora de Cocina",
+      "bestFor": "Restaurantes, panaderías, comedores industriales y control de porciones",
+      "capacityMax": "5 / 10 / 20 kg (según versión)",
+      "precisionDivision": "1 g / 2 g / 5 g",
+      "platformSize": "24.5 × 20 cm",
+      "powerOrConnectivity": "Red AC · Batería recargable interna",
+      "priceRange": "115–160 €/$",
+      "keySpecs": [
+        "Diseño compacto completamente lavable en acero inoxidable",
+        "Lectura en kilogramos, libras y onzas",
+        "Función Tara rápida para recipientes gastronorm",
+        "Autonomía de hasta 100 horas sin cable"
+      ],
+      "pros": [
+        "Ocupa poco espacio en mesas de preparación de cocina",
+        "Muy fácil de desinfectar tras manipular carne o masas"
+      ],
+      "cons": [
+        "Sin cálculo de precio ni doble visor (es estrictamente para control interno)",
+        "Pantalla de un solo lado"
+      ],
+      "analysis": "La serie Torrey LEQ traslada la robustez inoxidable de la marca al interior de la cocina profesional. Si estandarizas porciones de hamburguesas, cortes de pescado o ingredientes de panadería, su versión de 5 kg / 1 g o 10 kg / 2 g resiste el ritmo de restaurante sin estropearse por vapor ni salpicaduras.",
+      "queryES": "Torrey LEQ bascula acero inoxidable",
+      "queryUS": "Torrey LEQ stainless steel portion scale"
+    },
+    {
+      "name": "Torrey W-Label",
+      "badge": "Mejor Etiquetadora Wi-Fi",
+      "bestFor": "Autoservicios, charcuterías, queserías y empacadoras con código de barras",
+      "capacityMax": "30 kg",
+      "precisionDivision": "5 g / 10 g (multirango)",
+      "platformSize": "36 × 26 cm",
+      "powerOrConnectivity": "Wi-Fi · Ethernet · USB · Impresora térmica integrada",
+      "priceRange": "550–780 €/$",
+      "keySpecs": [
+        "Impresora térmica de alta velocidad para etiquetas autoadhesivas o papel continuo",
+        "Capacidad para miles de PLUs programables desde PC por Wi-Fi o red",
+        "Generación de códigos de barras EAN-13/UPC con peso e importe",
+        "Doble pantalla LCD retroiluminada de alta legibilidad"
+      ],
+      "pros": [
+        "Actualiza precios de todas las básculas de la tienda de forma remota por Wi-Fi",
+        "Impresión nítida de fecha de caducidad, lote e ingredientes"
+      ],
+      "cons": [
+        "Inversión elevada frente a básculas sin impresora",
+        "Requiere rollos de etiquetas térmicas compatibles"
+      ],
+      "analysis": "Cuando tu tienda necesita empaquetar bandejas de carne, queso o fruta con etiqueta de peso, precio y código de barras para escanear en caja, la Torrey W-Label automatiza el flujo completo. Su conectividad Wi-Fi evita tener que teclear cambios de precio directamente en la báscula.",
+      "queryES": "Torrey W-Label bascula etiquetadora",
+      "queryUS": "Torrey W-Label printing scale WiFi"
+    },
+    {
+      "name": "Torrey EQB",
+      "badge": "Mejor Plataforma de Recepción",
+      "bestFor": "Recibo de mercancía, cajas de verdura, sacos y cuartos fríos",
+      "capacityMax": "100 kg / 200 kg",
+      "precisionDivision": "20 g / 50 g",
+      "platformSize": "45 × 45 cm (o 50 × 60 cm según modelo)",
+      "powerOrConnectivity": "Red AC · Batería recargable 100 h · RS232",
+      "priceRange": "240–340 €/$",
+      "keySpecs": [
+        "Estructura reforzada con plato de acero inoxidable desmontable",
+        "Indicador montado en poste de acero con ángulo ajustable",
+        "Funciones Tara, Hold y salida serie RS232",
+        "Pies niveladores de goma de uso rudo"
+      ],
+      "pros": [
+        "Soporta cargas pesadas diarias sin flexar",
+        "Poste alto cómodo para leer de pie sin agacharse"
+      ],
+      "cons": [
+        "Pesada para moverla constantemente fuera de su zona fija",
+        "Resolución de 20–50 g no apta para paquetería ligera"
+      ],
+      "analysis": "La Torrey EQB cubre la puerta trasera del negocio: verificar que los proveedores entregan los kilos facturados de carne, harina o cajas de fruta. Su plataforma de acero aguanta humedad de cámara fría y golpes cotidianos.",
+      "queryES": "Torrey EQB bascula plataforma 200 kg",
+      "queryUS": "Torrey EQB platform receiving scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acero-inoxidable-y-entornos-humedos",
+      "heading": "Por qué Torrey domina en carnicerías y pescaderías",
+      "level": 2,
+      "paragraphs": [
+        "En una carnicería o pescadería, la combinación de agua fría, grasa animal, sal y productos químicos desinfectantes destruye las básculas baratas de plástico ABS en pocos meses. Torrey construye sus líneas L-PCR, LEQ y EQB sobre chasis y platos de acero inoxidable que permiten limpiar el mostrador sin miedo a corrosión prematura.",
+        "Además, sus teclados de membrana vienen sellados perimetralmente para impedir que la humedad penetre hacia la placa electrónica."
+      ],
+      "bullets": [
+        "Autonomía real de hasta 100 horas en batería interna en la mayoría de modelos.",
+        "Disponibilidad amplia de refacciones (cargadores, baterías 6V, teclados) en México y EE. UU."
+      ]
+    },
+    {
+      "id": "homologacion-nom-ntep-y-ce-m",
+      "heading": "Normativa legal: NOM en México, NTEP en EE. UU. y CE-M en Europa",
+      "level": 2,
+      "paragraphs": [
+        "Torrey fabrica versiones certificadas bajo norma oficial mexicana (NOM-010-SCFI) y certificación NTEP en Estados Unidos (Clase III legal for trade), lo que las hace 100 % válidas para venta directa al público en esos mercados.",
+        "Sin embargo, si compras desde España o la Unión Europea a través de importación, ten en cuenta que la ley europea exige el marcado metrológico CE-M verde. Asegúrate de verificar con el distribuidor si la unidad incluye verificación MID europea antes de usarla en mostrador abierto al público en la UE."
+      ],
+      "callout": {
+        "label": "Consejo Legal",
+        "text": "En México y EE. UU., exige siempre que tu báscula Torrey incluya el holograma o certificado NOM / NTEP vigente si vas a cobrar al peso frente al cliente."
+      }
+    },
+    {
+      "id": "integracion-punto-de-venta-rs232-y-wifi",
+      "heading": "Conexión a punto de venta (RS232) y etiquetado Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la L-PCR 40 como la EQB integran puerto serie RS232 compatible con la mayoría de softwares de punto de venta (TPV) para volcar el peso directamente al ticket de cobro, evitando errores de tecleo en horas punta.",
+        "En tiendas con alto volumen de productos preempacados, la W-Label sustituye el flujo manual al imprimir etiquetas con código de barras listas para el escáner de caja."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-y-limpieza-en-mostrador",
+      "heading": "Mantenimiento en mostrador: limpieza del acero y cuidado de la batería",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los gabinetes de acero inoxidable de Torrey están pensados para resistir salpicaduras de sangre, salmuera y jugos de fruta, nunca deben limpiarse con mangueras de agua a presión directa sobre las juntas del teclado o el puerto serie inferior. Retira el plato superior desmontable para lavarlo aparte y pasa un paño húmedo con detergente neutro por la carcasa.",
+        "Respecto a la batería recargable interna de 100 horas, evita dejar la báscula completamente descargada durante semanas tras un cierre vacacional: realiza una carga completa mensual para conservar la capacidad química de la celda."
+      ],
+      "bullets": [
+        "Nivela las patas roscadas mirando la burbuja frontal cada vez que muevas la báscula de mostrador.",
+        "Utiliza papel térmico de buena calidad en modelos etiquetadores para no rayar el cabezal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula Torrey elegir según tu tipo de comercio",
+    "paragraphs": [
+      "Si atiendes al público en mostrador de carnicería, pollería o frutería, la Torrey L-PCR 40 es el estándar más equilibrado en durabilidad y facilidad de cobro. Si trabajas dentro de la cocina preparando porciones, ahorra con la Torrey LEQ.",
+      "Para recibir mercancía pesada de proveedores en bodega, instala una Torrey EQB de 100 o 200 kg. Y si necesitas emitir etiquetas autoadhesivas con código de barras, da el salto directo a la Torrey W-Label."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la batería de una báscula Torrey L-PCR o LEQ?",
+      "answer": "Con carga completa y brillo estándar, la batería interna recargable ofrece hasta 100 horas de trabajo continuo, ideal para mercados sobre ruedas o jornadas sin enchufe cercano."
+    },
+    {
+      "question": "¿La Torrey L-PCR 40 imprime tickets?",
+      "answer": "No, la L-PCR 40 calcula peso, precio unitario e importe total en pantalla y puede enviar el dato por puerto RS232 a un ordenador o registradora, pero no tiene impresora térmica integrada. Para imprimir etiquetas necesitas la Torrey W-Label."
+    },
+    {
+      "question": "¿Se puede lavar con agua una báscula Torrey de acero inoxidable?",
+      "answer": "El plato superior desmontable puede lavarse bajo el grifo sin problema. El cuerpo principal resiste limpieza con paño húmedo y desinfectante gracias a su acero inoxidable y teclado sellado, pero nunca debe lavarse con manguera a presión ni sumergirse."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

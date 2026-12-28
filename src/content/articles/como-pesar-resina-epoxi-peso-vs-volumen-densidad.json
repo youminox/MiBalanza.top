@@ -1,0 +1,179 @@
+{
+  "id": 272,
+  "slug": "como-pesar-resina-epoxi-peso-vs-volumen-densidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Pesar Resina Epoxi A+B: Peso vs Volumen y Densidad",
+  "metaDescription": "Por qué mezclar resina epoxi 1:1 en peso cuando el fabricante indica 1:1 en volumen arruina el curado, y tabla de proporciones exactas en balanza digital.",
+  "primaryKeyword": "como pesar resina epoxi por peso vs por volumen",
+  "secondaryKeywords": [
+    "como pesar resina epoxi por peso vs por volumen",
+    "como pesar resina epoxi por peso vs por volumen guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Manualidades y Composites",
+    "maxCapacity": "500 g – 5.000 g",
+    "division": "0,1 g / 0,01 g",
+    "calibrationOrLegal": "Proporción estequiométrica A+B"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resina epoxi (parte A) es más densa (~1,12–1,16 g/cm³) que el endurecedor (parte B, ~0,96–1,02 g/cm³). Por eso, si tu fabricante indica una mezcla 1:1 en volumen y la pesas 1:1 en gramos en una balanza, añadirás un exceso de endurecedor que dejará la pieza blanda, pegajosa o amarillenta. Para pesar en balanza resinas de proporción volumétrica, aplica el factor de densidad exacto indicado en la ficha técnica (habitualmente 100:85 en peso para resinas 1:1 en volumen).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Balanza Digital 3.000 g × 0,1 g con Bandeja Inoxidable",
+      "badge": "Ideal para Mesas Río y Moldes Medianos",
+      "bestFor": "Pesar lotes de resina epoxi de 30 g a 2.500 g con precisión de décima de gramo",
+      "capacityMax": "3.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 10 cm (acero inoxidable)",
+      "powerOrConnectivity": "2× AAA o USB",
+      "priceRange": "14–22 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g para no errar en endurecedores 100:40 o 100:30",
+        "Capacidad de 3 kg apta para vasos mezcladores grandes",
+        "Plato inoxidable fácil de limpiar con alcohol antes de que cure la resina"
+      ],
+      "pros": [
+        "Cubre desde piezas pequeñas de joyería (20 g) hasta coladas de bandejas",
+        "Función Tara rápida para dosificar A y B en el mismo vaso"
+      ],
+      "cons": [
+        "Conviene protegerla con film transparente para evitar gotas curadas sobre la pantalla"
+      ],
+      "analysis": "Una balanza de 3.000 g × 0,1 g es el equilibrio perfecto para trabajar con resina epoxi: tiene capacidad suficiente para jarras grandes y suficiente resolución para que un molde pequeño de 30 g no quede descompensado.",
+      "queryES": "balanza digital 3000g 0.1g acero inoxidable",
+      "queryUS": "digital scale 3000g 0.1g stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-densidad-resina-y-endurecedor",
+      "heading": "El error invisible de la densidad: por qué 100 ml de A no pesan igual que 100 ml de B",
+      "level": 2,
+      "paragraphs": [
+        "La reacción de curado de la resina epoxi es estequiométrica: cada molécula de resina epóxica (componente A) necesita enlazarse con un número exacto de moléculas de amina del endurecedor (componente B). Si sobran moléculas de uno de los dos lados, quedan cadenas sin reticular y la pieza nunca endurece del todo.",
+        "El problema surge porque el componente A suele tener una densidad cercana a 1,14 g/ml, mientras que el endurecedor B es más ligero (alrededor de 0,97 g/ml). Eso significa que 100 ml de resina A pesan 114 gramos, pero 100 ml de endurecedor B pesan solo 97 gramos. Si el bote dice '1:1 en volumen' y tú echas 100 gramos de A y 100 gramos de B, en realidad estás poniendo exceso de endurecedor (~103 ml de B), rompiendo el equilibrio químico."
+      ],
+      "bullets": [
+        "Pesar en balanza digital es mucho más limpio y exacto que usar vasos medidores con rayas, siempre que uses la proporción EN PESO correcta.",
+        "Una variación mayor al 2–3 % en la proporción A:B provoca piezas gomosas, curado incompleto o calor excesivo (exotermia)."
+      ]
+    },
+    {
+      "id": "tabla-proporciones-peso-vs-volumen",
+      "heading": "Tabla orientativa: equivalencias habituales de volumen a peso",
+      "level": 2,
+      "paragraphs": [
+        "Revisa siempre la etiqueta de tu marca concreta (Alumilite, ArtResin, Epodex, Resin Pro, Nazza, etc.) para confirmar si su ratio es por peso o por volumen. Cuando solo indiquen proporción en volumen, la conversión típica por densidad es la siguiente:"
+      ],
+      "table": {
+        "caption": "Conversión orientativa de proporciones volumétricas a peso en gramos (confirmar ficha técnica)",
+        "headers": [
+          "Indicación en el envase",
+          "Proporción aproximada en peso (A : B)",
+          "Ejemplo para 100 g de Resina A"
+        ],
+        "rows": [
+          [
+            "1 : 1 en volumen (típica joyería/coating)",
+            "100 : 85 (o 100 : 88)",
+            "100 g de A + 85 g de B"
+          ],
+          [
+            "2 : 1 en volumen (coladas medias)",
+            "100 : 43 (o 100 : 45)",
+            "100 g de A + 43 g de B"
+          ],
+          [
+            "100 : 50 en peso (indicada por peso)",
+            "100 : 50 exacto",
+            "100 g de A + 50 g de B"
+          ],
+          [
+            "100 : 30 / 100 : 40 en peso (mesas río profundas)",
+            "100 : 30 o 100 : 40 exacto",
+            "100 g de A + 30 g (o 40 g) de B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-resolucion-de-balanza-necesitas",
+      "heading": "Por qué una balanza de cocina de 1 g arruina piezas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Si estás haciendo una mesa río y preparas 2 kilos de mezcla, un gramo arriba o abajo es irrelevante (< 0,05 %). Pero si haces llaveros, pendientes o encapsulados pequeños y mezclas apenas 20 gramos de resina A con 6 gramos de endurecedor B (ratio 100:30), una balanza de cocina de 1 g tiene un error de redondeo enorme: entre 5,5 g y 6,4 g te mostrará '6 g', lo que supone casi un ±15 % de desviación en el catalizador.",
+        "Para lotes inferiores a 100 gramos es obligatorio trabajar con una balanza de 0,1 g (decigramo) o 0,01 g."
+      ],
+      "callout": {
+        "label": "Truco Anti-Desastres en el Taller",
+        "text": "Envuelve toda tu balanza en film transparente de cocina o métela dentro de una bolsa zip fina antes de verter resina. El plástico no afecta al pesaje tras pulsar TARE y salva la pantalla y los botones de gotas pegajosas imposibles de quitar."
+      }
+    },
+    {
+      "id": "paso-a-paso-para-pesar-sin-errores",
+      "heading": "Protocolo limpio para pesar A+B en un solo vaso",
+      "level": 2,
+      "paragraphs": [
+        "El orden de vertido también influye en la exactitud de la mezcla:"
+      ],
+      "bullets": [
+        "Coloca el vaso mezclador vacío sobre la balanza protegida y pulsa TARE.",
+        "Vierte primero la resina A (la más densa y viscosa) hasta la cifra exacta deseada.",
+        "Pulsa TARE de nuevo para volver a 0,0 g (o anota el total objetivo si quieres controlar el acumulado).",
+        "Añade lentamente el endurecedor B (más líquido) gota a gota al acercarte al peso final: si te pasas de B en un lote pequeño, añade la cantidad proporcional de A para reequilibrar antes de remover.",
+        "Retira el vaso de la balanza antes de mezclar durante 3–4 minutos para no presionar la celda de carga mientras remueves con fuerza."
+      ]
+    },
+    {
+      "id": "como-limpiar-gotas-de-resina-de-la-balanza",
+      "heading": "Qué hacer si cae resina sobre la báscula",
+      "level": 2,
+      "paragraphs": [
+        "Si se derrama resina fresca sin curar sobre el plato de acero inoxidable, límpiala al instante con papel absorbente y un poco de alcohol isopropílico o acetona suave (evita acetona sobre plásticos ABS o pantallas acrílicas porque las vuelve opacas).",
+        "Si la resina ya curó sobre el acero, puedes calentarla ligeramente con un secador de pelo para ablandarla y levantarla con una espátula plástica sin rayar el metal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir según el tamaño de tus proyectos de epoxi",
+    "paragraphs": [
+      "Para joyería, posavasos, moldes de silicona y manualidades habituales (lotes de 10 g a 500 g), una balanza de bolsillo o mesa de 500 g × 0,01 g o 3.000 g × 0,1 g es la herramienta más rentable del taller (12–22 €).",
+      "Si trabajas con mesas de madera y coladas profundas de varios litros, necesitarás una balanza de cocina o paquetería de 5 kg o 10 kg × 1 g, como la MyWeigh KD-8000, cuyo protector plástico extraíble resiste salpicaduras mejor que una báscula convencional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una balanza de cocina normal para resina epoxi?",
+      "answer": "Sí, pero solo para lotes grandes (más de 200–300 gramos) donde ±1 g no altere significativamente la proporción química. Para piezas pequeñas de joyería o moldes de menos de 100 g necesitas resolución de 0,1 g."
+    },
+    {
+      "question": "¿Qué pasa si me paso 2 gramos de endurecedor en una mezcla de 100 g?",
+      "answer": "En la mayoría de resinas epoxi un margen del ±2 % suele curar aceptablemente, aunque puede generar algo más de calor exotérmico o ligeras variaciones de dureza. Si el exceso supera el 5–10 %, la pieza quedará blanda o pegajosa."
+    },
+    {
+      "question": "¿Las básculas se descalibran si mezclo la resina encima de ellas?",
+      "answer": "Remover con fuerza encima del plato aplica presiones laterales y picos de fuerza innecesarios sobre la celda de carga. Pesa los componentes sobre la balanza, retira el vaso a la mesa y mezcla fuera del plato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

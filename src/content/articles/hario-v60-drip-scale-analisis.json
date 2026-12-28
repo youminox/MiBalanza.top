@@ -1,0 +1,254 @@
+{
+  "id": 28,
+  "slug": "hario-v60-drip-scale-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Hario V60 Drip Scale (VST-2000B): Análisis del Clásico Japonés",
+  "metaDescription": "Evaluamos la mítica Hario V60 Drip Scale VST-2000B: escala multi-intervalo (0.1 g hasta 200 g), cronómetro lateral, puntos débiles de latencia y alternativas actuales.",
+  "primaryKeyword": "hario v60 drip scale analisis",
+  "secondaryKeywords": [
+    "balanza hario vst-2000b opiniones",
+    "hario v60 scale precision",
+    "hario drip scale vs timemore"
+  ],
+  "amazonBrandsModels": [
+    "Hario V60 Drip Scale (VST-2000B)",
+    "Timemore Black Mirror Basic 2",
+    "Wacaco Exagram"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista Filtro",
+    "maxCapacity": "2,000 g",
+    "division": "0,1 g / 0,5 g / 1 g (multi-intervalo)",
+    "calibrationOrLegal": "Uso doméstico y cafetería filtro"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1611,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Hario V60 Drip Scale (VST-2000B) sigue siendo una referencia fiable para café de filtro por su escala multi-intervalo (0,1 g entre 2 y 200 g) y su cronómetro integrado en un cuerpo ligero a pilas AAA. Sin embargo, frente a rivales modernos como la Timemore Black Mirror Basic 2, acusa mayor latencia al verter agua, carece de batería USB-C, no incluye alfombrilla térmica de serie y no es resistente a salpicaduras.",
+  "comparisonTable": {
+    "caption": "Hario V60 Drip Scale (VST-2000B) frente a sus alternativas actuales para baristas",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Alimentación",
+      "Respuesta / Latencia",
+      "Protección térmica"
+    ],
+    "rows": [
+      [
+        "Hario V60 Drip Scale (VST-2000B)",
+        "0,1 g / 0,5 g / 1 g",
+        "2× AAA (sin USB)",
+        "Media (~0,4 s)",
+        "No incluida de serie"
+      ],
+      [
+        "Timemore Black Mirror Basic 2",
+        "0,1 g constante (hasta 2 kg)",
+        "Batería USB-C (1,600 mAh)",
+        "Rápida + flujo g/s",
+        "Almohadilla silicona incluida"
+      ],
+      [
+        "Wacaco Exagram",
+        "0,1 g constante (hasta 2 kg)",
+        "2× AAA",
+        "Rápida (compacta espresso)",
+        "Almohadilla silicona incluida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hario V60 Drip Scale (VST-2000B)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Amantes del diseño clásico japonés que preparan V60, Chemex o AeroPress sin buscar funciones avanzadas",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g (2–200 g) · 0,5 g (200–500 g) · 1 g (500–2,000 g)",
+      "platformSize": "12 × 12 cm",
+      "powerOrConnectivity": "Sin Bluetooth · 2× AAA",
+      "priceRange": "42–58 €/$",
+      "keySpecs": [
+        "Cronómetro integrado hasta 99 min 59 s en el lado izquierdo",
+        "Escala multi-intervalo hasta 2 kg",
+        "Plataforma desmontable fácil de limpiar (en versión Metal/estándar)",
+        "Apagado automático tras 5 minutos sin uso (desactivado si corre el timer)"
+      ],
+      "pros": [
+        "Muy fiable para dosificar granos (0,1 g hasta 200 g) con buena repetibilidad",
+        "Funciona con 2 pilas AAA estándar: nunca te deja tirado por batería degradada",
+        "Tamaño equilibrado para jarras V60 02, Chemex y portafiltros"
+      ],
+      "cons": [
+        "Latencia perceptible al verter agua rápido en pour-over (se pasa 1–2 g si cortas tarde)",
+        "Sin almohadilla de silicona aislante ni resistencia al agua IPX"
+      ],
+      "analysis": "La Hario VST-2000B fue durante años la balanza omnipresente en las barras de café de especialidad antes de la explosión de las básculas chinas con USB-C. Su arquitectura interna utiliza una celda de carga única con resolución variable: ofrece 0,1 gramos desde 2 hasta 200 gramos —perfecto para pesar la dosis de café molido—, pasa a 0,5 gramos entre 200 y 500 gramos, y salta a 1 gramo por encima del medio kilo. En la práctica, esto significa que cuando colocas una jarra de vidrio de 350 g y un cono V60 encima, ya estás pesando el agua del vertido en escalones de 0,5 g o 1 g, no de 0,1 g. Su pantalla LCD monocroma sin retroiluminación se lee bien con luz natural, pero pierde visibilidad en cocinas oscuras. Tampoco cuenta con cronómetro automático al detectar la primera gota; debes pulsar Start/Stop manualmente.",
+      "queryES": "Hario V60 Drip Scale VST-2000B",
+      "queryUS": "Hario V60 Drip Scale VST-2000B"
+    },
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Alternativa Recomendada Calidad-Precio",
+      "bestFor": "Baristas caseros que buscan 0,1 g reales hasta 2 kg, indicador de caudal g/s y carga USB-C",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g constante",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "Batería recargable USB-C",
+      "priceRange": "50–65 €/$",
+      "keySpecs": [
+        "Resolución constante de 0,1 g en todo el rango",
+        "Medidor en tiempo real de flujo de vertido (g/s)",
+        "Auto-timer al detectar la primera caída de café o agua",
+        "Almohadilla de silicona térmica e impermeable incluida"
+      ],
+      "pros": [
+        "Respuesta mucho más rápida que la Hario al cortar el chorro de la tetera",
+        "Pantalla LED oculta retroiluminada y diseño resistente a salpicaduras"
+      ],
+      "cons": [
+        "Batería interna no reemplazable a largo plazo sin abrir el chasis",
+        "Botones táctiles capacitivos algo sensibles si cae agua encima"
+      ],
+      "analysis": "Por un precio muy similar al de la Hario VST-2000B, la Timemore Black Mirror Basic 2 ofrece una generación tecnológica superior: mantiene 0,1 g incluso con jarras pesadas encima, mide el caudal en gramos por segundo para clavar recetas de V60 y trae protector de silicona incluido.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Wacaco Exagram",
+      "badge": "Alternativa Compacta Espresso",
+      "bestFor": "Quienes necesitan una balanza diminuta que quepa en la bandeja de una máquina de espresso",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0,1 g constante",
+      "platformSize": "12,4 × 7,7 cm",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Formato ultracompacto para bandejas de goteo estrechas",
+        "División constante de 0,1 g hasta 2 kg",
+        "Funda de silicona térmica y estuche rígido de viaje",
+        "Pantalla LCD retroiluminada"
+      ],
+      "pros": [
+        "Cabe bajo casi cualquier portafiltro sin estorbar",
+        "Más económica que la Hario y con 0,1 g en todo el rango"
+      ],
+      "cons": [
+        "Demasiado estrecha para jarras grandes de Chemex o V60 de 600 ml",
+        "Sin auto-timer"
+      ],
+      "analysis": "Si tu prioridad es el espresso o viajar con una AeroPress y la Hario VST-2000B te resulta aparatosa, la Wacaco Exagram mantiene pilas AAA y aporta 0,1 g constantes en un formato de bolsillo.",
+      "queryES": "Wacaco Exagram bascula cafe",
+      "queryUS": "Wacaco Exagram coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "escala-multi-intervalo-hario-vst-2000b",
+      "heading": "Cómo funciona la escala multi-intervalo de la Hario VST-2000B en la práctica",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores asumen que la Hario V60 Drip Scale mide siempre en incrementos de 0,1 gramos hasta alcanzar los 2 kilos, pero su ficha técnica especifica un sistema multi-intervalo en tres tramos. Entre 2 g y 200 g ofrece 0,1 g; entre 200 g y 500 g salta a 0,5 g; y de 500 g a 2,000 g trabaja en escalones de 1 gramo.",
+        "¿Afecta esto a una extracción V60? Depende de cómo tares. Si pesas 18 gramos de café en el molinillo o en un vaso dosificador ligero, tendrás 0,1 g de precisión. Pero si colocas directamente una jarra de vidrio de 350 g, un cono cerámico V60 de 320 g y pulsas TARE, la carga bruta sobre la celda supera los 500 g: aunque la pantalla marque 0,0 g, el pesaje del agua avanzará de gramo en gramo."
+      ],
+      "table": {
+        "caption": "Tramos de resolución real de la Hario V60 Drip Scale (VST-2000B)",
+        "headers": [
+          "Carga total sobre el plato",
+          "División (d)",
+          "Escenario típico barista"
+        ],
+        "rows": [
+          [
+            "2 g – 200 g",
+            "0,1 g",
+            "Pesaje de dosis de café en grano o espresso en vaso ligero"
+          ],
+          [
+            "200 g – 500 g",
+            "0,5 g",
+            "Jarra ligera + cono plástico V60 01 durante el bloom"
+          ],
+          [
+            "500 g – 2,000 g",
+            "1,0 g",
+            "Jarra estándar + V60 cerámico o Chemex durante el vertido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "latencia-respuesta-y-cronometro",
+      "heading": "Latencia de respuesta al verter, cronómetro manual y ergonomía",
+      "level": 2,
+      "paragraphs": [
+        "En el método pour-over, la velocidad de refresco de la pantalla marca la diferencia entre clavar 250 g de agua o pasarse a 253 g porque el número tardó en actualizarse. La Hario VST-2000B aplica un filtro de estabilización conservador que introduce una latencia aproximada de 0,4 segundos. No es grave para recetas de filtro de 300 ml, pero obliga a anticipar el corte del chorro unos 2 gramos antes.",
+        "El cronómetro situado a la izquierda de la pantalla cuenta hasta 99 minutos y 59 segundos con un botón dedicado Start/Stop. Carece de disparo automático al detectar flujo, por lo que debes pulsarlo manualmente justo al iniciar el vertido de preinfusión (bloom)."
+      ],
+      "bullets": [
+        "Los botones táctiles responden bien en seco, aunque pierden sensibilidad con dedos mojados.",
+        "Al iniciar el temporizador, se desactiva el autoapagado de 5 minutos para no interrumpir extracciones largas o cold brew.",
+        "No incluye función de auto-tara ni cálculo de ratio café/agua."
+      ]
+    },
+    {
+      "id": "proteccion-termica-humedad-y-pilas",
+      "heading": "Resistencia al calor, salpicaduras y autonomía con pilas AAA",
+      "level": 2,
+      "paragraphs": [
+        "Un punto débil clásico de la Hario VST-2000B es la ausencia de almohadilla de silicona en la caja. Si apoyas directamente una jarra de cristal recién retirada de un portafiltros caliente o una tetera metálica, el calor puede provocar deriva térmica temporal en la celda de carga y deformar el plástico ABS con el tiempo. Conviene añadir un posavasos fino de silicona.",
+        "Tampoco cuenta con certificación de impermeabilidad. Un derrame abundante que se filtre por la junta de la plataforma puede dañar la placa electrónica. A cambio, alimentarse con dos pilas AAA ofrece una ventaja de sostenibilidad: nunca dependerás de una batería de litio agotada tras tres años de uso."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si compras la Hario VST-2000B, recorta una lámina fina de silicona térmica (o usa una alfombrilla universal de 12 × 12 cm) para proteger la celda de carga del calor de la jarra y evitar que el vidrio resbale."
+      }
+    },
+    {
+      "id": "hario-vs-timemore-veredicto",
+      "heading": "Hario V60 Drip Scale frente a Timemore Black Mirror: ¿cuál elegir hoy?",
+      "level": 2,
+      "paragraphs": [
+        "Hace diez años, la Hario VST-2000B no tenía rival en su rango de precio. Hoy, el mercado ha evolucionado y modelos como la Timemore Black Mirror Basic 2 ofrecen resolución constante de 0,1 g hasta los 2 kg, indicador de caudal g/s, auto-timer, pantalla LED retroiluminada y almohadilla de silicona por prácticamente el mismo dinero.",
+        "Por ello, la Hario solo tiene sentido si valoras específicamente el diseño minimalista japonés, prefieres pilas AAA intercambiables frente a baterías integradas o la encuentras en oferta claramente por debajo de los 40 euros o dólares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la Hario V60 Drip Scale y cuándo optar por otra balanza",
+    "paragraphs": [
+      "La Hario V60 Drip Scale (VST-2000B) sigue siendo una herramienta honesta y duradera para café de filtro en casa si buscas simplicidad absoluta: encender, tarar, pulsar el cronómetro y verter. Su formato cuadrado se adapta como un guante a las jarras Hario Range Server y su funcionamiento con pilas AAA evita cables de carga en la encimera de la cocina.",
+      "Sin embargo, si preparas espresso —donde 0,5 g de diferencia alteran la extracción y el tamaño sobre la bandeja de goteo es crítico— o si buscas respuesta instantánea con medidor de flujo en gramos por segundo para perfeccionar tus recetas de V60, acertarás más eligiendo una Timemore Black Mirror Basic 2 o una Wacaco Exagram."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Hario V60 Drip Scale sirve para preparar espresso?",
+      "answer": "Sirve para pesar los granos antes de moler (0,1 g hasta 200 g), pero es poco práctica sobre la bandeja de goteo de la mayoría de máquinas de espresso domésticas por su tamaño (12 × 12 cm y 2,6 cm de alto) y porque su latencia dificulta cortar el shot al gramo exacto."
+    },
+    {
+      "question": "¿Por qué mi Hario VST-2000B salta de 1 en 1 gramo cuando pongo la cafetera encima?",
+      "answer": "Porque utiliza una escala multi-intervalo: solo mide en pasos de 0,1 g cuando el peso total sobre la plataforma está entre 2 g y 200 g. Si tu jarra y cono ya superan los 500 g en bruto, la balanza pasa automáticamente a incrementos de 1 gramo aunque pulses TARE."
+    },
+    {
+      "question": "¿Se puede mojar o lavar bajo el grifo la Hario Drip Scale?",
+      "answer": "No. La Hario VST-2000B no es sumergible ni tiene certificación impermeable. Debes limpiarla únicamente con un paño ligeramente húmedo y secarla de inmediato si se derrama café o agua durante el vertido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

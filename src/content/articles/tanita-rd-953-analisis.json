@@ -1,0 +1,227 @@
+{
+  "id": 189,
+  "slug": "tanita-rd-953-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Tanita RD-953: Análisis de Doble Frecuencia y Calidad Muscular",
+  "metaDescription": "Evaluación de la Tanita RD-953 japonesa: bioimpedancia médica de doble frecuencia, puntuación de calidad muscular, división de 50 g y Bluetooth.",
+  "primaryKeyword": "tanita rd-953 analisis",
+  "secondaryKeywords": [
+    "tanita rd-953 doble frecuencia bluetooth",
+    "tanita calidad muscular",
+    "tanita rd 953 opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Tanita RD-953",
+    "Tanita BC-545N",
+    "Withings Body Comp"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia Doble Frecuencia",
+    "maxCapacity": "200 kg",
+    "division": "50 g (0–100 kg) / 100 g",
+    "calibrationOrLegal": "Tecnología médica Reactance/Resistance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1357,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Tanita RD-953 es una báscula japonesa de gama alta que traslada la tecnología de reactancia de doble frecuencia de sus analizadores profesionales al hogar. Ofrece precisión de 50 g (hasta 100 kg), la exclusiva métrica de Calidad Muscular (estado de las fibras frente a cantidad) y semáforos LED por colores en pantalla. Su punto débil frente a rivales modernas como la Withings Body Comp es depender de Bluetooth en lugar de Wi-Fi y una app más espartana.",
+  "comparisonTable": {
+    "caption": "Tanita RD-953 frente a la segmental BC-545N y la Withings Body Comp",
+    "headers": [
+      "Modelo",
+      "Tecnología BIA",
+      "Precisión / Tope",
+      "Conectividad",
+      "Métrica diferencial"
+    ],
+    "rows": [
+      [
+        "Tanita RD-953",
+        "Doble frecuencia (4 electrodos)",
+        "50 g (0–100 kg) / 200 kg",
+        "Bluetooth (My Tanita)",
+        "Puntuación de Calidad Muscular"
+      ],
+      [
+        "Tanita BC-545N",
+        "Segmental 8 electrodos (manillar)",
+        "100 g / 150 kg",
+        "Sin Bluetooth (solo pantalla)",
+        "Lectura separada brazos/piernas/tronco"
+      ],
+      [
+        "Withings Body Comp",
+        "Multifrecuencia (cristal ITO)",
+        "50 g / 200 kg",
+        "Wi-Fi + Bluetooth",
+        "Edad Vascular + Salud Nerviosa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tanita RD-953 Báscula de Bioimpedancia Doble Frecuencia",
+      "badge": "Protagonista · Calidad Muscular",
+      "bestFor": "Deportistas, entrenadores y usuarios exigentes que buscan la consistencia japonesa de doble frecuencia",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g (0–100 kg) / 100 g (100–200 kg)",
+      "platformSize": "32,8 × 29,8 × 3,2 cm (cristal templado + electrodos)",
+      "powerOrConnectivity": "Bluetooth 4.0 · 4× pilas AA",
+      "priceRange": "150–190 €/$",
+      "keySpecs": [
+        "Bioimpedancia médica de doble frecuencia (baja y alta) para analizar interior y exterior celular",
+        "Puntuación de Calidad Muscular (evalúa densidad y condición de la fibra muscular)",
+        "Codificación de pantalla por colores (rojo/amarillo/verde) según rango saludable",
+        "Memoria automática para 4 usuarios con reconocimiento instantáneo"
+      ],
+      "pros": [
+        "Mucho más consistente en grasa y agua corporal que básculas Bluetooth de 30 €",
+        "Calidad Muscular muy útil para atletas y personas mayores que entrenan fuerza",
+        "Lectura rápida en pantalla con código de colores sin necesidad de mirar el móvil"
+      ],
+      "cons": [
+        "Solo Bluetooth (no tiene Wi-Fi para sincronizar en segundo plano sin abrir la app)",
+        "La aplicación My Tanita tiene una interfaz menos pulida que Withings o Garmin"
+      ],
+      "analysis": "Tanita inventó prácticamente el mercado de la bioimpedancia doméstica y la RD-953 es su modelo estrella de plataforma plana. Al medir con dos frecuencias eléctricas distintas (en lugar de la frecuencia única habitual de 50 kHz), penetra tanto el espacio extracelular como el intracelular, reduciendo las falsas oscilaciones por hidratación y permitiendo calcular su exclusiva Puntuación de Calidad Muscular. Es una herramienta muy seria, aunque su conectividad solo Bluetooth se siente un paso por detrás del Wi-Fi de Withings.",
+      "queryES": "Tanita RD-953 bascula bioimpedancia",
+      "queryUS": "Tanita RD-953 innerScan dual scale"
+    },
+    {
+      "name": "Tanita BC-545N Analizador Segmental 8 Electrodos",
+      "badge": "Alternativa Segmental",
+      "bestFor": "Culturistas, fisioterapeutas y deportistas que quieren medir brazo derecho vs izquierdo por separado",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 32 cm (con manillar retráctil de 4 electrodos)",
+      "powerOrConnectivity": "Sin app (pantalla gráfica en la base) · 4× AA",
+      "priceRange": "160–210 €/$",
+      "keySpecs": [
+        "8 electrodos (4 en pies + 4 en manos) para análisis por segmentos",
+        "Muestra masa muscular y % de grasa de cada brazo, cada pierna y el tronco",
+        "Resultados en 15 segundos directamente en la pantalla",
+        "Memoria interna para 5 usuarios"
+      ],
+      "pros": [
+        "Mide el tren superior directamente sin estimarlo desde las piernas",
+        "Ideal para detectar asimetrías tras una lesión"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni Wi-Fi (hay que anotar los datos a mano)",
+        "División de 100 g y tope de 150 kg frente a los 50 g / 200 kg de la RD-953"
+      ],
+      "analysis": "Dentro de la propia Tanita existe un dilema clásico al mismo precio: la RD-953 tiene doble frecuencia, 50 g de precisión y Bluetooth en un formato plano elegante; la BC-545N tiene manillar de 8 electrodos para medir el torso y brazos directamente, pero sin conectividad móvil. Si valoras la comodidad diaria y el registro automático en el móvil, gana la RD-953.",
+      "queryES": "Tanita BC-545N bascula segmental",
+      "queryUS": "Tanita BC-545N segmental body composition"
+    },
+    {
+      "name": "Withings Body Comp Báscula Wi-Fi",
+      "badge": "Alternativa Wi-Fi y App",
+      "bestFor": "Quienes prefieren sincronización Wi-Fi automática, mejor app y métricas cardiovasculares",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm (cristal ITO)",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "180–210 €/$",
+      "keySpecs": [
+        "Sincronización automática por Wi-Fi sin abrir el móvil",
+        "Edad Vascular (PWV) y Salud Nerviosa plantar",
+        "Bioimpedancia multifrecuencia",
+        "Pantalla a color de alta resolución"
+      ],
+      "pros": [
+        "Experiencia de usuario y aplicación muy superiores a My Tanita",
+        "Hasta 8 usuarios automáticos frente a 4 en la RD-953"
+      ],
+      "cons": [
+        "No ofrece la métrica de Calidad Muscular de Tanita",
+        "Algunas funciones de coaching requieren suscripción Withings+"
+      ],
+      "analysis": "Si comparamos ambas en el entorno de los 170–200 euros, la Withings Body Comp gana claramente en conectividad (Wi-Fi frente a Bluetooth), diseño sin electrodos metálicos visibles y calidad de aplicación. La Tanita RD-953 conserva su atractivo para entusiastas del entrenamiento de fuerza que confían en las ecuaciones japonesas y en la Calidad Muscular.",
+      "queryES": "Withings Body Comp bascula inteligente",
+      "queryUS": "Withings Body Comp smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "doble-frecuencia-tanita-por-que-importa",
+      "heading": "Qué aporta la bioimpedancia de doble frecuencia frente a las básculas de 30 €",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de bioimpedancia económicas utilizan una única frecuencia baja (normalmente 50 kHz) que viaja principalmente por el líquido extracelular alrededor de las células. Eso provoca que, si un día retienes un poco más de agua por cenar salado, el porcentaje de grasa salte de forma artificial.",
+        "La Tanita RD-953 emite señales de dos frecuencias distintas (baja y alta) para analizar tanto el agua extracelular como el fluido intracelular dentro de las fibras musculares. El resultado en pruebas repetidas es una estabilidad mucho mayor en los porcentajes de grasa, masa muscular y agua corporal."
+      ]
+    },
+    {
+      "id": "que-es-la-puntuacion-de-calidad-muscular",
+      "heading": "Qué mide la Puntuación de Calidad Muscular (Muscle Quality Score)",
+      "level": 2,
+      "paragraphs": [
+        "Además de los kilos totales de masa muscular, la RD-953 calcula un índice exclusivo de Tanita llamado Calidad Muscular (en una escala de 0 a 100 puntos). Este parámetro estima el estado funcional de la fibra muscular y la cantidad de grasa infiltrada o tejido conectivo frente a fibra contráctil densa.",
+        "Resulta especialmente interesante en dos perfiles: deportistas que entrenan fuerza e hipertrofia (donde la calidad sube aunque el peso corporal total apenas cambie) y adultos mayores de 55 años que buscan prevenir la sarcopenia manteniendo músculo funcional."
+      ],
+      "bullets": [
+        "Escala de colores LED directa en el cristal: verde (óptimo), amarillo (límite/atención) y rojo (bajo o exceso según métrica).",
+        "División fina de 50 gramos desde 0 hasta 100 kg (pasa a 100 g entre 100 y 200 kg)."
+      ]
+    },
+    {
+      "id": "app-my-tanita-bluetooth-y-usabilidad",
+      "heading": "Conectividad Bluetooth y la experiencia con la app My Tanita",
+      "level": 2,
+      "paragraphs": [
+        "El apartado donde más se nota el paso de los años en la Tanita RD-953 es su conectividad. No incorpora Wi-Fi: para guardar los datos en tu historial debes tener el Bluetooth del móvil encendido y abrir la aplicación My Tanita al pesarte (o sincronizar periódicamente las lecturas almacenadas).",
+        "La interfaz de la app es funcional y muestra gráficas claras de grasa visceral, edad metabólica, TMB y calidad muscular, aunque no tiene el refinamiento visual ni las integraciones fluidas de plataformas como Withings o Garmin. Además, la báscula memoriza hasta 4 usuarios (cada uno con un color LED asignado)."
+      ],
+      "callout": {
+        "label": "Modo Atleta en Tanita",
+        "text": "Si entrenas más de 10 horas semanales de forma intensa y tienes un pulso en reposo por debajo de 60 lpm, activa el 'Modo Atleta' en tu perfil de usuario. Los algoritmos estándar sobreestiman la grasa en deportistas con alta densidad muscular."
+      }
+    },
+    {
+      "id": "veredicto-tanita-rd-953-vs-competencia",
+      "heading": "Pros, contras y veredicto frente a sus rivales actuales",
+      "level": 2,
+      "paragraphs": [
+        "La Tanita RD-953 sigue siendo una de las básculas más fiables en medición pura de composición corporal dentro de su rango de precio, con una precisión de 50 g excelente y la valiosa métrica de Calidad Muscular. Sin embargo, si no eres un apasionado de la marca Tanita y priorizas que la báscula suba los datos sola por Wi-Fi mientras dejas el móvil en la mesilla, la Withings Body Comp (o incluso la Body Smart por menos dinero) ofrece una experiencia diaria más cómoda."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar la Tanita RD-953",
+    "paragraphs": [
+      "Comprueba que 4 perfiles de usuario sean suficientes para tu hogar (si sois 5 o más personas, necesitarás otra marca como Withings o Renpho). Pésate siempre descalzo, con las plantas limpias y a primera hora de la mañana en ayunas para sacar partido a la doble frecuencia.",
+      "Si buscas medir brazos y tronco por separado tras una lesión o en culturismo, valora la Tanita BC-545N con manillar aunque renuncies al Bluetooth."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Tanita RD-953 sincroniza con Apple Salud o Google Fit?",
+      "answer": "Sí, la aplicación My Tanita permite vincular y exportar los datos de peso y porcentaje de grasa hacia Apple Salud (HealthKit) y Google Fit desde los ajustes de la cuenta."
+    },
+    {
+      "question": "¿Por qué cambia la división de 50 g a 100 g a partir de los 100 kg?",
+      "answer": "Es una característica habitual de las células de carga de Tanita para mantener alta precisión hasta los 100 kg (50 g) sin sacrificar un techo máximo de 200 kg (donde pasa a escalones de 100 g)."
+    },
+    {
+      "question": "¿Incluye modo invitado o solo peso para personas con marcapasos?",
+      "answer": "Sí, dispone de modo 'Solo Peso' (desactiva la corriente de bioimpedancia para embarazadas o portadores de dispositivos médicos implantados) y modo Invitado para visitas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 247,
+  "slug": "acaia-lunar-vs-timemore-black-mirror-nano",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Acaia Lunar vs Timemore Black Mirror Nano: Duelo Espresso",
+  "metaDescription": "Enfrentamos las dos mini balanzas estrella para máquinas de espresso: sellado impermeable y 20 ms de Acaia Lunar frente al precio tres veces menor de Timemore Nano.",
+  "primaryKeyword": "acaia lunar vs timemore black mirror nano",
+  "secondaryKeywords": [
+    "comparativa balanzas espresso acaia vs timemore",
+    "merece la pena acaia lunar frente a timemore nano"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Lunar",
+    "Timemore Black Mirror Nano"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Mini Balanzas Espresso",
+    "maxCapacity": "2.000 g (2 kg)",
+    "division": "0,1 g",
+    "calibrationOrLegal": "USB-C · Auto-Tare y Auto-Timer"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1313,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Acaia Lunar gana en construcción de aluminio anodizado sellado contra inmersiones accidentales, velocidad de célula de carga (20 ms), indicador de flujo en tiempo real y calibración con pesa externa; es la balanza definitiva para cafeterías y entusiastas sin límite de presupuesto. La Timemore Black Mirror Nano ofrece el 85 % de la experiencia en una bandeja de espresso doméstica (0,1 g, auto-timer y caudal) por menos de un tercio del precio.",
+  "comparisonTable": {
+    "caption": "Acaia Lunar (2021) vs Timemore Black Mirror Nano: cara a cara técnico",
+    "headers": [
+      "Parámetro",
+      "Acaia Lunar (USB-C)",
+      "Timemore Black Mirror Nano"
+    ],
+    "rows": [
+      [
+        "Dimensiones",
+        "10,5 × 10,5 × 1,5 cm",
+        "10 × 11,5 × 2 cm"
+      ],
+      [
+        "Material del chasis",
+        "Aluminio anodizado sellado (IPX6+)",
+        "Plástico ABS mate + almohadilla silicona"
+      ],
+      [
+        "Capacidad / División",
+        "2.000 g / 0,1 g",
+        "2.000 g / 0,1 g"
+      ],
+      [
+        "Velocidad de respuesta",
+        "~20 ms (casi instantánea)",
+        "~150–200 ms (muy buena en su gama)"
+      ],
+      [
+        "Lectura de caudal (g/s)",
+        "Sí (barra LED + modo numérico)",
+        "Sí (botón lateral dedicado en g/s)"
+      ],
+      [
+        "Conectividad Bluetooth",
+        "Sí (apps Acaia / Beanconqueror / Decent)",
+        "No"
+      ],
+      [
+        "Precio aproximado",
+        "250–285 €/$",
+        "75–95 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acaia Lunar",
+      "badge": "Ganadora Profesional / Durabilidad",
+      "bestFor": "Cafeterías de especialidad, máquinas Decent/La Marzocco y baristas exigentes",
+      "capacityMax": "2 kg (2.000 g)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,5 × 10,5 × 1,5 cm",
+      "powerOrConnectivity": "Bluetooth · USB-C (batería ~30 h)",
+      "priceRange": "250–285 €/$",
+      "keySpecs": [
+        "Cuerpo mecanizado en aluminio anodizado resistente al agua",
+        "Perfil ultrabajo de 15 mm que cabe bajo cualquier portafiltro",
+        "6 modos de trabajo automáticos (Auto-Tare + Auto-Timer)",
+        "Integración Bluetooth con aplicaciones de perfilado de espresso"
+      ],
+      "pros": [
+        "Aguanta salpicaduras directas y limpieza bajo chorro suave sin estropearse",
+        "Respuesta de 20 ms sin retardo al cortar la bomba de espresso",
+        "Calibración lineal de usuario y repuestos oficiales disponibles"
+      ],
+      "cons": [
+        "Precio muy elevado (~260 €/$) para uso doméstico ocasional",
+        "Superficie de aluminio fría si no usas la almohadilla térmica incluida"
+      ],
+      "analysis": "La Acaia Lunar es un icono de la barra de espresso por motivos puramente mecánicos y electrónicos. En una bandeja de goteo caliente, húmeda y sometida a purgas de vapor constantes, las balanzas de plástico terminan filtrando humedad hacia la placa base. El chasis de aluminio anodizado sellado de la Lunar resiste ese entorno hostil durante años de servicio comercial. Además, su altura de apenas 1,5 cm deja margen suficiente para colocar tazas de cappuccino debajo de portafiltros con doble salida, y su conectividad Bluetooth permite emparejarla con apps como Beanconqueror o máquinas de presión variable para detener el disparo automáticamente al alcanzar los gramos objetivo.",
+      "queryES": "Acaia Lunar bascula espresso",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Ganadora Calidad-Precio Doméstica",
+      "bestFor": "Baristas caseros (Sage/Breville, Lelit, Flair, Gaggia) que buscan compacto y preciso",
+      "capacityMax": "2 kg (2.000 g)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 11,5 × 2 cm",
+      "powerOrConnectivity": "Batería USB-C (sin Bluetooth)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Tamaño mini diseñado específicamente para bandejas de espresso",
+        "Botones físicos laterales para evitar toques accidentales",
+        "Indicador de flujo de agua/café en g/s y modo Auto-Timer",
+        "Almohadilla de silicona antideslizante incluida"
+      ],
+      "pros": [
+        "Cuesta aproximadamente un tercio que la Acaia Lunar",
+        "Botones laterales que no se pulsan por error con gotas en la superficie",
+        "Incluye lectura de caudal en g/s, rara en este rango de precio"
+      ],
+      "cons": [
+        "Carcasa de ABS resistente a salpicaduras, no impermeable ante inmersión",
+        "Sin Bluetooth ni calibración de usuario con pesa patrón"
+      ],
+      "analysis": "La Timemore Black Mirror Nano resuelve con brillantez la gran queja de la Timemore Basic normal: el tamaño. Con 10 × 11,5 cm entra sin problemas en la bandeja de una Breville Bambino, una Gaggia Classic o entre las patas de una cafetera manual Flair. Su diseño coloca el interruptor de encendido y el botón de caudal en los laterales en lugar de en la cara superior táctil, evitando que el calor o las salpicaduras disparen el temporizador por error. En velocidad de respuesta, aunque es un punto más lenta que los 20 ms de Acaia, resulta lo bastante ágil para cortar un espresso de 36 g con un margen de ±0,3 g tras un par de días de práctica.",
+      "queryES": "Timemore Black Mirror Nano bascula espresso",
+      "queryUS": "Timemore Black Mirror Nano espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-y-altura-en-bandeja",
+      "heading": "Tamaño, altura y encaje real en la bandeja de goteo",
+      "level": 2,
+      "paragraphs": [
+        "En una máquina de espresso doméstica (como Lelit Anna, Breville/Sage Barista Express o Gaggia Classic), cada milímetro cuenta. La Acaia Lunar mide 10,5 × 10,5 cm y apenas 1,5 cm de grosor, lo que le permite caber cómodamente y dejar espacio vertical para tazas altas bajo el portafiltro.",
+        "La Timemore Black Mirror Nano es casi igual de compacta en superficie (10 × 11,5 cm), pero es 5 milímetros más alta (2 cm). En la mayoría de máquinas con portafiltro sin fondo (bottomless) no hay problema, aunque en portafiltros con doble pico muy bajos y tazas grandes de latte esos 5 mm extra se notan."
+      ],
+      "bullets": [
+        "Acaia Lunar: 15 mm de perfil ultrabajo ideal para portafiltros con doble salida.",
+        "Timemore Nano: 20 mm de altura, perfecta con portafiltro desnudo y tazas estándar."
+      ]
+    },
+    {
+      "id": "impermeabilidad-aluminio-vs-abs",
+      "heading": "Impermeabilidad y resistencia al vapor: aluminio sellado vs. ABS",
+      "level": 2,
+      "paragraphs": [
+        "Aquí reside la mayor diferencia constructiva. La Acaia Lunar está pensada para sobrevivir en una cafetería donde la balanza se moja docenas de veces al día con purgas de grupo y derrames de leche. Su carcasa de aluminio anodizado con juntas internas selladas aguanta incluso lavados rápidos bajo el grifo (evitando el puerto USB-C si la tapa está abierta).",
+        "La Timemore Nano utiliza plástico acrílico/ABS mate bien ensamblado y trae una funda de silicona superior, suficiente para salpicaduras domésticas cotidianas, pero si la dejas sobre una bandeja encharcada durante horas o la sumerges accidentalmente, puede entrar agua por la ranura de los botones laterales."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Sea cual sea tu balanza de espresso, retírala de la bandeja de goteo después de preparar el café si tu máquina realiza purgas automáticas de la válvula solenoide tras apagar la bomba."
+      }
+    },
+    {
+      "id": "velocidad-respuesta-y-auto-timer",
+      "heading": "Velocidad de lectura, Auto-Timer y flujo en g/s",
+      "level": 2,
+      "paragraphs": [
+        "En una extracción de espresso de 25 a 30 segundos salen aproximadamente 1,5 gramos por segundo. Si una balanza tarda medio segundo en actualizar la pantalla, cuando pulses para cortar la bomba ya habrán caído casi 1 o 2 gramos extra. La Acaia Lunar actualiza en 20 ms, ofreciendo un control quirúrgico.",
+        "La Timemore Nano responde en unos 150–200 ms: es claramente más rápida que las básculas baratas de Amazon de 20 € y permite clavar ratios 1:2 con facilidad anticipando el corte apenas medio gramo antes. Ambas cuentan con modo Auto-Timer al caer la primera gota y lectura de caudal (g/s), aunque la Acaia añade además la barra LED visual y conectividad Bluetooth."
+      ]
+    },
+    {
+      "id": "veredicto-duelo-espresso",
+      "heading": "Veredicto por perfil: cuándo pagar 260 € y cuándo ahorrar 180 €",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una cafetería de especialidad, una máquina con perfilado Bluetooth compatible con Acaia (como Decent o La Marzocco modificada), o simplemente quieres comprar una sola balanza para los próximos diez años sin importar el presupuesto, la Acaia Lunar es insuperable.",
+        "Para el 90 % de los baristas caseros que preparan uno o tres espressos diarios, la Timemore Black Mirror Nano es la compra más inteligente: ocupa casi lo mismo, ofrece 0,1 g, auto-timer y caudal g/s, y te deja casi 180 € disponibles para invertir en un mejor molino o café de especialidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de compra: Acaia Lunar vs Timemore Black Mirror Nano",
+    "paragraphs": [
+      "Elige la Acaia Lunar si trabajas en barra comercial, necesitas impermeabilidad real en aluminio, buscas respuesta instantánea de 20 ms o quieres conectar la balanza por Bluetooth a apps de registro de extracciones.",
+      "Elige la Timemore Black Mirror Nano si preparas espresso en casa con presupuesto racional, valoras botones físicos laterales y quieres una mini balanza precisa de 0,1 g que cabe en cualquier bandeja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la Timemore Black Mirror Nano en máquinas pequeñas como Breville Bambino o Gaggia Classic?",
+      "answer": "Sí. Con unas dimensiones de 10 × 11,5 cm, la Timemore Nano encaja perfectamente sobre la bandeja de goteo de prácticamente todas las máquinas domésticas compactas."
+    },
+    {
+      "question": "¿Se puede calibrar la Timemore Black Mirror Nano en casa?",
+      "answer": "No dispone de un menú abierto de calibración de usuario con pesa patrón como la Acaia Lunar, aunque viene bien ajustada de fábrica para uso doméstico dentro de ±0,2 g."
+    },
+    {
+      "question": "¿La Acaia Lunar sirve también para V60 y café de filtro?",
+      "answer": "Funciona con 0,1 g hasta 2 kg, por lo que puedes usarla con un V60 individual, aunque su superficie pequeña (10,5 × 10,5 cm) resulta justa para jarras Chemex grandes; para filtro es más cómoda la Acaia Pearl."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

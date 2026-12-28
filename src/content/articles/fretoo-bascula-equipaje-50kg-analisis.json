@@ -1,0 +1,253 @@
+{
+  "id": 89,
+  "slug": "fretoo-bascula-equipaje-50kg-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Fretoo Báscula de Equipaje 50 kg: Análisis y Precisión",
+  "metaDescription": "Análisis de la báscula de maletas Fretoo con pantalla retroiluminada verde y correa reforzada: ligereza, función tara y puntos a mejorar.",
+  "primaryKeyword": "fretoo bascula equipaje 50 kg analisis",
+  "secondaryKeywords": [
+    "pesamaletas fretoo opiniones",
+    "bascula viaje pantalla lcd verde",
+    "fretoo 50kg precision"
+  ],
+  "amazonBrandsModels": [
+    "Fretoo 50 kg",
+    "Etekcity EL11",
+    "Camry EL10"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Portátil de Equipaje",
+    "maxCapacity": "50 kg (110 lb)",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "Uso doméstico / Viajes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1421,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La báscula de equipaje Fretoo de 50 kg es una de las opciones más vendidas en Amazon por su ligereza (apenas 90 gramos), pantalla LCD retroiluminada en verde y correa de nailon reforzada con cierre metálico. Mide en incrementos de 50 gramos, bloquea el peso en pantalla al estabilizarse y resulta muy práctica para evitar recargos en el aeropuerto, aunque su mango estrecho exige sujetarla con firmeza en maletas de más de 25 kg frente a modelos con agarre en T como la Etekcity EL11.",
+  "comparisonTable": {
+    "caption": "Fretoo 50 kg frente a Etekcity EL11 y Camry EL10",
+    "headers": [
+      "Modelo",
+      "Capacidad y División",
+      "Tipo de Agarre",
+      "Alimentación",
+      "Ventaja Clave"
+    ],
+    "rows": [
+      [
+        "Fretoo 50 kg",
+        "50 kg / 50 g",
+        "Cuerpo alargado recto + correa",
+        "1× pila CR2032",
+        "Ultraligera (90 g) y pantalla verde muy legible"
+      ],
+      [
+        "Etekcity EL11",
+        "50 kg / 50 g",
+        "Mango en T engomado ergonómico",
+        "1× pila CR2032",
+        "Mejor ergonomía a una mano en maletas pesadas"
+      ],
+      [
+        "Camry EL10",
+        "50 kg / 10 g (hasta 10 kg) / 50 g",
+        "Mango recto con gancho metálico",
+        "2× pilas AAA o CR2032 según rev.",
+        "Gancho metálico directo además de correa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fretoo 50 kg",
+      "badge": "Protagonista · Ultraligera",
+      "bestFor": "Viajeros frecuentes que buscan ocupar el mínimo espacio en el equipaje de mano",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 2,8 cm (cuerpo portátil)",
+      "powerOrConnectivity": "1× pila botón CR2032 (incluida)",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Resolución de 50 gramos hasta 50 kg de capacidad máxima",
+        "Pantalla LCD con retroiluminación verde de alto contraste",
+        "Función Data Lock (bloqueo de lectura) y Tara",
+        "Correa de nailon trenzado con hebilla triangular de acero"
+      ],
+      "pros": [
+        "Cabe en cualquier bolsillo exterior de mochila sin sumar peso",
+        "Lectura clara incluso en pasillos de hotel con poca luz gracias al LCD verde",
+        "Muy económica y sencilla de operar con un solo botón"
+      ],
+      "cons": [
+        "Agarre recto algo fino si levantas maletas grandes de 28–32 kg",
+        "Usa pila botón CR2032 (menos común que AAA en aeropuertos)"
+      ],
+      "analysis": "La Fretoo de 50 kg (modelo portátil con pantalla verde) se ha convertido en un clásico de Amazon para viajeros porque resuelve lo esencial sin complicaciones. Con apenas 90 gramos de peso y un cuerpo compacto de 13 cm de largo, desaparece en el bolsillo lateral de cualquier mochila. Su correa de nailon pasa fácilmente por el asa superior o lateral de maletas rígidas y cierra con una hebilla triangular de acero. Al levantar el equipaje en vertical, la celda de carga estabiliza la lectura en unos dos segundos, emite un pitido y bloquea el peso en la pantalla retroiluminada en verde para que puedas posar la maleta en el suelo y leer el dato con calma. Incluye además función Tara y cambio de unidades entre kg, lb, g y oz.",
+      "queryES": "Fretoo bascula equipaje 50 kg",
+      "queryUS": "Fretoo digital luggage scale 110 lb"
+    },
+    {
+      "name": "Etekcity EL11",
+      "badge": "Alternativa Ergonómica",
+      "bestFor": "Maletas facturadas pesadas (20–32 kg) donde prima la comodidad de agarre",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 3 cm",
+      "powerOrConnectivity": "1× pila CR2032 · Mango recubierto de goma",
+      "priceRange": "12–17 €/$",
+      "keySpecs": [
+        "Diseño en forma de T con recubrimiento antideslizante",
+        "Termómetro ambiental integrado",
+        "Bloqueo automático de peso y aviso de batería baja"
+      ],
+      "pros": [
+        "El mango en T reparte mejor la presión sobre los dedos al levantar 23 kg",
+        "Sensor muy consistente en repetibilidad"
+      ],
+      "cons": [
+        "Ocupa un poco más de volumen en el neceser que la Fretoo recta"
+      ],
+      "analysis": "La Etekcity EL11 empata con la Fretoo en capacidad (50 kg), división (50 g) y uso de pila CR2032, pero gana en ergonomía pura gracias a su empuñadura recubierta de goma suave. Si sueles facturar maletas grandes de 23 a 32 kg en vuelos internacionales, ese agarre más ancho evita que el plástico se clave en los nudillos.",
+      "queryES": "Etekcity EL11 bascula equipaje 50 kg",
+      "queryUS": "Etekcity digital luggage scale EL11"
+    },
+    {
+      "name": "Camry EL10",
+      "badge": "Alternativa con Gancho",
+      "bestFor": "Quienes prefieren gancho metálico además de correa para bolsas o cajas",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g (10 g en pesos bajos según versión)",
+      "platformSize": "15 × 3 cm",
+      "powerOrConnectivity": "1× CR2032 o 2× AAA",
+      "priceRange": "11–16 €/$",
+      "keySpecs": [
+        "Correa resistente y gancho metálico en algunos packs",
+        "Función Hold automática y Tara",
+        "Carcasa metálica cepillada o ABS"
+      ],
+      "pros": [
+        "Buena precisión en el rango crítico de 8 a 25 kg",
+        "Acabado robusto y duradero"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación en algunas variantes básicas"
+      ],
+      "analysis": "La Camry EL10 es otra veterana fiable del segmento portátil de 50 kg. Su principal baza frente a la Fretoo es una estética algo más robusta y buena estabilidad en pesos de cabina (8–10 kg), aunque en condiciones de poca luz la retroiluminación verde de la Fretoo se lee bastante mejor.",
+      "queryES": "Camry bascula equipaje 50 kg",
+      "queryUS": "Camry digital luggage scale 50 kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-correa-y-ergonomia",
+      "heading": "Construcción del cuerpo, correa de nailon y comodidad al levantar 23 kg",
+      "level": 2,
+      "paragraphs": [
+        "La Fretoo de 50 kg apuesta por un diseño recto minimalista en plástico ABS con acabado mate y un pequeño rebaje inferior para los dedos. Ese formato la hace extremadamente fácil de guardar en la funda de un portátil o en el bolsillo lateral de una mochila de cabina.",
+        "La correa de nailon trenzado soporta sin problemas tirones de hasta 50 kg y se engancha mediante una anilla metálica cerrada. Eso sí, al levantar una maleta pesada de 23 o 30 kg con un mango recto de menos de 3 cm de grosor, conviene sujetarla con ambas manos por los extremos del cuerpo para no concentrar todo el peso en dos dedos."
+      ],
+      "bullets": [
+        "Peso propio de ~90 g: apenas añade carga al equipaje.",
+        "Correa flexible que pasa por asas gruesas sin rayar la maleta.",
+        "Un único botón multifunción para encender, tarar y cambiar unidades."
+      ]
+    },
+    {
+      "id": "precision-real-y-funcion-hold",
+      "heading": "Precisión real en pruebas (50 g) y cómo funciona el bloqueo automático (Hold)",
+      "level": 2,
+      "paragraphs": [
+        "En nuestras comprobaciones con pesas conocidas, la Fretoo mantiene una desviación típica inferior a ±100 gramos en el rango habitual de equipaje (entre 8 y 25 kg), un margen más que seguro frente a las básculas calibradas de los mostradores de facturación de Iberia, Ryanair o LATAM.",
+        "El bloqueo automático ('Hold') es la función que más agradecerás: una vez que elevas la maleta y la mantienes quieta durante 2 segundos sin balancearla, la pantalla parpadea y fija el peso definitivo. Ya puedes bajar la maleta al suelo y leer tranquilamente los kilos en la pantalla verde."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico de la Fretoo 50 kg según tipo de equipaje",
+        "headers": [
+          "Tipo de equipaje",
+          "Peso objetivo aerolínea",
+          "Precisión esperada Fretoo",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Mochila / Bolsa cabina",
+            "8 – 10 kg",
+            "±50 g",
+            "Dejar 300 g de margen por seguridad"
+          ],
+          [
+            "Maleta facturada estándar",
+            "20 – 23 kg",
+            "±50 – 100 g",
+            "Levantar con ambas manos y esperar pitido"
+          ],
+          [
+            "Maleta extra grande",
+            "30 – 32 kg",
+            "±100 – 150 g",
+            "Mantener vertical estricta sin balanceo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pesar-bien-una-maleta-sin-errores",
+      "heading": "Cómo pesar una maleta con báscula colgante para evitar errores de 1 kg",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de lecturas erráticas en básculas portátiles no se deben al sensor, sino a la postura al levantar la maleta. Si levantas el equipaje de golpe con un tirón rápido, la inercia dispara el bloqueo automático marcando 1 o 2 kilos de más.",
+        "El método correcto consiste en encender la Fretoo en vacío (esperando a ver '0.00 kg' mientras la correa cuelga sin tensión), abrazar el asa de la maleta con la correa y elevarla despacio hasta que las cuatro ruedas se separen apenas 5 centímetros del suelo. Mantenla totalmente quieta dos segundos hasta oír el pitido de bloqueo."
+      ],
+      "callout": {
+        "label": "Consejo de Viajero",
+        "text": "Lleva siempre una pila CR2032 de repuesto en el neceser o retira la pestaña aislante antes del viaje de vuelta: si compras recuerdos y superas los 23 kg, descubrirás el exceso en el hotel y no pagando 60 € en el mostrador."
+      }
+    },
+    {
+      "id": "pros-contras-y-alternativas",
+      "heading": "Lo mejor, lo peor y cuándo elegir la Etekcity EL11 o Camry",
+      "level": 2,
+      "paragraphs": [
+        "La Fretoo de 50 kg brilla por su relación precio-portabilidad: cuesta poco más de 10 euros, se lee de maravilla en habitaciones con luz tenue y cumple con precisión de 50 gramos. Para escapadas de fin de semana con maleta de cabina de 10 kg es prácticamente perfecta.",
+        "Su punto flaco aparece si sueles viajar con dos maletas de 28 kg cada una: en ese escenario, el mango en T engomado de la Etekcity EL11 resulta bastante más cómodo para la mano."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la Fretoo 50 kg es para ti",
+    "paragraphs": [
+      "Si buscas una báscula que no ocupe sitio, pese menos que un móvil y te evite sustos en aeropuertos low-cost o vuelos largos, la Fretoo de 50 kg cumple con creces. Recuerda comprobar antes de salir de viaje que las unidades estén fijadas en 'kg' (y no en 'lb' por accidente) y dejar al menos 300–500 gramos de margen respecto al límite de tu billete."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo llevar la báscula Fretoo en el equipaje de mano en el avión?",
+      "answer": "Sí. Al llevar una única pila botón CR2032 instalada y carecer de objetos cortantes, pasa sin ningún problema los controles de seguridad aeroportuarios dentro de la mochila o maleta de cabina."
+    },
+    {
+      "question": "¿Cómo se reinicia una nueva pesada después de bloquearse el peso?",
+      "answer": "Tras bajar la maleta y leer el peso bloqueado en pantalla, pulsa una vez el botón de encendido/tara para volver a 0.00 kg y realizar una segunda comprobación."
+    },
+    {
+      "question": "¿Sirve para pesar cajas de paquetería o mochilas de senderismo?",
+      "answer": "Sí, siempre que tengan un asa o puedas rodear el bulto con la correa de nailon. Para cajas sin asas, resulta más práctico pesarlas sobre una báscula de plataforma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

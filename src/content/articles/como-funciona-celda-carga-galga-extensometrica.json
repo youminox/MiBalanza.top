@@ -1,0 +1,179 @@
+{
+  "id": 82,
+  "slug": "como-funciona-celda-carga-galga-extensometrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Funciona una Celda de Carga vs Fuerza Electromagnética",
+  "metaDescription": "Descubre qué hay dentro de una balanza digital: puente de Wheatstone, galgas extensométricas y por qué las analíticas usan restauración electromagnética.",
+  "primaryKeyword": "como funciona una celda de carga galga extensometrica",
+  "secondaryKeywords": [
+    "como funciona una celda de carga galga extensometrica",
+    "como funciona una celda de carga galga extensometrica guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Metrología y Sensores de Masa",
+    "maxCapacity": "0,01 g – 500 kg",
+    "division": "0,0001 g – 100 g",
+    "calibrationOrLegal": "Galgas vs EMFR (Laboratorio)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1204,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una celda de carga convencional mide el peso mediante galgas extensiométricas adheridas a una viga metálica: al apoyar un objeto, el metal se flexiona microscópicamente, cambia la resistencia eléctrica del puente de Wheatstone y un conversor traduce ese voltaje a gramos. Las balanzas analíticas de 0,1 mg, en cambio, usan restauración de fuerza electromagnética (EMFR), equilibrando el plato con un electroimán sin apenas deformación mecánica.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Miligramera de Galga Alta Sensibilidad",
+      "bestFor": "Experimentar la precisión máxima posible con celda de carga de galga (0,001 g)",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "5 × 5 cm (plato circular)",
+      "powerOrConnectivity": "2× AAA o USB · Incluye pesas patrón de 10 g",
+      "priceRange": "22–32 €/$",
+      "keySpecs": [
+        "Resolución de 1 miligramo (0,001 g) mediante celda de carga optimizada",
+        "Paravientos abatible para evitar corrientes de aire",
+        "Incluye dos pesas de calibración de 10 g"
+      ],
+      "pros": [
+        "Demuestra hasta dónde puede llegar un sensor de galga extensiométrica asequible",
+        "Viene lista para calibrar en casa sin gastos extra"
+      ],
+      "cons": [
+        "Sensible a derivas térmicas si no se deja calentar un minuto antes de pesar"
+      ],
+      "analysis": "La Smart Weigh GEM20 representa el límite práctico de las celdas de carga de galgas extensiométricas antes de dar el salto a los equipos electromagnéticos de laboratorio. Permite medir 1 miligramo por menos de 30 euros siempre que se calibre con sus pesas patrón incluidas y se cierre su cubierta paravientos.",
+      "queryES": "Smart Weigh GEM20 balanza miligramos",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anatomia-celda-de-carga",
+      "heading": "Qué hay dentro de una celda de carga: viga metálica y galga extensiométrica",
+      "level": 2,
+      "paragraphs": [
+        "Si abres una balanza de cocina, una báscula de baño o una plataforma industrial, encontrarás un bloque mecanizado de aluminio o acero con un orificio central en forma de ocho o doble 'C': es la celda de carga tipo flexión o cizalla. Cuando colocas un peso sobre el plato, esa pieza metálica sufre una deformación elástica invisible al ojo humano, del orden de micrómetros.",
+        "Pegadas con adhesivo epoxi sobre las zonas de máxima tensión del metal van las galgas extensiométricas: láminas finísimas con una pista metálica en zigzag. Cuando la viga se dobla hacia abajo, la galga superior se estira (su hilo conductor se vuelve más largo y estrecho, aumentando su resistencia eléctrica) y la galga inferior se comprime (disminuyendo su resistencia)."
+      ]
+    },
+    {
+      "id": "puente-de-wheatstone-y-adc",
+      "heading": "El puente de Wheatstone y la conversión de microvoltios a gramos",
+      "level": 2,
+      "paragraphs": [
+        "La variación de resistencia eléctrica de una sola galga es diminuta, del orden de miliohmios, y además cambia con la temperatura ambiente de la habitación. Para aislar únicamente la deformación debida al peso y cancelar la dilatación térmica, los ingenieros conectan cuatro galgas formando un circuito llamado puente de Wheatstone.",
+        "Cuando no hay carga, el puente está equilibrado y la salida marca 0 milivoltios. Al apoyar un objeto, el desequilibrio genera una señal analógica proporcional de apenas unos pocos milivoltios (típicamente 1 a 2 mV/V). Un chip conversor analógico-digital (ADC) de 24 bits amplifica esa señal microscópica, aplica el factor de calibración guardado en memoria y muestra los gramos exactos en la pantalla LCD."
+      ]
+    },
+    {
+      "id": "fuerza-electromagnetica-emfr-laboratorio",
+      "heading": "Cómo funciona la restauración de fuerza electromagnética (EMFR) en balanzas analíticas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesitamos medir 0,1 miligramos (0,0001 g) o 0,01 mg en un laboratorio químico o farmacéutico, las galgas extensiométricas chocan contra límites físicos: el adhesivo epoxi sufre histéresis (no vuelve exactamente al mismo punto al retirar el peso) y la fluencia del metal introduce deriva en lecturas prolongadas.",
+        "Las balanzas analíticas profesionales sustituyen la flexión por el principio de Restauración de Fuerza Electromagnética (EMFR). El plato cuelga de una bobina móvil inmersa en un imán permanente. Cuando añades una muestra, un sensor óptico de posición detecta el descenso microscópico y un circuito aumenta al instante la corriente eléctrica en la bobina para devolver el plato a su posición cero exacta. Midiendo esa corriente eléctrica necesaria para sostener el plato en equilibrio se calcula la masa con precisión extrema y sin desgaste mecánico."
+      ],
+      "table": {
+        "caption": "Comparativa técnica entre celda de carga por galgas y sensor EMFR",
+        "headers": [
+          "Característica",
+          "Galga Extensiométrica (Strain Gauge)",
+          "Fuerza Electromagnética (EMFR)"
+        ],
+        "rows": [
+          [
+            "Principio físico",
+            "Deformación elástica del metal y cambio resistivo",
+            "Equilibrio magnético por corriente en bobina"
+          ],
+          [
+            "Resolución típica",
+            "Desde 0,001 g hasta 100 g",
+            "Desde 0,00001 g (0,01 mg) hasta 0,01 g"
+          ],
+          [
+            "Histéresis y fluencia",
+            "Presente (afecta pesadas muy largas)",
+            "Prácticamente nula (retorno a posición cero)"
+          ],
+          [
+            "Sensibilidad a golpes",
+            "Alta resistencia relativa (topes mecánicos)",
+            "Muy delicada (requiere bloqueo de transporte)"
+          ],
+          [
+            "Rango de precio habitual",
+            "10 € – 400 €",
+            "600 € – 5.000+ €"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-la-temperatura-y-gravedad",
+      "heading": "Por qué la temperatura y la latitud geográfica alteran una celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el puente de Wheatstone compensa gran parte de los cambios térmicos, una celda de carga sigue siendo un resorte metálico cuya elasticidad varía ligeramente entre el invierno a 12 °C y el verano a 35 °C. Por eso las balanzas de precisión de 0,01 g y 0,001 g incluyen pesas patrón para recalibrarlas en el propio lugar de trabajo.",
+        "Además, toda balanza mide en realidad fuerza gravitatoria (masa × gravedad), no masa pura. La gravedad en el ecuador es aproximadamente un 0,5 % menor que en los polos; si fabrican y calibran una balanza en Asia y la usas en Madrid o Ciudad de México, una recalibración local elimina ese pequeño desvío geográfico."
+      ],
+      "callout": {
+        "label": "Dato Metrológico",
+        "text": "Deja encendida una balanza de precisión de 0,001 g durante 5 a 15 minutos antes de calibrarla o pesar muestras críticas: la corriente que atraviesa las galgas y el chip ADC necesita alcanzar equilibrio térmico."
+      }
+    },
+    {
+      "id": "cuidados-para-no-danar-el-sensor",
+      "heading": "Cómo evitar que la celda de carga pierda linealidad o se rompa",
+      "level": 2,
+      "paragraphs": [
+        "Cada celda de carga tiene un límite elástico. Si dejas caer un objeto pesado de golpe o superas el 120–150 % de la capacidad máxima nominal, el aluminio o acero entra en deformación plástica permanente: ya no vuelve a su forma original y la balanza marcará errores crecientes en todo su rango.",
+        "Guarda siempre las balanzas portátiles sin objetos encima (las pilas o libros apoyados durante meses generan fatiga lenta en la galga) y evita presionar el plato con el dedo para comprobar si está encendida."
+      ],
+      "bullets": [
+        "No apoyes objetos encima cuando la balanza esté guardada en el cajón.",
+        "Deposita las cargas suavemente en el centro del plato sin dejarlas caer.",
+        "Utiliza las pesas patrón recomendadas por el fabricante ante cualquier golpe."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué sensor necesitas según tu aplicación",
+    "paragraphs": [
+      "Para cocina, baño, paquetería, café (0,1 g) y joyería estándar (0,01 g), las celdas de carga de galgas extensiométricas ofrecen una precisión sobrada a una fracción del coste. Solo necesitas dar el salto a una balanza analítica EMFR si trabajas en formulación química, control farmacéutico o dosificación por debajo del miligramo con repetibilidad certificada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué algunas básculas de baño tienen 4 sensores en las esquinas en vez de 1 central?",
+      "answer": "Las básculas planas de baño usan cuatro medias celdas (semipuentes) en cada pata conectadas en paralelo formando un puente completo. Así suman la fuerza de las cuatro esquinas independientemente de dónde apoyes los talones o las puntas de los pies."
+    },
+    {
+      "question": "¿Se puede reparar una celda de carga doblada por sobrecarga?",
+      "answer": "No. Una vez que el metal de la celda supera su límite elástico y sufre deformación permanente, la linealidad queda destruida. En básculas industriales se sustituye la celda entera; en balanzas domésticas resulta más económico reemplazar el equipo."
+    },
+    {
+      "question": "¿Por qué mi balanza de 0,01 g oscila 0,02 g cuando la dejo encendida sin nada?",
+      "answer": "Es ruido electrónico normal del amplificador ADC combinado con microcorrientes de aire en la habitación o vibraciones de la mesa. Por eso muchas balanzas incluyen una función de 'zero tracking' (seguimiento automático de cero) que estabiliza las pequeñas derivas en reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

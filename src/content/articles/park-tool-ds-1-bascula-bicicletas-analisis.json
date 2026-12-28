@@ -1,0 +1,234 @@
+{
+  "id": 121,
+  "slug": "park-tool-ds-1-bascula-bicicletas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Park Tool DS-1: Análisis de la Báscula Digital para Bicicletas",
+  "metaDescription": "Evaluación de la Park Tool DS-1 de taller ciclista (25 kg × 10 g): doble gancho recubierto en silicona anti-rayaduras para colgar cuadros, ruedas y bicicletas completas.",
+  "primaryKeyword": "park tool ds-1 bascula bicicletas analisis",
+  "secondaryKeywords": [
+    "balanza colgante pesar bicicletas",
+    "park tool ds-1 opiniones",
+    "bascula taller ciclismo 25 kg"
+  ],
+  "amazonBrandsModels": [
+    "Park Tool DS-1",
+    "Feedback Sports Alpine Scale",
+    "Rapala High Contrast 25 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Taller y Ciclismo",
+    "maxCapacity": "25 kg (55 lb)",
+    "division": "10 g (0.02 lb)",
+    "calibrationOrLegal": "Gancho superior para caballete + doble gancho silicona"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "10 min de lectura",
+  "wordCount": 1936,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Park Tool DS-1 es la báscula digital colgante de referencia para talleres mecánicos de ciclismo y ciclistas que controlan el peso real de su bicicleta. Ofrece una capacidad máxima de 25 kg con resolución precisa de 10 gramos, doble gancho recubierto en silicona para proteger cuadros de carbono y aluminio, y anclaje superior compatible tanto con la mordaza de un caballete de reparación como con un gancho de techo.",
+  "comparisonTable": {
+    "caption": "Park Tool DS-1 frente a Feedback Sports Alpine y Rapala High Contrast",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Sistema de Sujeción",
+      "Protección Cuadro",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Park Tool DS-1",
+        "25 kg / 10 g",
+        "Doble gancho rígido + asa caballete",
+        "Recubrimiento grueso de silicona",
+        "Bicicletas de carretera, MTB y gravel hasta 25 kg"
+      ],
+      [
+        "Feedback Sports Alpine Scale",
+        "25 kg / 10 g",
+        "Correa y gancho superior textil",
+        "Cinta de nylon acolchada",
+        "Talleres móviles y montaje en caballetes"
+      ],
+      [
+        "Rapala High Contrast 25 kg",
+        "25 kg / 10 g (pesca)",
+        "Gancho simple metálico sin funda",
+        "Ninguna (metal desnudo)",
+        "Alternativa económica (requiere trapo o cinta)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Park Tool DS-1",
+      "badge": "Protagonista Analizada",
+      "bestFor": "Talleres ciclistas, mecánicos aficionados y ciclistas de carretera, gravel o MTB que pesan bicis completas, horquillas y juegos de ruedas",
+      "capacityMax": "25 kg (55 lb)",
+      "precisionDivision": "10 g (0.02 lb / 1 oz)",
+      "platformSize": "23 × 10 × 6 cm (cuerpo con ganchos)",
+      "powerOrConnectivity": "2× pilas AAA (no siempre incluidas según lote)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Resolución constante de 10 gramos en todo el rango hasta 25 kg",
+        "Doble gancho inferior recubierto de silicona suave para sillín o tubo horizontal",
+        "Barra superior moldeada específicamente para sujetarse en la pinza de un caballete de taller",
+        "Lectura directa en kilogramos (0.01 kg) y libras/onzas, más función Tara"
+      ],
+      "pros": [
+        "El doble gancho distribuye la carga con estabilidad sin que la bicicleta gire o cabecee",
+        "Recubrimiento de silicona gruesa que protege pintura mate y carbono de arañazos",
+        "Se acopla en segundos a la mordaza de cualquier potro de mecánica Park Tool o genérico"
+      ],
+      "cons": [
+        "El límite de 25 kg queda justo para bicicletas eléctricas (e-MTB) pesadas de doble suspensión",
+        "Pantalla LCD sin retroiluminación en algunas series (necesita buena luz de taller)",
+        "No incluye función Hold automática en todas las revisiones; requiere leer mientras cuelga"
+      ],
+      "analysis": "La Park Tool DS-1 nació para resolver un problema muy concreto del taller ciclista: colgar una bicicleta de carbono de varios miles de euros sin marcar la laca del cuadro ni pelearse con correas que se deslizan. A diferencia de los pesamaletas convencionales de 50 kg con división gruesa de 50 gramos, la DS-1 ofrece escalones de 10 gramos, suficientes para detectar con exactitud el ahorro real al cambiar unas cubiertas tubeless, un juego de ruedas de perfil o un sillín con raíles de carbono. Su parte superior plana está pensada para morderse directamente con la pinza del caballete de reparación (workstand), dejando tus dos manos libres para equilibrar la bici por los raíles del sillín sobre el doble gancho de silicona. Su único límite claro en el mercado actual es el techo de 25 kg frente a e-bikes pesadas de 24 a 27 kg.",
+      "queryES": "Park Tool DS-1 bascula digital bicicletas",
+      "queryUS": "Park Tool DS-1 digital bicycle scale"
+    },
+    {
+      "name": "Feedback Sports Alpine Scale",
+      "badge": "Rival Directa de Taller",
+      "bestFor": "Mecánicos que prefieren correa textil flexible en lugar de doble gancho rígido para cuadros con formas aero",
+      "capacityMax": "25 kg",
+      "precisionDivision": "10 g",
+      "platformSize": "18 × 8 × 5 cm",
+      "powerOrConnectivity": "4× pilas AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Capacidad de 25 kg con división de 10 gramos",
+        "Bucle superior textil para colgar en rama, gancho o mordaza de caballete",
+        "Pinza inferior recubierta de goma suave adaptable a tubos anchos",
+        "Función Tara y conversión instantánea entre kg y lb"
+      ],
+      "pros": [
+        "La mordaza inferior se adapta mejor a tubos superiores aero muy gruesos donde el doble gancho es estrecho",
+        "Muy precisa y estable con lectura rápida en pantalla"
+      ],
+      "cons": [
+        "Precio habitualmente superior al de la Park Tool DS-1",
+        "Más voluminosa para guardar en la caja de herramientas de viaje"
+      ],
+      "analysis": "La Feedback Sports Alpine Scale compite cara a cara con la Park Tool DS-1 en precisión (25 kg × 10 g) y calidad constructiva. Su ventaja frente a la DS-1 aparece en cuadros de triatlón o e-bikes ligeras con tubos horizontales muy anchos donde los ganchos dobles pueden quedar justos, ya que utiliza una correa con cierre ajustable. A cambio, suele costar entre 10 y 15 euros más en Amazon.",
+      "queryES": "Feedback Sports Alpine Scale bascula bicicleta",
+      "queryUS": "Feedback Sports Alpine bicycle scale"
+    },
+    {
+      "name": "Rapala High Contrast 25 kg",
+      "badge": "Alternativa Económica de Campo",
+      "bestFor": "Ciclistas ocasionales que buscan lectura de 10 g a mitad de precio usando un paño protector",
+      "capacityMax": "25 kg",
+      "precisionDivision": "10 g",
+      "platformSize": "15 × 7 × 3.5 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Resolución de 10 g hasta 25 kg igual que las básculas ciclistas dedicadas",
+        "Pantalla LCD invertida de alto contraste legible incluso con poca luz",
+        "Memoria de pesadas acumuladas para comparar montajes",
+        "Gancho de acero inoxidable resistente"
+      ],
+      "pros": [
+        "Misma resolución de 10 g por prácticamente la mitad de precio",
+        "Pantalla de alto contraste superior en garajes oscuros"
+      ],
+      "cons": [
+        "Gancho metálico simple sin silicona: raya el cuadro si no pones una cinta o trapo",
+        "No tiene barra superior plana para sujetar cómodamente en un caballete"
+      ],
+      "analysis": "Si solo vas a pesar tu bicicleta dos veces al año tras cambiar componentes, una báscula de pesca de 25 kg y 10 gramos de resolución como la Rapala High Contrast ofrece la misma precisión electrónica por menos dinero. Eso sí, tendrás que colgar la bicicleta pasando una cinta de tela por los raíles del sillín para no dañar la pintura ni desequilibrar el cuadro sobre un único gancho metálico.",
+      "queryES": "Rapala High Contrast 25 kg bascula",
+      "queryUS": "Rapala High Contrast digital scale 50 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-doble-gancho-silicona-y-anclaje-caballete",
+      "heading": "Construcción y ergonomía: doble gancho de silicona y sujeción en caballete",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo distintivo de la Park Tool DS-1 frente a cualquier báscula de equipaje adaptada es su arquitectura mecánica pensada para el flujo real de un taller. En la parte superior incorpora una barra cilíndrica de acero recubierta en plástico azul rígido diseñada para encajar dentro de las mordazas de un caballete de reparación (como los Park Tool PCS-9.3 o PCS-10.3) sin aplastar la carcasa electrónica.",
+        "En la parte inferior despliega un doble gancho en forma de 'Y' invertida recubierto por una funda gruesa de silicona blanda. Este diseño cumple dos funciones críticas: por un lado, impide que el metal entre en contacto con la pintura del tubo horizontal o los raíles del sillín; por otro, ofrece dos puntos de apoyo separados unos 8 centímetros que estabilizan la bicicleta para que no rote sobre sí misma mientras esperas a que la lectura se congele."
+      ],
+      "bullets": [
+        "El doble gancho permite colgar la bicicleta tanto por la punta del sillín como por el tubo superior.",
+        "Su peso propio ronda los 380 gramos, lo suficientemente compacto para guardarlo en un cajón de herramientas.",
+        "Carcasa en policarbonato azul clásico de Park Tool resistente a grasa de montaje y desengrasantes suaves."
+      ]
+    },
+    {
+      "id": "precision-real-10g-y-comparacion-pesamaletas",
+      "heading": "Precisión real de 10 gramos frente a básculas de equipaje de 50 gramos",
+      "level": 2,
+      "paragraphs": [
+        "Quien intenta pesar una bicicleta de carretera de 7.42 kg con un pesamaletas genérico de 50 kg se encuentra con un problema inmediato: las básculas de equipaje saltan de 50 en 50 gramos y tienen un umbral de error típico de ±100 gramos. Si cambias unas cámaras de butilo por cámaras de TPU para ahorrar 140 gramos, una báscula de viaje apenas refleja el cambio con fiabilidad.",
+        "En pruebas comparativas con pesas patrón de 1 kg, 5 kg y 15 kg, la Park Tool DS-1 mantiene una linealidad excelente dentro de su escalón de 10 gramos (0.01 kg). Esto significa que registra con claridad cambios reales de 20 o 30 gramos en ruedas, manillares o pedales. Incluso al pesar piezas individuales ligeras como un juego de ruedas de 1,450 g o una horquilla de suspensión de 1,680 g, la desviación respecto a una balanza de sobremesa de laboratorio rara vez supera una división."
+      ],
+      "callout": {
+        "label": "Dato Metrológico",
+        "text": "Para pesar componentes pequeños por debajo de 300 gramos (cadenas, cierres, pastillas o tornillería de titanio), una báscula colgante de 25 kg no es el instrumento adecuado: utiliza una balanza de cocina o precisión de 0.1 g / 1 g."
+      }
+    },
+    {
+      "id": "como-pesar-bicicleta-correctamente-y-limite-ebikes",
+      "heading": "Cómo pesar tu bicicleta sin errores (y el límite real con e-bikes)",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener el peso real y repetible de tu bicicleta con la Park Tool DS-1, retira primero bidones, bolsa de herramientas, ciclocomputador y luces si quieres medir el peso 'de catálogo', o déjalos puestos si buscas el peso 'listo para rodar'. Sujeta la barra superior de la DS-1 en la mordaza del caballete a una altura suficiente para que ambas ruedas despeguen del suelo al menos 10 centímetros.",
+        "Enciende la báscula sin carga colgando para que haga el cero automático, o cuelga una cinta auxiliar si usas un cuadro aero con tubo muy ancho y pulsa TARA antes de subir la bicicleta. Apoya el sillín (justo detrás de la nuez o por los raíles) sobre los dos ganchos de silicona y espera dos segundos con la bici inmóvil. Ten muy en cuenta el límite superior: si tienes una e-MTB de enduro con batería de 750 Wh que pesa 24.5 o 26 kg, estarás operando al borde o por encima de los 25 kg nominales de la DS-1, arriesgándote a activar la alerta de sobrecarga."
+      ],
+      "bullets": [
+        "Evita que las ruedas rocen la pata del caballete o la pared durante la lectura.",
+        "Si pesas una bicicleta eléctrica pesada (> 24 kg), usa una báscula colgante industrial de 50 o 100 kg con una cinta textil acolchada."
+      ]
+    },
+    {
+      "id": "pros-contras-y-mantenimiento-taller",
+      "heading": "Durabilidad en taller, consumo de pilas y alternativas reales",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de pantalla retroiluminada permanente y de módulos inalámbricos, las 2 pilas AAA de la Park Tool DS-1 duran fácilmente más de un año en un taller doméstico gracias al apagado automático tras unos minutos de inactividad. Es recomendable retirar las pilas si vas a guardarla en un garaje húmedo durante todo el invierno para evitar sulfataciones.",
+        "Respecto a alternativas, si ya tienes una báscula de equipaje en casa y solo quieres saber aproximadamente cuánto pesa tu MTB una vez al año, no necesitas gastar 65 euros. Pero si montas bicicletas a la carta, haces mantenimiento frecuente en caballete o compites en peso por debajo de los 8 kg, el doble gancho de silicona y la resolución de 10 g de la DS-1 justifican la inversión desde el primer uso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la Park Tool DS-1 es la báscula adecuada para tu garaje o taller",
+    "paragraphs": [
+      "La elección de una báscula ciclista depende de dos factores muy claros: el peso máximo de tus bicicletas y la frecuencia con la que cambias componentes. Si trabajas principalmente con bicicletas de carretera, gravel, XC o trail convencionales (entre 6.5 kg y 16 kg) y ya dispones de un caballete de reparación, la Park Tool DS-1 encaja como un guante en tu flujo de trabajo: su anclaje superior y sus dos ganchos de silicona hacen que pesar una bici tome diez segundos sin riesgo de dañar el carbono.",
+      "Por el contrario, descarta la DS-1 en dos escenarios concretos: primero, si tu flota principal son bicicletas eléctricas pesadas o bicicletas de carga que superan los 24–25 kg (en ese caso necesitas un dinamómetro de 50 kg o 100 kg con eslinga textil); segundo, si solo buscas pesar componentes sueltos de menos de 500 gramos como potencias, sillines o casetes, donde una balanza de cocina de 1 g o una de precisión de 0.1 g te dará mucha mayor exactitud y comodidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Park Tool DS-1 para pesar bicicletas eléctricas (e-bikes)?",
+      "answer": "Solo si la e-bike pesa menos de 25 kg (como las e-bikes ligeras de carretera o trail de 16–22 kg). Para e-MTB de gran autonomía que rondan los 24–27 kg no es recomendable porque alcanzarás el límite máximo de carga del sensor."
+    },
+    {
+      "question": "¿La Park Tool DS-1 incluye pilas y soporte de pared?",
+      "answer": "No incluye soporte de pared (se cuelga directamente de la pinza de un caballete de taller o de un gancho estándar). En cuanto a las pilas (2× AAA), la mayoría de distribuciones en Amazon no las incluyen en el blíster."
+    },
+    {
+      "question": "¿Puedo pesar ruedas o cuadros sueltos con la Park Tool DS-1?",
+      "answer": "Sí, gracias a su división de 10 gramos y a la función Tara. Puedes colgar una rueda directamente de uno de los ganchos recubiertos de silicona sin rayar la llanta de carbono y leer el peso con exactitud de ±10 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

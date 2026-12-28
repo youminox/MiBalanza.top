@@ -1,0 +1,266 @@
+{
+  "id": 193,
+  "slug": "mejores-balanzas-acaia-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Mejores Balanzas Acaia: Pearl, Pearl S, Lunar y Pyxis",
+  "metaDescription": "Comparamos toda la familia profesional Acaia en Amazon: diferencias en tamaño, resistencia al agua, velocidad y uso en barra o casa.",
+  "primaryKeyword": "mejores balanzas acaia comparativa",
+  "secondaryKeywords": [
+    "acaia pearl vs lunar vs pyxis",
+    "que balanza acaia elegir",
+    "balanzas profesionales acaia"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Pearl",
+    "Acaia Pearl S",
+    "Acaia Lunar",
+    "Acaia Pyxis"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Café y Barista",
+    "maxCapacity": "500 g (Pyxis) / 2,000 g (Lunar/Pearl) / 3,000 g (Pearl S)",
+    "division": "0.1 g (0.01 g en Pyxis)",
+    "calibrationOrLegal": "Calibración con pesa F2/M1 de 100 g / 500 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1482,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo profesional de Acaia, la Acaia Lunar (10.5 × 10.5 cm, aluminio anodizado sellado) es la referencia para bandeja de máquina espresso; la Acaia Pearl es el estándar para café de filtro y pour-over; la Pearl S añade guía de recetas interactiva y hasta 3 kg de capacidad; y la Pyxis (0.01 g) está pensada para dosificación ultraligera de micro-lotes o viajes.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de toda la gama profesional Acaia",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Capacidad / División",
+      "Protección Agua",
+      "Uso Principal"
+    ],
+    "rows": [
+      [
+        "Acaia Pearl",
+        "16 × 16 × 3.2 cm",
+        "2,000 g / 0.1 g",
+        "Resistente a salpicaduras",
+        "Pour-over (V60, Chemex, Kalita)"
+      ],
+      [
+        "Acaia Pearl S",
+        "16 × 16 × 3.2 cm",
+        "3,000 g / 0.1 g",
+        "Resistente a salpicaduras",
+        "Filtro avanzado + guía de recetas en pantalla"
+      ],
+      [
+        "Acaia Lunar",
+        "10.5 × 10.5 × 1.5 cm",
+        "2,000 g / 0.1 g",
+        "Sellado IPX6 (chasis aluminio)",
+        "Bandeja de máquina espresso"
+      ],
+      [
+        "Acaia Pyxis",
+        "6.5 × 6.5 × 1.3 cm",
+        "500 g / 0.01 g",
+        "Sellado resistente (aluminio)",
+        "Dosis de grano, viajes y espresso compacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acaia Pearl",
+      "badge": "Estándar en Café de Filtro",
+      "bestFor": "Baristas y aficionados al V60, Chemex y AeroPress que buscan respuesta instantánea",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "16.0 × 16.0 cm",
+      "powerOrConnectivity": "USB-C recargable · Bluetooth",
+      "priceRange": "165–195 €/$",
+      "keySpecs": [
+        "Tiempo de respuesta de célula de carga de 20 milisegundos",
+        "Indicador de caudal en tiempo real (g/s)",
+        "Autonomía de 30–40 horas por carga USB-C",
+        "Almohadilla térmica de silicona incluida"
+      ],
+      "pros": [
+        "Superficie amplia ideal para jarras Chemex o servidores de 600–800 ml",
+        "Lectura fluida sin retardo al controlar vertidos finos"
+      ],
+      "cons": [
+        "Demasiado grande y alta para la mayoría de bandejas de espresso",
+        "Cuerpo de policarbonato en lugar de aluminio fresado"
+      ],
+      "analysis": "La Acaia Pearl (en su versión actualizada con USB-C e indicador de flujo) es la balanza que ves en casi todas las barras de especialidad para métodos de filtro. Su plataforma de 16 × 16 cm acomoda sin apreturas una Chemex o un cono V60 con jarra, y su algoritmo evita el clásico retardo de décimas que obliga a cortar el chorro tarde.",
+      "queryES": "Acaia Pearl balanza cafe",
+      "queryUS": "Acaia Pearl coffee scale"
+    },
+    {
+      "name": "Acaia Pearl S",
+      "badge": "Más Versátil (3 kg + Recetas)",
+      "bestFor": "Cafeterías con recetas estandarizadas y baristas que pesan hasta 3 kg",
+      "capacityMax": "3,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "16.0 × 16.0 cm",
+      "powerOrConnectivity": "USB-C recargable · Bluetooth",
+      "priceRange": "210–245 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 3,000 g manteniendo 0.1 g",
+        "Pantalla de matriz de puntos capaz de mostrar instrucciones de vertido",
+        "Modo Brewguide para cargar recetas desde la app Brewguide",
+        "Indicador de caudal de alta visibilidad"
+      ],
+      "pros": [
+        "Permite entrenar a nuevos baristas siguiendo pasos de vertido en la propia balanza",
+        "El kilo extra de capacidad (3 kg) da margen para jarras grandes o batch brew"
+      ],
+      "cons": [
+        "Precio elevado si solo haces un V60 al día en casa",
+        "Sin sellado IPX6 completo como la Lunar"
+      ],
+      "analysis": "La Pearl S hereda las dimensiones de la Pearl clásica pero sustituye los dígitos simples por una pantalla matricial que guía al usuario paso a paso (dosis, preinfusión, tiempo de espera y peso objetivo). Además, sube el límite de carga a 3 kg.",
+      "queryES": "Acaia Pearl S balanza",
+      "queryUS": "Acaia Pearl Model S coffee scale"
+    },
+    {
+      "name": "Acaia Lunar",
+      "badge": "Reina del Espresso",
+      "bestFor": "Máquinas de espresso domésticas y comerciales (La Marzocco, Rocket, Lelit, Breville)",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 10.5 cm",
+      "powerOrConnectivity": "USB-C recargable · Bluetooth",
+      "priceRange": "250–290 €/$",
+      "keySpecs": [
+        "Chasis de aluminio anodizado con protección IPX6 frente a chorros de agua",
+        "Perfil ultrabajo de 1.5 cm que cabe bajo cualquier portafiltro",
+        "Modos Auto-Tare y Auto-Start al detectar la primera gota de espresso",
+        "Compatible con flujo directo por Bluetooth en máquinas compatibles"
+      ],
+      "pros": [
+        "Sobrevive a purgas de vapor, salpicaduras y humedad continua en bandeja",
+        "Tamaño cuadrado compacto ideal para dos tazas de espresso"
+      ],
+      "cons": [
+        "Precio muy alto frente a alternativas como Timemore Nano o Felicita Arc",
+        "Pequeña para servidores grandes de filtro por encima de 500 ml"
+      ],
+      "analysis": "La Acaia Lunar es el estándar indiscutible en espresso profesional. Su cuerpo de aluminio sellado con certificación IPX6 resiste el entorno agresivo de la bandeja de goteo, y su modo automático arranca el cronómetro en el instante en que cae la primera gota de extracción.",
+      "queryES": "Acaia Lunar balanza espresso",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "Acaia Pyxis",
+      "badge": "Ultraportátil 0.01 g",
+      "bestFor": "Viajeros con AeroPress Go/Picopresso y pesaje de microdosis a 0.01 g",
+      "capacityMax": "500 g",
+      "precisionDivision": "0.01 g",
+      "platformSize": "6.5 × 6.5 cm",
+      "powerOrConnectivity": "USB-C recargable · Bluetooth",
+      "priceRange": "210–240 €/$",
+      "keySpecs": [
+        "Resolución extrema de 0.01 g hasta 500 g",
+        "Tamaño bolsillo de solo 6.5 × 6.5 cm y 70 gramos de peso",
+        "Chasis de aluminio con funda rígida de transporte incluida",
+        "Modos de espresso automáticos heredados de la Lunar"
+      ],
+      "pros": [
+        "Cabe literalmente en la palma de la mano o dentro de un estuche de viaje",
+        "Útil también para preparar minerales de agua de especialidad (recetas Mg/KH)"
+      ],
+      "cons": [
+        "Límite de 500 g insuficiente para jarras de filtro completas",
+        "Superficie de 6.5 cm estrecha para tazas anchas de cappuccino"
+      ],
+      "analysis": "La Acaia Pyxis juega en otra liga: es una microbalanza de 0.01 g pensada para llevar de viaje o para máquinas de palanca muy compactas donde ni siquiera cabe una Lunar de 10.5 cm. Su tope de 500 g la descarta como balanza única de cocina o filtro.",
+      "queryES": "Acaia Pyxis balanza",
+      "queryUS": "Acaia Pyxis ultracompact scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-celula-carga-y-proteccion-agua",
+      "heading": "Qué diferencia a Acaia de una balanza de 0.1 g convencional",
+      "level": 2,
+      "paragraphs": [
+        "Quien pasa de una balanza genérica de 20 euros a una Acaia nota dos cosas en la primera semana: la velocidad de respuesta y la estabilidad ante vibraciones. En una máquina de espresso con bomba vibratoria, las balanzas baratas suelen oscilar ±0.4 g mientras el motor está en marcha; las Acaia filtran esa vibración mecánica y muestran la lectura estable en 20 milisegundos.",
+        "Además, en la gama Lunar y Pyxis, la electrónica interna va recubierta y sellada en un bloque de aluminio anodizado, evitando que la condensación caliente de una purga de grupo corroa la placa base."
+      ],
+      "bullets": [
+        "Todas las versiones actuales incorporan puerto USB-C y batería de litio de larga duración.",
+        "Permiten calibración manual rápida con pesa de 100 g o 500 g."
+      ]
+    },
+    {
+      "id": "pearl-vs-lunar-cual-sirve-para-ambos-mundos",
+      "heading": "Pearl frente a Lunar: ¿puede una sola balanza cubrir espresso y filtro?",
+      "level": 2,
+      "paragraphs": [
+        "Es la pregunta más repetida entre quienes tienen tanto molino de espresso como V60 en casa. La respuesta corta es que la Acaia Lunar puede hacer de balanza de filtro ocasional si usas tazas o servidores estrechos de hasta 500 ml (especialmente apoyando una pequeña base térmica para ampliar superficie), mientras que la Pearl rara vez cabe físicamente en la bandeja de una máquina de espresso sin tocar la carrocería o quedar inclinada.",
+        "Por tanto, si buscas una única Acaia polivalente para ambos métodos, la Lunar es la más adaptable. Si solo preparas filtro o AeroPress, la Pearl te dará mucha más comodidad visual por menos dinero."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si usas la Acaia Lunar con una jarra Chemex grande, coloca siempre un posavasos ligero y rígido encima antes de tarar para que la base de la jarra no cubra la pantalla LED."
+      }
+    },
+    {
+      "id": "ecosistema-apps-y-caudal-en-tiempo-real",
+      "heading": "Indicador de caudal (g/s) y ecosistema de aplicaciones Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Pearl como la Pearl S y la Lunar muestran en pantalla los gramos por segundo (g/s) que estás vertiendo, un dato clave en filtro para evitar agitar en exceso la cama de café.",
+        "A través de Bluetooth se conectan con apps como Acaia Updater (para actualizar firmware), Brewmaster o Beanconqueror, registrando curvas de extracción segundo a segundo para replicar recetas exactas."
+      ]
+    },
+    {
+      "id": "mantenimiento-bateria-calibracion-y-almohadillas-acaia",
+      "heading": "Calibración periódica, cuidado de la batería y accesorios útiles",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las balanzas Acaia salen calibradas de fábrica con tolerancias muy ajustadas, la precisión en décimas o centésimas de gramo requiere comprobación periódica si la balanza viaja o sufre cambios térmicos fuertes. Desde el menú interno puedes lanzar la calibración en menos de 30 segundos usando una pesa clase F2 o M1 de 500 g (100 g en la Pyxis).",
+        "Para alargar la vida de la batería de litio interna, evita dejar la balanza descargada al 0 % durante meses y limpia la almohadilla térmica de silicona con agua tibia tras extracciones con salpicaduras de crema de espresso, evitando que los aceites del café se resequen sobre el aluminio anodizado."
+      ],
+      "bullets": [
+        "Actualiza el firmware mediante la app Acaia Updater para obtener mejoras de filtro.",
+        "Utiliza la funda de neopreno o estuche rígido si transportas tu Lunar o Pyxis."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué modelo Acaia elegir según tu barra",
+    "paragraphs": [
+      "Elige la Acaia Lunar si tu prioridad es el espresso o quieres una balanza indestructible resistente al agua (IPX6) que también pueda resolver un V60 individual. Elige la Acaia Pearl si preparas exclusivamente café de filtro, prensa francesa o AeroPress en casa y valoras una plataforma amplia de 16 cm.",
+      "Reserva la Acaia Pearl S para cafeterías con varios baristas que necesitan guías visuales de receta o jarras de más de 2 kg, y deja la Acaia Pyxis únicamente para viajes ultraligeros, máquinas de palanca diminutas o formulación de agua con precisión de 0.01 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Acaia Pearl es resistente al agua como la Lunar?",
+      "answer": "La Acaia Pearl resiste salpicaduras accidentales de café o agua durante el vertido, pero no tiene sellado IPX6 ni puede sumergirse ni ponerse bajo el chorro del grifo como sí soporta en mayor medida el chasis sellado de la Acaia Lunar."
+    },
+    {
+      "question": "¿Con qué pesa se calibran las balanzas Acaia?",
+      "answer": "La Pearl, Pearl S y Lunar se calibran con una pesa patrón de 500 gramos (recomendable clase F2 o M1), mientras que la Acaia Pyxis utiliza una pesa de 100 gramos incluida en su estuche."
+    },
+    {
+      "question": "¿Se puede cargar una Acaia con cualquier cargador USB-C de móvil?",
+      "answer": "Sí, aunque el fabricante recomienda cables USB-A a USB-C de 5V/1A estándar y evitar cargadores rápidos de alta potencia con protocolos propietarios que no negocien correctamente 5V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 37,
+  "slug": "como-calibrar-balanza-digital-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Calibrar una Balanza Digital Paso a Paso (Con y Sin Pesa)",
+  "metaDescription": "Guía práctica para calibrar cualquier balanza digital de precisión, cocina o baño: modo CAL, pesas patrón OIML y errores que arruinan la calibración.",
+  "primaryKeyword": "como calibrar una balanza digital paso a paso",
+  "secondaryKeywords": [
+    "como calibrar una balanza digital paso a paso",
+    "como calibrar una balanza digital paso a paso guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "Kit Pesas Patrón OIML F1/M1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología y Calibración",
+    "maxCapacity": "0,001 g – 200 kg",
+    "division": "0,001 g / 0,01 g / 50 g",
+    "calibrationOrLegal": "Ajuste de Span (CAL) con pesa OIML"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar una balanza digital de precisión o cocina, colócala sobre una superficie rígida y nivelada, enciéndela y mantén pulsada la tecla 'CAL' (o 'MODE'/'UNIT') hasta que parpadee el peso patrón requerido (por ejemplo, 20 g, 100 g o 500 g). Coloca la pesa calibrada en el centro del platillo y espera a que aparezca 'PASS'. En básculas de baño basta con forzar la puesta a cero tras moverlas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 (con pesas de calibración incluidas)",
+      "badge": "Recomendada para 0,001 g",
+      "bestFor": "Joyería, laboratorio doméstico y dosificación de suplementos con calibración fácil",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Ø 5 cm (con cortavientos)",
+      "powerOrConnectivity": "2× AAA · Pantalla retroiluminada",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Incluye dos pesas patrón de 10 g para ajuste inmediato",
+        "Cubierta cortavientos abatible para evitar derivas por aire",
+        "Modo CAL guiado en dos pasos (cero + 20 g)",
+        "Pinzas de precisión incluidas para no tocar las pesas con los dedos"
+      ],
+      "pros": [
+        "Viene lista para calibrar desde el primer día sin comprar pesas aparte",
+        "Buena repetibilidad en miligramos si se estabiliza 15 minutos antes de usar"
+      ],
+      "cons": [
+        "Capacidad limitada a 20 g totales",
+        "Muy sensible a corrientes de aire y vibraciones de la mesa"
+      ],
+      "analysis": "Si necesitas calibrar con frecuencia en el rango de los miligramos, la Smart Weigh GEM20 resuelve el problema habitual de tener que buscar pesas compatibles aparte, ya que trae dos masas patrón de 10 g de serie y pinzas para manipularlas sin transferir grasa de la piel. Su modo de calibración guiado permite reajustar el span en menos de veinte segundos cuando cambias de habitación o notas una ligera deriva térmica.",
+      "queryES": "Smart Weigh GEM20 balanza precision 0.001g",
+      "queryUS": "Smart Weigh GEM20 digital milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-tara-cero-y-calibracion",
+      "heading": "No confundas tarar o poner a cero con calibrar una balanza",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al hablar de ajuste de balanzas es pensar que pulsar la tecla 'TARE' o 'ZERO' calibra el equipo. Tarar únicamente fija el punto cero temporal para descontar el peso de un recipiente, mientras que la calibración (ajuste de span o sensibilidad) corrige la pendiente de respuesta de la célula de carga en todo su rango de pesaje.",
+        "Si una balanza marca 98,5 g cuando pones un objeto de 100,0 g, tarar no resolverá el desvío: seguirá midiendo un 1,5 % por debajo. Necesitas entrar en el modo de calibración interna para enseñarle al microprocesador cuál es la señal eléctrica exacta que corresponde a la masa patrón."
+      ]
+    },
+    {
+      "id": "preparacion-previa-al-ajuste",
+      "heading": "Preparación previa obligatoria antes de pulsar CAL",
+      "level": 2,
+      "paragraphs": [
+        "Una calibración hecha con prisas o sobre una mesa inestable fija un error sistemático en todas tus pesadas posteriores. Antes de tocar ningún botón, dedica dos minutos a preparar el entorno siguiendo las reglas básicas de metrología.",
+        "En balanzas de 0,01 g y 0,001 g, el cambio de temperatura ambiente afecta a la elasticidad del aluminio de la célula de carga. Si acabas de traer la balanza desde una habitación fría o ha estado guardada en un cajón, enciéndela y déjala estabilizarse entre 10 y 20 minutos antes de iniciar el procedimiento."
+      ],
+      "bullets": [
+        "Nivelación: comprueba la burbuja de nivel (si la tiene) o apoya la balanza sobre granito, mármol o una mesa maciza.",
+        "Aislamiento de aire: apaga ventiladores, cierra ventanas y usa el cortavientos en balanzas miligrameras.",
+        "Batería: unas pilas agotadas alteran el voltaje de excitación de la galga; usa pilas nuevas o adaptador de red.",
+        "Limpieza: retira cualquier resto de polvo, harina o humedad del platillo."
+      ]
+    },
+    {
+      "id": "paso-a-paso-balanza-precision-y-cocina",
+      "heading": "Cómo calibrar una balanza digital de precisión o cocina paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante usa combinaciones de teclas ligeramente distintas, el 95 % de las balanzas digitales de bolsillo, joyería y cocina utilizan la misma lógica de dos puntos (cero y masa patrón máxima o intermedia).",
+        "Sigue esta secuencia ordenada y evita tocar la mesa mientras la pantalla parpadea:"
+      ],
+      "bullets": [
+        "1. Enciende la balanza con el platillo completamente vacío y espera a que muestre '0.00' o '0.000'.",
+        "2. Mantén pulsada la tecla 'CAL' (en algunos modelos es 'MODE' o 'UNIT') durante 3 segundos hasta que aparezca la palabra 'CAL' en pantalla.",
+        "3. Suelta el botón y vuelve a pulsarlo una vez si es necesario; la pantalla empezará a parpadear indicando el valor exacto de la pesa que exige (por ejemplo, '100.00' o '500.0').",
+        "4. Coloca la pesa patrón exactamente en el centro del platillo usando pinzas o un paño limpio.",
+        "5. Espera entre 3 y 5 segundos sin mover el aire alrededor hasta que la pantalla muestre 'PASS' y vuelva al modo de pesaje normal."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca toques las pesas patrón de calibración con los dedos desnudos si trabajas con balanzas de 0,001 g. La grasa y humedad de la piel añaden entre 0,5 mg y 2 mg reales a la pesa y aceleran la oxidación del acero."
+      }
+    },
+    {
+      "id": "calibrar-con-pesa-oiml-vs-sin-pesa",
+      "heading": "Calibrar con pesa patrón OIML frente a calibrar sin pesa (objetos caseros)",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener resultados fiables, la masa utilizada debe cumplir una tolerancia más estricta que la propia división de la balanza. En metrología se emplean las clases OIML (F1, F2, M1): una pesa M1 es perfecta para balanzas de cocina (1 g) o de bolsillo de 0,1 g, mientras que una balanza analítica o miligramera (0,001 g) exige pesas clase F1 o E2.",
+        "¿Se puede calibrar sin pesa usando monedas o agua? Solo como recurso de emergencia en balanzas de cocina o de 0,1 g, nunca en joyería o laboratorio. Una moneda de 1 euro pesa oficialmente 7,50 g, pero el desgaste de circulación y la suciedad alteran su masa real varias centésimas de gramo; si calibras una balanza de 0,01 g con una moneda desgastada, trasladarás ese error multiplicado a todo el rango de pesaje."
+      ],
+      "table": {
+        "caption": "Qué masa patrón usar según la resolución de tu balanza digital",
+        "headers": [
+          "Tipo de balanza",
+          "Resolución típica",
+          "Clase de pesa recomendada",
+          "¿Sirven objetos caseros?"
+        ],
+        "rows": [
+          [
+            "Miligramera / Laboratorio",
+            "0,001 g (1 mg)",
+            "OIML F1 o E2 (10 g / 20 g / 50 g)",
+            "No. El error invalida la balanza"
+          ],
+          [
+            "Joyería / Bolsillo",
+            "0,01 g",
+            "OIML F2 o M1 (100 g / 200 g)",
+            "No recomendado; solo comprobación aproximada"
+          ],
+          [
+            "Cocina / Café",
+            "0,1 g – 1 g",
+            "OIML M1 (500 g / 1 kg)",
+            "Sí como emergencia (agua destilada con probeta)"
+          ],
+          [
+            "Báscula de baño",
+            "50 g – 100 g",
+            "Autocalibración Step-On (puesta a cero)",
+            "Comprobación rápida con mancuerna pesada conocida"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reinicio-bascula-bano",
+      "heading": "Cómo reiniciar o calibrar una báscula de baño digital",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de baño domésticas no tienen botón 'CAL' ni permiten introducir pesas patrón de 100 kg. En su lugar incorporan una rutina de autocalibración de cero (inicialización). Cada vez que la mueves de sitio, la levantas para limpiar o cambias las pilas, su memoria conserva una ligera desviación mecánica.",
+        "Para reiniciarla correctamente, apóyala sobre una baldosa firme y nivelada, presiona con un pie suavemente en el centro hasta que se encienda la pantalla, retira el pie de inmediato y deja que marque '0.0' y se apague sola. Al volver a subirte pasados cinco segundos, la lectura será estable y repetible."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Con qué frecuencia hay que calibrar una balanza digital?",
+      "answer": "En balanzas de cocina o uso doméstico basta con comprobarla cada 6 meses o tras un golpe. En balanzas de joyería o precisión (0,01 g y 0,001 g) conviene calibrar cada vez que cambies la balanza de habitación, ante cambios bruscos de temperatura o antes de una pesada crítica."
+    },
+    {
+      "question": "¿Qué hago si mi balanza pide 500 g para calibrar y solo tengo una pesa de 100 g?",
+      "answer": "No intentes calibrarla con 100 g si la pantalla parpadea pidiendo 500 g, porque el sistema asumirá que esos 100 g equivalen a 500 g y multiplicará por cinco todas tus lecturas futuras. Necesitas alcanzar exactamente la masa que solicita el display."
+    },
+    {
+      "question": "¿Por qué mi balanza marca distinto aunque acabo de calibrarla?",
+      "answer": "Las causas más habituales son corrientes de aire sobre el platillo, una mesa que vibra, pilas con poca carga o haberla movido de sitio después de calibrar. Comprueba también que las cuatro patas apoyen por igual sin cojear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "calibrar-balanza-objetos-caseros-monedas-agua"
+  ]
+}

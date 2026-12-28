@@ -1,0 +1,219 @@
+{
+  "id": 122,
+  "slug": "control-peso-reptiles-aves-conejos-cobayas-1g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Control de Peso en Aves, Reptiles, Conejos y Cobayas al 1 g",
+  "metaDescription": "Por qué los animales exóticos ocultan síntomas hasta fases avanzadas y cómo un pesaje semanal en balanza de 1 g detecta alertas veterinarias a tiempo.",
+  "primaryKeyword": "como pesar aves exoticas reptiles conejos y cobayas en casa",
+  "secondaryKeywords": [
+    "como pesar aves exoticas reptiles conejos y cobayas en casa",
+    "como pesar aves exoticas reptiles conejos y cobayas en casa guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Control Veterinario Doméstico",
+    "maxCapacity": "5 kg – 20 kg",
+    "division": "1 g (0.1 g en aves pequeñas)",
+    "calibrationOrLegal": "Uso doméstico / Seguimiento clínico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1646,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar aves exóticas, reptiles, conejos o cobayas en casa necesitas una balanza digital con resolución de 1 g (o 0.1 g en especies de menos de 100 g) y función de tara. Coloca un transportín, bol o percha sobre el plato, pulsa TARE para ponerlo a cero e introduce al animal a la misma hora cada semana. Una pérdida del 5 % al 10 % del peso corporal exige consulta veterinaria inmediata.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 Báscula Digital para Bebés y Mascotas",
+      "badge": "Ideal para Conejos y Reptiles Medianos",
+      "bestFor": "Conejos, cobayas, tortugas de tierra y gatos pequeños",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm",
+      "powerOrConnectivity": "2× AA · Función Hold automática",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Superficie cóncava amplia de 55 cm",
+        "Función Hold (retención de peso en movimiento)",
+        "Tara para mantas o toallas",
+        "Capacidad máxima de 20 kg"
+      ],
+      "pros": [
+        "La función Hold congela el peso aunque el conejo o la cobaya se muevan",
+        "Plataforma curva y antideslizante que reduce el estrés del animal",
+        "Capacidad de sobra para razas grandes de conejo como el Belier o Gigante"
+      ],
+      "cons": [
+        "Resolución de 5 g insuficiente para agapornis, periquitos o geckos",
+        "Ocupa más espacio de almacenamiento que una balanza de sobremesa"
+      ],
+      "analysis": "Cuando pesas un conejo o una cobaya adulta, el mayor enemigo de la lectura estable es el movimiento constante. La Beurer BY 80 resuelve este problema mediante su algoritmo de retención automática (Hold), que promedia varias muestras por segundo y bloquea el valor en pantalla cuando detecta estabilidad relativa. Su bandeja curvada de 55 cm permite colocar una toalla tibia (tarando previamente) para que el animal no resbale sobre el plástico frío. No es la herramienta adecuada para aves pequeñas o crías de reptil que requieren divisiones de 1 g o 0.1 g, pero para mamíferos exóticos entre 500 g y 15 kg ofrece una repetibilidad muy superior a cualquier báscula de baño convencional.",
+      "queryES": "Beurer BY 80 bascula bebes mascotas",
+      "queryUS": "Beurer BY 80 digital baby pet scale"
+    },
+    {
+      "name": "Etekcity EK6015 Báscula Digital de Acero Inoxidable (1 g)",
+      "badge": "Precisión 1 g para Aves y Reptiles",
+      "bestFor": "Ninfas, agapornis, geckos, pogonas y cobayas jóvenes",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "21.5 × 17.5 cm",
+      "powerOrConnectivity": "2× AAA · Pantalla retroiluminada",
+      "priceRange": "14–19 €/$",
+      "keySpecs": [
+        "Resolución exacta de 1 g hasta 5,000 g",
+        "Plato plano de acero inoxidable fácil de desinfectar",
+        "Botón TARE rápido para posaderos o cajas",
+        "Cambio instantáneo entre gramos y onzas"
+      ],
+      "pros": [
+        "Permite detectar variaciones mínimas de 2 o 3 gramos en aves y reptiles",
+        "Superficie metálica no porosa que se limpia con desinfectante veterinario",
+        "Muy económica y precisa en el rango de 10 g a 3,000 g"
+      ],
+      "cons": [
+        "No incluye función Hold para animales muy inquietos",
+        "El plato plano requiere usar un contenedor o percha tarada"
+      ],
+      "analysis": "Para especies ligeras como ninfas, cotorras, geckos leopardo o dragones barbudos, una división de 5 g oculta cambios críticos de hidratación o masa muscular. La Etekcity EK6015 aporta lecturas al gramo con cuatro sensores de galgas extensiométricas bien acoplados y un plato de acero inoxidable que soporta limpieza frecuente tras cada sesión. Basta con apoyar una pequeña caja ventilada o un posadero de madera en T, pulsar TARE y colocar al ejemplar durante tres segundos.",
+      "queryES": "Etekcity EK6015 bascula 1g",
+      "queryUS": "Etekcity EK6015 digital kitchen scale 1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocultan-sintomas",
+      "heading": "Por qué los animales exóticos ocultan la enfermedad y la báscula los delata",
+      "level": 2,
+      "paragraphs": [
+        "En la naturaleza, aves, reptiles y pequeños herbívoros como conejos y cobayas ocupan eslabones vulnerables de la cadena trófica. Mostrar debilidad física atrae a los depredadores, por lo que estas especies han desarrollado un instinto de enmascaramiento muy eficaz: continúan acicalándose, posándose en la percha o acercándose al comedero incluso cuando cursan infecciones respiratorias, parasitosis o estasis gastrointestinal.",
+        "Cuando un cuidador nota plumaje erizado, letargo o anorexia evidente, la patología suele llevar días o semanas avanzando. El peso corporal es el único parámetro objetivo que no pueden disimular. Una pérdida sostenida del 5 % en una cobaya de 900 g equivale a 45 g menos; en un periquito de 35 g, apenas son 2 g. Sin una balanza con división de 1 g o superior sensibilidad, esa señal temprana pasa completamente inadvertida."
+      ],
+      "bullets": [
+        "Pérdida menor al 3 % semanal: suele corresponder a fluctuaciones normales de hidratación o vaciado digestivo.",
+        "Pérdida del 5 % al 7 %: señal de alerta temprana que exige revisar ingesta, heces y temperatura ambiental.",
+        "Pérdida igual o superior al 10 %: urgencia veterinaria de exóticos sin esperar a que aparezcan síntomas visibles."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Pesa siempre a la misma hora y bajo las mismas condiciones fisiológicas: en aves y mamíferos herbívoros, hazlo a primera hora de la mañana antes de la toma principal de alimento fresco; en reptiles, registra el peso tras la defecación para evitar sesgos por retención fecal."
+      }
+    },
+    {
+      "id": "resolucion-adecuada-por-especie",
+      "heading": "Qué división de escala (0.1 g, 1 g o 5 g) necesita cada especie",
+      "level": 2,
+      "paragraphs": [
+        "Elegir una báscula con demasiada capacidad y poca resolución es el error más común en casa. Una báscula de baño con saltos de 100 g resulta inútil hasta para un conejo de 2 kg, porque un error de redondeo de ±100 g supone el 5 % de su peso total. La regla metrológica práctica establece que la división de la balanza debe ser al menos 100 veces menor que el peso del animal.",
+        "Para especies diminutas como diamantes mandarines, canarios o crías de gecko crestado (10 g a 60 g), conviene usar una balanza de bolsillo de 0.1 g de resolución. Para loros medianos, dragones barbudos, tortugas juveniles y cobayas (80 g a 1,500 g), una balanza digital de 1 g ofrece el equilibrio ideal entre estabilidad y sensibilidad. Solo en conejos adultos o reptiles de gran porte por encima de 2.5 kg resulta aceptable una báscula pediátrica o veterinaria con saltos de 5 g."
+      ],
+      "table": {
+        "caption": "Guía de resolución recomendada, método de sujeción y umbral de alerta por especie",
+        "headers": [
+          "Especie",
+          "Peso adulto orientativo",
+          "Resolución mínima",
+          "Accesorio de pesaje (tarado)",
+          "Alerta veterinaria"
+        ],
+        "rows": [
+          [
+            "Canario / Periquito / Gecko",
+            "15 – 80 g",
+            "0.1 g",
+            "Caja ventilada o vaso de plástico",
+            "Pérdida > 5 % (1–4 g)"
+          ],
+          [
+            "Ninfa / Agapornis / Yaco",
+            "90 – 500 g",
+            "1 g",
+            "Percha en T sobre base estable",
+            "Pérdida > 5–8 % en 7 días"
+          ],
+          [
+            "Pogona / Tortuga mediana",
+            "250 – 1,500 g",
+            "1 g",
+            "Recipiente plástico con papel",
+            "Pérdida > 5 % tras brumación"
+          ],
+          [
+            "Cobaya / Erizo africano",
+            "400 – 1,300 g",
+            "1 g",
+            "Bol hondo con toalla fina",
+            "Bajada > 30–50 g semanales"
+          ],
+          [
+            "Conejo enano / Belier",
+            "1,200 – 3,500 g",
+            "1 g – 5 g",
+            "Bandeja cóncava o transportín",
+            "Bajada > 5 % + heces pequeñas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnicas-pesaje-sin-estres",
+      "heading": "Técnicas prácticas para pesar animales inquietos sin estrés",
+      "level": 2,
+      "paragraphs": [
+        "El movimiento sobre la célula de carga genera picos de fuerza vertical que impiden que el microprocesador estabilice la lectura. Si intentas forzar a un animal a quedarse quieto sobre un plato frío y resbaladizo, aumentarás su frecuencia cardíaca y obtendrás cifras erráticas. La solución consiste en adaptar el entorno del plato antes de encender o tarar la balanza.",
+        "En aves psitácidas, fabrica o compra una percha en T ligera de madera natural con base plana. Apóyala en el centro de la plataforma, pulsa TARE para fijar el 0 g y acerca el dedo o un premio para que el ave suba voluntariamente al posadero. En reptiles nerviosos o cobayas jóvenes, utiliza un táper alto opaco con tapa ventilada: al perder visibilidad lateral, el animal se inmoviliza en dos segundos y la balanza entrega una lectura limpia."
+      ],
+      "bullets": [
+        "Coloca siempre la balanza sobre una encimera rígida y nivelada, nunca sobre alfombras, mantas o mesas inestables.",
+        "Si usas un transportín pesado para conejos grandes, comprueba que la suma del transportín más el animal no supere el 85 % de la capacidad máxima del equipo.",
+        "Desinfecta el plato o el recipiente entre distintos ejemplares para evitar transmisión de ácaros, hongos o coccidios."
+      ]
+    },
+    {
+      "id": "como-interpretar-tendencias",
+      "heading": "Cómo registrar y leer la curva de peso en tu diario de salud",
+      "level": 2,
+      "paragraphs": [
+        "Un dato aislado rara vez basta para diagnosticar; lo verdaderamente útil es la tendencia acumulada a lo largo de cuatro a ocho semanas. Anota cada domingo la fecha, el peso exacto en gramos y cualquier evento relevante como muda de pluma, cambio de marca de heno, puesta de huevos o ajuste de temperatura en el terrario.",
+        "En cobayas y conejos jóvenes en crecimiento, el peso debe describir una pendiente ascendente constante hasta alcanzar la madurez entre los 8 y 12 meses; un estancamiento prolongado en etapa juvenil suele indicar maloclusión dental o déficit nutricional. En aves adultas, una subida brusca previa a la primavera puede anticipar retención o formación de huevos en hembras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una balanza para mascotas exóticas",
+    "paragraphs": [
+      "Antes de decidirte por un modelo, verifica tres especificaciones técnicas que marcan la diferencia en el uso semanal con animales vivos: tiempo de estabilización, apagado automático (auto-off) y facilidad de limpieza. Un apagado automático demasiado agresivo de 30 segundos te obligará a repetir el tarado si el animal tarda en entrar al contenedor; busca equipos con al menos 2 minutos de margen o desactivación manual.",
+      "Si convives con varias especies de distinto tamaño, suele ser más preciso y económico combinar una balanza de plataforma de acero inoxidable de 5 kg / 1 g para aves, reptiles y cobayas con una báscula veterinaria o pediátrica de 20 kg / 5 g si tienes conejos de razas medianas o grandes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una balanza de cocina normal de 1 g para pesar aves o reptiles?",
+      "answer": "Sí, siempre que tenga plataforma plana estable, capacidad mínima de 2 a 5 kg, división de 1 g y función de tara. Solo debes asegurarte de colocar encima una percha o caja tarada para que el animal no toque fuera del plato y desinfectar el acero tras cada pesaje."
+    },
+    {
+      "question": "¿Cada cuánto tiempo debo pesar a mi cobaya, conejo o loro?",
+      "answer": "En animales adultos sanos basta con un pesaje semanal el mismo día y a la misma hora. Si el animal está en tratamiento veterinario, recuperándose de una cirugía, en etapa de crecimiento o bajo control por sospecha de enfermedad, conviene pesarlo cada 24 o 48 horas."
+    },
+    {
+      "question": "¿Qué hago si mi báscula oscila varios gramos porque el animal no se queda quieto?",
+      "answer": "Coloca al animal dentro de una caja cerrada ventilada o sobre una bandeja con bordes altos previamente tarada; al sentirse resguardado reducirá su movimiento. Si pesas conejos grandes, elige una báscula con función Hold que promedia y congela el peso en pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 106,
+  "slug": "pesar-porciones-pienso-dieta-barf-perros-gatos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Cómo Pesar Pienso y Dieta BARF para Perros y Gatos al Gramo",
+  "metaDescription": "Por qué el vaso medidor de pienso suele sobrealimentar entre un 15% y un 30% y cálculo por porcentaje de peso ideal (2%–3% en BARF) con balanza de cocina.",
+  "primaryKeyword": "como pesar pienso y dieta barf para perros y gatos",
+  "secondaryKeywords": [
+    "como pesar pienso y dieta barf para perros y gatos",
+    "como pesar pienso y dieta barf para perros y gatos guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015"
+  ],
+  "scaleSpecBadge": {
+    "category": "Nutrición Veterinaria",
+    "maxCapacity": "5 kg (balanza cocina)",
+    "division": "1 g",
+    "calibrationOrLegal": "Ración BARF (2%–3% peso ideal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1191,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para racionar correctamente pienso seco o dieta BARF en perros y gatos, sustituye el vaso medidor por una balanza digital de cocina con precisión de 1 gramo: coloca el comedero vacío, pulsa 'TARE' a 0 g y sirve la cantidad exacta en gramos. En dieta BARF de adultos se calcula entre el 2 % y el 3 % del peso corporal ideal del animal al día, mientras que el uso de vasos medidores suele provocar sobrealimentaciones del 15 % al 30 %.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015 Balanza Digital de Cocina 5 kg × 1 g",
+      "badge": "Ideal para Comederos",
+      "bestFor": "Pesar pienso, comida húmeda y porciones BARF en cuencos de acero o cerámica directamente",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm (acero inoxidable fácil de desinfectar)",
+      "powerOrConnectivity": "2× AAA · Pantalla LCD retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Superficie de acero inoxidable 304 higiénica para carne cruda BARF",
+        "Capacidad de 5 kg suficiente para tarar cuencos pesados de cerámica",
+        "División de 1 g ideal para dosis exactas en gatos y perros toy",
+        "Función TARE rápida para ir sumando ingredientes en el mismo plato"
+      ],
+      "pros": [
+        "Se limpia en segundos con agua y jabón tras manipular vísceras o carne cruda",
+        "Aguanta cuencos cerámicos grandes sin quedarse corta de capacidad",
+        "Precio muy económico y respuesta inmediata"
+      ],
+      "cons": [
+        "No es sumergible bajo el grifo",
+        "Si el comedero es muy ancho puede tapar ligeramente el visor si no usas un bol intermedio"
+      ],
+      "analysis": "En nutrición canina y felina —especialmente con dietas naturales BARF o en gatos esterilizados con tendencia al sobrepeso—, la precisión de 1 gramo marca la diferencia. La Etekcity EK6015 ofrece acero inoxidable fácil de desinfectar y 5 kg de tope para que puedas apoyar un comedero pesado, pulsar TARE y añadir carne, hueso carnoso y verdura de forma secuencial sin manchar varios recipientes.",
+      "queryES": "Etekcity EK6015 balanza cocina acero inoxidable",
+      "queryUS": "Etekcity EK6015 stainless steel kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-vaso-medidor-de-pienso",
+      "heading": "Por qué el vaso medidor de plástico sobrealimenta hasta un 30 %",
+      "level": 2,
+      "paragraphs": [
+        "Estudios clínicos veterinarios (como los realizados por la Universidad de Guelph sobre dosificación de alimento seco) han demostrado que medir el pienso con vasos o cacillos de plástico genera errores sistemáticos de entre el 15 % y el 30 %, casi siempre por exceso.",
+        "El motivo es físico: la densidad aparente de la croqueta cambia según su tamaño, forma, grasa superficial y compactación al agitar el vaso. Además, un vaso estándar suele servir para varias marcas distintas de pienso, cuyas densidades varían enormemente. En un perro pequeño de 5 kg o un gato de 4 kg, servir 15 gramos extra al día supone casi un 25 % de exceso calórico mensual."
+      ]
+    },
+    {
+      "id": "calculo-porcentajes-dieta-barf-perros-gatos",
+      "heading": "Cómo calcular los gramos diarios de dieta BARF (2 % a 3 % del peso ideal)",
+      "level": 2,
+      "paragraphs": [
+        "En alimentación natural cruda (BARF) no se calcula por volumen sino por porcentaje del peso corporal ideal del animal (no de su peso actual si tiene sobrepeso u obesidad). En perros adultos con actividad moderada se parte del 2,5 % diario; en perros sedentarios o en proceso de adelgazamiento se baja al 2 %, y en perros muy activos o razas mini con metabolismo rápido se sube al 3 %.",
+        "En gatos adultos, la ración diaria habitual se sitúa entre el 3 % y el 4 % de su peso ideal, repartida en dos o tres tomas."
+      ],
+      "table": {
+        "caption": "Guía orientativa de ración diaria BARF (gramos totales al día según peso ideal)",
+        "headers": [
+          "Mascota / Peso ideal",
+          "Actividad baja / Control peso (2 %)",
+          "Actividad normal (2,5 %)",
+          "Activo / Gato adulto (3 % – 4 %)"
+        ],
+        "rows": [
+          [
+            "Gato adulto (4 kg)",
+            "—",
+            "100 g/día (2,5 %)",
+            "120–160 g/día (3–4 %)"
+          ],
+          [
+            "Perro mini (5 kg)",
+            "100 g/día",
+            "125 g/día",
+            "150 g/día (3 %)"
+          ],
+          [
+            "Perro mediano (15 kg)",
+            "300 g/día",
+            "375 g/día",
+            "450 g/día (3 %)"
+          ],
+          [
+            "Perro grande (30 kg)",
+            "600 g/día",
+            "750 g/día",
+            "900 g/día (3 %)"
+          ],
+          [
+            "Cachorro en crecimiento",
+            "—",
+            "—",
+            "5 % a 8 % según edad en meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-tara-secuencial-para-preparar-barf",
+      "heading": "El método de tara secuencial para pesar menús BARF sin ensuciar",
+      "level": 2,
+      "paragraphs": [
+        "Preparar bolsas o táperes de BARF para toda la semana resulta mucho más rápido si aprovechas la función TARE acumulativa de tu balanza de cocina:",
+        "1. Coloca el bol grande o táper sobre la plataforma y pulsa TARE (0 g). 2. Añade el porcentaje de hueso carnoso (por ejemplo 40 % = 400 g) y vuelve a pulsar TARE (0 g). 3. Añade la carne magra (por ejemplo 35 % = 350 g) y pulsa TARE de nuevo. 4. Repite con vísceras (10–15 %) y verdura triturada (10–15 %). Así preparas una mezcla equilibrada en un único recipiente."
+      ],
+      "callout": {
+        "label": "Higiene con Carne Cruda",
+        "text": "Si pesas carne cruda BARF directamente cerca del comedero, elige siempre una balanza con plato de acero inoxidable liso sin ranuras y límpiala con agua caliente y detergente tras cada uso, igual que harías con una tabla de cortar."
+      }
+    },
+    {
+      "id": "control-peso-de-la-mascota-para-ajustar-racion",
+      "heading": "Cómo saber si la ración pesada es la correcta: pesa a tu mascota cada mes",
+      "level": 2,
+      "paragraphs": [
+        "Las tablas de pienso y los porcentajes de BARF son puntos de partida teóricos. El metabolismo individual varía según si el perro o gato está esterilizado, la temperatura ambiental y el ejercicio real.",
+        "Para comprobar si la ración funciona, pesa a tu mascota cada 2 o 4 semanas: en gatos y perros pequeños de menos de 15 kg, una báscula de bebé o veterinaria con división de 5–10 gramos detecta variaciones de 100 gramos a tiempo, antes de que el sobrepeso afecte a sus articulaciones."
+      ]
+    },
+    {
+      "id": "suplementos-y-aceites-en-decimas-de-gramo",
+      "heading": "Cuándo necesitas una balanza de 0,1 g para suplementos",
+      "level": 2,
+      "paragraphs": [
+        "Si además de pesar la ración base añades suplementos veterinarios en polvo —como cáscara de huevo molida (carbonato cálcico), espirulina, mejillón de labio verde o probióticos en gatos y perros pequeños—, una balanza de cocina de 1 gramo se queda corta para dosis de 0,5 g o 1,2 g.",
+        "En esos casos conviene tener una mini balanza de precisión de 0,1 g o 0,01 g dedicada exclusivamente a los suplementos diarios, garantizando que no te pasas con minerales sensibles como el calcio o el yodo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir según el tamaño de tu perro o gato",
+    "paragraphs": [
+      "Para el 95 % de hogares con gatos o perros de hasta 30 kg, una balanza de cocina de acero inoxidable de 5 kg × 1 g es ideal porque soporta el peso de cuencos cerámicos sin saturarse y permite dosificar con exactitud.",
+      "Si tienes varios perros grandes y preparas lotes semanales de BARF en cubos de 8 o 10 kilos, busca una balanza de panadería o cocina XL de 10 kg o 15 kg con división de 1 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El pienso se pesa en seco o hidratado si le añado agua o caldo?",
+      "answer": "Siempre debes pesar las croquetas en seco antes de añadir agua tibia o caldo, ya que las recomendaciones nutricionales de los fabricantes se calculan sobre materia seca."
+    },
+    {
+      "question": "¿En dieta BARF la ración diaria se pesa congelada o descongelada?",
+      "answer": "El peso neto apenas varía si el envase es hermético, pero si descongelas carne con mucha agua añadida o exudado, pesa el alimento ya descongelado incluyendo sus jugos naturales (que contienen nutrientes hidrosolubles) en el mismo bol."
+    },
+    {
+      "question": "¿Puedo pesar a mi gato en una báscula de cocina de 5 kg?",
+      "answer": "Un gato adulto suele pesar entre 3,5 y 6 kg, por lo que superará o rozará el límite de una balanza de cocina de 5 kg y además no cabe en un plato de 15 cm. Para pesar gatos es mucho mejor usar una báscula de bebé/mascotas de 20 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

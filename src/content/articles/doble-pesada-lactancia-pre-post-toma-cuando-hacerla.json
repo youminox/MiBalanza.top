@@ -1,0 +1,185 @@
+{
+  "id": 59,
+  "slug": "doble-pesada-lactancia-pre-post-toma-cuando-hacerla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Doble Pesada de Lactancia (Pre y Post Toma): Cuándo Hacerla",
+  "metaDescription": "Cómo se calcula la ingesta de leche en gramos con precisión de 5 g, en qué casos la indica el pediatra y por qué evitarla sin indicación médica reduce ansiedad.",
+  "primaryKeyword": "que es la doble pesada de lactancia cuando esta indicada",
+  "secondaryKeywords": [
+    "que es la doble pesada de lactancia cuando esta indicada",
+    "que es la doble pesada de lactancia cuando esta indicada guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80"
+  ],
+  "scaleSpecBadge": {
+    "category": "Lactancia y Control Clínico",
+    "maxCapacity": "20 kg",
+    "division": "2 g – 5 g",
+    "calibrationOrLegal": "Protocolo Pre-Post Toma (1 g ≈ 1 ml)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1291,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La doble pesada de lactancia consiste en pesar al bebé exactamente con la misma ropa y pañal justo antes de mamar y volver a pesarlo al terminar la toma: la diferencia en gramos equivale aproximadamente a los mililitros de leche ingeridos (1 g ≈ 1 ml). Solo está indicada bajo prescripción pediátrica o de matrona en prematuros, baja ganancia ponderal o transición de sonda a pecho; hacerla por rutina sin indicación genera estrés innecesario.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 Báscula Digital para Bebés",
+      "badge": "Precisión 5 g / Hold",
+      "bestFor": "Familias que realizan seguimiento puntual indicado por su pediatra o asesora de lactancia",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 × 5,3 cm",
+      "powerOrConnectivity": "2× AA · Pantalla LCD",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "División de 5 gramos adecuada para registrar variaciones de toma",
+        "Función Hold para bloquear el peso aunque el lactante se mueva",
+        "Tecla TARE para mantener siempre la misma muselina en ambas pesadas",
+        "Superficie amplia para pesar al bebé vestido sin quitarle el body"
+      ],
+      "pros": [
+        "Permite pesar antes y después sin desvestir ni enfriar al bebé",
+        "Lectura rápida que interrumpe lo mínimo posible el ritmo de la toma",
+        "Útil después para el control semanal de crecimiento hasta los 20 kg"
+      ],
+      "cons": [
+        "En tomas muy pequeñas de neonatos (< 20 ml), una división de 5 g tiene un margen de redondeo de ±5 g",
+        "No guarda historial automático en app"
+      ],
+      "analysis": "Si tu pediatra te ha pedido controlar temporalmente las tomas con doble pesada, necesitas una báscula estable con división igual o inferior a 5 gramos y bloqueo Hold fiable. La Beurer BY 80 permite tumbar al bebé vestido y con su pañal tal cual está antes de empezar a mamar, y repetir la operación idéntica al finalizar en menos de quince segundos.",
+      "queryES": "Beurer BY 80 bascula digital bebes",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-y-como-se-calcula-ingesta-leche",
+      "heading": "Qué es exactamente la doble pesada y por qué 1 gramo equivale a 1 ml",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un bebé se alimenta con biberón, saber cuánto ha tomado es tan sencillo como mirar las rayas del envase. En la lactancia materna directa al pecho, el volumen ingerido es invisible. La doble pesada (test weighing en literatura clínica) resuelve esa incógnita midiendo la ganancia de masa del bebé entre el inicio y el final de una toma.",
+        "La densidad de la leche materna madura es de aproximadamente 1,03 g/ml. A efectos prácticos en pediatría, se aplica una equivalencia directa de 1 gramo = 1 mililitro de leche. Así, si el bebé pesa 3.640 g antes de la toma y 3.715 g al terminar, se estima que ha ingerido unos 75 ml."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-sin-cambiar-ropa-ni-panal",
+      "heading": "Protocolo correcto para no arruinar el cálculo entre pesada y pesada",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del pesaje semanal de crecimiento —donde se pesa al bebé desnudo—, en la doble pesada NUNCA debes desvestirlo ni cambiarle el pañal entre la primera y la segunda medición. La clave matemática es que todo lo que lleva puesto sea exactamente la misma masa antes y después:",
+        "1. Con el bebé vestido y con su pañal puesto, pésalo sobre la báscula (P1) y anota el valor. 2. Da el pecho con normalidad. Si el bebé hace caca o pis durante la toma, NO le cambies el pañal antes de la segunda pesada: la orina o heces siguen dentro del pañal y forman parte del balance de masa. 3. Al terminar, pésalo exactamente con la misma ropa, el mismo pañal y el mismo chupete si lo llevaba (P2). 4. Calcula P2 - P1."
+      ],
+      "callout": {
+        "label": "Error Frecuente que Invalida el Test",
+        "text": "Si cambias un pañal mojado o quitas un gorrito o calcetín entre la pesada previa y la posterior, perderás 20 a 60 gramos del cálculo y creerás erróneamente que el bebé apenas ha sacado leche."
+      }
+    },
+    {
+      "id": "cuando-esta-indicada-clinicamente",
+      "heading": "Cuándo está indicada la doble pesada según pediatras y matronas",
+      "level": 2,
+      "paragraphs": [
+        "Las guías clínicas de lactancia materna (como las de la Asociación Española de Pediatría y la OMS) desaconsejan la doble pesada rutinaria en bebés sanos a término. Sin embargo, existen escenarios médicos concretos donde resulta una herramienta diagnóstica valiosa durante unos días:"
+      ],
+      "bullets": [
+        "Bebés prematuros o con bajo peso al nacer que están pasando de alimentación por sonda nasogástrica a succión directa al pecho.",
+        "Estancamiento ponderal confirmado o pérdida de peso superior al 10 % en la primera semana tras el parto.",
+        "Sospecha de hipogalactia materna, frenillo lingual restrictivo (anquiloglosia) o transferencia ineficaz de leche pese a tomas muy largas.",
+        "Cardiopatías congénitas o patologías neurológicas donde el pediatra necesita cuantificar con rigor la ingesta calórica diaria."
+      ]
+    },
+    {
+      "id": "por-que-evitarla-sin-indicacion-medica",
+      "heading": "Por qué evitar la doble pesada si tu bebé crece bien",
+      "level": 2,
+      "paragraphs": [
+        "Hacer dobles pesadas por iniciativa propia en un bebé sano suele convertirse en una fuente de ansiedad para los padres y puede sabotear la lactancia. El motivo es doble: primero, las tomas de pecho no son uniformes; un bebé puede tomar 35 ml en una toma corta para calmar la sed y 110 ml dos horas después.",
+        "Segundo, el estrés materno ante una cifra baja en pantalla inhibe el reflejo de eyección de la oxitocina, reduciendo momentáneamente la salida de leche en la siguiente toma. Además, las básculas domésticas estándar de 5 g o 10 g tienen un margen de error de ±10 g en cada lectura, lo que en tomas pequeñas de 30 ml representa una incertidumbre de hasta un 30 %."
+      ],
+      "table": {
+        "caption": "Diferencia entre pesada semanal de control y doble pesada de lactancia",
+        "headers": [
+          "Criterio",
+          "Pesaje semanal de crecimiento",
+          "Doble pesada (Pre y Post toma)"
+        ],
+        "rows": [
+          [
+            "Objetivo",
+            "Evaluar ganancia ponderal global",
+            "Medir volumen de leche de una toma"
+          ],
+          [
+            "Indicación",
+            "Seguimiento habitual en bebés sanos",
+            "Solo bajo indicación de pediatra/matrona"
+          ],
+          [
+            "Ropa y pañal",
+            "Desnudo y sin pañal (misma hora)",
+            "Vestido y con el mismo pañal antes/después"
+          ],
+          [
+            "Frecuencia",
+            "1 vez cada 7 días (o cada 2–4 semanas)",
+            "Puntual o durante 24–48 h supervisadas"
+          ],
+          [
+            "Precisión necesaria",
+            "División de 5 g o 10 g",
+            "Mínimo 5 g (ideal 2 g en neonatos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "senales-indirectas-de-que-el-bebe-toma-suficiente",
+      "heading": "Señales fiables de buena ingesta sin usar la báscula en cada toma",
+      "level": 2,
+      "paragraphs": [
+        "Si no tienes indicación médica de doble pesada, existen indicadores clínicos mucho más tranquilos y fiables para confirmar que tu bebé se alimenta bien: a partir del quinto día de vida debe mojar entre 5 y 6 pañales abundantes con orina clara cada 24 horas y realizar deposiciones frecuentes (mostaza y grumosas en lactancia materna).",
+        "También observarás deglución audible durante la toma, periodos de alerta tranquila seguidos de sueño relajado y una recuperación del peso de nacimiento antes de los 14 días de vida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué precisión requiere una báscula si te pautan doble pesada",
+    "paragraphs": [
+      "Si vas a realizar dobles pesadas por indicación médica, descarta cualquier báscula con saltos de 20 o 50 gramos: necesitas obligatoriamente una resolución de 5 gramos (o 2 gramos si es un bebé prematuro de menos de 2,5 kg). En España y Latinoamérica, las farmacias y centros de salud a veces alquilan básculas clínicas de 2 g de división para casos puntuales.",
+      "Para uso doméstico continuado después de esa fase, un modelo de 5 g con función Hold como la Beurer BY 80 ofrece el mejor equilibrio entre sensibilidad y durabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiene que engordar un bebé en una sola toma?",
+      "answer": "No existe una cifra fija por toma: un recién nacido de pocos días puede tomar 15–30 ml por toma, mientras que al mes de vida oscila entre 60 y 120 ml según el intervalo entre tomas. Por eso los pediatras suman todas las tomas de 24 horas si realizan este test."
+    },
+    {
+      "question": "¿Qué hago si la doble pesada da 0 gramos o incluso -5 gramos?",
+      "answer": "En tomas muy cortas de consuelo o cuando el bebé apenas ha ingerido 10 ml, la tolerancia de ±5 g de la báscula o un ligero movimiento puede mostrar 0 o -5 g. No saques conclusiones de una sola toma aislada y comenta los registros de 24 horas con tu pediatra."
+    },
+    {
+      "question": "¿Puedo hacer doble pesada si doy lactancia mixta?",
+      "answer": "Sí, en lactancia mixta el pediatra a veces indica pesar antes y después del pecho para calcular cuánto suplemento de fórmula necesita el bebé tras la succión materna, evitando así sobrealimentar o infranutrir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

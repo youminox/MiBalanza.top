@@ -1,0 +1,262 @@
+{
+  "id": 77,
+  "slug": "renpho-morphoscan-nova-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Renpho MorphoScan (8 Electrodos): Análisis Segmentado",
+  "metaDescription": "Análisis de la Renpho MorphoScan con manillar retráctil de 8 electrodos: precisión segmentada por brazos, piernas y torso frente a Tanita y Omron.",
+  "primaryKeyword": "renpho morphoscan analisis",
+  "secondaryKeywords": [
+    "bascula renpho 8 electrodos manillar",
+    "renpho morphoscan opiniones",
+    "bioimpedancia segmentada renpho"
+  ],
+  "amazonBrandsModels": [
+    "Renpho MorphoScan",
+    "Omron BF511",
+    "Tanita BC-545N"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Inteligente Segmentada (8 Electrodos)",
+    "maxCapacity": "180 kg",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "BIA doble frecuencia (20/100 kHz) · App Renpho Health"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Renpho MorphoScan (y su evolución MorphoScan Nova) democratiza el análisis corporal segmentado de 8 electrodos y doble frecuencia por menos de la mitad que las marcas médicas clásicas. Frente a la Tanita BC-545N y la Omron BF511, añade sincronización Bluetooth automática con la app Renpho Health, pantalla a color de alta visibilidad, batería recargable USB-C y división fina de 50 gramos hasta 180 kg.",
+  "comparisonTable": {
+    "caption": "Renpho MorphoScan frente a Omron BF511 y Tanita BC-545N",
+    "headers": [
+      "Especificación",
+      "Renpho MorphoScan",
+      "Omron BF511",
+      "Tanita BC-545N"
+    ],
+    "rows": [
+      [
+        "Electrodos / Frecuencias",
+        "8 electrodos · Doble frecuencia (20/100 kHz)",
+        "8 electrodos · Frecuencia única",
+        "8 electrodos · Doble frecuencia"
+      ],
+      [
+        "Desglose segmentado (5 zonas)",
+        "Sí (en App Renpho Health)",
+        "No (solo global)",
+        "Sí (en pantalla del manillar)"
+      ],
+      [
+        "Capacidad / División",
+        "180 kg / 50 g",
+        "150 kg / 100 g",
+        "150 kg / 100 g"
+      ],
+      [
+        "Conectividad y App",
+        "Bluetooth + App Renpho Health (Apple/Google)",
+        "No (lectura en pantalla)",
+        "No (lectura en pantalla)"
+      ],
+      [
+        "Alimentación",
+        "Batería litio recargable USB-C",
+        "4× pilas AA",
+        "4× pilas AA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renpho MorphoScan",
+      "badge": "Modelo Analizado · 8 Electrodos + App",
+      "bestFor": "Deportistas, usuarios de gimnasio y seguimiento doméstico avanzado con móvil",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "34 × 32 cm",
+      "powerOrConnectivity": "Bluetooth · Batería recargable USB-C",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "Manillar retráctil con 4 electrodos manuales + recubrimiento ITO/acero en base",
+        "Bioimpedancia de doble frecuencia (20 kHz y 100 kHz)",
+        "Más de 50 métricas en la app incluyendo masa muscular y grasa por extremidad",
+        "Genera informes imprimibles en PDF comparables a equipos InBody básicos"
+      ],
+      "pros": [
+        "Combina 8 electrodos segmentados con sincronización automática al móvil",
+        "Batería USB-C que dura meses por carga sin gastar pilas AA",
+        "División de 50 g y capacidad hasta 180 kg"
+      ],
+      "cons": [
+        "Los cables del manillar requieren cuidado al recogerlos para no pellizcarlos",
+        "El desglose detallado de brazos y piernas se consulta en la app, no en la base"
+      ],
+      "analysis": "Hasta hace poco, tener una báscula con manillar de 8 electrodos que midiera por separado brazos, piernas y tronco obligaba a elegir entre pagar unos 200 € por una Tanita BC-545N sin Bluetooth o gastar miles de euros en un analizador InBody de clínica. La Renpho MorphoScan rompe esa barrera integrando doble frecuencia (20 kHz para agua extracelular y 100 kHz para penetrar membranas celulares) junto a una base amplia de cristal templado y un mango retráctil con pantalla LED. Aunque sus algoritmos estadísticos no sustituyen a una densitometría DEXA hospitalaria, en uso real mantiene una repetibilidad muy consistente y resulta muchísimo más fiel en usuarios musculados que cualquier báscula de 4 electrodos.",
+      "queryES": "Renpho MorphoScan bascula 8 electrodos",
+      "queryUS": "Renpho MorphoScan smart scale 8 electrodes"
+    },
+    {
+      "name": "Tanita BC-545N",
+      "badge": "Alternativa Japonesa sin App",
+      "bestFor": "Nutricionistas y usuarios que prefieren ver el desglose directo en el mando",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 32 cm",
+      "powerOrConnectivity": "4× pilas AA · Sin Bluetooth",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "8 electrodos con pantalla a color en el propio manillar",
+        "Lectura segmentada directa sin depender de teléfono",
+        "Modo Atleta específico"
+      ],
+      "pros": [
+        "Respaldo científico de décadas de ecuaciones Tanita",
+        "No requiere emparejar smartphone para ver brazo/pierna/tronco"
+      ],
+      "cons": [
+        "Cuesta casi el doble y no tiene conectividad Bluetooth ni USB-C"
+      ],
+      "analysis": "Si trabajas en consulta o prefieres ver tus cinco segmentos directamente en el manillar sin abrir una aplicación móvil, la Tanita BC-545N sigue siendo una referencia sólida, aunque a un precio claramente superior y con división de 100 g.",
+      "queryES": "Tanita BC-545N analizador corporal",
+      "queryUS": "Tanita BC-545N segmental body composition"
+    },
+    {
+      "name": "Omron BF511",
+      "badge": "Alternativa Médica Básica",
+      "bestFor": "Familias que buscan dispositivo médico validado sin desglose segmentado",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 32,7 cm",
+      "powerOrConnectivity": "4× pilas AA · Sin Bluetooth",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "8 sensores (pies y barra con cable)",
+        "Clasificación de producto sanitario validado",
+        "Apta desde 6 años de edad"
+      ],
+      "pros": [
+        "Precio muy similar al de la Renpho con validación clínica",
+        "Muy sencilla de usar para personas mayores"
+      ],
+      "cons": [
+        "No muestra datos por separado de cada brazo o pierna ni tiene app"
+      ],
+      "analysis": "La Omron BF511 cuesta parecido a la Renpho MorphoScan y también mide el cuerpo completo con 8 electrodos, pero pertenece a otra generación: sin app móvil, con pantalla monocroma y sin desglose segmentado.",
+      "queryES": "Omron BF511 bascula composicion corporal",
+      "queryUS": "Omron BF511 body composition monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "hardware-ito-manillar-y-usb-c",
+      "heading": "Construcción, superficie conductora y manillar retráctil de la MorphoScan",
+      "level": 2,
+      "paragraphs": [
+        "La Renpho MorphoScan combina la estética limpia de una báscula inteligente moderna con la funcionalidad de un analizador con mango. Su plataforma de 34 × 32 cm ofrece espacio sobrado para pies grandes y utiliza cristal templado con recubrimiento conductor o electrodos amplios de acero según la edición (MorphoScan / MorphoScan Nova), además de una pantalla TFT/LED en la base que muestra peso, grasa corporal y frecuencia cardíaca.",
+        "En el borde frontal se oculta el manillar retráctil con dos zonas metálicas para los pulgares y dos para los dedos/palmas. El cable trenzado tiene buena longitud para usuarios altos y se recoge automáticamente mediante resorte. Otro acierto práctico es la batería interna de litio recargable por USB-C, que evita comprar pilas AA cada pocos meses."
+      ],
+      "bullets": [
+        "Asegúrate de acompañar el cable suavemente al recoger el manillar para evitar torsiones.",
+        "La división de 50 g permite detectar cambios sutiles de peso frente a los 100 g de Tanita y Omron."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para que la doble frecuencia (20/100 kHz) de la MorphoScan sea repetible, mantén los brazos extendidos en un ángulo de 30° a 45° respecto al torso y evita que los pulgares toquen la carcasa plástica del manillar."
+      }
+    },
+    {
+      "id": "doble-frecuencia-y-segmentacion-app",
+      "heading": "Bioimpedancia de doble frecuencia y lectura segmentada en Renpho Health",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas baratas de 20 € usan una sola frecuencia (normalmente 50 kHz) y cuatro electrodos en los pies. La Renpho MorphoScan introduce dos frecuencias (20 kHz y 100 kHz) a través de 8 puntos de contacto. La frecuencia baja circula principalmente por el líquido extracelular, mientras que la alta atraviesa las membranas celulares para estimar el agua intracelular y la masa muscular real.",
+        "Al terminar la medición (unos 15 segundos de pie sujetando el mango), los datos se envían por Bluetooth a la app Renpho Health. Allí obtienes un diagrama corporal completo con masa grasa, masa muscular y equilibrio izquierdo-derecho de brazo izquierdo, brazo derecho, pierna izquierda, pierna derecha y tronco, además de poder exportar un informe en PDF."
+      ],
+      "table": {
+        "caption": "Principales parámetros segmentados y globales en la app Renpho Health",
+        "headers": [
+          "Categoría",
+          "Métricas clave",
+          "Utilidad práctica"
+        ],
+        "rows": [
+          [
+            "Análisis segmentado (5 zonas)",
+            "Grasa y músculo en 4 extremidades + tronco",
+            "Detectar descompensaciones tras lesiones o rutinas unilaterales"
+          ],
+          [
+            "Composición global",
+            "Peso (50 g), % grasa, músculo esquelético, masa libre de grasa",
+            "Seguimiento de recomposición corporal"
+          ],
+          [
+            "Hidratación y metabolismo",
+            "Agua corporal, tasa metabólica basal, grasa visceral",
+            "Ajuste nutricional y control de retención hídrica"
+          ],
+          [
+            "Exportación",
+            "Informe PDF tipo clínica + Apple Health / Google Fit",
+            "Compartir evolución con entrenador o dietista"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precision-real-vs-dexa-y-inbody",
+      "heading": "Precisión real: qué esperar frente a un InBody profesional o DEXA",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser honestos a nivel técnico: una báscula doméstica de 100 €/$ no tiene la misma exactitud absoluta que un InBody 770 clínico de 15.000 € ni que una densitometría DEXA. Puede existir una diferencia absoluta de 2 a 3 puntos porcentuales de grasa frente a una prueba médica de referencia, especialmente si estás muy deshidratado.",
+        "Donde la MorphoScan brilla es en la consistencia relativa y en la eliminación del sesgo de piernas. Si te pesas siempre en ayunas bajo las mismas condiciones, las tendencias semanales de ganancia muscular en brazos o pérdida de grasa abdominal en el tronco son mucho más coherentes que las de cualquier báscula de 4 electrodos."
+      ]
+    },
+    {
+      "id": "pros-contras-morphoscan",
+      "heading": "Pros, contras y perfil de usuario ideal",
+      "level": 2,
+      "paragraphs": [
+        "La Renpho MorphoScan es hoy la puerta de entrada más equilibrada a la bioimpedancia segmentada conectada. Su precio ronda la mitad que la Tanita BC-545N y ofrece mayor comodidad digital gracias a su app gratuita, sincronización con relojes deportivos y carga USB-C.",
+        "Sus únicas pegas son depender del teléfono para consultar el desglose detallado de extremidades (la pantalla de la báscula solo muestra los datos principales) y requerir cierta disciplina postural de 15 segundos cada mañana frente a subir y bajar en 3 segundos en una báscula Wi-Fi estándar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir la Renpho MorphoScan frente a Tanita u Omron",
+    "paragraphs": [
+      "Elige la Renpho MorphoScan si entrenas fuerza, haces recomposición corporal o quieres controlar asimetrías musculares entre lados sin gastar 200 €/$ y sin renunciar a tener todas tus gráficas en Apple Health, Google Fit o Samsung Health.",
+      "Si prefieres evitar aplicaciones móviles por completo y ver todos los segmentos en el propio mando de la báscula, la Tanita BC-545N sigue siendo la alternativa clásica. Y si solo necesitas una báscula rápida de 3 segundos sin manillar porque te da pereza sujetar cables cada mañana, una báscula inteligente Wi-Fi de 4 electrodos te resultará más práctica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La app Renpho Health es gratuita o requiere suscripción?",
+      "answer": "La aplicación Renpho Health es completamente gratuita para iOS y Android, permite crear perfiles ilimitados y genera los informes segmentados y gráficas sin pagar ninguna cuota mensual."
+    },
+    {
+      "question": "¿Puedo usar la Renpho MorphoScan solo para pesarme sin sacar el manillar?",
+      "answer": "Sí. Si te subes rápidamente sin levantar el manillar de 8 electrodos, la báscula registra tu peso corporal con división de 50 gramos en pocos segundos, aunque para la lectura segmentada completa debes sujetar el mango."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Renpho MorphoScan y una Renpho Elis 1 normal?",
+      "answer": "La Renpho Elis 1 tiene 4 electrodos solo en los pies y estima el tren superior por fórmula. La MorphoScan añade un manillar con otros 4 electrodos y doble frecuencia (20/100 kHz) para medir brazos, piernas y tronco por separado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

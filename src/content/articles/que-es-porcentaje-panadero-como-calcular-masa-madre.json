@@ -1,0 +1,197 @@
+{
+  "id": 45,
+  "slug": "que-es-porcentaje-panadero-como-calcular-masa-madre",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Porcentaje Panadero Explicado: Cómo Escalar Recetas en Balanza",
+  "metaDescription": "Aprende a usar la harina como base 100% para escalar cualquier receta de pan artesanal o masa madre de 1 hogaza a 20 con exactitud absoluta.",
+  "primaryKeyword": "que es el porcentaje panadero y como calcularlo",
+  "secondaryKeywords": [
+    "que es el porcentaje panadero y como calcularlo",
+    "que es el porcentaje panadero y como calcularlo guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Panadería y Masa Madre",
+    "maxCapacity": "5 – 8 kg",
+    "division": "1 g (0,1 g levadura)",
+    "calibrationOrLegal": "Fórmulas en base 100% harina"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1170,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje panadero es un sistema de cálculo profesional que asigna siempre el 100 % al peso total de la harina de una receta y expresa el resto de ingredientes (agua, sal, masa madre o levadura) como un porcentaje respecto a esa harina. Por ejemplo, en un pan con 500 g de harina y 350 g de agua, la hidratación es del 70 % (350 / 500 × 100), permitiendo escalar cualquier masa de una hogaza a veinte sin errores.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Favorita de Panaderos",
+      "bestFor": "Aplicar porcentajes panaderos directamente en pantalla y amasar lotes grandes",
+      "capacityMax": "8 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "17,5 × 17,5 cm",
+      "powerOrConnectivity": "3× AA o adaptador AC",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Modo exclusivo de porcentaje panadero integrado",
+        "Capacidad hasta 8 kg con resolución de 1 gramo",
+        "Apagado automático desactivable durante fermentaciones",
+        "Protector plástico transparente contra harina y agua"
+      ],
+      "pros": [
+        "Permite fijar el peso de tu harina como 100 % y ver el resto en % directamente",
+        "Soporta boles grandes y masas múltiples sin llegar al límite de 5 kg"
+      ],
+      "cons": [
+        "No mide décimas de gramo para levadura seca instantánea"
+      ],
+      "analysis": "La MyWeigh KD-8000 es la única balanza doméstica popular que incorpora un modo nativo de porcentaje panadero: pesas tu harina, pulsas el botón de porcentaje y al ir añadiendo agua o masa madre la pantalla te muestra tanto los gramos como el porcentaje exacto respecto a la harina.",
+      "queryES": "MyWeigh KD-8000 bascula cocina",
+      "queryUS": "MyWeigh KD-8000 kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-logica-del-100-por-ciento-harina",
+      "heading": "Por qué los panaderos no suman el total al 100 %",
+      "level": 2,
+      "paragraphs": [
+        "En estadística convencional, los porcentajes de una mezcla suman exactamente 100 %. Sin embargo, en panadería esto sería poco práctico: si decidieras subir un poco el agua de la masa, cambiarían los porcentajes de la harina, la sal y la levadura a la vez.",
+        "El porcentaje panadero resuelve ese problema fijando la harina total como el 100 % inamovible. Así, si una receta indica 75 % de hidratación, 2 % de sal y 20 % de masa madre, la suma total da 197 %, pero sabes al instante qué tipo de pan vas a obtener: una masa abierta y húmeda con un nivel estándar de sal y fermentación."
+      ]
+    },
+    {
+      "id": "formula-paso-a-paso-con-ejemplo",
+      "heading": "Cómo calcular el porcentaje panadero paso a paso sobre tu balanza",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula matemática es directa: (Peso del ingrediente ÷ Peso total de harina) × 100. Si combinas varias harinas (por ejemplo, 400 g de harina panadera blanca y 100 g de centeno integral), tu 100 % es la suma de ambas, es decir, 500 g."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico: receta base de hogaza rústica de masa madre escalada",
+        "headers": [
+          "Ingrediente",
+          "Porcentaje panadero",
+          "Para 500 g harina (1 hogaza)",
+          "Para 1.500 g harina (3 hogazas)"
+        ],
+        "rows": [
+          [
+            "Harina panadera (80 %)",
+            "80 %",
+            "400 g",
+            "1.200 g"
+          ],
+          [
+            "Harina integral (20 %)",
+            "20 %",
+            "100 g",
+            "300 g"
+          ],
+          [
+            "Total Harina (Base)",
+            "100 %",
+            "500 g",
+            "1.500 g"
+          ],
+          [
+            "Agua (Hidratación)",
+            "72 %",
+            "360 g",
+            "1.080 g"
+          ],
+          [
+            "Masa madre activa (100 % hidr.)",
+            "20 %",
+            "100 g",
+            "300 g"
+          ],
+          [
+            "Sal marina fina",
+            "2 %",
+            "10 g",
+            "30 g"
+          ],
+          [
+            "Peso total de masa cruda",
+            "194 %",
+            "970 g",
+            "2.910 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hidratacion-real-con-masa-madre",
+      "heading": "Hidratación aparente frente a hidratación real con masa madre",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante al trabajar con masa madre es que este fermento contiene su propia harina y agua. Si tu masa madre está alimentada al 100 % de hidratación (partes iguales en peso de harina y agua), 100 g de masa madre aportan en realidad 50 g de harina y 50 g de agua a la receta final.",
+        "En el ejemplo anterior de 500 g de harina y 360 g de agua más 100 g de masa madre al 100 %, la harina total real es 550 g y el agua total real es 410 g. Por tanto, la hidratación real sube del 72 % al 74,5 %. Tenerlo en cuenta es clave cuando usas fermentos muy líquidos o muy sólidos (como una masa madre dura al 50 %)."
+      ]
+    },
+    {
+      "id": "como-escalar-por-peso-final-de-hogaza",
+      "heading": "Cómo calcular cuánta harina pesar si quieres dos panes exactos de 850 g",
+      "level": 2,
+      "paragraphs": [
+        "Muchas veces el reto es inverso: sabes que quieres hornear dos hogazas de 850 g de masa cruda cada una (1.700 g en total), pero no sabes cuánta harina poner en el bol. Con el porcentaje panadero se resuelve con una sola división.",
+        "Suma todos los porcentajes de tu fórmula (en nuestro ejemplo: 100 % harina + 72 % agua + 20 % masa madre + 2 % sal = 194 %, es decir, 1,94). Divide el peso total deseado (1.700 g) entre 1,94 y obtendrás 876 g de harina base. A partir de esos 876 g calculas el 72 % de agua (631 g), el 20 % de masa madre (175 g) y el 2 % de sal (17,5 g)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Mantén siempre la sal entre el 1,8 % y el 2,2 % respecto al peso de la harina. Por debajo del 1,5 % el pan queda soso y la red de gluten pierde fuerza; por encima del 2,5 % frena en exceso la fermentación."
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-balanza",
+      "heading": "Errores frecuentes al pesar ingredientes de panadería",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común en principiantes es medir la sal o la levadura seca en una balanza de 5 kg con resolución de 1 g echándolas directamente sobre una masa grande ya pesada. Si la celda de carga está soportando 2,5 kg de masa y harina, añadir 1,5 g de levadura seca puede pasar inadvertido por el umbral mínimo de sensibilidad.",
+        "Pesa siempre la sal y la levadura en un cuenco pequeño aparte antes de incorporarlas, o utiliza una balanza de doble plataforma (como la KitchenAid KQ909) o una mini balanza de 0,1 g para los fermentos."
+      ],
+      "bullets": [
+        "No añadas levadura seca directo sobre 2 kg de masa; pésala en un vasito aparte.",
+        "Desactiva o vigila el autoapagado de la balanza si haces autólisis entre medias.",
+        "Anota siempre los porcentajes reales en tu libreta para ajustar la hidratación según la fuerza de tu harina."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir para trabajar con porcentaje panadero",
+    "paragraphs": [
+      "Si horneas una o dos hogazas semanales, cualquier balanza de 5 kg con resolución de 1 g combinada con una báscula pequeña de 0,1 g (o un modelo dual) te dará control total. Si preparas masas grandes de pizza o varias hogazas a la vez, prioriza una capacidad de 8 a 10 kg y función de apagado automático desactivable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El porcentaje panadero sirve también para masas de pizza o brioche?",
+      "answer": "Sí, se aplica a cualquier masa fermentada. En pizza napolitana suele usarse 60–65 % de hidratación, 2,5–3 % de sal y 0,1–0,3 % de levadura; en brioche, la mantequilla (40–60 %) y los huevos (50 %) también se expresan como porcentaje respecto al 100 % de harina."
+    },
+    {
+      "question": "¿Qué porcentaje de levadura seca equivale a la levadura fresca?",
+      "answer": "Como regla estándar, utiliza un tercio del peso en levadura seca instantánea respecto a la fresca. Si una fórmula pide un 1,5 % de levadura fresca (7,5 g para 500 g de harina), usa un 0,5 % de levadura seca (2,5 g)."
+    },
+    {
+      "question": "¿Por qué cambia la hidratación que soporta una harina u otra?",
+      "answer": "Depende del contenido proteico (fuerza) y del grado de extracción (integral vs blanca). Una harina panadera fuerte o integral absorbe fácilmente un 75–80 % de agua, mientras que una harina floja de repostería se satura por encima del 60–65 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

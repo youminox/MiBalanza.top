@@ -1,0 +1,169 @@
+{
+  "id": 284,
+  "slug": "recomposicion-corporal-mismo-peso-menos-cintura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Recomposición Corporal: Por Qué la Báscula No Baja Pero Pierdes Talla",
+  "metaDescription": "Densidad del tejido muscular frente al tejido adiposo y cómo usar tu báscula de bioimpedancia junto a la cinta métrica para medir cambios reales.",
+  "primaryKeyword": "recomposicion corporal mismo peso en bascula pero menos talla",
+  "secondaryKeywords": [
+    "recomposicion corporal mismo peso en bascula pero menos talla",
+    "recomposicion corporal mismo peso en bascula pero menos talla guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Composición Corporal",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Densidad tisular y seguimiento BIA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si llevas semanas entrenando fuerza y comiendo proteína suficiente pero tu báscula marca el mismo peso aunque te notas el pantalón más suelto, estás viviendo una recomposición corporal: pierdes grasa mientras ganas masa muscular simultáneamente. Como el tejido muscular es aproximadamente un 15–18 % más denso que el tejido adiposo, 1 kg de músculo ocupa menos volumen que 1 kg de grasa, reduciendo centímetros de cintura sin mover el peso total.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Seguimiento BIA Doble Frecuencia",
+      "bestFor": "Visualizar tendencias de descenso de grasa corporal y subida muscular cuando el peso total permanece estable",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "Estimación de grasa corporal, músculo y agua en la app",
+        "Registro histórico para ver evolución a 3–6 meses"
+      ],
+      "pros": [
+        "Ayuda a confirmar que la tendencia de grasa baja aunque el peso se estanque",
+        "Muy económica y fácil de usar"
+      ],
+      "cons": [
+        "Siempre conviene combinarla con cinta métrica en cintura"
+      ],
+      "analysis": "Una báscula solo peso te desmotivará durante una recomposición corporal porque la aguja apenas se moverá durante semanas. Una báscula BIA de doble frecuencia como la Xiaomi S400 ayuda a observar la caída gradual del porcentaje de grasa y el aumento de masa magra a lo largo del tiempo.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "densidad-musculo-vs-grasa-fisica",
+      "heading": "Densidad real del músculo frente a la grasa: por qué ocupan distinto volumen",
+      "level": 2,
+      "paragraphs": [
+        "Un mito popular asegura que 'el músculo pesa más que la grasa'. Un kilo de músculo pesa exactamente igual que un kilo de grasa: mil gramos. La diferencia física está en la densidad.",
+        "El tejido adiposo humano tiene una densidad aproximada de 0.90 g/cm³, mientras que el tejido muscular esquelético ronda los 1.06 g/cm³. Eso significa que, a igualdad de peso, el músculo ocupa alrededor de un 15 % a 18 % menos de volumen espacial que la grasa. Si pierdes 3 kg de grasa abdominal y ganas 3 kg de músculo en espalda, glúteos y piernas, la báscula marcará exactamente el mismo número pero habrás perdido una o dos tallas de pantalón."
+      ],
+      "table": {
+        "caption": "Comparativa física entre tejido muscular y tejido adiposo (por cada 1 kg)",
+        "headers": [
+          "Propiedad Física",
+          "Tejido Muscular Esquelético",
+          "Tejido Adiposo (Grasa)"
+        ],
+        "rows": [
+          [
+            "Densidad aproximada",
+            "~1.06 g/cm³",
+            "~0.90 g/cm³"
+          ],
+          [
+            "Volumen por cada 1 kg",
+            "~0.94 litros",
+            "~1.11 litros"
+          ],
+          [
+            "Contenido de agua",
+            "~75 % (muy conductor)",
+            "~10–15 % (aislante)"
+          ],
+          [
+            "Gasto calórico en reposo",
+            "Alto (tejido metabólico activo)",
+            "Bajo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "quien-puede-lograr-recomposicion-corporal",
+      "heading": "En qué casos ocurre la recomposición corporal con más facilidad",
+      "level": 2,
+      "paragraphs": [
+        "Ganar músculo y perder grasa a la vez ocurre con mayor intensidad en tres perfiles concretos: personas que empiezan a entrenar fuerza por primera vez (ganancias de principiante), personas que retoman el gimnasio tras un parón largo (memoria muscular) y personas con sobrepeso que combinan un déficit calórico moderado con alta ingesta de proteína.",
+        "En atletas muy avanzados con poca grasa corporal, este fenómeno es mucho más lento, por lo que suelen alternar etapas separadas de volumen y definición."
+      ],
+      "callout": {
+        "label": "No Sabotees tu Progreso",
+        "text": "Muchos principiantes abandonan el entrenamiento al ver que tras un mes de pesas la báscula no baja o sube 500 gramos por retención de glucógeno muscular. Si tu cintura baja y levantas más peso en el gimnasio, el plan está funcionando."
+      }
+    },
+    {
+      "id": "como-medir-recomposicion-con-cinta-y-bia",
+      "heading": "Cómo combinar báscula de bioimpedancia y cinta métrica cada 15 días",
+      "level": 2,
+      "paragraphs": [
+        "Dado que el peso total es ciego a la recomposición, necesitas dos herramientas complementarias: una cinta métrica textil flexible y una báscula de bioimpedancia (BIA) usada siempre en ayunas.",
+        "Mídete el perímetro de la cintura (a la altura del ombligo, sin meter tripa y tras exhalar suavemente) cada 15 días por la mañana. Si tu peso en la báscula se mantiene en 74 kg pero tu cintura ha bajado de 88 cm a 84 cm en dos meses, has perdido varios kilos de grasa visceral/subcutánea y los has sustituido por tejido muscular."
+      ],
+      "bullets": [
+        "Toma también medidas de cadera, muslo y brazo si buscas hipertrofia específica.",
+        "Haz fotos mensuales con la misma iluminación y postura como referencia visual objetiva.",
+        "Evalúa la tendencia de grasa corporal BIA a 4–8 semanas, no día a día."
+      ]
+    },
+    {
+      "id": "papel-del-glucogeno-al-empezar-gimnasio",
+      "heading": "Por qué la báscula puede subir 1 kg las dos primeras semanas de pesas",
+      "level": 2,
+      "paragraphs": [
+        "Al iniciar un programa de entrenamiento de fuerza, tus músculos aumentan sus reservas de glucógeno para tener energía disponible y sufren microrroturas benignas de adaptación. Cada gramo de glucógeno almacena unos 3 gramos de agua dentro del músculo.",
+        "Ese aumento inicial de 0.8 a 1.5 kg en la báscula durante las primeras dos semanas es agua intracelular saludable dentro del músculo, no grasa corporal. Pasado ese mes de adaptación, las medidas empezarán a reflejar la recomposición real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué esperar de una báscula inteligente durante una recomposición",
+    "paragraphs": [
+      "En una recomposición corporal, tu báscula inteligente (como la Xiaomi S400 o la Renpho Elis 1) sirve para confirmar la dirección a medio plazo: ver cómo la línea de grasa corporal desciende suavemente a lo largo de 6 a 12 semanas mientras la línea muscular sube o se sostiene.",
+      "No te frustres si un día concreto la app marca un repunte por hidratación; cruza siempre el dato con tu cinta métrica quincenal y tu progreso en marcas de fuerza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es verdad que el músculo pesa más que la grasa?",
+      "answer": "Un kilo de músculo pesa lo mismo que un kilo de grasa, pero el músculo es aproximadamente un 15–18 % más denso, por lo que ocupa menos volumen y te hace perder centímetros de talla aunque el peso en la báscula no baje."
+    },
+    {
+      "question": "¿Cuánto tarda en notarse una recomposición corporal en la báscula BIA?",
+      "answer": "Las primeras diferencias visuales y de cintura suelen notarse a partir de las 4 a 8 semanas de entrenamiento constante de fuerza con suficiente proteína, mientras que en la gráfica de bioimpedancia la tendencia clara se aprecia mejor a los 2 o 3 meses."
+    },
+    {
+      "question": "¿Por qué subo de peso cuando empiezo a ir al gimnasio si como menos?",
+      "answer": "Al empezar a entrenar, el músculo retiene más glucógeno y agua intracelular para reparar las fibras y almacenar energía, lo que puede sumar 1 kg temporal en la báscula durante las primeras semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 170,
+  "slug": "como-funciona-funcion-hold-antimovimiento-basculas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Función Hold (Antimovimiento): Cómo Congela el Peso Exacto",
+  "metaDescription": "Algoritmo de promedio dinámico que usan Beurer, Seca y plataformas veterinarias para capturar una lectura estable cuando el bebé o la mascota no se está quieto.",
+  "primaryKeyword": "que es la funcion hold en basculas de bebes y mascotas",
+  "secondaryKeywords": [
+    "que es la funcion hold en basculas de bebes y mascotas",
+    "que es la funcion hold en basculas de bebes y mascotas guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80"
+  ],
+  "scaleSpecBadge": {
+    "category": "Pesaje Dinámico Pediátrico y Veterinario",
+    "maxCapacity": "20 kg – 200 kg",
+    "division": "5 g – 50 g",
+    "calibrationOrLegal": "Algoritmo Hold / Auto-Hold"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 914,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función Hold (o Auto-Hold antimovimiento) en básculas de bebés, clínicas y veterinarias toma decenas de lecturas rápidas por segundo mediante sus células de carga y calcula un promedio dinámico estadístico cuando el sujeto se mueve. Al detectar una ventana de estabilidad relativa, congela y bloquea la cifra exacta en pantalla incluso después de bajar al bebé o al perro de la báscula.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 (Báscula para Bebés con Auto-Hold y Hold Manual)",
+      "badge": "Referencia Pediátrica Doméstica",
+      "bestFor": "Padres que necesitan pesar bebés inquietos o controlar tomas de lactancia",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm (bandeja cóncava)",
+      "powerOrConnectivity": "2× AA · Pantalla LCD grande",
+      "priceRange": "42–58 €/$",
+      "keySpecs": [
+        "Doble función Hold: automática (Auto-Hold) y manual",
+        "Resolución fina de 5 g hasta 20 kg",
+        "Superficie anatómica curvada fácil de limpiar",
+        "Función TARE para descontar mantas o pañales"
+      ],
+      "pros": [
+        "Captura el peso real en pocos segundos aunque el bebé patalee",
+        "Resolución de 5 g ideal para seguimiento semanal del pediatra"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth (registro manual)",
+        "Si el movimiento es muy brusco el Auto-Hold tarda más y conviene usar Hold manual"
+      ],
+      "analysis": "Pesar a un recién nacido que agita brazos y piernas en una báscula normal hace que los números bailen entre 4,10 kg y 4,45 kg sin detenerse nunca. La Beurer BY 80 incorpora un algoritmo de amortiguación electrónica que promedia esas oscilaciones y fija el dato en pantalla con un pitido, manteniéndolo visible tras levantar al bebé.",
+      "queryES": "Beurer BY 80 bascula bebes",
+      "queryUS": "Beurer BY 80 baby scale hold function"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-bascula-normal-falla-con-movimiento",
+      "heading": "Por qué una báscula doméstica normal falla cuando el bebé o perro se mueve",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un bebé patalea o un perro cambia el peso de una pata a otra sobre la plataforma, no solo cambia la distribución de la carga, sino que genera aceleraciones verticales hacia abajo y hacia arriba (segunda ley de Newton: F = m × a). Un golpe de talón hacia abajo puede sumar 300 o 500 gramos instantáneos a la lectura.",
+        "Una báscula estándar espera a que la señal eléctrica de la célula de carga permanezca completamente inmóvil durante 1,5 segundos antes de bloquear el número. Si el animal o el niño no deja de moverse, la pantalla oscila sin parar y nunca fija el peso."
+      ]
+    },
+    {
+      "id": "como-funciona-el-algoritmo-hold-dinamico",
+      "heading": "Qué hace por dentro el algoritmo de promedio dinámico (Hold)",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas médicas (como Seca), pediátricas (como Beurer BY 80) y plataformas veterinarias ejecutan un muestreo de alta frecuencia: leen las galgas extensiométricas entre 20 y 80 veces por segundo.",
+        "El microprocesador descarta los picos extremos causados por patadas o sacudidas, aplica un filtro paso bajo (media móvil ponderada) sobre las lecturas centrales durante 2 o 3 segundos y, cuando la desviación estándar cae dentro de una banda aceptable, congela la media resultante en el display."
+      ]
+    },
+    {
+      "id": "tipos-de-hold-auto-hold-manual-y-carga-grande",
+      "heading": "Auto-Hold, Hold manual y Hold para cajas grandes: no son lo mismo",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado verás la palabra 'Hold' aplicada a tres comportamientos distintos que conviene diferenciar antes de comprar:"
+      ],
+      "table": {
+        "caption": "Los tres tipos de función Hold en básculas y cuándo usar cada uno",
+        "headers": [
+          "Tipo de Hold",
+          "Cómo actúa",
+          "Equipos donde aparece"
+        ],
+        "rows": [
+          [
+            "Auto-Hold (Antimovimiento)",
+            "Promedia y bloquea automáticamente tras 2–4 s",
+            "Básculas de bebés (Beurer BY 80), médicas (Seca)"
+          ],
+          [
+            "Hold manual (botón HOLD)",
+            "El usuario pulsa HOLD en el instante más tranquilo",
+            "Plataformas veterinarias, básculas colgantes de equipaje"
+          ],
+          [
+            "Hold de lectura posterior (10 s)",
+            "Mantiene la cifra 10 s tras retirar un bulto ancho",
+            "Básculas de cocina XL (Soehnle Page Profi 300) y paquetería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-para-mejorar-la-precision-en-pesaje-dinamico",
+      "heading": "Cómo ayudar al algoritmo Hold para clavar el peso en 3 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el filtrado electrónico es muy eficaz, tiene límites físicos si el sujeto salta de la plataforma o se apoya con las manos en un mueble cercano.",
+        "Para obtener la máxima exactitud (dentro de ±5 g en bebés o ±50 g en perros grandes), sigue estas pautas:"
+      ],
+      "bullets": [
+        "Apoya la báscula sobre un suelo completamente duro y plano (nunca sobre alfombra ni colchoneta).",
+        "En bebés, coloca una muselina tibia sobre la bandeja y pulsa TARE antes de tumbar al bebé para que el frío del plástico no le haga patalear.",
+        "En perros, mantén una chuche a la altura de su nariz para que mire al frente quieto durante dos segundos sin apoyar las patas fuera de la plataforma."
+      ],
+      "callout": {
+        "label": "Consejo Pediátrico",
+        "text": "Si quieres controlar tomas de lactancia (pesar antes y después de mamar), usa siempre la función TARE con la misma ropa y pañal seco, y no cambies el pañal entre ambas pesadas."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-sujeto-no-para-de-moverse",
+      "heading": "Qué hacer si el perro o el bebé no para ni dos segundos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el Auto-Hold no logra cerrar la ventana de estabilidad porque el cachorro intenta bajarse o el bebé llora con fuerza, utiliza el método de pesaje por diferencia (tara en brazos) en una báscula de baño o plataforma veterinaria: súbete tú solo con el bebé o perro en brazos quieto y resta tu peso previo, o pulsa TARE con el adulto encima si la báscula admite tara en caliente."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿La función Hold resta precisión frente a una pesada completamente estática?",
+      "answer": "En condiciones normales la diferencia es mínima: en una buena báscula pediátrica de 5 g el error del promedio dinámico suele estar entre ±5 g y ±15 g, completamente válido para seguimiento médico y nutricional."
+    },
+    {
+      "question": "¿Cómo se desbloquea la pantalla después de que Hold congele el peso?",
+      "answer": "Depende del modelo: en la mayoría de básculas de bebés y veterinarias basta con volver a pulsar la tecla HOLD o retirar todo el peso del plato durante unos segundos para que la lectura se reinicie automáticamente a 0.00."
+    },
+    {
+      "question": "¿Tienen función Hold antimovimiento las básculas inteligentes de baño normales?",
+      "answer": "Algunas sí muestran un bloqueo rápido de peso tras estabilizar 1,5 segundos, pero no están optimizadas para movimientos bruscos como pataleos de bebé ni tienen resolución de 5 g (suelen dividir en 50 g o 100 g)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

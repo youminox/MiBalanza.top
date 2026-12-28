@@ -1,0 +1,227 @@
+{
+  "id": 119,
+  "slug": "myweigh-ultraship-75-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "MyWeigh Ultraship 75 (34 kg): Análisis para Envíos Postales",
+  "metaDescription": "Review a fondo de la MyWeigh Ultraship 75: visor separable con cable de 60 cm, doble rango de precisión (5 g / 10 g), soportes para sobres y tubos y garantía.",
+  "primaryKeyword": "myweigh ultraship 75 analisis",
+  "secondaryKeywords": [
+    "bascula paqueteria myweigh ultraship 75 opiniones",
+    "bascula postal visor desmontable",
+    "ultraship 55 vs 75"
+  ],
+  "amazonBrandsModels": [
+    "MyWeigh Ultraship 75",
+    "Dymo S100 USB",
+    "Accuteck ShipPro 110 lb"
+  ],
+  "scaleSpecBadge": {
+    "category": "Paquetería y Envíos",
+    "maxCapacity": "34 kg (75 lb)",
+    "division": "5 g (0–1 kg) / 10 g (1–34 kg)",
+    "calibrationOrLegal": "Uso interno / Control de envíos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "8 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La MyWeigh Ultraship 75 es una de las básculas postales más fiables para tiendas online y oficinas: soporta hasta 34 kg (75 lb) con doble rango de precisión (5 g hasta 1 kg y 10 g hasta 34 kg), integra un visor desmontable con cable de 60 cm para pesar cajas anchas sin tapar la pantalla, e incluye accesorios encajables para sobres acolchados y tubos postales.",
+  "comparisonTable": {
+    "caption": "MyWeigh Ultraship 75 frente a sus rivales de escritorio para envíos",
+    "headers": [
+      "Modelo",
+      "Capacidad máxima",
+      "División",
+      "Visor separado / USB",
+      "Accesorios y Garantía"
+    ],
+    "rows": [
+      [
+        "MyWeigh Ultraship 75",
+        "34 kg (75 lb)",
+        "5 g (≤1 kg) / 10 g",
+        "Visor extraíble (cable 60 cm) · Sin USB",
+        "Soporte sobres y tubos · Garantía 30 años (EE. UU.) / extendida"
+      ],
+      [
+        "Accuteck ShipPro 110 lb",
+        "50 kg (110 lb)",
+        "2 g (≤10 kg) / 5 g",
+        "Visor separado por cable + alimentación USB",
+        "Plataforma metálica compacta sin accesorios"
+      ],
+      [
+        "Dymo S100 USB",
+        "100 kg (220 lb)",
+        "100 g",
+        "Visor separado + USB datos a PC",
+        "Asa de transporte integrada · Poca resolución para cartas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh Ultraship 75",
+      "badge": "Protagonista · Referencia Clásica en E-commerce",
+      "bestFor": "Tiendas online (Shopify, WooCommerce, eBay, Amazon FBM), oficinas postales y despachos",
+      "capacityMax": "34 kg (75 lb)",
+      "precisionDivision": "5 g (0–1 kg) / 10 g (1–34 kg)",
+      "platformSize": "20 × 17,5 cm",
+      "powerOrConnectivity": "4× pilas C o adaptador AC (incluido según región)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Visor LCD retroiluminado desmontable con cable espiral de ~60 cm",
+        "Doble rango automático: 5 g para cartas/sobres y 10 g para paquetes",
+        "Incluye soporte vertical para sobres y cuna para tubos de envío",
+        "Función Hold (retención de lectura) y Tare"
+      ],
+      "pros": [
+        "Los accesorios para sobres y tubos evitan que los paquetes rueden o se caigan",
+        "Visor desmontable muy ergonómico que puedes colgar en la pared o dejar frente a ti",
+        "Durabilidad mecánica probada durante años en almacenes reales"
+      ],
+      "cons": [
+        "No tiene puerto USB para enviar el peso automáticamente al software de etiquetas",
+        "Utiliza pilas tipo C (menos comunes en casa que AA/AAA) si no usas el adaptador AC",
+        "Plataforma de plástico ABS (no acero inoxidable)"
+      ],
+      "analysis": "La MyWeigh Ultraship 75 lleva más de una década siendo la recomendación predilecta de vendedores independientes, y hay motivos claros para ello. Mientras muchas básculas baratas fallan al pesar tubos de pósteres o sobres grandes que se inclinan fuera del plato, la Ultraship incluye dos accesorios de plástico que encajan directamente sobre la plataforma: una ranura en V para tubos cilíndricos y un atril para mantener sobres en vertical. Su visor extraíble unido por cable de 60 cm permite colocar cajas de 50 × 50 cm sobre la base sin perder de vista los números, y la función Hold congela el peso en pantalla unos segundos tras retirar el bulto si este aun así tapara el visor.",
+      "queryES": "MyWeigh Ultraship 75 bascula postal",
+      "queryUS": "MyWeigh Ultraship 75 digital shipping scale"
+    },
+    {
+      "name": "Accuteck ShipPro 110 lb (W-8580)",
+      "badge": "Alternativa Mayor Capacidad / Menor Precio",
+      "bestFor": "Quienes envían cajas de hasta 35–40 kg y quieren alimentación por cable USB",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "2 g (≤10 kg) / 5 g (>10 kg)",
+      "platformSize": "20 × 20 cm",
+      "powerOrConnectivity": "USB (solo energía) + adaptador AC + 3× AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Soporta hasta 50 kg con división de 5 g",
+        "Cable de alimentación USB incluido",
+        "Plataforma metálica"
+      ],
+      "pros": [
+        "Cuesta casi la mitad y tiene mayor capacidad máxima (50 kg)",
+        "Usa pilas AAA fáciles de encontrar o cualquier cargador USB"
+      ],
+      "cons": [
+        "Sin accesorios para sobres o tubos",
+        "Control de calidad más irregular que MyWeigh"
+      ],
+      "analysis": "Si tus paquetes superan habitualmente los 25–30 kg (donde la Ultraship 75 se queda cerca de su límite de 34 kg respetando el margen del 30 %), la Accuteck ShipPro sube el tope a 50 kg por menos dinero, aunque con menos accesorios ergonómicos.",
+      "queryES": "Accuteck ShipPro 110 lb bascula",
+      "queryUS": "Accuteck ShipPro 110lb shipping scale"
+    },
+    {
+      "name": "Dymo S100 Digital USB",
+      "badge": "Alternativa con Conexión USB a PC",
+      "bestFor": "Oficinas que integran el peso directo al ordenador y manejan cajas pesadas",
+      "capacityMax": "100 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "USB (datos y energía) o 3× AAA",
+      "priceRange": "85–115 €/$",
+      "keySpecs": [
+        "Transmisión de datos vía USB a software de paquetería",
+        "Plataforma amplia de 30 × 30 cm con asa",
+        "Visor extraíble"
+      ],
+      "pros": [
+        "Integración real por USB con software de etiquetas",
+        "Capacidad sobrada para cajas de hasta 70–80 kg"
+      ],
+      "cons": [
+        "División gruesa de 100 g: inútil para cartas o paquetes ligeros ajustados",
+        "Precio más elevado"
+      ],
+      "analysis": "La Dymo S100 está pensada para almacenes con cajas grandes (de 10 a 70 kg) que necesitan volcar el peso al PC por USB. Sin embargo, su escalón de 100 g la hace imprecisa para envíos ligeros de menos de 2 kg, terreno donde la MyWeigh Ultraship 75 es muy superior.",
+      "queryES": "Dymo S100 bascula digital USB",
+      "queryUS": "Dymo S100 digital USB shipping scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "visor-desmontable-y-accesorios-unicos",
+      "heading": "Visor separable, soportes para sobres y cuna para tubos",
+      "level": 2,
+      "paragraphs": [
+        "El diseño de la MyWeigh Ultraship 75 está resuelto por gente que realmente ha empaquetado pedidos. Su característica estrella es el frontal desmontable: la pantalla LCD retroiluminada se extrae de la base y queda unida mediante un cable espiral de unos 60 cm. Puedes dejar la báscula en una esquina de la mesa y fijar el visor en la pared o delante de tu teclado.",
+        "Además, incluye dos piezas acoplables que marcan la diferencia frente a cualquier báscula plana: un soporte de plástico acanalado para apoyar sobres acolchados de pie sin que toquen la mesa, y un soporte en forma de V para que los tubos de cartón (pósteres, planos, vinilos) no rueden fuera del platillo."
+      ],
+      "bullets": [
+        "Tecla HOLD: bloquea el peso en pantalla al pulsarla, ideal si una caja gigante tapa la zona de lectura.",
+        "Tecla TARE: descuenta al instante el peso de una bandeja o caja auxiliar.",
+        "Cuatro unidades de medida: kilogramos, gramos, libras y libras:onzas (lb:oz)."
+      ]
+    },
+    {
+      "id": "doble-rango-precision-y-ultraship-55-vs-75",
+      "heading": "Doble rango de precisión (5 g / 10 g) y Ultraship 55 vs. 75",
+      "level": 2,
+      "paragraphs": [
+        "La Ultraship 75 emplea una celda de carga con lectura multirrango automática: desde 0 hasta 1 kg mide en incrementos de 5 g (0,1 oz), y desde 1 kg hasta los 34 kg cambia automáticamente a incrementos de 10 g (0,2 oz). Para tarifas de Correos, DHL, UPS o FedEx, donde los tramos suelen saltar cada 100 g, 500 g o 1 kg, esta resolución es más que suficiente.",
+        "Una duda habitual es elegir entre la Ultraship 55 (25 kg) y la Ultraship 75 (34 kg). Ambas comparten tamaño y accesorios, pero la Ultraship 55 ofrece 2 g de división hasta 1 kg. Si tus paquetes rara vez pasan de 15–18 kg, la 55 te da un punto extra de finura en sobres ligeros; si envías cajas de 20–25 kg, la Ultraship 75 te garantiza el margen de seguridad del 30 % para no fatigar la celda."
+      ],
+      "callout": {
+        "label": "Nota sobre Unidades",
+        "text": "En envíos internacionales recuerda revisar siempre si tienes la pantalla en kg/g o en lb:oz antes de comprar la etiqueta, ya que un error de unidad altera por completo la tarifa del transportista."
+      }
+    },
+    {
+      "id": "alimentacion-y-ausencia-de-usb",
+      "heading": "Alimentación por red o pilas C y ausencia de puerto USB",
+      "level": 2,
+      "paragraphs": [
+        "La Ultraship 75 funciona con adaptador de corriente AC (incluido en la mayoría de kits europeos y estadounidenses, aunque conviene confirmarlo en la ficha de Amazon) o mediante 4 pilas alcalinas tipo C. Las pilas C aportan una autonomía larguísima, aunque son más caras y menos habituales que las AA si te quedas sin energía un domingo.",
+        "Su principal carencia en entornos de alto volumen es no disponer de conexión USB para transmitir el peso automáticamente a programas de facturación o plataformas como ShipStation. En la Ultraship 75 lees el número en pantalla y lo tecleas manualmente."
+      ]
+    },
+    {
+      "id": "calibracion-y-durabilidad-a-largo-plazo",
+      "heading": "Calibración de usuario y durabilidad real en almacén",
+      "level": 2,
+      "paragraphs": [
+        "MyWeigh respalda la serie Ultraship con una garantía de fabricante muy superior a la media del sector (30 años en EE. UU. y garantía extendida en distribuidores oficiales), reflejo de una electrónica sencilla y robusta. Si tras años de uso o un traslado notas una ligera desviación, dispone de modo de calibración accesible manteniendo pulsada la tecla correspondiente al encenderla (requiere pesa de 20 lb / 10 kg según versión)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar la MyWeigh Ultraship 75 frente a una plataforma de suelo",
+    "paragraphs": [
+      "La MyWeigh Ultraship 75 es la báscula ideal para el escritorio de envíos de un e-commerce pequeño o mediano que despacha entre 5 y 100 paquetes diarios de hasta 25 kg reales (manteniendo así su margen de protección hasta los 34 kg máximos). Sus accesorios para sobres y tubos te ahorran frustraciones diarias.",
+      "Si en tu almacén mueves cajas pesadas de 30 a 100 kg o palés, no fuerces la Ultraship 75: salta directamente a una plataforma de suelo de acero de 150 kg o 300 kg como la Steinberg Systems SBS-PF-300."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre la MyWeigh Ultraship 55 y la Ultraship 75?",
+      "answer": "La capacidad máxima y la división en el tramo bajo. La Ultraship 55 soporta hasta 25 kg (55 lb) con precisión de 2 g hasta 1 kg y 5 g hasta 25 kg. La Ultraship 75 sube el límite a 34 kg (75 lb) con división de 5 g hasta 1 kg y 10 g hasta 34 kg."
+    },
+    {
+      "question": "¿Se puede conectar la MyWeigh Ultraship 75 al ordenador por USB?",
+      "answer": "No. La Ultraship 75 no tiene puerto USB de datos ni Bluetooth. Si necesitas que el peso entre automáticamente en tu software de etiquetas de envío, debes optar por modelos con USB como la Dymo S100 o la Dymo M25."
+    },
+    {
+      "question": "¿Pesa bien sobres muy ligeros de 20 o 30 gramos?",
+      "answer": "Sí, tiene un peso mínimo de lectura en torno a 10–15 gramos y división de 5 g en el primer kilogramo. Para cartas certificadas muy ajustadas al gramo (ej. 19 g vs. 21 g), conviene complementarla con una pequeña balanza de cocina de 0,1 g o 1 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

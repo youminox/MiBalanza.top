@@ -1,0 +1,206 @@
+{
+  "id": 132,
+  "slug": "pesar-cafe-grano-vs-molido-moka-prensa-aeropress",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Gramos de Café para Moka Italiana, Prensa Francesa y AeroPress",
+  "metaDescription": "Dosis exactas en gramos para métodos caseros sin máquina de espresso y por qué pesar el grano entero antes de moler garantiza consistencia diaria.",
+  "primaryKeyword": "cuantos gramos de cafe por taza moka prensa francesa aeropress",
+  "secondaryKeywords": [
+    "cuantos gramos de cafe por taza moka prensa francesa aeropress",
+    "cuantos gramos de cafe por taza moka prensa francesa aeropress guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Hario V60 Drip Scale VSTN-2000B"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Café y Barista",
+    "maxCapacity": "2,000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Calibración con pesa M1 de 100 g / 500 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1207,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr una extracción equilibrada sin máquina de espresso, usa entre 15 y 18 gramos de café por cada 250 ml de agua en AeroPress o Prensa Francesa (ratio 1:15 a 1:16), y entre 15 y 22 gramos en una cafetera Moka de 3 tazas según la capacidad exacta de su embudo. Pesar el grano entero con una balanza de 0.1 g antes de moler evita desperdicios y elimina las variaciones de densidad entre tuestes.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Referencia en Precisión 0.1 g",
+      "bestFor": "Preparación diaria de AeroPress, Prensa Francesa y Moka con control de flujo",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "15.2 × 13.0 cm",
+      "powerOrConnectivity": "USB-C recargable · Batería 1,600 mAh",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución de 0.1 g desde 0.5 g hasta 2 kg",
+        "Medición de caudal en tiempo real (g/s)",
+        "Almohadilla de silicona térmica extraíble",
+        "Temporizador automático al detectar caída de agua"
+      ],
+      "pros": [
+        "Respuesta de célula de carga muy rápida al verter agua",
+        "Batería de larga duración sin depender de pilas AAA",
+        "Superficie mate resistente a salpicaduras"
+      ],
+      "cons": [
+        "Demasiado ancha para bandejas pequeñas de espresso",
+        "Botones táctiles sensibles si se mojan en exceso"
+      ],
+      "analysis": "Para métodos manuales como AeroPress o Prensa Francesa, la Timemore Black Mirror Basic 2 ofrece una estabilidad notable frente a básculas de cocina genéricas de 1 g. Su lectura de 0.1 g responde sin retardo al verter agua caliente, y la base de silicona aísla la célula de carga del calor de la jarra, evitando la deriva térmica durante infusiones de cuatro minutos.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pesar-en-gramos-y-no-con-cucharas",
+      "heading": "Por qué medir con cucharas arruina la consistencia de tu café",
+      "level": 2,
+      "paragraphs": [
+        "Medir el café por volumen con una cuchara dosificadora introduce errores de hasta un 35 % entre un paquete y otro. El motivo es puramente físico: los granos con tueste claro conservan mayor humedad y estructura celular compacta, por lo que pesan más por unidad de volumen que un tueste oscuro, mucho más poroso y expandido.",
+        "Una cucharada sopera colmada puede contener 7 gramos de un café africano de tueste ligero o apenas 4.8 gramos de un tueste italiano muy desarrollado. Cuando trasladas esa diferencia a una AeroPress o una Prensa Francesa, pasas de una bebida dulce y estructurada a una infusión aguada o sobreextraída sin haber cambiado aparentemente nada en tu rutina."
+      ],
+      "bullets": [
+        "El tueste claro es más denso: ocupa menos espacio en la cuchara para el mismo peso.",
+        "La molienda fina se compacta más rápido que la molienda gruesa de prensa.",
+        "Una balanza con división de 0.1 g mantiene el ratio agua/café idéntico cada mañana."
+      ],
+      "callout": {
+        "label": "Dato Metrológico",
+        "text": "Las balanzas de cocina convencionales de 1 g suelen tener un umbral mínimo de activación de 3 a 5 g y redondean hacia arriba o abajo, lo que provoca desviaciones de hasta 2 g en dosis individuales de 15 g."
+      }
+    },
+    {
+      "id": "tabla-gramos-ratios-moka-prensa-aeropress",
+      "heading": "Tabla de gramos de café y agua para Moka, Prensa Francesa y AeroPress",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del espresso, donde la presión de 9 bares exige ajustes al milímetro, los métodos de inmersión y percolación suave toleran ratios más amplios. Sin embargo, respetar una proporción base en gramos facilita corregir la acidez o el amargor en la siguiente preparación."
+      ],
+      "table": {
+        "caption": "Dosis recomendadas en gramos según método de preparación",
+        "headers": [
+          "Método",
+          "Ratio estándar",
+          "Café (gramos)",
+          "Agua (gramos / ml)",
+          "Molienda"
+        ],
+        "rows": [
+          [
+            "Moka Italiana (3 tazas)",
+            "1:8 a 1:10",
+            "15 – 18 g",
+            "130 – 150 g",
+            "Media-fina (sal fina)"
+          ],
+          [
+            "Moka Italiana (6 tazas)",
+            "1:8 a 1:10",
+            "28 – 32 g",
+            "250 – 300 g",
+            "Media-fina (sal fina)"
+          ],
+          [
+            "Prensa Francesa (1 taza)",
+            "1:15",
+            "16 g",
+            "240 g",
+            "Gruesa (sal marina)"
+          ],
+          [
+            "Prensa Francesa (500 ml)",
+            "1:15 a 1:16",
+            "32 g",
+            "500 g",
+            "Gruesa (sal marina)"
+          ],
+          [
+            "AeroPress Estándar",
+            "1:15",
+            "15 g",
+            "225 g",
+            "Media-fina"
+          ],
+          [
+            "AeroPress Concentrado",
+            "1:10",
+            "18 g",
+            "180 g",
+            "Fina-media"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "particularidades-pesar-cafetera-moka",
+      "heading": "Cómo dosificar una cafetera Moka italiana sin errores de llenado",
+      "level": 2,
+      "paragraphs": [
+        "La cafetera Moka es el único método de esta lista donde el embudo dicta el límite físico de la dosis. Nunca debes prensar el café ni dejarlo por debajo de la mitad del filtro, ya que el agua ascendente busca el camino de menor resistencia y canaliza la extracción si el lecho queda demasiado flojo.",
+        "Para obtener el peso exacto de tu Moka particular, coloca el embudo vacío sobre la balanza, pulsa Tara y llénalo al ras con café molido sin presionar. Anota ese peso (por ejemplo, 16.5 g en una Bialetti de 3 tazas) y pesa el agua caliente en el depósito inferior hasta justo debajo de la válvula de seguridad. A partir de ese día, solo tendrás que pesar esa cantidad exacta de grano entero antes de moler."
+      ],
+      "bullets": [
+        "Usa agua previamente calentada en el depósito inferior para reducir el sabor metálico o cocido.",
+        "Pesa el agua en la base sobre la balanza para controlar la proporción exacta frente al embudo."
+      ]
+    },
+    {
+      "id": "grano-entero-vs-molido-retencion-molino",
+      "heading": "Pesar el grano entero antes de moler frente a pesar el café ya molido",
+      "level": 2,
+      "paragraphs": [
+        "Quienes buscan consistencia diaria optan por la técnica conocida como monodosis (single dosing): pesar los gramos exactos de café en grano entero en un vaso dosificador, molerlo y utilizarlo de inmediato. Esto evita que quede café molido envejeciendo en la tolva o en el recipiente.",
+        "Conviene tener en cuenta la retención del molinillo. Un molino manual de muelas cónicas suele retener entre 0.1 y 0.3 gramos por estática; un molino eléctrico doméstico con conductos internos puede retener entre 0.5 y 1.5 gramos. Si acabas de limpiar el molino, añade 0.5 gramos extra en la primera molienda o pesa el recipiente colector tras moler para confirmar que recuperaste la dosis completa."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Añadir una microgota de agua al grano entero antes de moler (técnica RDT) reduce la electricidad estática y deja la retención prácticamente en cero, aunque conviene evitarlo en molinos con piezas internas de acero no inoxidable."
+      }
+    },
+    {
+      "id": "calibracion-proteccion-termica-balanza",
+      "heading": "Cuidados térmicos de la balanza al verter agua hirviendo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en la Prensa Francesa como en la AeroPress vas a apoyar un recipiente caliente sobre la plataforma de pesaje mientras viertes agua entre 90 °C y 96 °C. Las células de carga con galgas extensiométricas modifican ligeramente su resistencia eléctrica cuando sube la temperatura del aluminio interno.",
+        "Para evitar que la lectura baile 0.3 o 0.5 gramos durante la infusión, utiliza siempre la almohadilla de silicona incluida con tu balanza o coloca una pequeña base de corcho antes de tarar. Así mantendrás la precisión estable desde el primer gramo de café hasta el último mililitro de agua."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de café son una cucharada sopera?",
+      "answer": "Una cucharada sopera rasa equivale aproximadamente a 5 gramos de café molido, mientras que colmada oscila entre 7 y 8 gramos. Sin embargo, el peso real varía bastante según el nivel de tueste y el grosor de la molienda, por lo que una balanza de 0.1 g es mucho más fiable."
+    },
+    {
+      "question": "¿Se pesa el agua igual en gramos que en mililitros?",
+      "answer": "Sí, a temperatura ambiente 1 gramo de agua equivale prácticamente a 1 mililitro. Aunque la densidad del agua caliente a 93 °C baja ligeramente (aproximadamente 0.96 g/ml), en barismo se trabaja universalmente en gramos tanto para el café como para el agua para simplificar el cálculo de ratios."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina de 1 gramo para Prensa Francesa o AeroPress?",
+      "answer": "Puede servir para salir del paso en tandas grandes de Prensa Francesa de 500 ml o más, pero para dosis individuales de 15 g en AeroPress un error de 1 g representa casi un 7 % de variación. Una balanza de 0.1 g ofrece repetibilidad real taza tras taza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

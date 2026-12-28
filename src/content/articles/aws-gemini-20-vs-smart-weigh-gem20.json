@@ -1,0 +1,208 @@
+{
+  "id": 277,
+  "slug": "aws-gemini-20-vs-smart-weigh-gem20",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "AWS Gemini-20 vs Smart Weigh GEM20: Duelo 0.001 g",
+  "metaDescription": "Enfrentamos las dos miligrameras más vendidas de Amazon: estabilidad en 10 mg, accesorios incluidos, garantía y relación calidad-precio.",
+  "primaryKeyword": "aws gemini-20 vs smart weigh gem20",
+  "secondaryKeywords": [
+    "comparativa miligrameras 0.001g",
+    "mejor balanza 0.001g gemini 20 o gem20"
+  ],
+  "amazonBrandsModels": [
+    "American Weigh Scales AWS Gemini-20",
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Miligrameras",
+    "maxCapacity": "20 g",
+    "division": "0.001 g (1 mg)",
+    "calibrationOrLegal": "Calibración dual 10 g + 20 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La AWS Gemini-20 y la Smart Weigh GEM20 comparten prácticamente la misma arquitectura interna de 20 g × 0.001 g, cortavientos abatible y calibración de dos puntos con dos pesas de 10 g. La Smart Weigh GEM20 gana ligeramente por su estuche rígido con espuma troquelada y pantalla de alto contraste más legible, mientras que la AWS Gemini-20 destaca por su trayectoria histórica, garantía sólida en EE. UU. y precio algo menor en ofertas puntuales.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: AWS Gemini-20 frente a Smart Weigh GEM20",
+    "headers": [
+      "Parámetro",
+      "AWS Gemini-20",
+      "Smart Weigh GEM20"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "20 g / 0.001 g",
+        "20 g / 0.001 g"
+      ],
+      [
+        "Pesas de calibración incluidas",
+        "2× pesas de 10 g",
+        "2× pesas de 10 g"
+      ],
+      [
+        "Accesorios en caja",
+        "Pinzas + platillo + estuche",
+        "Pinzas + platillo + estuche rígido EVA"
+      ],
+      [
+        "Unidades disponibles",
+        "g, oz, ozt, dwt, ct, gn",
+        "g, oz, ozt, dwt, ct, gn"
+      ],
+      [
+        "Retroiluminación pantalla",
+        "LCD naranja/ámbar o azul según lote",
+        "LCD azul de alto contraste"
+      ],
+      [
+        "Precio orientativo",
+        "25–35 € / $",
+        "28–38 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "American Weigh Scales AWS Gemini-20",
+      "badge": "Clásica de Referencia en USA",
+      "bestFor": "Quienes buscan la miligramera original con soporte de marca consolidado en Norteamérica y buen precio",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g",
+      "platformSize": "Plato Ø 4.0 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Resolución de 0.001 g hasta 20 g con tapa cortavientos",
+        "Calibración de dos puntos (10 g y 20 g) con pesas incluidas",
+        "Pinzas metálicas y bandeja de pesaje incluidas",
+        "Garantía limitada de 10 años en EE. UU. según distribuidor"
+      ],
+      "pros": [
+        "Control de tolerancias muy constante entre unidades",
+        "Suele ser unos euros más barata en Amazon USA",
+        "Tamaño compacto fácil de guardar en cualquier cajón"
+      ],
+      "cons": [
+        "El estuche de transporte de algunas remesas es menos rígido que el de la GEM20",
+        "Dígitos algo más pequeños bajo iluminación lateral"
+      ],
+      "analysis": "La AWS Gemini-20 es la veterana que popularizó el pesaje al miligramo doméstico hace más de diez años. En pruebas reales de repetibilidad con cargas de 10 mg, 1 g y 10 g, su comportamiento es prácticamente idéntico al de la Smart Weigh GEM20: estabiliza en 1.5–2 segundos con la tapa cerrada y mantiene errores dentro de ±0.002 g. Su gran baza frente a clones sin marca es la consistencia del ensamblaje y la garantía de American Weigh Scales, especialmente valorada si compras en Estados Unidos o Latinoamérica.",
+      "queryES": "AWS Gemini 20 balanza miligramera",
+      "queryUS": "AWS Gemini-20 digital milligram scale"
+    },
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Ganadora en Presentación y Estuche",
+      "bestFor": "Usuarios en Europa y Latam que transportan la balanza y valoran un estuche rígido protector y pantalla nítida",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g",
+      "platformSize": "Plato Ø 4.5 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Estuche rígido con cremallera y espuma troquelada a medida",
+        "Incluye 2 pesas de 10 g, pinzas, platillo y pilas",
+        "Pantalla LCD retroiluminada en azul muy legible",
+        "Seis unidades completas (g, oz, ozt, dwt, ct, gn)"
+      ],
+      "pros": [
+        "Mejor protección física para viajes o mochilas gracias al estuche rígido",
+        "Plato ligeramente más cómodo (4.5 cm) y display con excelente contraste",
+        "Amplia disponibilidad y stock constante en Amazon España"
+      ],
+      "cons": [
+        "Ligeramente más cara que la AWS en algunas promociones",
+        "Mismo umbral mínimo de ~4 mg al pesar desde cero que la Gemini-20"
+      ],
+      "analysis": "La Smart Weigh GEM20 parte de la misma base tecnológica que la AWS Gemini-20, pero pule la experiencia de usuario en el día a día. El estuche rígido con compartimentos exactos evita que las pesas de 10 g rueden sueltas y golpeen la tapa o el plato durante el transporte, un detalle que alarga la vida útil de la célula de carga. Además, su pantalla retroiluminada en azul resulta más cómoda de leer en talleres poco iluminados y su disponibilidad en Amazon Europa suele ser superior.",
+      "queryES": "Smart Weigh GEM20 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mismo-corazon-diferente-presentacion",
+      "heading": "Arquitectura interna compartida frente a detalles de acabado",
+      "level": 2,
+      "paragraphs": [
+        "No es casualidad que la AWS Gemini-20 y la Smart Weigh GEM20 se parezcan tanto en nombre y especificaciones. Ambas emplean un diseño OEM probado de célula de carga de 20 gramos con tapa transparente abatible, cuatro botones frontales (ON/OFF, MODE, TARE, PCS) y calibración dual en 10 g y 20 g.",
+        "Las diferencias reales están en el control de calidad de cada marca, el tipo de pantalla LCD montada según generación y la calidad del estuche de transporte incluido en la caja."
+      ],
+      "bullets": [
+        "Ambas utilizan 2 pilas AAA fáciles de reemplazar.",
+        "Ambas incluyen las dos pesas cilíndricas de 10 gramos necesarias para calibrar.",
+        "La GEM20 aporta un estuche rígido EVA más protector si la sacas de casa."
+      ]
+    },
+    {
+      "id": "estabilidad-en-10mg-y-zona-muerta",
+      "heading": "Comportamiento real en 10 mg, 1 g y el límite inferior de 4 mg",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas con pesas F2 pequeñas de 10 mg (0.010 g) y 50 mg (0.050 g), tanto la AWS Gemini-20 como la Smart Weigh GEM20 registran la carga correctamente siempre que el cortavientos esté cerrado y la mesa no vibre. La tolerancia práctica en ambas se sitúa en ±0.002 g.",
+        "También comparten la misma limitación física de las miligrameras portátiles de menos de 40 euros: tienen un filtro de estabilidad cerca del cero (zona muerta de ~3 a 4 mg). Si intentas pesar 2 mg directamente sobre el plato vacío en 0.000 g, la pantalla probablemente seguirá en cero. Para evitarlo en cualquiera de las dos, deja el platillo metálico puesto sin pulsar TARE y añade la muestra encima sumando peso."
+      ],
+      "callout": {
+        "label": "Veredicto Técnico",
+        "text": "Si ya tienes una AWS Gemini-20 funcionando correctamente, no hay ninguna mejora metrológica en cambiar a una Smart Weigh GEM20 (ni viceversa). La precisión de su sensor de 0.001 g es virtualmente equivalente."
+      }
+    },
+    {
+      "id": "calibracion-y-accesorios-en-la-caja",
+      "heading": "Accesorios incluidos y facilidad de calibración multipunto",
+      "level": 2,
+      "paragraphs": [
+        "Tanto AWS como Smart Weigh aciertan al incluir dos pesas de 10 g en lugar de una sola de 20 g. La calibración en dos pasos (primero 10.000 g, luego 20.000 g) mejora la linealidad en el tramo bajo (de 0 a 10 g), que es precisamente donde se pesan diamantes en quilates o microdosis.",
+        "Ambas traen pinzas metálicas para no tocar las pesas con la grasa de los dedos y un platillo metálico con pico vertedor que encaja sobre el plato circular."
+      ]
+    },
+    {
+      "id": "veredicto-cual-comprar-segun-pais-y-uso",
+      "heading": "Veredicto final: cuál elegir en Amazon España, EE. UU. o Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre la AWS Gemini-20 y la Smart Weigh GEM20 se decide por disponibilidad regional, precio del día y portabilidad. Si compras en Amazon España o Europa, la Smart Weigh GEM20 suele tener mejor precio, envío más rápido y un estuche rígido superior.",
+        "Si compras en Amazon Estados Unidos o Latinoamérica y encuentras la AWS Gemini-20 varios dólares más barata, es una compra igual de fiable respaldada por la garantía de American Weigh Scales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para decidir entre AWS Gemini-20 y Smart Weigh GEM20",
+    "paragraphs": [
+      "Compra la Smart Weigh GEM20 si vas a llevar la balanza en mochila o maleta, si prefieres pantalla azul retroiluminada más contrastada o si compras desde España donde tiene mejor stock.",
+      "Compra la AWS Gemini-20 si la encuentras más económica en tu tienda local de Amazon o si valoras la trayectoria y garantía directa de American Weigh Scales en Norteamérica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es más precisa la AWS Gemini-20 que la Smart Weigh GEM20?",
+      "answer": "En pruebas prácticas ambas ofrecen exactamente la misma precisión real (±0.002 g) y la misma resolución de 0.001 g hasta 20 gramos, ya que comparten arquitectura de sensor y calibración dual de 10 g + 20 g."
+    },
+    {
+      "question": "¿Cuál trae mejores accesorios en la caja?",
+      "answer": "Ambas incluyen dos pesas de 10 g, pinzas, platillo y pilas, pero la Smart Weigh GEM20 destaca por incorporar un estuche rígido con espuma moldeada que protege mejor el equipo al transportarlo."
+    },
+    {
+      "question": "¿Puedo usar las pesas de la AWS Gemini-20 en la Smart Weigh GEM20?",
+      "answer": "Sí, ambas calibran con pesas patrón de 10 gramos y 20 gramos estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 5,
+  "slug": "withings-body-smart-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Withings Body Smart: Análisis, Wi-Fi y Precisión Clínica",
+  "metaDescription": "Review a fondo de la Withings Body Smart: sincronización Wi-Fi sin móvil, vidrio conductor ITO, tasa metabólica basal, modo embarazo y comparativa.",
+  "primaryKeyword": "withings body smart analisis",
+  "secondaryKeywords": [
+    "bascula withings body smart wifi",
+    "withings body smart opiniones",
+    "bascula wifi cristal ito"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart",
+    "Garmin Index S2",
+    "Eufy Smart Scale P3"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Wi-Fi Multifrecuencia ITO",
+    "maxCapacity": "200 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "BIA Multifrecuencia + Vidrio ITO"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1641,
+  "requiresImage": true,
+  "image": "/images/articles/withings-body-smart-analisis.webp",
+  "imageAlt": "Báscula inteligente Wi-Fi Withings Body Smart de cristal blanco sin marcos con recubrimiento conductor ITO",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Withings Body Smart es una de las básculas domésticas más refinadas y cómodas del mercado gracias a su sincronización automática por Wi-Fi, su cristal conductor ITO sin placas metálicas y su capacidad de hasta 200 kg con división de 50 gramos. Destaca por añadir índice de grasa visceral, tasa metabólica basal y modos específicos como Ojos Cerrados o Embarazo, aunque su precio ronda los 99 €/$ y algunas funciones de coaching requieren suscripción opcional.",
+  "comparisonTable": {
+    "caption": "Withings Body Smart frente a sus alternativas Wi-Fi de gama media-alta",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Superficie / Electrodos",
+      "División",
+      "Capacidad máx."
+    ],
+    "rows": [
+      [
+        "Withings Body Smart",
+        "Wi-Fi + Bluetooth",
+        "Cristal ITO completo (sin placas)",
+        "50 g",
+        "200 kg"
+      ],
+      [
+        "Garmin Index S2",
+        "Wi-Fi + Bluetooth + ANT+",
+        "Cristal con revestimiento ITO",
+        "100 g",
+        "181,4 kg"
+      ],
+      [
+        "Eufy Smart Scale P3",
+        "Wi-Fi + Bluetooth",
+        "Cristal con revestimiento ITO",
+        "50 g",
+        "200 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Smart",
+      "badge": "Modelo Analizado",
+      "bestFor": "Quienes buscan máxima comodidad Wi-Fi, estética premium y precisión estable de 50 g",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi 2,4 GHz + Bluetooth · 4× AAA",
+      "priceRange": "89–105 €/$",
+      "keySpecs": [
+        "Cristal templado con recubrimiento conductor ITO invisible",
+        "Tecnología BIA multifrecuencia (Precision Technology)",
+        "Pantalla LCD a color de alta resolución (2,8 pulgadas)",
+        "Modos Ojos Cerrados, Embarazo, Bebé, Atleta y Marcapasos"
+      ],
+      "pros": [
+        "Subes, te pesas y los datos aparecen en Apple Salud o la app sin tocar el móvil",
+        "Plataforma amplia (32,5 × 32,5 cm) y sensor de posición guiado en pantalla",
+        "Excelente consistencia gravimétrica de 50 g con soporte hasta 200 kg"
+      ],
+      "cons": [
+        "Precio notablemente superior a las básculas Bluetooth de 30 €/$",
+        "La app promociona Withings+ (suscripción), aunque las métricas clave son gratis"
+      ],
+      "analysis": "La Withings Body Smart representa el punto dulce dentro del catálogo de la marca francesa, situándose justo por debajo de la Body Comp (que añade salud vascular y electrodermal) y muy por encima de la básica Body. Lo primero que llama la atención al usarla es su superficie continua de 32,5 × 32,5 cm tratada con óxido de indio y estaño (ITO): toda la cara superior del vidrio es conductora, por lo que no necesitas encajar los talones sobre cuatro chapitas metálicas. Además, su pantalla a color indica con flechas hacia qué lado inclinarte si estás repartiendo mal el peso, un detalle metrológico brillante que mejora la repetibilidad de cada pesaje. Al terminar, el módulo Wi-Fi envía el registro a la nube en segundos y reconoce hasta ocho usuarios distintos de forma automática.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    },
+    {
+      "name": "Garmin Index S2",
+      "badge": "Alternativa Ecosistema Garmin",
+      "bestFor": "Runners, ciclistas y triatletas que ya centralizan su entrenamiento en Garmin Connect",
+      "capacityMax": "181,4 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 31 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth + ANT+ · 4× AAA",
+      "priceRange": "130–150 €/$",
+      "keySpecs": [
+        "Sincronización nativa directa con Garmin Connect",
+        "Pantalla TFT a color con gráfico de tendencia de 30 días",
+        "Previsión meteorológica diaria en la propia báscula",
+        "Hasta 16 perfiles de usuario"
+      ],
+      "pros": [
+        "Integración perfecta con relojes Forerunner, Fenix y Epix",
+        "Permite múltiples pesajes diarios sin ensuciar la gráfica de tendencia"
+      ],
+      "cons": [
+        "División de 100 g frente a los 50 g de la Withings",
+        "Más cara y con bioimpedancia menos consistente en deportistas muy definidos"
+      ],
+      "analysis": "Si vives dentro de Garmin Connect, la Index S2 te ahorra puentes de sincronización porque escribe el peso y la composición corporal directamente en tu perfil de atleta. Sin embargo, para el usuario general o quien busca precisión de 50 gramos, la Withings Body Smart es más económica y ofrece mejor calibración BIA.",
+      "queryES": "Garmin Index S2 bascula",
+      "queryUS": "Garmin Index S2 smart scale"
+    },
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Alternativa Mejor Calidad-Precio Wi-Fi",
+      "bestFor": "Usuarios que quieren Wi-Fi, pantalla TFT a color y recubrimiento ITO a menor coste",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "16 métricas corporales incluyendo frecuencia cardíaca",
+        "Pantalla TFT a color personalizable con avatares 3D",
+        "Recubrimiento ITO y división de 50 g hasta 200 kg",
+        "Compatible con Apple Health, Google Fit y Fitbit"
+      ],
+      "pros": [
+        "Mismas especificaciones físicas clave que Withings a un precio algo inferior",
+        "Sin suscripción de pago dentro de la app EufyLife"
+      ],
+      "cons": [
+        "Ecosistema de salud menos maduro y clínico que el de Withings",
+        "Interfaz de pantalla más recargada visualmente"
+      ],
+      "analysis": "La Eufy Smart Scale P3 planta cara directamente a la Body Smart con un hardware sorprendentemente similar: cristal ITO de 32,5 cm, 200 kg de capacidad, 50 g de división y Wi-Fi integrado. La diferencia radica en el software: Withings ofrece historiales médicos exportables en PDF y algoritmos validados clínicamente durante años, mientras que Eufy apuesta por una experiencia más visual y económica.",
+      "queryES": "Eufy Smart Scale P3",
+      "queryUS": "Eufy Smart Scale P3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cristal-ito-y-control-de-posicion",
+      "heading": "Cristal conductor ITO y tecnología de control de posición en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más invisibles al pesarse ocurre cuando el usuario inclina ligeramente el torso hacia delante para mirar los números o apoya más peso en un pie que en otro. Esa asimetría altera la lectura de las cuatro galgas extensiométricas y distorsiona el recorrido de la señal eléctrica de bioimpedancia.",
+        "La Withings Body Smart resuelve este problema combinando dos soluciones de ingeniería. En primer lugar, sustituye los electrodos metálicos discretos por un recubrimiento transparente de óxido de indio y estaño (ITO) sobre toda la superficie de 32,5 × 32,5 cm. En segundo lugar, su pantalla a color muestra flechas direccionales en tiempo real si detecta desplazamiento del centro de gravedad, garantizando que el pesaje se fije solo cuando estás centrado."
+      ],
+      "bullets": [
+        "Superficie amplia de 32,5 × 32,5 cm apta para cualquier talla de calzado.",
+        "Asistencia visual de equilibrio (Position Control) que reduce la variabilidad entre días.",
+        "Incluye pies específicos para alfombras en la caja, aunque sobre baldosa rígida siempre será más exacta."
+      ]
+    },
+    {
+      "id": "precision-multifrecuencia-y-tasa-metabolica",
+      "heading": "Precisión clínica: BIA multifrecuencia, grasa visceral y tasa metabólica basal",
+      "level": 2,
+      "paragraphs": [
+        "Bajo el cristal, la Body Smart estrena la plataforma Precision Technology de Withings, basada en bioimpedancia multifrecuencia. Al combinar frecuencias bajas y altas, separa mejor el agua intracelular de la extracelular y entrega cifras más estables de masa grasa, masa muscular y masa ósea frente a las básculas Bluetooth de 25 euros.",
+        "Además, añade dos métricas exclusivas respecto a la antigua Body+: el índice de grasa visceral (estimación de la grasa profunda que rodea los órganos abdominales) y la tasa metabólica basal (TMB), que calcula las calorías mínimas que consume tu organismo en reposo absoluto. También mide el pulso cardíaco de pie en cada pesaje."
+      ],
+      "table": {
+        "caption": "Resumen de métricas disponibles en Withings Body Smart sin suscripción",
+        "headers": [
+          "Métrica",
+          "Disponible gratis en Withings App",
+          "Utilidad práctica"
+        ],
+        "rows": [
+          [
+            "Peso corporal (división 50 g)",
+            "Sí",
+            "Control fino diario y tendencia suavizada"
+          ],
+          [
+            "Grasa corporal, músculo, agua y hueso",
+            "Sí",
+            "Seguimiento de recomposición corporal"
+          ],
+          [
+            "Grasa visceral y Tasa Metabólica Basal",
+            "Sí",
+            "Indicador cardiometabólico y ajuste calórico"
+          ],
+          [
+            "Frecuencia cardíaca en bipedestación",
+            "Sí",
+            "Control de pulso basal matutino"
+          ],
+          [
+            "Planes guiados y puntuación Withings+",
+            "No (requiere Withings+)",
+            "Opcional; prescindible para uso técnico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "sincronizacion-wifi-y-modos-especiales",
+      "heading": "Sincronización Wi-Fi sin móvil y modos Ojos Cerrados, Embarazo y Bebé",
+      "level": 2,
+      "paragraphs": [
+        "La verdadera razón por la que muchos usuarios pagan el extra de una Withings Body Smart es olvidar el teléfono fuera del baño. Tras la configuración inicial por Bluetooth, la báscula se conecta a tu red Wi-Fi de 2,4 GHz. Cada mañana te subes, ves tu peso, tu tendencia y el parte meteorológico en la pantalla LCD de 2,8 pulgadas, y los datos ya esperan en Apple Salud, Strava o MyFitnessPal.",
+        "Withings ha cuidado especialmente los modos especiales pensados para distintas etapas vitales. El Modo Ojos Cerrados oculta la cifra exacta en la pantalla de la báscula y muestra mensajes motivacionales neutros mientras registra el dato en la app, evitando la ansiedad por las fluctuaciones diarias. Asimismo, el Modo Embarazo y el Modo Marcapasos desactivan por completo la corriente de bioimpedancia para operar como báscula gravimétrica pura."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si conviven varias personas con pesos similares (menos de 2 kg de diferencia), la Body Smart muestra en pantalla las iniciales de los posibles perfiles y permite confirmar quién eres inclinando ligeramente el cuerpo a izquierda o derecha."
+      }
+    },
+    {
+      "id": "app-withings-y-comparativa-con-suscripcion",
+      "heading": "La app de Withings y la polémica de Withings+",
+      "level": 2,
+      "paragraphs": [
+        "Con el lanzamiento de esta generación, Withings introdujo el servicio de suscripción opcional Withings+. Es importante aclarar que no necesitas pagar ningún euro mensual para usar la báscula al 100 %: todas las mediciones de peso, grasa, músculo, agua, grasa visceral, tasa metabólica basal y frecuencia cardíaca, así como el historial completo y la exportación en PDF para tu médico, siguen siendo gratuitos.",
+        "La suscripción únicamente desbloquea módulos de hábitos, rutinas guiadas y una puntuación agregada de salud dentro de la app. En este sentido, la experiencia gratuita sigue siendo una de las más limpias y rigurosas del mercado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la Withings Body Smart merece la inversión",
+    "paragraphs": [
+      "Pagar cerca de 100 euros o dólares por una báscula tiene todo el sentido si valoras la fricción cero: subir cada mañana sin abrir ninguna aplicación y tener tus datos sincronizados automáticamente por Wi-Fi con Apple Salud, Google Fit o informes médicos en PDF. La combinación de cristal ITO sin placas metálicas, plataforma ancha de 32,5 cm, capacidad de 200 kg y división de 50 gramos la sitúa en un nivel constructivo muy superior al de las básculas Bluetooth económicas.",
+      "Por el contrario, no necesitas gastar tanto si no te importa abrir la app del móvil mientras te pesas —en cuyo caso una Renpho Elis 1 o una Xiaomi S400 te costarán menos de la mitad— o si entrenas exclusivamente con relojes Garmin y quieres ver tu peso nativamente dentro de Garmin Connect sin pasar por aplicaciones intermedias, terreno donde la Garmin Index S2 sigue siendo la opción directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta pagar la suscripción Withings+ para usar la Withings Body Smart?",
+      "answer": "No. Todas las mediciones físicas de la báscula (peso en 50 g, grasa corporal, masa muscular, agua, hueso, grasa visceral, tasa metabólica basal y pulso) son completamente gratuitas en la app Withings, al igual que el historial ilimitado y la sincronización con Apple Salud o Google Fit."
+    },
+    {
+      "question": "¿Funciona la Withings Body Smart con redes Wi-Fi de 5 GHz?",
+      "answer": "No, el chip Wi-Fi integrado opera en la banda de 2,4 GHz (802.11 b/g/n) por su mayor alcance y menor consumo energético. Si tienes un router moderno de doble banda con el mismo nombre para 2,4 y 5 GHz, suele conectarse sin problemas durante la configuración Bluetooth."
+    },
+    {
+      "question": "¿Se puede usar la báscula sobre alfombra?",
+      "answer": "Withings incluye cuatro patas especiales para alfombra que concentran la presión a través del pelo textil. Aun así, desde el punto de vista metrológico, cualquier báscula ofrece su máxima repetibilidad y precisión sobre suelo duro y plano como baldosa o tarima rígida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

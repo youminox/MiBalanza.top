@@ -1,0 +1,210 @@
+{
+  "id": 102,
+  "slug": "ajuste-gravedad-indicadores-peso-industriales-altitud",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Ajustar la Gravedad en Indicadores Industriales por Ciudad",
+  "metaDescription": "Tabla de valores locales de gravedad (g) en España y capitales de Latinoamérica y cómo corregir la desviación de peso al trasladar una plataforma.",
+  "primaryKeyword": "como ajustar la gravedad en una bascula industrial",
+  "secondaryKeywords": [
+    "como ajustar la gravedad en una bascula industrial",
+    "como ajustar la gravedad en una bascula industrial guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-PF-300",
+    "Rhino BAP-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología Industrial y Gravedad",
+    "maxCapacity": "100 kg – 3.000 kg",
+    "division": "10 g – 500 g",
+    "calibrationOrLegal": "Factor g local (9,77–9,81 m/s²)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1196,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ajustar la gravedad en un indicador de peso industrial cuando trasladas la báscula a otra ciudad o altitud, entra en el menú técnico de configuración (parámetro GRAV o g-CAL según el fabricante) e introduce la aceleración gravitatoria local exacta en m/s² (por ejemplo, 9,7998 para Madrid o 9,7739 para Bogotá). Si el indicador no tiene parámetro de gravedad editable, debes recalibrar el span in situ con pesas patrón M1 certificadas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300 Báscula de Plataforma 300 kg",
+      "badge": "Plataforma Robusta",
+      "bestFor": "Almacenes, logística y talleres que necesitan una plataforma estable de acero inoxidable de 300 kg",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "50 × 40 cm (acero inoxidable)",
+      "powerOrConnectivity": "Batería recargable integrada + adaptador AC · RS-232 según versión",
+      "priceRange": "110–150 €/$",
+      "keySpecs": [
+        "Célula de carga única de alta rigidez hasta 300 kg",
+        "Indicador digital LED con columna o montaje en pared",
+        "Funciones de Tara, Cero y acumulación de pesadas",
+        "Patas regulables con nivel de burbuja integrado"
+      ],
+      "pros": [
+        "Soporta uso diario en paquetería y recepción de mercancía",
+        "Pantalla LED muy legible incluso en naves con poca luz",
+        "Permite recalibración por menú técnico cuando se cambia de sede"
+      ],
+      "cons": [
+        "No cuenta con verificación legal CE-M para venta directa al público",
+        "Pesa bastante para transportarla a diario"
+      ],
+      "analysis": "Cuando trasladas una báscula de plataforma de 300 kg entre ciudades con distinta altitud —por ejemplo desde un puerto a nivel del mar hasta una nave en altiplano—, una variación del 0,2 % en la gravedad supone 600 gramos de desvío a carga máxima. La Steinberg Systems SBS-PF-300 ofrece estabilidad mecánica y acceso a recalibración externa para dejarla ajustada en su ubicación definitiva.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma 300 kg",
+      "queryUS": "Steinberg Systems 300 kg platform scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-el-peso-segun-latitud-y-altitud",
+      "heading": "Por qué cambia la lectura de una báscula industrial al cambiar de ciudad",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas industriales con células de carga extensométricas no miden masa directamente, sino fuerza peso (F = m × g). Como la Tierra es ligeramente achatada en los polos y la distancia al centro del planeta aumenta con la altitud, la aceleración de la gravedad (g) varía de un punto geográfico a otro.",
+        "El valor estándar internacional de referencia es 9,80665 m/s², pero en el ecuador y en ciudades de gran altitud como Bogotá (2.640 m) o Ciudad de México (2.240 m) la gravedad desciende por debajo de 9,78 m/s². Si una báscula se calibra en fábrica a nivel del mar en Europa o Asia (g ≈ 9,81) y se instala en los Andes sin corregir, marcará de menos de forma sistemática."
+      ]
+    },
+    {
+      "id": "tabla-gravedad-local-espana-y-latinoamerica",
+      "heading": "Tabla de gravedad local (m/s²) en España y capitales de Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza la siguiente tabla de referencia como guía para programar el parámetro de gravedad local en indicadores industriales compatibles (como visores Ohaus, Dini Argeo, Kern, Giropès o Rhino) o para calcular la desviación teórica antes de recalibrar con masas patrón."
+      ],
+      "table": {
+        "caption": "Aceleración gravitatoria local aproximada y error sin corregir sobre 1.000 kg (respecto a g = 9,80665 m/s²)",
+        "headers": [
+          "Ciudad",
+          "Latitud / Altitud aprox.",
+          "Gravedad local (m/s²)",
+          "Desvío en 1.000 kg (si calibrada a 9,8066)"
+        ],
+        "rows": [
+          [
+            "Madrid (España)",
+            "40,4° N / 657 m",
+            "9,7998",
+            "-0,70 kg"
+          ],
+          [
+            "Barcelona (España)",
+            "41,4° N / 12 m",
+            "9,8029",
+            "-0,38 kg"
+          ],
+          [
+            "Ciudad de México",
+            "19,4° N / 2.240 m",
+            "9,7794",
+            "-2,78 kg"
+          ],
+          [
+            "Bogotá (Colombia)",
+            "4,7° N / 2.640 m",
+            "9,7739",
+            "-3,34 kg"
+          ],
+          [
+            "Quito (Ecuador)",
+            "0,2° S / 2.850 m",
+            "9,7723",
+            "-3,50 kg"
+          ],
+          [
+            "Lima (Perú)",
+            "12,0° S / 154 m",
+            "9,7828",
+            "-2,43 kg"
+          ],
+          [
+            "Santiago (Chile)",
+            "33,4° S / 570 m",
+            "9,7943",
+            "-1,26 kg"
+          ],
+          [
+            "Buenos Aires (Argentina)",
+            "34,6° S / 25 m",
+            "9,7970",
+            "-0,98 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-programar-factor-g-en-indicador-digital",
+      "heading": "Cómo introducir el factor de gravedad en un indicador de peso",
+      "level": 2,
+      "paragraphs": [
+        "Los indicadores industriales de gama media y alta incorporan un parámetro específico en su menú de servicio (normalmente llamado 'GRAV', 'G-CAL' o 'GEO') para compensar matemáticamente el cambio geográfico sin tener que cargar toneladas de pesas patrón hasta la nave destino.",
+        "El procedimiento estándar varía según la marca, pero sigue una lógica común:"
+      ],
+      "bullets": [
+        "Accede al menú de configuración técnica (mediante combinación de teclas al encender o pulsando el interruptor de calibración precintado en equipos no verificados).",
+        "Localiza el parámetro de gravedad de origen ('G-CAL' o 'GRAV 1') y verifica que coincida con el lugar donde se calibró la báscula.",
+        "Introduce el valor de gravedad de destino ('GRAV 2' o 'LOC G') con 4 o 5 cifras decimales (por ejemplo 9.7794 para CDMX).",
+        "Guarda los cambios y reinicia el indicador para que el microprocesador aplique el nuevo coeficiente corrector."
+      ],
+      "callout": {
+        "label": "Aviso Legal en Básculas Homologadas",
+        "text": "Si tu báscula tiene verificación metrológica CE-M (Europa) o NOM/INACAL para transacciones comerciales, el ajuste de gravedad está protegido por precinto físico o contador de eventos. Cualquier modificación rompe la validez legal y exige una nueva verificación por organismo autorizado."
+      }
+    },
+    {
+      "id": "alternativa-cuando-no-hay-ajuste-de-gravedad",
+      "heading": "Qué hacer si tu indicador económico no tiene menú de gravedad",
+      "level": 2,
+      "paragraphs": [
+        "Muchas plataformas económicas de paquetería o almacén de 100 a 300 kg no incluyen parámetro de gravedad editable en su placa electrónica. En ese caso, la única forma correcta de eliminar el error geográfico es ejecutar una calibración externa de span completa en el lugar definitivo de uso.",
+        "Para ello, coloca la plataforma nivelada sobre suelo rígido, entra al modo CAL del indicador y aplica una masa patrón certificada de clase M1 equivalente al menos al 50 % o 100 % de la capacidad máxima (por ejemplo, 100 kg o 150 kg en una báscula de 300 kg). Al calibrar en la propia ciudad, la célula de carga queda ajustada a la gravedad local automáticamente."
+      ]
+    },
+    {
+      "id": "verificacion-periodica-temperatura-y-nivelacion",
+      "heading": "Otros factores que acompañan al traslado de una plataforma",
+      "level": 2,
+      "paragraphs": [
+        "Además de la gravedad local, mover una plataforma industrial implica cambios de suelo y temperatura. Un desnivel de apenas 2 grados en las cuatro patas roscadas reduce la componente vertical de la fuerza y altera la lectura incluso tras corregir la gravedad.",
+        "Asegúrate siempre de nivelar la burbuja antes de fijar las contratuercas de las patas y deja que la estructura metálica y las células de carga se aclimaten durante al menos 30 minutos a la temperatura ambiente de la nave antes de tarar o calibrar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en el manual si compras una báscula para exportar o trasladar",
+    "paragraphs": [
+      "Si compras una báscula industrial en Europa o Estados Unidos para instalarla en una ciudad de gran altitud en Latinoamérica (Bogotá, Quito, La Paz, Ciudad de México), verifica antes en la ficha técnica si el indicador permite ajuste de gravedad por coordenadas o código GEO.",
+      "Si no lo incluye, confirma que el acceso al modo de calibración externa con pesas M1 esté documentado en el manual de usuario y no bloqueado por contraseña secreta de fábrica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto peso se pierde realmente al llevar una báscula de Barcelona a Bogotá?",
+      "answer": "La gravedad pasa de 9,8029 m/s² a 9,7739 m/s², una reducción aproximada del 0,296 %. En una carga de 300 kg, la báscula marcaría unos 890 gramos de menos si no se corrige la gravedad o se recalibra en destino."
+    },
+    {
+      "question": "¿La gravedad afecta también a las básculas mecánicas de muelle o balanzas de contrapeso?",
+      "answer": "Afecta a las básculas electrónicas y a las de muelle porque ambas miden fuerza (masa × gravedad). En cambio, una balanza clásica de dos platillos con pesas de contrapeso compara masas directamente, por lo que no se ve afectada por cambios de gravedad."
+    },
+    {
+      "question": "¿Puedo usar sacos de cemento o garrafas de agua para recalibrar en destino?",
+      "answer": "No es recomendable para uso técnico o comercial, porque los sacos comerciales tienen tolerancias de ±1 % a ±2 %. Debes emplear pesas patrón certificadas de clase M1 o verificar la masa exacta en otra báscula ya calibrada localmente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

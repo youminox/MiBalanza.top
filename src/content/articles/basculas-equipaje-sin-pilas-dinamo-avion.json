@@ -1,0 +1,263 @@
+{
+  "id": 137,
+  "slug": "basculas-equipaje-sin-pilas-dinamo-avion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Básculas de Equipaje Sin Pilas (Dinamo y Mecánicas) para Avión",
+  "metaDescription": "Comparamos pesamaletas por dinamo cinética y mecánicos sin pilas de litio CR2032: listos en cualquier viaje y libres de restricciones de equipaje facturado.",
+  "primaryKeyword": "basculas de equipaje sin pilas para avion",
+  "secondaryKeywords": [
+    "pesamaletas dinamo sin bateria litio",
+    "bascula maletas ecologica cabina",
+    "pesamaletas mecanico viaje"
+  ],
+  "amazonBrandsModels": [
+    "Beurer LS 20 Eco",
+    "Samsonite Manual Luggage Scale",
+    "Tarrington House Dinamo",
+    "Etekcity EL11"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Equipaje y Portátiles",
+    "maxCapacity": "32 – 50 kg",
+    "division": "50 g (Dinamo) / 500 g (Mecánica)",
+    "calibrationOrLegal": "Sin baterías de litio · Apta para bodega y cabina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas de equipaje sin pilas funcionan mediante un generador de dinamo cinética (se cargan pulsando un botón o agitándolas segundos antes de pesar) o mediante un muelle mecánico analógico. Modelos como la Beurer LS 20 Eco ofrecen precisión digital de 50 g sin depender de pilas de botón CR2032, eliminando el riesgo de quedarte sin batería en el hotel o incumplir normativas aéreas sobre litio en maletas facturadas.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de equipaje sin pilas frente a modelo digital estándar",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Capacidad / División",
+      "Peso del Equipo",
+      "Ventaja Principal"
+    ],
+    "rows": [
+      [
+        "Beurer LS 20 Eco",
+        "Dinamo cinética digital",
+        "50 kg / 50 g",
+        "108 g",
+        "Precisión digital sin pilas ni cables"
+      ],
+      [
+        "Samsonite Manual Luggage Scale",
+        "Muelle mecánico + cinta",
+        "36 kg / 500 g",
+        "150 g",
+        "Indestructible, incluye metro integrado"
+      ],
+      [
+        "Tarrington House Dinamo",
+        "Dinamo cinética digital",
+        "50 kg / 50 g",
+        "120 g",
+        "Correa textil ancha y bloqueo automático"
+      ],
+      [
+        "Etekcity EL11 (referencia)",
+        "Digital con pila CR2032",
+        "50 kg / 50 g",
+        "90 g",
+        "Referencia económica (sí usa pila de litio)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer LS 20 Eco",
+      "badge": "Mejor Dinamo Digital",
+      "bestFor": "Viajeros frecuentes que buscan precisión de 50 g sin preocuparse nunca por pilas CR2032",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "17.3 × 3.5 × 3.7 cm (correa)",
+      "powerOrConnectivity": "Dinamo cinética (pulsador de carga)",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Generador interno activado al pulsar el botón lateral 3–4 veces",
+        "Capacidad hasta 50 kg con división de 50 g",
+        "Correa resistente con cierre de clic rápido",
+        "Función Hold automática y aviso de sobrecarga"
+      ],
+      "pros": [
+        "Siempre operativa tras pulsar el gatillo de carga durante 3 segundos",
+        "Mantiene la precisión digital de 50 g de las básculas con pila",
+        "Sin riesgo de baterías sulfatadas tras meses guardada en la maleta"
+      ],
+      "cons": [
+        "La energía generada dura unos 60 segundos por recarga manual",
+        "Cuerpo ligeramente más voluminoso que un pesamaletas ultrafino de pila"
+      ],
+      "analysis": "La Beurer LS 20 Eco resuelve el defecto clásico de casi todas las básculas de viaje: descubrir en el aeropuerto o en el viaje de vuelta que la pila de botón CR2032 se agotó hace meses. Basta con presionar su botón dinamo tres o cuatro veces para cargar el condensador interno y obtener unos 45-60 segundos de energía suficiente para pesar dos o tres maletas con resolución real de 50 gramos.",
+      "queryES": "Beurer LS 20 Eco bascula equipaje dinamo",
+      "queryUS": "Beurer LS 20 Eco battery-free luggage scale"
+    },
+    {
+      "name": "Samsonite Manual Luggage Scale",
+      "badge": "Mejor Mecánica Indestructible",
+      "bestFor": "Aventureros y viajeros que prefieren un muelle analógico sin electrónica ni pantallas",
+      "capacityMax": "36 kg (80 lb)",
+      "precisionDivision": "500 g",
+      "platformSize": "12 × 9 × 4 cm",
+      "powerOrConnectivity": "100 % mecánica (sin pilas ni dinamo)",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Aguja indicadora con marcador rojo que retiene el peso máximo",
+        "Cinta métrica retráctil de 100 cm integrada en la carcasa",
+        "Gancho metálico robusto para asas de maleta",
+        "Lectura simultánea en kilogramos y libras"
+      ],
+      "pros": [
+        "Cero componentes electrónicos: inmune a golpes, humedad o frío extremo",
+        "Incluye metro para comprobar las dimensiones de cabina (55 × 40 × 20 cm)"
+      ],
+      "cons": [
+        "Resolución de 500 g menos fina si ajustas al límite exacto de 10 kg",
+        "Límite máximo de 36 kg (suficiente para aerolíneas comerciales de 23–32 kg)"
+      ],
+      "analysis": "Aunque una báscula mecánica de muelle no compite en exactitud fina con una digital, la Samsonite Manual compensa con fiabilidad absoluta y una utilidad doble muy práctica: su cinta métrica permite verificar también los centímetros de la maleta de mano. La aguja secundaria roja queda fija en el peso alcanzado para que puedas leerlo tranquilamente tras bajar la maleta al suelo.",
+      "queryES": "Samsonite bascula equipaje manual",
+      "queryUS": "Samsonite manual luggage scale with tape measure"
+    },
+    {
+      "name": "Tarrington House Dinamo",
+      "badge": "Alternativa Económica Dinamo",
+      "bestFor": "Viajeros ocasionales que buscan tecnología sin pilas a precio contenido",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "16 × 4 × 3.8 cm",
+      "powerOrConnectivity": "Dinamo manual integrada",
+      "priceRange": "14–20 €/$",
+      "keySpecs": [
+        "Capacidad hasta 50 kg con división de 50 g",
+        "Pantalla LCD monocroma con indicador Hold",
+        "Correa textil con hebilla metálica de enganche",
+        "Conversión rápida entre kg y lb"
+      ],
+      "pros": [
+        "Precio muy accesible para tecnología cinética",
+        "Ligera y fácil de guardar en cualquier bolsillo exterior de la maleta"
+      ],
+      "cons": [
+        "Plástico de acabado más sencillo que el de Beurer",
+        "Sin retroiluminación en la pantalla"
+      ],
+      "analysis": "Si buscas una opción sin pilas para dos o tres viajes al año sin invertir demasiado, los modelos cinéticos tipo Tarrington House cumplen correctamente. Ofrecen la misma lectura de 50 gramos que la Beurer, aunque con una ergonomía de agarre algo más básica cuando levantas maletas de 23 kilos.",
+      "queryES": "bascula equipaje dinamo sin pilas 50 kg",
+      "queryUS": "kinetic battery free digital luggage scale 50kg"
+    },
+    {
+      "name": "Etekcity EL11",
+      "badge": "Referencia Estándar con Pila",
+      "bestFor": "Comparación frente a modelos sin pilas si viajas con repuesto CR2032 en cabina",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 3 cm",
+      "powerOrConnectivity": "1× pila de litio CR2032",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alta visibilidad",
+        "Sensor de temperatura ambiente integrado",
+        "Gancho de acero inoxidable con correa de nylon",
+        "Función Tara y bloqueo automático de peso"
+      ],
+      "pros": [
+        "Muy económica y compacta",
+        "Pantalla retroiluminada ideal en habitaciones con poca luz"
+      ],
+      "cons": [
+        "Depende de una pila de litio CR2032 que puede descargarse sin aviso",
+        "Requiere llevarla en equipaje de mano si la aerolínea restringe pilas de litio sueltas"
+      ],
+      "analysis": "Incluimos la Etekcity EL11 como referencia de mercado: es una de las básculas más vendidas de Amazon, pero recuerda perfectamente por qué existen las versiones sin pilas. Si la guardas en el bolsillo de la maleta grande durante seis meses, es fácil encontrarla muerta justo la noche antes del vuelo de regreso.",
+      "queryES": "Etekcity EL11 bascula equipaje",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-una-bascula-dinamo",
+      "heading": "Cómo funciona una báscula de equipaje por dinamo cinética",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un pesamaletas mecánico clásico que estira un resorte de acero, una báscula por dinamo como la Beurer LS 20 Eco es un instrumento 100 % digital con célula de carga electrónica. La diferencia está en la fuente de alimentación: sustituye la pila de botón CR2032 por un microgenerador magnético conectado a un gatillo lateral y un supercondensador.",
+        "Al presionar el gatillo cuatro o cinco veces con el pulgar, haces girar una pequeña bobina que carga el condensador en apenas tres segundos. Esa energía alimenta la pantalla LCD y el sensor de galgas extensiométricas durante aproximadamente un minuto, tiempo de sobra para colgar la maleta, esperar el pitido de retención Hold y leer el peso exacto."
+      ],
+      "bullets": [
+        "No requiere pilas de repuesto ni cables USB para recargar.",
+        "El condensador no sufre degradación química como las baterías de litio almacenadas."
+      ]
+    },
+    {
+      "id": "normativa-aerea-pilas-litio-equipaje",
+      "heading": "Ventajas en vuelos: sin restricciones de litio en equipaje facturado",
+      "level": 2,
+      "paragraphs": [
+        "Las normativas de seguridad aérea (IATA y AESA) restringen el transporte de baterías de litio sueltas y vigilan los dispositivos electrónicos con baterías de litio en bodega, especialmente en maletas facturadas o equipajes inteligentes. Aunque una pila botón CR2032 instalada suele estar permitida, las baterías recargables de litio integradas generan dudas frecuentes en controles de seguridad.",
+        "Una báscula cinética o mecánica carece por completo de celdas químicas de litio. Puedes guardarla indistintamente en la mochila de cabina o en la maleta facturada sin preocuparte por inspecciones ni por temperaturas bajo cero en bodega que agotan las pilas convencionales."
+      ],
+      "callout": {
+        "label": "Consejo de Viaje",
+        "text": "Si viajas con báscula mecánica de muelle, recuerda que los resortes pierden ligeramente tensión si los dejas colgados con peso durante horas; úsala solo los 5 segundos necesarios para leer la aguja."
+      }
+    },
+    {
+      "id": "dinamo-digital-vs-muelle-mecanico",
+      "heading": "Dinamo digital frente a muelle mecánico: precisión real al límite de 10 kg y 23 kg",
+      "level": 2,
+      "paragraphs": [
+        "Si vuelas con aerolíneas low-cost como Ryanair, Vueling o Wizz Air con límites estrictos de 10 kg en cabina, una diferencia de 300 gramos puede suponer pagar un suplemento en puerta de embarque. En ese escenario, la báscula de dinamo digital ofrece exactamente la misma precisión de ±50 gramos que una báscula digital con pila.",
+        "Las básculas mecánicas de muelle, por su parte, tienen escalas analógicas divididas cada 500 gramos o 1 kilo. Son útiles para comprobar que una maleta grande no supera los 23 kg dejando un margen de seguridad de 1 kg, pero resultan demasiado imprecisas si intentas apurar un equipaje de mano a 9.9 kg."
+      ]
+    },
+    {
+      "id": "tecnica-correcta-pesar-maleta-sin-desviaciones",
+      "heading": "Técnica para pesar una maleta grande sin errores de lectura",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una lectura fiable con cualquier pesamaletas portátil, pasa la correa por el asa superior principal de la maleta (nunca por el tirador telescópico extendido, ya que puede ceder o inclinar el centro de gravedad). Sujeta la báscula con ambas manos en horizontal o apóyate cerca del cuerpo y levanta la maleta suavemente hasta despegar las ruedas apenas cinco centímetros del suelo.",
+        "Mantén la maleta inmóvil sin balanceos durante dos segundos hasta que el icono Hold bloquee la cifra. Si tiras hacia arriba con un golpe brusco, la inercia registrará un pico falso de 2 o 3 kilos por encima del peso real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu báscula de viaje sin pilas según tu tipo de vuelo",
+    "paragraphs": [
+      "Si buscas precisión exacta para equipaje de mano de 8 o 10 kg y quieres olvidarte de comprar pilas de botón, la Beurer LS 20 Eco es la compra más equilibrada de Amazon: combina la exactitud digital de 50 gramos con la autonomía infinita de su generador cinético.",
+      "Si viajas a zonas húmedas, campamentos o destinos donde un aparato electrónico puede golpearse dentro de una mochila de aventura, la Samsonite Manual Luggage Scale te aporta un muelle mecánico indestructible y una cinta métrica para medir las dimensiones de la maleta en un solo accesorio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura cargada una báscula de equipaje por dinamo?",
+      "answer": "Cada serie de 3 a 5 pulsaciones en el gatillo genera energía suficiente para unos 45 a 60 segundos de funcionamiento continuo. Si necesitas pesar varias maletas seguidas, basta con volver a pulsar el gatillo un par de veces."
+    },
+    {
+      "question": "¿Es igual de precisa una báscula dinamo que una con pila CR2032?",
+      "answer": "Sí. La célula de carga interna y el microprocesador son idénticos a los de una báscula digital convencional, con una división de 50 gramos y un margen de error típico de ±100 gramos a plena carga."
+    },
+    {
+      "question": "¿Puedo pasar una báscula de equipaje sin pilas por el control de seguridad del aeropuerto?",
+      "answer": "Sin ningún problema. Al no contener baterías de litio ni piezas cortantes (la correa y el gancho son romos), pasa sin restricciones tanto en el equipaje de mano como en la maleta facturada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

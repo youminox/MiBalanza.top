@@ -1,0 +1,229 @@
+{
+  "id": 125,
+  "slug": "withings-body-scan-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Withings Body Scan: Análisis con Manillar y ECG 6 Derivaciones",
+  "metaDescription": "Evaluación a fondo de la estación de salud Withings Body Scan: composición segmentada con manillar, electrocardiograma, edad vascular y cuándo compensa su precio.",
+  "primaryKeyword": "withings body scan analisis",
+  "secondaryKeywords": [
+    "bascula withings ecg 6 derivaciones",
+    "withings body scan manillar",
+    "withings body scan opiniones"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Scan",
+    "Tanita RD-953",
+    "Tanita BC-545N"
+  ],
+  "scaleSpecBadge": {
+    "category": "Estación de Salud Doméstica",
+    "maxCapacity": "200 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Marcado CE médico (ECG y salud nerviosa)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Withings Body Scan es la báscula inteligente más avanzada del mercado doméstico al combinar un manillar retráctil de bioimpedancia multifrecuencia (composición segmentada por brazos, piernas y tronco), electrocardiograma de 6 derivaciones, edad vascular y evaluación de actividad electrodérmica. Con división de 50 g hasta 200 kg, compensa solo si buscas seguimiento cardiovascular y segmentado de grado clínico en casa; para control de peso básico es excesiva.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Withings Body Scan frente a básculas segmentadas de Tanita",
+    "headers": [
+      "Modelo",
+      "Sensores / Manillar",
+      "Capacidad y división",
+      "Métricas clave",
+      "Conectividad"
+    ],
+    "rows": [
+      [
+        "Withings Body Scan",
+        "8 electrodos + manillar retráctil",
+        "200 kg / 50 g",
+        "Segmentada, ECG 6 derivaciones, edad vascular",
+        "Wi-Fi + Bluetooth (App Withings)"
+      ],
+      [
+        "Tanita RD-953",
+        "4 electrodos pies (doble frecuencia)",
+        "200 kg / 50 g (<100 kg)",
+        "Calidad muscular, grasa visceral, edad metabólica",
+        "Bluetooth (App My Tanita)"
+      ],
+      [
+        "Tanita BC-545N",
+        "8 electrodos + manillar con cable",
+        "150 kg / 100 g",
+        "Composición segmentada (brazos, piernas, tronco)",
+        "Sin conectividad (solo pantalla)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Scan Estación de Salud Conectada",
+      "badge": "Estación Médica Tope de Gama",
+      "bestFor": "Deportistas exigentes, biohacking y control cardiovascular preventivo",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "35.7 × 32.5 × 2.5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · Batería USB-C (hasta 12 meses)",
+      "priceRange": "379–410 €/$",
+      "keySpecs": [
+        "Manillar retráctil con 4 electrodos en acero inoxidable",
+        "Electrocardiograma (ECG) de 6 derivaciones integrado",
+        "Bioimpedancia multifrecuencia segmentada (5 partes del cuerpo)",
+        "Pantalla LCD a color de alta resolución integrada en cristal"
+      ],
+      "pros": [
+        "Elimina la estimación del tren superior al medir realmente brazos y tronco",
+        "Sincronización automática por Wi-Fi sin tener que abrir el móvil al pesarse",
+        "Batería recargable por USB-C con autonomía de casi un año"
+      ],
+      "cons": [
+        "Precio cercano a los 400 €/$ fuera del alcance de un usuario casual",
+        "El ciclo completo de ECG + salud nerviosa + segmentación tarda unos 60–90 segundos"
+      ],
+      "analysis": "La Withings Body Scan juega en una liga distinta a las básculas Bluetooth de 30 euros. Su mayor acierto metrológico no es solo la pantalla a color o la batería USB-C, sino el manillar retráctil conectado mediante cable enrollable de alta durabilidad. Al sujetarlo con ambas manos mientras pisas la plataforma ITO sin electrodos metálicos visibles, cierras el circuito eléctrico por todo el cuerpo y obtienes porcentajes reales de músculo y grasa para brazo izquierdo, brazo derecho, tronco y cada pierna por separado. A esto se suma el ECG de 6 derivaciones capaz de detectar fibrilación auricular y la medición de velocidad de onda de pulso para estimar la edad vascular. La precisión en peso puro (50 g hasta 200 kg) es sobresaliente, aunque requiere permanecer inmóvil algo más de un minuto si activas todas las pruebas biométricas.",
+      "queryES": "Withings Body Scan",
+      "queryUS": "Withings Body Scan smart scale"
+    },
+    {
+      "name": "Tanita RD-953 Báscula de Bioimpedancia Doble Frecuencia",
+      "badge": "Alternativa Japonesa en Precisión Muscular",
+      "bestFor": "Atletas enfocados en calidad muscular sin necesitar ECG",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g (0–100 kg) / 100 g (100–200 kg)",
+      "platformSize": "32.8 × 29.8 × 3.2 cm",
+      "powerOrConnectivity": "4× AA · Bluetooth",
+      "priceRange": "175–215 €/$",
+      "keySpecs": [
+        "Tecnología Reactance / Dual Frequency de grado médico",
+        "Puntuación exclusiva de calidad muscular",
+        "División de 50 g hasta 100 kg",
+        "Reconocimiento automático de hasta 4 usuarios"
+      ],
+      "pros": [
+        "Algoritmos de bioimpedancia validados frente a DEXA en investigación",
+        "Cuesta aproximadamente la mitad que la Withings Body Scan"
+      ],
+      "cons": [
+        "Solo mide por los pies (4 electrodos), sin manillar para tren superior",
+        "La aplicación My Tanita es menos intuitiva que la de Withings"
+      ],
+      "analysis": "Si tu objetivo es exclusivamente deportivo y no necesitas electrocardiograma ni métricas nerviosas, la Tanita RD-953 ofrece una de las bioimpedancias de doble frecuencia más consistentes del mercado. Aunque carece de manillar y de conectividad Wi-Fi directa, su estimación de calidad muscular y grasa visceral resulta muy estable cuando te pesas siempre a la misma hora.",
+      "queryES": "Tanita RD-953",
+      "queryUS": "Tanita RD-953 innerScan dual"
+    },
+    {
+      "name": "Tanita BC-545N Analizador Segmental con Manillar",
+      "badge": "Segmentación Clásica Sin App",
+      "bestFor": "Entrenadores y usuarios que quieren 8 electrodos a menor precio",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "38.4 × 32 × 5.7 cm",
+      "powerOrConnectivity": "4× AA · Sin Wi-Fi ni Bluetooth",
+      "priceRange": "160–195 €/$",
+      "keySpecs": [
+        "Manillar retráctil con 4 electrodos manuales",
+        "Lectura individual de brazos, piernas y tronco",
+        "Pantalla integrada en el propio manillar",
+        "Modo atleta y modo invitado"
+      ],
+      "pros": [
+        "Ofrece análisis segmentado real por menos de la mitad que Withings",
+        "No depende de cuentas en la nube ni suscripciones"
+      ],
+      "cons": [
+        "División de 100 g y capacidad limitada a 150 kg",
+        "Sin historial automático en smartphone; hay que anotar los datos"
+      ],
+      "analysis": "La Tanita BC-545N fue durante años la referencia doméstica con manillar antes de la llegada de las plataformas Wi-Fi. Sigue siendo una gran opción para quienes quieren medir asimetrías entre brazo derecho e izquierdo sin pagar funciones médicas ni depender de aplicaciones.",
+      "queryES": "Tanita BC-545N",
+      "queryUS": "Tanita BC-545N segmental body composition"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-8-electrodos-manillar",
+      "heading": "Por qué el manillar de la Withings Body Scan cambia la bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas inteligentes convencionales de cuatro electrodos en los pies envían una corriente eléctrica débil que sube por una pierna, cruza la pelvis y baja por la otra. Ese recorrido nunca atraviesa el torso superior ni los brazos, de modo que la aplicación estima tu masa muscular superior mediante ecuaciones estadísticas basadas en tu edad, altura y sexo.",
+        "La Withings Body Scan incorpora cuatro electrodos adicionales en el manillar retráctil y trabaja con múltiples frecuencias. Al sujetar el mango con los brazos ligeramente separados del cuerpo, el equipo mide de forma independiente la impedancia de cada extremidad y del tronco, detectando asimetrías reales tras lesiones o rutinas de fuerza."
+      ],
+      "bullets": [
+        "Muestra masa grasa y masa muscular desglosada en 5 segmentos corporales.",
+        "La plataforma de cristal emplea revestimiento conductor ITO sin placas metálicas frías.",
+        "Cable retráctil diseñado para miles de ciclos de extensión y recogida."
+      ]
+    },
+    {
+      "id": "ecg-6-derivaciones-edad-vascular",
+      "heading": "Electrocardiograma de 6 derivaciones, edad vascular y salud nerviosa",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la composición corporal, la Body Scan integra sensores clínicos capaces de registrar un electrocardiograma de 6 derivaciones en 30 segundos mientras permaneces de pie con el manillar en las manos. El algoritmo analiza el ritmo cardíaco en busca de signos de fibrilación auricular y genera informes PDF exportables para tu cardiólogo.",
+        "También calcula la edad vascular mediante la velocidad de onda de pulso en los vasos sanguíneos de los pies, y evalúa la actividad electrodérmica de las glándulas sudoríparas plantares como indicador temprano de neuropatía periférica, una función especialmente relevante en personas con diabetes."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Al contener un sistema de bioimpedancia activa y ECG, la Withings Body Scan no debe utilizarse en modo composición corporal por personas portadoras de marcapasos o implantes electrónicos médicos; en la app Withings se puede activar el modo «Solo peso» para desactivar la corriente."
+      }
+    },
+    {
+      "id": "precision-peso-wifi-experiencia-uso",
+      "heading": "Precisión de pesaje al 50 g, Wi-Fi y experiencia diaria con la app",
+      "level": 2,
+      "paragraphs": [
+        "En las pruebas de pesaje puro, las cuatro células de carga de alta capacidad alcanzan los 200 kg con una división de 50 g y guía visual en pantalla que te indica hacia qué lado inclinar ligeramente el cuerpo para centrar el peso. Gracias a la conectividad Wi-Fi dual, no necesitas llevar el teléfono al baño: al terminar el análisis, los datos suben directamente a tu perfil en la nube.",
+        "El reconocimiento automático distingue hasta ocho usuarios diferentes dentro del hogar. La pantalla LCD a color integrada en la base muestra gráficos de tendencia, previsión meteorológica y progreso de objetivos sin tener que abrir el móvil cada mañana."
+      ]
+    },
+    {
+      "id": "cuando-compensa-comprar-withings-body-scan",
+      "heading": "Para quién merece la pena pagar casi 400 € y quién debería evitarla",
+      "level": 2,
+      "paragraphs": [
+        "La Withings Body Scan no está pensada para quien simplemente quiere bajar tres kilos antes del verano. Si solo buscas controlar tu peso corporal y una referencia orientativa de grasa semanal, modelos Wi-Fi o Bluetooth de 35 a 90 € cumplen sobradamente.",
+        "Su compra cobra sentido real en tres perfiles concretos: usuarios con seguimiento cardiovascular preventivo que valoran tener ECG de 6 derivaciones y edad vascular en la rutina matinal; personas con riesgo metabólico interesadas en la puntuación de salud nerviosa; y atletas que desean monitorizar el equilibrio muscular entre extremidades."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué valorar antes de invertir en la Withings Body Scan",
+    "paragraphs": [
+      "Antes de adquirir la Body Scan, pregúntate si realmente vas a dedicar 60 segundos cada mañana a sacar el manillar y permanecer quieto hasta completar el ECG y el escaneo nervioso. Si prefieres subirte tres segundos y salir corriendo de la ducha, acabarás desactivando las mediciones avanzadas y desaprovechando su principal ventaja.",
+      "Revisa también si quieres funciones de suscripción adicionales dentro de la app Withings+: aunque todas las métricas principales de peso, segmentación, ECG y edad vascular funcionan sin pagar cuota mensual, ciertos programas guiados avanzados requieren membresía opcional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Withings Body Scan requiere suscripción mensual para ver el ECG o la grasa segmentada?",
+      "answer": "No. Todas las mediciones de hardware —peso al 50 g, composición corporal segmentada de 5 zonas, ECG de 6 derivaciones, edad vascular y salud nerviosa— son accesibles de forma gratuita en la aplicación Withings. La suscripción opcional solo añade planes guiados y análisis ampliados."
+    },
+    {
+      "question": "¿Cuánto dura la batería de la Withings Body Scan y cómo se carga?",
+      "answer": "Integra una batería recargable mediante puerto USB-C que ofrece hasta 12 meses de autonomía con un uso diario estándar de un usuario, evitando tener que comprar pilas alcalinas."
+    },
+    {
+      "question": "¿Es más precisa que una báscula sin manillar como la Withings Body Comp o Renpho?",
+      "answer": "Sí en composición corporal segmentada. Al medir también brazos y tronco mediante el manillar, evita estimar la mitad superior del cuerpo por fórmulas estadísticas, ofreciendo datos mucho más fiables en personas musculosas o con distribución desigual de grasa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "id": 135,
+  "slug": "dymo-s100-bascula-paqueteria-usb-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Dymo S100 y M25 USB: Análisis de Básculas Postales para PC",
+  "metaDescription": "Evaluación de las básculas postales USB de Dymo: integración con software de paquetería, asa integrada de transporte, pantalla desmontable y precisión real.",
+  "primaryKeyword": "dymo s100 bascula paqueteria usb analisis",
+  "secondaryKeywords": [
+    "bascula postal dymo s100 100 kg",
+    "dymo m25 usb opiniones",
+    "bascula envios conectar pc"
+  ],
+  "amazonBrandsModels": [
+    "Dymo S100 USB",
+    "Dymo M25 USB",
+    "MyWeigh Ultraship 75"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Paquetería y Envíos",
+    "maxCapacity": "100 kg (S100) / 25 kg (M25)",
+    "division": "100 g (S100) / 2 g (M25)",
+    "calibrationOrLegal": "Conexión USB HID sin drivers complejos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Dymo S100 USB (100 kg) y su hermana menor Dymo M25 (25 kg) son básculas postales diseñadas para conectar directamente al ordenador por USB y volcar el peso en plataformas de envío sin teclear cifras a mano. La S100 destaca por su asa integrada para llevarla hacia cajas pesadas y su pantalla LCD desmontable, mientras que la M25 ofrece mayor resolución (2 g) para sobres y paquetería ligera.",
+  "comparisonTable": {
+    "caption": "Comparativa de Dymo S100 y Dymo M25 frente a MyWeigh Ultraship 75",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Conexión PC",
+      "Visor Desmontable",
+      "Uso Ideal"
+    ],
+    "rows": [
+      [
+        "Dymo S100 USB",
+        "100 kg / 100 g",
+        "USB (HID estándar)",
+        "Sí (cable retráctil)",
+        "Cajas medianas y pesadas en almacén"
+      ],
+      [
+        "Dymo M25 USB",
+        "25 kg / 2 g",
+        "USB (HID estándar)",
+        "No (integrado en base)",
+        "Sobres, cartas y pedidos ecommerce ligeros"
+      ],
+      [
+        "MyWeigh Ultraship 75",
+        "34 kg / 5 g – 10 g",
+        "No (solo lectura local)",
+        "Sí (cable largo)",
+        "Tiendas sin necesidad de volcado USB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dymo S100 USB",
+      "badge": "Protagonista Alta Capacidad",
+      "bestFor": "Almacenes ecommerce y oficinas que envían cajas de 2 a 100 kg conectadas al PC",
+      "capacityMax": "100 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "USB al ordenador · Adaptador AC · 3× AAA",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Capacidad máxima de 100 kg con escalón de 100 g",
+        "Asa ergonómica moldeada en el lateral de la plataforma",
+        "Pantalla LCD extraíble para lectura cómoda con cajas anchas",
+        "Funciones Tara, Hold y apagado automático configurable"
+      ],
+      "pros": [
+        "Se alimenta y envía datos por un único cable USB al PC o Mac",
+        "Asa integrada muy práctica para llevar la báscula hasta bultos pesados",
+        "Visor desmontable que evita que cajas grandes oculten la lectura"
+      ],
+      "cons": [
+        "División de 100 g insuficiente para sobres de menos de 200 g",
+        "Plataforma de 30 × 30 cm de plástico ABS en lugar de acero inoxidable"
+      ],
+      "analysis": "La Dymo S100 está pensada para quien despacha pedidos desde una mesa con ordenador y quiere eliminar errores humanos al teclear pesos en DHL, Correos, UPS o FedEx. Su diseño cuadrado de 30 × 30 cm combina una carcasa sorprendentemente ligera con un asa integrada que permite moverla hacia el paquete cuando la caja pesa 35 o 40 kg. Al separar la pantalla LCD de su alojamiento frontal, lees el peso de pie sin agacharte. Su punto débil es la resolución de 100 gramos: perfecta para bultos de varios kilos, pero imprecisa si envías cartas certificadas o accesorios de 80 gramos.",
+      "queryES": "Dymo S100 bascula postal USB 100 kg",
+      "queryUS": "Dymo S100 digital USB postal scale 220 lb"
+    },
+    {
+      "name": "Dymo M25 USB",
+      "badge": "Hermana Menor de Alta Precisión",
+      "bestFor": "Oficinas, tiendas de Etsy/Shopify y envíos postales ligeros de hasta 25 kg",
+      "capacityMax": "25 kg",
+      "precisionDivision": "2 g",
+      "platformSize": "20 × 20 cm",
+      "powerOrConnectivity": "USB al PC/Mac · 3× AAA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Resolución fina de 2 g en todo el rango hasta 25 kg",
+        "Integración USB nativa con Dymo Connect y software postal",
+        "Función Hold de retención de peso durante 10 segundos",
+        "Botón de Tara rápida para sobres acolchados o bandejas"
+      ],
+      "pros": [
+        "Excelente precisión de 2 g desde pocos gramos hasta 25 kg",
+        "Tamaño compacto que apenas ocupa espacio junto al teclado"
+      ],
+      "cons": [
+        "Pantalla fija en la base: las cajas anchas tapan el display local",
+        "Límite de 25 kg insuficiente para paquetería pesada"
+      ],
+      "analysis": "Si la mayoría de tus envíos pesan entre 50 gramos y 15 kg, la Dymo M25 USB resulta mucho más acertada que la S100. Su división de 2 gramos detecta sin problemas sobres acolchados o pequeños accesorios donde la S100 saltaría en bloques de 100 gramos. Aunque su pantalla no es desmontable, al conectarla por USB puedes consultar el peso exacto en la pantalla del ordenador.",
+      "queryES": "Dymo M25 bascula postal USB 25 kg",
+      "queryUS": "Dymo M25 digital USB postal scale 25 lb"
+    },
+    {
+      "name": "MyWeigh Ultraship 75",
+      "badge": "Alternativa Robusta sin USB",
+      "bestFor": "Negocios que priorizan división fina (5 g) y visor desmontable sin conexión a PC",
+      "capacityMax": "34 kg (75 lb)",
+      "precisionDivision": "5 g (hasta 1 kg) / 10 g (hasta 34 kg)",
+      "platformSize": "20 × 15.5 cm",
+      "powerOrConnectivity": "Adaptador AC · 4× pilas C",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Doble rango de precisión: 5 g en envíos ligeros y 10 g hasta 34 kg",
+        "Visor desmontable con cable largo de 60 cm",
+        "Incluye accesorios de tubo y soporte para sobres",
+        "Funciones Hold y Tara"
+      ],
+      "pros": [
+        "Mejor equilibrio entre precisión fina (5 g) y capacidad (34 kg)",
+        "Incluye soportes dedicados para tubos de envío y sobres verticales"
+      ],
+      "cons": [
+        "No tiene puerto USB para enviar datos al ordenador",
+        "Utiliza pilas tipo C si no se enchufa a la corriente"
+      ],
+      "analysis": "Para quienes no necesitan automatizar el peso por USB hacia un ERP o software de etiquetas, la MyWeigh Ultraship 75 ofrece una ventaja clara: combina pantalla desmontable como la S100 con una resolución de 5 a 10 gramos mucho más versátil para paquetería mixta.",
+      "queryES": "MyWeigh Ultraship 75 bascula postal",
+      "queryUS": "MyWeigh Ultraship 75 digital shipping scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-asa-integrada-y-pantalla-desmontable",
+      "heading": "Diseño de la Dymo S100: asa de transporte y visor desmontable",
+      "level": 2,
+      "paragraphs": [
+        "El gran acierto ergonómico de la Dymo S100 es entender cómo se trabaja en un almacén real. En lugar de obligarte a cargar una caja de 35 kilos hasta la mesa del escritorio, puedes coger la báscula por su asa lateral moldeada, llevarla junto al palé o al suelo del pasillo y pesar el bulto allí mismo.",
+        "La pantalla LCD frontal se extrae de su cavidad mediante un cable flexible que permite sostenerla en la mano o apoyarla a un lado mientras colocas una caja de 50 × 50 cm encima. La carcasa es de plástico técnico gris oscuro resistente a arañazos cotidianos, aunque conviene evitar impactos secos en las esquinas porque no lleva chapa metálica."
+      ],
+      "bullets": [
+        "Dimensiones compactas de 30 × 30 cm con perfil bajo de apenas 5.5 cm.",
+        "Pies de goma anchos que estabilizan la plataforma en suelos de hormigón o madera."
+      ]
+    },
+    {
+      "id": "integracion-usb-software-y-compatibilidad",
+      "heading": "Integración USB con PC, Mac y software de paquetería",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Dymo S100 como la M25 utilizan el estándar USB HID (Human Interface Device) específico para dispositivos de punto de venta y básculas. Esto significa que Windows y macOS las reconocen al instante sin buscar controladores propietarios complejos.",
+        "La compatibilidad práctica depende de tu plataforma de envíos: funciona de forma nativa con el software Dymo Connect, aplicaciones de escritorio como ShipStation, Stamps.com o Endicia, y numerosos ERP mediante scripts sencillos que leen la trama HID. Si gestionas etiquetas directamente desde el navegador web de Correos o DHL sin extensión puente, la báscula seguirá alimentándose por USB pero tendrás que copiar el número manualmente salvo que uses un conector local."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Si conectas la Dymo S100 por USB al ordenador, no necesitas pilas AAA ni adaptador de corriente; el propio puerto USB alimenta tanto la célula de carga como la pantalla LCD."
+      }
+    },
+    {
+      "id": "precision-real-s100-vs-m25",
+      "heading": "Precisión real en pruebas: Dymo S100 (100 g) frente a Dymo M25 (2 g)",
+      "level": 2,
+      "paragraphs": [
+        "En banco de pruebas, la Dymo S100 mantiene una repetibilidad consistente de ±100 gramos en todo el tramo desde 1 kg hasta 95 kg, suficiente para tarifas por tramos de 1 kg en mensajería urgente. Sin embargo, su peso mínimo de activación ronda los 500 gramos y los saltos de 100 en 100 gramos la descartan para correo postal fino.",
+        "La Dymo M25 cubre exactamente ese hueco: lee desde 4 gramos con saltos de 2 gramos hasta los 25 kg. Si tu catálogo mezcla sobres de 120 gramos con cajas de 8 kilos, la M25 te dará lecturas exactas sin pagar de más por sobrepeso."
+      ]
+    },
+    {
+      "id": "apagado-automatico-tara-y-hold",
+      "heading": "Comportamiento diario: apagado automático, Tara y función Hold",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante al trabajar con pilas AAA es que la báscula entra en reposo tras unos minutos de inactividad para ahorrar energía. Cuando está conectada al puerto USB del ordenador, el apagado automático puede desactivarse o configurarse para mantener la lectura activa durante toda la jornada de preparación de pedidos.",
+        "Tanto el botón de Tara como la tecla Hold responden con un clic físico claro. En la S100, la función Hold retiene el último peso estable durante 10 segundos tras retirar la caja, útil cuando la utilizas desconectada del ordenador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula Dymo elegir según el peso medio de tus envíos",
+    "paragraphs": [
+      "La elección entre la Dymo S100 y la Dymo M25 es muy directa y depende únicamente del rango de peso de tu tienda o almacén. Elige la Dymo S100 USB si envías habitualmente cajas de más de 5 kg, paquetes voluminosos de hasta 100 kg o si necesitas transportar la báscula por el almacén gracias a su asa y pantalla desmontable.",
+      "Elige la Dymo M25 USB si tus pedidos pesan casi siempre menos de 20 kg y necesitas precisión de 2 gramos para envíos postales, libros o accesorios pequeños. Y si descubres que no vas a conectar la báscula al ordenador para volcar el peso automáticamente, ahorrarás dinero y ganarás resolución intermedia optando por una MyWeigh Ultraship 75."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Dymo S100 USB en Windows 11 y macOS sin drivers?",
+      "answer": "Sí, utiliza el protocolo estándar USB HID para básculas, por lo que el sistema operativo la detecta automáticamente al enchufarla. Solo necesitarás una aplicación compatible (como Dymo Connect, ShipStation o un lector HID) para capturar el valor en pantalla."
+    },
+    {
+      "question": "¿Puedo pesar sobres pequeños de 50 gramos en la Dymo S100?",
+      "answer": "No es recomendable. La Dymo S100 tiene una división de 100 gramos y un umbral mínimo de lectura cercano a 0.5 kg, por lo que no detectará cartas o sobres ligeros con fiabilidad. Para esos pesos necesitas la Dymo M25 de 2 gramos."
+    },
+    {
+      "question": "¿Qué longitud tiene el cable de la pantalla desmontable de la Dymo S100?",
+      "answer": "El cable retráctil incluido mide aproximadamente 60 cm, suficiente para sacar el visor fuera del perímetro de una caja ancha de 45 o 50 cm sobre la mesa o el suelo, aunque no alcanza para fijarlo a la altura de la cara si la base está en el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

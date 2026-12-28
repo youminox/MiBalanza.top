@@ -1,0 +1,177 @@
+{
+  "id": 164,
+  "slug": "calibrar-balanza-barista-timemore-acaia-pesa-100g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Cómo Calibrar una Balanza de Café (Timemore, Acaia, Hario)",
+  "metaDescription": "Secuencias de calibración externa con pesa patrón de 100 g o 500 g para restaurar la precisión de 0.1 g cuando tu balanza de café empieza a derivar.",
+  "primaryKeyword": "como calibrar balanza de cafe timemore y acaia",
+  "secondaryKeywords": [
+    "como calibrar balanza de cafe timemore y acaia",
+    "como calibrar balanza de cafe timemore y acaia guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2 / Pesa 100 g F2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mantenimiento Barista",
+    "maxCapacity": "2 kg",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Pesa patrón 100 g / 500 g (F2/M1)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1058,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar una balanza de café (Acaia, Timemore o Hario), colócala sobre una superficie rígida y nivelada, entra en el menú de calibración (pulsando rápidamente TARE varias veces en Acaia, o manteniendo TARE/RESET en Timemore según versión), coloca una pesa patrón certificada de 100 g o 500 g (clase F2 o M1) en el centro del plato y espera a que muestre 'PASS' o 'END'.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Pesa Patrón de Calibración 100 g / 500 g (Clase F2 / M1 Acero Inox)",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Verificar y recalibrar balanzas de café de 0,1 g (Acaia, Timemore, Hario, Wacaco)",
+      "capacityMax": "100 g / 500 g",
+      "precisionDivision": "Tolerancia ±5 mg (F2) – ±25 mg (M1)",
+      "platformSize": "Cilindro Ø 22 mm / Ø 38 mm",
+      "powerOrConnectivity": "Acero inoxidable austenítico no magnético",
+      "priceRange": "8–16 €/$",
+      "keySpecs": [
+        "Compatible con la secuencia estándar de 100 g de Acaia y Wacaco",
+        "Acero inoxidable pulido resistente a la corrosión de barra",
+        "Caja protectora acolchada para guardar en cajón de café",
+        "Tolerancia muy superior a la división de 0,1 g"
+      ],
+      "pros": [
+        "Permite comprobar en 5 segundos si tu balanza sigue clavando los 100,0 g",
+        "Evita usar monedas desgastadas que introducen errores de peso"
+      ],
+      "cons": [
+        "Algunos modelos específicos de Timemore exigen 500 g en lugar de 100 g",
+        "No debe tocarse con los dedos manchados de aceites de café"
+      ],
+      "analysis": "Muchos baristas caseros calibran su balanza solo cuando notan que dos dosis iguales saben distinto, pero tener una pesa patrón de 100 g (o 500 g) en el cajón del café permite detectar derivas mecánicas por golpes o calor en cinco segundos. Con una tolerancia de apenas ±5 mg en clase F2, es diez veces más precisa que cualquier balanza barista de 0,1 g.",
+      "queryES": "pesa calibracion 100g F2 acero inoxidable",
+      "queryUS": "100g calibration weight F2 stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesita-calibracion-una-balanza-de-cafe",
+      "heading": "Cuándo necesita calibración tu balanza de café (y cuándo es solo batería)",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas de café modernas vienen calibradas de fábrica y no deberían necesitar reajuste cada semana. Sin embargo, el entorno de barra es agresivo: golpes al apoyar el portafiltro, presión al nivelar o limpieza en lavavajillas accidental pueden desviar la curva de la célula de carga.",
+        "Antes de entrar en modo calibración, comprueba dos cosas: que la batería no esté por debajo del 10 % (la caída de voltaje genera lecturas inestables) y que no haya posos de café secos metidos en la ranura entre el platillo superior y el chasis."
+      ]
+    },
+    {
+      "id": "secuencia-acaia-lunar-y-pearl",
+      "heading": "Cómo calibrar una Acaia Lunar o Acaia Pearl con pesa de 100 g",
+      "level": 2,
+      "paragraphs": [
+        "Acaia utiliza un sistema de calibración sencillo con pesa de 100 g (o 500 g en ciertos modos avanzados) que se activa desde el botón de tara sin necesidad de abrir la app:",
+        "Enciende la balanza en modo estándar (gramos), retira la alfombrilla si no forma parte del cero inicial (es recomendable calibrar con la alfombrilla puesta si siempre pesas con ella o sin ella según indique el manual) y pulsa rápidamente la tecla 'TARE' de 5 a 8 veces seguidas hasta que la pantalla muestre 'CAL'. Coloca la pesa de 100 g (cuando muestre '100.0') en el centro y espera a ver '_End_'."
+      ]
+    },
+    {
+      "id": "secuencia-timemore-y-hario-v60",
+      "heading": "Calibración en Timemore Black Mirror, Wacaco Exagram y Hario",
+      "level": 2,
+      "paragraphs": [
+        "En el caso de Timemore Black Mirror (Basic / Basic 2 / Nano), el acceso al menú de calibración cambia según la revisión de firmware: habitualmente se enciende el interruptor lateral, se pulsa el botón RESET trasero con un clip o se mantiene pulsado TARE tras encender hasta que aparece el valor requerido (500 g o 100 g según modelo). En Wacaco Exagram basta mantener 'TARE' 3 segundos tras encender en modo pesaje.",
+        "La clásica Hario V60 Drip Scale, en cambio, no dispone de menú de calibración de usuario accesible en casi todas sus versiones domésticas: si se desvía de forma permanente tras un golpe fuerte, requiere servicio técnico."
+      ],
+      "table": {
+        "caption": "Resumen de calibración por marca de balanza barista",
+        "headers": [
+          "Marca / Modelo",
+          "Pesa patrón requerida",
+          "Acceso al modo CAL",
+          "¿Incluye pesa?"
+        ],
+        "rows": [
+          [
+            "Acaia Lunar / Pearl",
+            "100 g (F2) o 500 g",
+            "Pulsar TARE rápido repetidas veces hasta 'CAL'",
+            "No (algunos packs pro sí)"
+          ],
+          [
+            "Timemore Black Mirror (según rev.)",
+            "500 g o 100 g",
+            "Botón Reset / secuencia TARE según manual",
+            "No"
+          ],
+          [
+            "Wacaco Exagram / Exagram Pro",
+            "100 g o 500 g",
+            "Mantener TARE / secuencia de encendido",
+            "No"
+          ],
+          [
+            "Hario V60 Drip Scale",
+            "No calibrable por usuario",
+            "Solo verificación con pesa de 100 g",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-para-no-arruinar-la-calibracion",
+      "heading": "Errores críticos al calibrar en la encimera de la cocina",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave es calibrar una balanza de 0,1 g usando objetos caseros aproximados como '100 ml de agua en un vaso medidor' o monedas sucias. El menisco de un vaso medidor tiene un error de ±3 g a ±5 g; si calibras con eso, tu balanza quedará permanentemente desajustada un 5 %.",
+        "Además, deja que la balanza se enfríe a temperatura ambiente si acaba de estar bajo el grupo caliente de una cafetera espresso antes de iniciar el proceso."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si tu balanza pide exactamente '500.0' y solo tienes una pesa de 100 g, NO pongas la pesa de 100 g. Cancela apagando la balanza; de lo contrario multiplicará por cinco todas tus pesadas."
+      }
+    },
+    {
+      "id": "verificacion-rapida-sin-entrar-en-cal",
+      "heading": "Cómo hacer un chequeo rápido de salud cada mes",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas recalibrar cada mes si no hace falta. Simplemente pon tu pesa de 100 g en el centro de la balanza en modo normal: si marca entre 99,9 g y 100,1 g, tu balanza está en perfecto estado y no debes tocar los parámetros internos."
+      ],
+      "bullets": [
+        "Comprueba siempre las cuatro esquinas del plato con la pesa de 100 g para detectar rozamientos.",
+        "Carga la batería USB-C por completo antes de calibrar.",
+        "Guarda la pesa en su caja para evitar arañazos o golpes."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Debo dejar puesta la alfombrilla de silicona al calibrar mi balanza de café?",
+      "answer": "La calibración de fábrica se realiza sobre el platillo desnudo, sin la alfombrilla de silicona, porque el cero se toma con el platillo vacío al encender. Retira la alfombrilla antes de entrar en el modo CAL salvo que el manual de tu modelo indique lo contrario."
+    },
+    {
+      "question": "¿Qué clase de pesa patrón necesito para una balanza de 0,1 g?",
+      "answer": "Cualquier pesa OIML clase M1, F2 o F1 es más que suficiente. Incluso una pesa M1 de 100 g tiene una tolerancia máxima de ±5 mg (0,005 g), veinte veces más fina que la división de 0,1 g de tu balanza."
+    },
+    {
+      "question": "¿Por qué mi balanza marca 18,0 g en el centro y 17,6 g en una esquina?",
+      "answer": "Eso es un error de excentricidad, normalmente causado por suciedad o posos atrapados debajo del borde del platillo, o por una pata de goma despegada. Limpia bien el hueco perimetral y apoya siempre la taza en el centro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

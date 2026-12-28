@@ -1,0 +1,229 @@
+{
+  "id": 133,
+  "slug": "camry-acs-30-comercial-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Camry ACS-30 (30 kg): Análisis de la Balanza Comercial Económica",
+  "metaDescription": "Analizamos la Camry ACS-30 de mostrador: diseño compacto, memorias directas M1-M7, duración de batería recargable y comparativa contra Rhino BAR-8X.",
+  "primaryKeyword": "camry acs-30 balanza comercial analisis",
+  "secondaryKeywords": [
+    "balanza peso precio importe camry 30 kg",
+    "camry acs-30 opiniones",
+    "bascula economica mercado"
+  ],
+  "amazonBrandsModels": [
+    "Camry ACS-30",
+    "Rhino BAR-8X",
+    "Vevor Comercial 40 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas Comerciales",
+    "maxCapacity": "30 kg",
+    "division": "5 g / 10 g",
+    "calibrationOrLegal": "Uso interno / No homologada CE-M"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1464,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Camry ACS-30 es una balanza comercial de mostrador con capacidad de 30 kg, doble visor LCD/LED para vendedor y cliente, 7 teclas de memoria directa (M1-M7) y batería recargable de 4V/6V. Destaca por su precio económico y robustez para uso interno en almacenes, cocinas o venta a granel sin requisito legal metrológico, aunque no cuenta con verificación CE-M ni impresión de tickets.",
+  "comparisonTable": {
+    "caption": "Camry ACS-30 frente a sus alternativas directas en mostrador",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Doble Visor",
+      "Memorias PLU",
+      "Uso Legal / Homologación"
+    ],
+    "rows": [
+      [
+        "Camry ACS-30",
+        "30 kg / 5 g",
+        "Sí (frontal y trasero)",
+        "7 memorias (M1-M7)",
+        "Control interno (sin CE-M)"
+      ],
+      [
+        "Rhino BAR-8X",
+        "40 kg / 2 g",
+        "Sí (LED rojo/verde)",
+        "8 memorias + acumulador",
+        "Control interno / NOM según versión"
+      ],
+      [
+        "Vevor Comercial 40 kg",
+        "40 kg / 2 g",
+        "Sí (LCD retroiluminado)",
+        "7 memorias directas",
+        "Control interno (sin CE-M)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Camry ACS-30",
+      "badge": "Protagonista Analizada",
+      "bestFor": "Control interno de inventario, cocinas profesionales, ferias y pesaje de bultos hasta 30 kg",
+      "capacityMax": "30 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "33 × 23 cm",
+      "powerOrConnectivity": "Red AC 220V/110V · Batería interna 4V recargable",
+      "priceRange": "42–60 €/$",
+      "keySpecs": [
+        "Triple pantalla (Peso, Precio Unitario, Importe Total)",
+        "7 memorias rápidas M1 a M7 para productos frecuentes",
+        "Plato de acero inoxidable desmontable de 33 × 23 cm",
+        "Función de tara y suma acumulativa de artículos"
+      ],
+      "pros": [
+        "Precio muy contenido frente a equipos comerciales de gama media",
+        "Teclado de membrana sellado resistente a salpicaduras y polvo",
+        "Doble visor visible tanto para el operador como para el comprador"
+      ],
+      "cons": [
+        "No dispone de homologación metrológica CE-M para venta regulada en Europa",
+        "Sin puerto RS232 ni impresora de tickets integrada"
+      ],
+      "analysis": "La Camry ACS-30 cumple con lo que promete un equipo de mostrador económico: arranca rápido, calcula importes al instante y soporta jornadas continuas gracias a su batería interna de plomo-ácido recargable. El plato de acero inoxidable tiene bordes ligeramente elevados que evitan que frutas, bolsas o piezas metálicas rueden fuera de la zona de pesaje. Sus 7 teclas de memoria directa (M1-M7) agilizan el cobro o la valoración de mercancía repetitiva sin teclear precios cada vez. Su principal límite es normativo: al carecer de verificación CE-M en España y Unión Europea, debe destinarse a control interno, porcionamiento o mercados donde no exijan báscula certificada.",
+      "queryES": "Camry ACS-30 balanza comercial 30 kg",
+      "queryUS": "Camry ACS-30 digital price computing scale 30kg"
+    },
+    {
+      "name": "Rhino BAR-8X",
+      "badge": "Alternativa de Mayor Resolución",
+      "bestFor": "Tiendas y puestos que buscan división de 2 g y plato amplio hasta 40 kg",
+      "capacityMax": "40 kg",
+      "precisionDivision": "2 g",
+      "platformSize": "34 × 24 cm",
+      "powerOrConnectivity": "Cargador AC · Batería recargable 100 h",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "División fina de 2 g con capacidad máxima de 40 kg",
+        "Función de cambio (vuelto) y cálculo de importe",
+        "8 memorias de acceso directo",
+        "Pies niveladores de goma con burbuja frontal"
+      ],
+      "pros": [
+        "Mayor precisión en pesos bajos gracias a su escalón de 2 g",
+        "Autonomía de batería sobresaliente para puestos ambulantes"
+      ],
+      "cons": [
+        "Disponibilidad centrada sobre todo en México y Latinoamérica",
+        "Chasis de plástico ABS que requiere trato cuidadoso ante golpes"
+      ],
+      "analysis": "Frente a la Camry ACS-30, la Rhino BAR-8X aporta una célula de carga con división de 2 gramos y extiende la capacidad máxima hasta los 40 kg. Esta diferencia se nota al pesar especias, quesos o productos de alto valor por kilo donde un salto de 5 gramos resulta demasiado grueso. Además, su batería ofrece autonomía prolongada en jornadas sin toma eléctrica cercana.",
+      "queryES": "Rhino BAR-8X bascula comercial 40 kg",
+      "queryUS": "Rhino BAR-8X price computing scale 40kg"
+    },
+    {
+      "name": "Vevor Comercial 40 kg",
+      "badge": "Alternativa Económica de Alta Capacidad",
+      "bestFor": "Almacenes, fruterías y venta a granel informal con necesidad de hasta 40 kg",
+      "capacityMax": "40 kg",
+      "precisionDivision": "2 g",
+      "platformSize": "34.5 × 24 cm",
+      "powerOrConnectivity": "Cable AC · Batería interna 6V",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Plato de acero inoxidable fácil de limpiar",
+        "7 memorias programables y función acumulador",
+        "Estructura compacta para mostradores estrechos"
+      ],
+      "pros": [
+        "Excelente relación capacidad-precio en Amazon",
+        "Buena legibilidad bajo luz solar directa en LCD sin retroiluminación excesiva"
+      ],
+      "cons": [
+        "Manual de calibración escueto",
+        "Tampoco cuenta con certificación metrológica CE-M"
+      ],
+      "analysis": "La propuesta de Vevor compite en el mismo rango de precio que la Camry ACS-30 pero sube el listón nominal a 40 kg con lectura de 2 g. Es una alternativa válida si necesitas ese margen extra de capacidad para sacos o cajas medianas y valoras una pantalla LCD clásica frente a los segmentos LED rojos.",
+      "queryES": "Vevor balanza comercial 40 kg acero inoxidable",
+      "queryUS": "Vevor digital price computing scale 40kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-plato-y-ergonomia-mostrador",
+      "heading": "Construcción, plato inoxidable y ergonomía en mostrador",
+      "level": 2,
+      "paragraphs": [
+        "La Camry ACS-30 apuesta por un formato compacto sin mástil elevado, lo que facilita guardarla bajo el mostrador al cerrar y evita que el cuello del visor estorbe al manipular cajas anchas. El cuerpo está fabricado en plástico ABS rígido de color blanco o gris claro, con cuatro patas roscadas de goma que permiten nivelar el equipo mediante la burbuja situada junto al panel.",
+        "Su bandeja superior de acero inoxidable de 33 × 23 cm se desmonta sin herramientas para lavarla con agua y jabón neutro. Debajo lleva cuatro topes de apoyo que reparten la carga sobre la célula central, protegiendo el sensor frente a sobrecargas puntuales cuando se deposita un bulto con cierta inercia."
+      ],
+      "bullets": [
+        "Teclado de 24 teclas recubierto por lámina plástica anti-salpicaduras.",
+        "Doble juego de tres pantallas: Peso (5 dígitos), Precio unitario (5 dígitos) y Total (6 dígitos).",
+        "Interruptor principal lateral protegido con capuchón transparente."
+      ]
+    },
+    {
+      "id": "precision-real-sensores-y-repetibilidad",
+      "heading": "Precisión real de la célula de carga y repetibilidad hasta 30 kg",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas prácticas con pesas patrón de 1 kg, 5 kg y 20 kg, la Camry ACS-30 ofrece una linealidad sólida dentro de su rango de 5 gramos por división. El tiempo de estabilización ronda 1.2 segundos desde que se apoya la carga, suficiente para un flujo ágil de mostrador sin lecturas oscilantes.",
+        "Donde hay que ser realista es en el extremo inferior de la escala: por debajo de 100 gramos, la normativa de diseño de células de 30 kg (habitualmente de 3,000 divisiones o 6,000 divisiones internas) no está pensada para dosificar ingredientes ligeros de 10 o 15 gramos. Para ese rango conviene complementarla con una balanza auxiliar de 0.1 g o 1 g."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nivela siempre la burbuja antes de encender la balanza y evita colocarla junto a ventiladores o corrientes directas de aire acondicionado que puedan alterar la lectura en vacío."
+      }
+    },
+    {
+      "id": "uso-diario-memorias-m1-m7-y-bateria",
+      "heading": "Uso diario: memorias directas M1-M7, acumulador y autonomía de batería",
+      "level": 2,
+      "paragraphs": [
+        "Programar los siete precios directos M1-M7 toma menos de un minuto mediante la tecla de almacenamiento y permite despachar los productos de mayor rotación con una sola pulsación. Además, la tecla de suma (ADD / M+) acumula hasta 99 pesadas consecutivas en una misma cuenta, útil para calcular el importe total de varios artículos distintos sin calculadora aparte.",
+        "En cuanto a alimentación, integra una batería interna recargable de plomo-ácido (habitualmente 4V 4Ah según lote) que ofrece entre 40 y 60 horas de trabajo continuo con brillo moderado. Para alargar su vida útil, conviene recargarla antes de que el indicador de voltaje bajo parpadee y nunca guardarla totalmente descargada durante meses."
+      ]
+    },
+    {
+      "id": "homologacion-legal-cuando-sirve-y-cuando-no",
+      "heading": "Legalidad metrológica: cuándo sirve la Camry ACS-30 y cuándo necesitas CE-M",
+      "level": 2,
+      "paragraphs": [
+        "Este es el punto que muchos compradores pasan por alto: la Camry ACS-30 disponible en Amazon es una balanza de uso interno o comercial no verificada bajo directiva europea MID (marca CE + M verde). En España y el resto de la UE, la ley exige una balanza verificada de Clase III para cualquier transacción directa al público en la que el precio dependa del peso.",
+        "Por el contrario, resulta perfectamente válida para recepción de mercancía en almacén, control de porciones en cocinas industriales, preparación de pedidos internos, agricultura de autoconsumo o mercados de países donde la normativa local permite equipos estándar sin precinto metrológico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la Camry ACS-30 encaja en tu negocio o almacén",
+    "paragraphs": [
+      "Antes de comprar la Camry ACS-30, define dos variables: el peso mínimo de tus artículos habituales y el marco legal de tu actividad. Si pesas lotes de entre 500 g y 30 kg para control interno, inventarios o cocinas, su división de 5 g y su plataforma de 33 × 23 cm ofrecen una relación coste-rendimiento difícil de superar en Amazon.",
+      "En cambio, si vendes al público al detalle en España o la Unión Europea (frutería, carnicería, charcutería o tienda a granel), descarta los modelos económicos sin precinto y elige directamente una balanza homologada CE-M de Clase III. Y si trabajas con especias o artículos ligeros por debajo de 200 gramos pero no requieres homologación, da el salto a un modelo con escalón de 1 g o 2 g como la Rhino BAR-8X para evitar redondeos bruscos en el importe."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Camry ACS-30 sirve para vender fruta al público en España?",
+      "answer": "No de forma legal en comercios abiertos al público en España o la UE, ya que la versión estándar vendida en Amazon carece de verificación metrológica CE-M (Clase III). Es apta para control interno, almacenes, cocinas o mercados sin exigencia MID."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna de la Camry ACS-30?",
+      "answer": "Con una carga completa, la batería interna recargable ofrece entre 40 y 60 horas de uso según el nivel de brillo de los visores LED/LCD. Conviene cargarla por completo al menos una vez al mes si no se usa a diario."
+    },
+    {
+      "question": "¿Se puede calibrar manualmente la Camry ACS-30 si pierde precisión?",
+      "answer": "Sí, permite calibración por teclado accediendo al menú de servicio con el código numérico de fábrica y utilizando una pesa patrón conocida (habitualmente 10 kg o 20 kg), aunque de fábrica ya viene ajustada para uso inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

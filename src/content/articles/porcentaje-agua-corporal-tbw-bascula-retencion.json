@@ -1,0 +1,191 @@
+{
+  "id": 160,
+  "slug": "porcentaje-agua-corporal-tbw-bascula-retencion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Porcentaje de Agua Corporal (TBW) en la Báscula: Rangos Normales",
+  "metaDescription": "Qué indican los valores óptimos de hidratación (45–60% en mujeres, 50–65% en hombres) y por qué un agua corporal alta suele acompañarse de menos grasa.",
+  "primaryKeyword": "que es el porcentaje de agua corporal en la bascula",
+  "secondaryKeywords": [
+    "que es el porcentaje de agua corporal en la bascula",
+    "que es el porcentaje de agua corporal en la bascula guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Withings Body Smart"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia e Hidratación (TBW)",
+    "maxCapacity": "150 – 200 kg",
+    "division": "0,1 % TBW",
+    "calibrationOrLegal": "BIA monofrecuencia vs doble frecuencia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1131,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El porcentaje de agua corporal total (TBW, Total Body Water) en una báscula de bioimpedancia estima qué proporción de tu peso corresponde a líquidos internos. Los rangos fisiológicos saludables suelen situarse entre el 45 % y el 60 % en mujeres adultas y entre el 50 % y el 65 % en hombres adultos. Como el músculo almacena mucha más agua (~75 %) que el tejido graso (~10 %), un porcentaje de agua alto suele ser señal de buena masa muscular y baja grasa, no de retención patológica.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Mejor Económica para TBW (Doble Frecuencia)",
+      "bestFor": "Quienes quieren vigilar agua corporal y masa muscular con menor error de hidratación por menos de 40 €/$",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g · BIA 50/250 kHz",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "Diferencia mejor agua extracelular e intracelular",
+        "25 parámetros corporales en Xiaomi Home",
+        "Medición de pulso en reposo"
+      ],
+      "pros": [
+        "La doble frecuencia reduce el ruido típico de las básculas baratas al medir hidratación",
+        "Precio muy accesible"
+      ],
+      "cons": [
+        "Sin Wi-Fi y límite máximo de 150 kg"
+      ],
+      "analysis": "A diferencia de las básculas monofrecuencia de 50 kHz, la Xiaomi S400 utiliza también una onda de 250 kHz capaz de atravesar las membranas celulares, ofreciendo una estimación mucho más coherente del agua corporal total (TBW) y la masa muscular.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "Withings Body Smart",
+      "badge": "Mejor Wi-Fi Multifrecuencia",
+      "bestFor": "Usuarios que buscan seguimiento automático por Wi-Fi de agua corporal, músculo y grasa visceral",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g · BIA Multifrecuencia",
+      "platformSize": "32,5 × 32,5 cm cristal ITO",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "89–105 €/$",
+      "keySpecs": [
+        "Cristal conductor ITO sin placas metálicas",
+        "Tecnología BIA multifrecuencia de alta estabilidad",
+        "Sincronización automática con Apple Salud y Google Fit",
+        "Capacidad hasta 200 kg"
+      ],
+      "pros": [
+        "Lecturas muy estables gracias al control visual de postura en pantalla",
+        "Historial automático sin abrir el móvil"
+      ],
+      "cons": [
+        "Precio cercano a los 99 €/$"
+      ],
+      "analysis": "La Withings Body Smart combina bioimpedancia multifrecuencia con un sensor de posición en pantalla que asegura que apoyes ambos pies por igual cada mañana, mejorando la repetibilidad de tu curva de agua corporal.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-el-agua-corporal-tbw",
+      "heading": "Qué es exactamente el TBW y cómo lo calcula una báscula de bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "El agua corporal total (TBW) representa todo el líquido presente en tu organismo: tanto el agua intracelular (dentro de los músculos y órganos, aproximadamente dos tercios del total) como el agua extracelular (plasma sanguíneo y líquido intersticial).",
+        "Cuando te subes descalzo a una báscula inteligente, los electrodos envían una microcorriente eléctrica imperceptible. Como el agua con electrolitos conduce muy bien la electricidad y la grasa opone mucha resistencia, la báscula mide la impedancia de tus piernas y estima mediante ecuaciones antropométricas cuántos litros y qué porcentaje de tu peso son agua."
+      ]
+    },
+    {
+      "id": "rangos-normales-hombres-mujeres",
+      "heading": "Rangos normales de agua corporal en hombres, mujeres y deportistas",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual alarmarse al ver un 62 % de agua en la app pensando en 'retención de líquidos', cuando en realidad suele ser un indicador positivo de composición corporal. El tejido muscular está compuesto aproximadamente por un 75 % de agua, mientras que el tejido adiposo apenas contiene un 10 %.",
+        "Por esa razón biológica, las personas con mayor masa muscular y menor porcentaje de grasa muestran siempre un porcentaje de agua corporal más elevado, y los hombres tienden a situarse unos 5 puntos porcentuales por encima de las mujeres."
+      ],
+      "table": {
+        "caption": "Rangos orientativos de porcentaje de agua corporal total (TBW) en adultos",
+        "headers": [
+          "Perfil",
+          "Por debajo de lo óptimo",
+          "Rango saludable habitual",
+          "Atletas / Muy definidos"
+        ],
+        "rows": [
+          [
+            "Mujeres adultas",
+            "< 45 %",
+            "45 % – 60 %",
+            "60 % – 63 %"
+          ],
+          [
+            "Hombres adultos",
+            "< 50 %",
+            "50 % – 65 %",
+            "65 % – 68 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tbw-alto-vs-retencion-de-liquidos",
+      "heading": "Por qué un porcentaje de agua alto no equivale a retención de líquidos",
+      "level": 2,
+      "paragraphs": [
+        "La retención de líquidos clínica (edema) se manifiesta como una acumulación anómala en el espacio extracelular acompañada de una subida rápida del peso total en kilos en 24–72 horas. Sin embargo, si bajas 4 kilos de grasa corporal manteniendo tu masa muscular a lo largo de varios meses, verás que tu porcentaje de TBW sube automáticamente del 52 % al 56 % sin que estés reteniendo líquido.",
+        "Además, muchas básculas baratas de una sola frecuencia (50 kHz) no atraviesan bien la membrana celular; cuando bebes medio litro de agua o cenas con mucha sal, el software puede interpretar erróneamente esa bajada de resistencia eléctrica como una 'pérdida instantánea de grasa' de 1 % en un solo día."
+      ],
+      "callout": {
+        "label": "Clave Metrológica",
+        "text": "Si ves que tu porcentaje de grasa baja de golpe un 1,5 % de ayer a hoy y tu porcentaje de agua sube un 1,5 % al mismo tiempo, casi siempre se trata de un cambio temporal en tu estado de hidratación, no de pérdida real de tejido adiposo."
+      }
+    },
+    {
+      "id": "monofrecuencia-50khz-vs-doble-frecuencia",
+      "heading": "Limitaciones de las básculas de 50 kHz frente a las de doble frecuencia",
+      "level": 2,
+      "paragraphs": [
+        "La corriente de baja frecuencia (50 kHz) circula principalmente por el líquido extracelular que rodea a las células, por lo que es muy sensible al sudor, a la fase del ciclo menstrual o a haber bebido antes de pesarse.",
+        "Las básculas de doble frecuencia o multifrecuencia (como la Xiaomi S400 o la Withings Body Smart) añaden una señal de 250 kHz que sí penetra las membranas celulares. Esto permite equilibrar mejor la lectura entre agua intracelular y extracelular, ofreciendo tendencias semanales mucho más limpias."
+      ],
+      "bullets": [
+        "Pésate siempre en ayunas y tras ir al baño para estabilizar la conductividad.",
+        "Evita medir el TBW justo después de entrenar o de una ducha caliente.",
+        "Mantén los pies limpios y sin exceso de crema hidratante, que actúa como aislante eléctrico."
+      ]
+    },
+    {
+      "id": "como-interpretar-tu-evolucion-mensual",
+      "heading": "Cómo usar el dato de agua corporal en tu seguimiento mensual",
+      "level": 2,
+      "paragraphs": [
+        "No te obseques con la cifra aislada de una mañana. Observa la media móvil de 14 o 30 días junto con el peso corporal y el porcentaje muscular: si tu peso baja suavemente, tu músculo se mantiene estable y tu porcentaje de agua corporal sube poco a poco hacia el tramo medio-alto de tu rango, tu recomposición corporal va por excelente camino."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula marca un porcentaje de agua corporal bajo (menos del 45 % o 50 %)?",
+      "answer": "En la mayoría de los casos no significa necesariamente que estés deshidratado en ese instante, sino que tu porcentaje de grasa corporal es elevado (la grasa contiene muy poca agua) en relación con tu masa muscular. Al reducir grasa corporal, el porcentaje de agua tiende a subir."
+    },
+    {
+      "question": "¿Sirve el dato de agua corporal de la báscula para saber si debo beber más agua?",
+      "answer": "Es orientativo, pero no es un sensor médico de hidratación instantánea. El color de la orina y la sed son mejores indicadores agudos; en la báscula, el TBW sirve para evaluar tendencias a medio plazo ligadas a la masa magra."
+    },
+    {
+      "question": "¿Por qué cambia tanto mi porcentaje de agua entre la mañana y la noche?",
+      "answer": "Durante el día la gravedad desplaza líquidos hacia las piernas, ingieres alimentos y bebidas, y varía la temperatura de tus pies. Como las básculas domésticas miden de pie a pie, la lectura nocturna siempre suele marcar más agua y menos grasa que la de la mañana en ayunas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

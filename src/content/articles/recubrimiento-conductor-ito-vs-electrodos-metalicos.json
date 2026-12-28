@@ -1,0 +1,174 @@
+{
+  "id": 240,
+  "slug": "recubrimiento-conductor-ito-vs-electrodos-metalicos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Cristal Conductor ITO vs Electrodos Metálicos en Básculas",
+  "metaDescription": "Qué es la capa transparente de óxido de indio y estaño (ITO), ventajas en pies grandes o pequeños, limpieza sin abrasivos y durabilidad frente al acero.",
+  "primaryKeyword": "que es recubrimiento ito en basculas de bano",
+  "secondaryKeywords": [
+    "que es recubrimiento ito en basculas de bano",
+    "que es recubrimiento ito en basculas de bano guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Tecnología BIA (ITO)",
+    "maxCapacity": "180 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Óxido de Indio y Estaño vs Acero 304"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El recubrimiento ITO (óxido de indio y estaño) es una lámina transparente conductora de electricidad aplicada sobre toda la superficie de vidrio templado de la báscula. Frente a las clásicas cuatro placas metálicas de acero inoxidable, el ITO permite colocar pies muy grandes o pequeños en cualquier posición sin perder el contacto de bioimpedancia y resulta más cálido al tacto, aunque exige limpiarse sin productos abrasivos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Eufy Smart Scale P2 Pro",
+      "badge": "Referencia con Recubrimiento ITO",
+      "bestFor": "Familias con tallas de pie muy distintas que buscan superficie continua cálida",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "4× AAA · Wi-Fi + Bluetooth · IPX5",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Superficie completa de vidrio templado con recubrimiento conductor ITO",
+        "Conectividad Wi-Fi + Bluetooth automática",
+        "Resistencia al agua IPX5 frente a salpicaduras de ducha",
+        "16 métricas corporales y frecuencia cardíaca"
+      ],
+      "pros": [
+        "Capta la bioimpedancia sin importar si calzas un 35 o un 47",
+        "Sin placas metálicas frías ni ranuras donde se acumule suciedad",
+        "Sincronización Wi-Fi sin llevar el móvil al baño"
+      ],
+      "cons": [
+        "Requiere limpieza suave para no dañar la capa conductora ITO",
+        "Precio superior al de modelos básicos de 4 chapas"
+      ],
+      "analysis": "La Eufy Smart Scale P2 Pro aprovecha al máximo la tecnología ITO: toda su superficie de cristal actúa como electrodo continuo (dividido invisiblemente en zonas derecha e izquierda), eliminando los fallos de lectura habituales cuando un niño o una persona con pies grandes no acierta sobre las cuatro placas metálicas.",
+      "queryES": "Eufy Smart Scale P2 Pro bascula ITO",
+      "queryUS": "Eufy Smart Scale P2 Pro ITO coating"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-ito-y-como-funciona",
+      "heading": "Qué es exactamente el óxido de indio y estaño (ITO) en una báscula",
+      "level": 2,
+      "paragraphs": [
+        "El ITO (Indium Tin Oxide) es un material semiconductor transparente que se utiliza habitualmente en pantallas táctiles de teléfonos móviles y paneles solares. Al depositar una capa microscópica de ITO sobre el vidrio templado de una báscula de baño (separada por una línea central invisible que aísla el pie izquierdo del derecho), todo el cristal se vuelve capaz de conducir la microcorriente de bioimpedancia eléctrica (BIA).",
+        "Visualmente, la báscula parece una pieza lisa de vidrio sin ningún componente metálico pegado encima. Sin embargo, al subir descalzo, tus plantas hacen contacto eléctrico directo con la película conductora transparente."
+      ],
+      "bullets": [
+        "Acabado continuo: sin bordes metálicos donde se acumule cal o polvo.",
+        "Sensación térmica neutra: el vidrio no da el golpe de frío matinal del acero inoxidable.",
+        "Área de contacto ampliada: cubre prácticamente todo el tablero de 28 × 28 cm."
+      ]
+    },
+    {
+      "id": "ventajas-en-pies-grandes-y-pequenos",
+      "heading": "Ventaja ergonómica real: pies grandes, pies pequeños y postura natural",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula tradicional de cuatro electrodos metálicos (como las placas circulares o trapezoidales de acero), debes alinear cuidadosamente los talones con las chapas traseras y las punteras con las delanteras. Si calzas un número 35 o un 46, o si tienes los pies algo juntos por costumbre, es muy fácil pisar solo dos electrodos o tocar el cristal vacío, haciendo que la app devuelva error o solo registre el peso sin grasa corporal.",
+        "Con el recubrimiento ITO ese problema desaparece: da igual dónde apoyes los pies mientras cada uno quede en su mitad correspondiente (izquierda y derecha) sin tocarse los muslos entre sí. Por eso resulta mucho más cómoda en hogares donde conviven adultos altos y adolescentes."
+      ],
+      "table": {
+        "caption": "Comparativa técnica: recubrimiento ITO vs electrodos de acero inoxidable",
+        "headers": [
+          "Característica",
+          "Recubrimiento ITO",
+          "4 Electrodos Metálicos"
+        ],
+        "rows": [
+          [
+            "Área de contacto BIA",
+            "Toda la superficie derecha/izquierda",
+            "Limitada a 4 placas fijas"
+          ],
+          [
+            "Adaptación a tallas de pie",
+            "Excelente (de talla 34 a 48)",
+            "Media (exige centrar bien talón y puntera)"
+          ],
+          [
+            "Sensación al tacto descalzo",
+            "Vidrio templado (menos frío)",
+            "Acero frío en invierno"
+          ],
+          [
+            "Resistencia a estropajos/lejía",
+            "Sensible (usar solo paño suave)",
+            "Muy alta (acero 304 resistente)"
+          ],
+          [
+            "Higiene de juntas",
+            "Máxima (sin ranuras)",
+            "Media (puede entrar suciedad en bordes)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Aunque el vidrio ITO sea continuo, recuerda separar ligeramente los pies (uno a cada lado de la línea central) y evitar que se toquen los tobillos o pantorrillas; si las piernas se rozan, la corriente BIA hace cortocircuito abajo y subestima el porcentaje de grasa."
+      }
+    },
+    {
+      "id": "cuidado-limpieza-y-durabilidad-ito",
+      "heading": "Limpieza sin abrasivos y durabilidad real de la capa conductora",
+      "level": 2,
+      "paragraphs": [
+        "El único punto delicado del recubrimiento ITO frente al acero inoxidable es su sensibilidad química y mecánica a los limpiadores agresivos. Aunque el espesor de la película es muy resistente al roce cotidiano de pies descalzos durante años, frotar con estropajos verdes, polvos abrasivos, lejía concentrada o amoníaco fuerte puede rayar o degradar la conductividad superficial.",
+        "Para mantener una báscula ITO impecable durante años, basta pasar una bayeta de microfibra ligeramente humedecida en agua o con una gota de jabón neutro, secándola después con un paño suave."
+      ]
+    },
+    {
+      "id": "cambia-la-precision-bia-entre-ito-y-acero",
+      "heading": "¿Mide mejor la grasa corporal el ITO que las placas de acero?",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista estrictamente eléctrico, tanto el acero inoxidable como el ITO transmiten la misma microcorriente de 50 kHz (o doble frecuencia en modelos avanzados) con la misma precisión si el contacto plantar es correcto. La mejora real del ITO no está en el algoritmo, sino en la repetibilidad práctica: al garantizar una mayor superficie de contacto con toda la planta del pie, reduce las variaciones provocadas por pisar mal un electrodo pequeño.",
+        "Eso sí, si buscas un salto cualitativo real en precisión de bioimpedancia más allá del material del pie, el factor decisivo es pasar de 4 electrodos (solo pies) a 8 electrodos con manillar retráctil (pies y manos)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Cuándo merece la pena elegir una báscula con recubrimiento ITO?",
+    "paragraphs": [
+      "Si en casa sois varias personas con tamaños de pie muy diferentes, odias el contacto helado de las chapas de acero en invierno o prefieres un diseño minimalista de cristal continuo sin ranuras, elegir una báscula ITO como la Eufy Smart Scale P2 Pro es un acierto seguro.",
+      "Por el contrario, si buscas el precio mínimo posible (20–25 €/$) o sueles limpiar el baño con productos desinfectantes fuertes, las básculas clásicas de electrodos de acero inoxidable como la Renpho Elis 1 siguen siendo más económicas e inmunes a limpiadores."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desgasta el recubrimiento ITO de la báscula con el paso de los años?",
+      "answer": "En condiciones normales de uso descalzo no se desgasta fácilmente, ya que el óxido de indio y estaño se deposita por pulverización catódica de alta adherencia sobre el vidrio. Solo se daña si se limpia con estropajos abrasivos o se raya con calzado duro."
+    },
+    {
+      "question": "¿Funciona el recubrimiento ITO si tengo los pies muy secos o con durezas?",
+      "answer": "Al igual que ocurre con las placas metálicas, la piel extremadamente seca aumenta la resistencia de contacto. Si la báscula no lee la grasa corporal, humedece ligeramente las plantas con una toalla húmeda antes de subir."
+    },
+    {
+      "question": "¿Es tóxico el óxido de indio y estaño al pisarlo descalzo?",
+      "answer": "No. Se encuentra sinterizado de forma sólida e inerte sobre el vidrio templado, exactamente igual que en la pantalla táctil de tu teléfono móvil, y no libera sustancias al contacto con la piel."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

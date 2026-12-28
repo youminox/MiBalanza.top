@@ -1,0 +1,162 @@
+{
+  "id": 198,
+  "slug": "como-pesar-colmenas-apicultura-reservas-miel-invierno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Pesar Colmenas en Apicultura sin Abrir la Caja en Invierno",
+  "metaDescription": "Método de pesaje trasero multiplicado por dos con dinamómetro de gancho y básculas de plataforma para controlar reservas de miel y floración.",
+  "primaryKeyword": "como pesar colmenas de abejas para calcular reservas de miel",
+  "secondaryKeywords": [
+    "como pesar colmenas de abejas para calcular reservas de miel",
+    "como pesar colmenas de abejas para calcular reservas de miel guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-KW-300",
+    "Etekcity EL11"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Campo y Apicultura",
+    "maxCapacity": "50 – 300 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Método de palanca trasera (×2) o plataforma fija"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 946,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar las reservas de miel de una colmena en otoño e invierno sin abrir la tapa ni enfriar el racimo de abejas, utiliza el método del pesaje trasero: engancha una báscula colgante o dinamómetro de 50–100 kg en el borde posterior de la base, levanta la colmena apenas 2 cm desde atrás (dejando el frente apoyado en la banqueta) y multiplica la lectura por dos. Para un seguimiento continuo sin esfuerzo físico, se instala una báscula de plataforma fija bajo la colmena testigo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-KW-300",
+      "badge": "Gancho Robusto para Apiario",
+      "bestFor": "Apicultores con varias colmenas que necesitan levantar el borde trasero o pesar alzas melarias",
+      "capacityMax": "300 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "Gancho y grillete de acero",
+      "powerOrConnectivity": "3× pilas AA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Capacidad hasta 300 kg con margen de seguridad para colmenas con doble alza",
+        "Carcasa de aluminio resistente al trabajo en campo",
+        "Función Hold para bloquear el peso al levantar la caja",
+        "Pantalla retroiluminada legible en días nublados"
+      ],
+      "pros": [
+        "No se dobla ni fuerza la célula como los pesamaletas plásticos de 50 kg cuando una colmena está propolizada",
+        "Sirve también para pesar bidones de miel de 40–100 kg en la sala de extracción"
+      ],
+      "cons": [
+        "Pesa alrededor de 650 g frente a un pesamaletas de bolsillo",
+        "Requiere pasar una cinta o gancho plano bajo el fondo de la colmena"
+      ],
+      "analysis": "Aunque muchos apicultores empiezan usando una báscula de equipaje de 50 kg para levantar el lateral de la colmena, el esfuerzo al despegar cajas propolizadas suele forzar las correas plásticas. Un dinamómetro metálico como el Steinberg SBS-KW-300 resiste el trato rudo del apiario y sirve además para controlar bidones y alzas llenas.",
+      "queryES": "Steinberg Systems SBS-KW-300 bascula gancho",
+      "queryUS": "Steinberg Systems SBS-KW-300 crane scale 300kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-abrir-colmenas-en-invierno",
+      "heading": "Por qué nunca debes abrir una colmena en pleno invierno para revisar miel",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la temperatura exterior cae por debajo de los 10–12 °C, las abejas forman una piña térmica compacta para mantener la cría y la reina alrededor de los 34 °C. Abrir el entretapa rompe el sellado de propóleo y provoca una pérdida brusca de calor que obliga a la colonia a consumir reservas extra de miel solo para recalentar el nido.",
+        "Pesar desde el exterior permite saber con exactitud si una colmena Langstroth o Dadant tiene comida suficiente para pasar enero y febrero, o si necesita alimentación de emergencia con candi sólido sin molestar al enjambre."
+      ],
+      "bullets": [
+        "Evita el pillaje entre colmenas en épocas de escasez al no exponer cuadros con miel.",
+        "Reduce a menos de 20 segundos la inspección de reservas de todo un colmenar."
+      ]
+    },
+    {
+      "id": "metodo-pesaje-trasero-multiplicado-por-dos",
+      "heading": "El método de la palanca trasera (×2) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Este sistema aprovecha el principio físico de una viga apoyada en dos extremos. Si la colmena reposa nivelada sobre dos listones o una banqueta estable, la mitad de su peso total recae sobre el apoyo delantero y la otra mitad sobre el apoyo trasero.",
+        "Coloca un gancho en L o una cinta textil bajo el borde trasero del fondo sanitario (nunca tires solo de una tapa suelta si no está atada). Con la báscula colgante en vertical, eleva la parte trasera apenas 1 o 2 centímetros —lo justo para despegarla del soporte— mientras la parte delantera sigue apoyada. Pulsa Hold, baja la colmena suavemente y multiplica por 2 el valor obtenido. Si el apoyo trasero dio 17.5 kg, tu colmena pesa aproximadamente 35.0 kg."
+      ],
+      "callout": {
+        "label": "Precisión del Método",
+        "text": "Si pesas ambos lados (trasero y delantero, o izquierdo y derecho) y los sumas en lugar de multiplicar por dos, eliminas el error cuando las abejas han almacenado más miel en un costado que en el otro."
+      }
+    },
+    {
+      "id": "tabla-pesos-referencia-langstroth-dadant",
+      "heading": "Pesos de referencia: cuánto pesa la madera vacía frente a la miel",
+      "level": 2,
+      "paragraphs": [
+        "Para saber cuánta miel real queda dentro de la caja, debes restar la tara aproximada del material (fondo, cámara de cría con 10 cuadros estirados, entretapa, techo metálico y población de abejas, unos 2–3 kg)."
+      ],
+      "table": {
+        "caption": "Pesos orientativos de colmenas estándar (cámara de cría simple sin alzas)",
+        "headers": [
+          "Modelo de Colmena",
+          "Tara vacía (madera + cuadros + abejas)",
+          "Peso mínimo entrada invierno",
+          "Estado óptimo otoño (con reservas)"
+        ],
+        "rows": [
+          [
+            "Langstroth (10 cuadros, madera pino)",
+            "18 – 20 kg",
+            "30 – 32 kg (12 kg miel)",
+            "36 – 42 kg (18–22 kg miel)"
+          ],
+          [
+            "Dadant Blatt (10 cuadros, madera pino)",
+            "22 – 25 kg",
+            "36 – 38 kg (14 kg miel)",
+            "44 – 50 kg (20–25 kg miel)"
+          ],
+          [
+            "Layens (12 cuadros horizontal)",
+            "24 – 27 kg",
+            "36 – 39 kg (12 kg miel)",
+            "45 – 52 kg (20+ kg miel)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bascula-plataforma-colmena-testigo",
+      "heading": "Básculas de plataforma bajo una colmena testigo en floración",
+      "level": 2,
+      "paragraphs": [
+        "Además del chequeo invernal con báscula colgante, en primavera resulta muy útil colocar una colmena representativa (colmena testigo) sobre una plataforma industrial de acero inoxidable de 100 o 150 kg protegida de la lluvia.",
+        "Al anotar el peso al atardecer cada 3 o 4 días detectas al instante cuándo arranca la gran mielada de romero, azahar o castaño (subidas de 1.5 a 3 kg por día) y cuándo se corta el néctar para retirar las alzas a tiempo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve una báscula de maletas de 50 kg para pesar colmenas?",
+      "answer": "Sí sirve usando el método de levantar un solo lado (que suele marcar entre 15 y 25 kg), pero debes tener cuidado con colmenas con doble alza o muy propolizadas a la banqueta, ya que el tirón inicial puede superar los 40-50 kg y romper la correa."
+    },
+    {
+      "question": "¿Por qué conviene pesar a última hora de la tarde o al amanecer?",
+      "answer": "Porque en ese momento casi todas las abejas pecoreadoras están dentro de la colmena y la pérdida de humedad del néctar por ventilación nocturna es más estable, lo que permite comparar pesos de una semana a otra sin sesgos."
+    },
+    {
+      "question": "¿Cuántos kilos de miel necesita una colmena para pasar el invierno?",
+      "answer": "En climas fríos o de montaña se recomiendan al menos 15 a 20 kg de reservas reales (descontando madera y cuadros); en climas templados mediterráneos suelen bastar entre 10 y 14 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

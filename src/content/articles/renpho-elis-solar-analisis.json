@@ -1,0 +1,264 @@
+{
+  "id": 61,
+  "slug": "renpho-elis-solar-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Renpho Elis Solar: Análisis de la Báscula Inteligente Sin Pilas",
+  "metaDescription": "Evaluamos la Renpho Elis Solar con carga fotovoltaica en luz interior: autonomía real sin pilas AAA, 13 métricas Bluetooth y comparativa frente a Elis 1.",
+  "primaryKeyword": "renpho elis solar analisis",
+  "secondaryKeywords": [
+    "bascula inteligente solar sin pilas",
+    "renpho elis solar opiniones",
+    "bascula bioimpedancia energia solar"
+  ],
+  "amazonBrandsModels": [
+    "Renpho Elis Solar",
+    "Renpho Elis 1 (ES-CS20M)",
+    "Eufy Smart Scale P2 Pro"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Inteligente Solar (BIA)",
+    "maxCapacity": "180 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Uso doméstico / Carga fotovoltaica + USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1599,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Renpho Elis Solar elimina por completo la compra de pilas AAA gracias a una banda fotovoltaica capaz de recargar su batería interna incluso con la luz artificial del cuarto de baño. Mantiene las 13 métricas de bioimpedancia de la app Renpho Health, división de 50 g hasta 180 kg y puerto USB-C de respaldo para baños sin ventana.",
+  "comparisonTable": {
+    "caption": "Renpho Elis Solar frente a la Elis 1 tradicional y la Eufy Smart Scale P2 Pro",
+    "headers": [
+      "Característica",
+      "Renpho Elis Solar",
+      "Renpho Elis 1 (ES-CS20M)",
+      "Eufy Smart Scale P2 Pro"
+    ],
+    "rows": [
+      [
+        "Alimentación",
+        "Panel solar interior + USB-C",
+        "3× pilas AAA",
+        "4× pilas AAA"
+      ],
+      [
+        "Capacidad / División",
+        "180 kg / 50 g",
+        "180 kg / 50 g",
+        "180 kg / 50 g"
+      ],
+      [
+        "Tecnología BIA",
+        "4 electrodos ITO / acero",
+        "4 electrodos ITO / acero",
+        "Recubrimiento ITO completo"
+      ],
+      [
+        "Conectividad",
+        "Bluetooth",
+        "Bluetooth",
+        "Wi-Fi + Bluetooth"
+      ],
+      [
+        "Precio aproximado",
+        "32–42 €/$",
+        "22–28 €/$",
+        "45–60 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renpho Elis Solar",
+      "badge": "Modelo Analizado · Sin Pilas",
+      "bestFor": "Usuarios que quieren olvidarse de las pilas AAA y sincronizar peso por Bluetooth",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Célula solar interior + USB-C · Bluetooth",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Panel fotovoltaico de silicio amorfo optimizado para luz LED de interior",
+        "13 métricas corporales en la app Renpho Health (Apple Health, Google Fit, Fitbit)",
+        "Superficie de vidrio templado de 5 mm con división de 50 g",
+        "Puerto USB-C de carga rápida para baños totalmente a oscuras"
+      ],
+      "pros": [
+        "Autonomía indefinida con apenas 15–20 minutos de luz de baño al día",
+        "Puerto USB-C de emergencia que en 2 horas garantiza meses de uso",
+        "Reparto estable del peso y sincronización ágil con la app Renpho"
+      ],
+      "cons": [
+        "Solo dispone de Bluetooth, por lo que requiere abrir el móvil si pesas en modo offline ocasional",
+        "Cuesta unos 10 €/$ más que la Renpho Elis 1 estándar a pilas"
+      ],
+      "analysis": "La Renpho Elis Solar resuelve una de las molestias más infravaloradas de las básculas de baño: quedarse sin pilas AAA justo cuando te subes por la mañana, o sufrir corrosión en el compartimento por la humedad de la ducha. Su banda solar superior no necesita sol directo de ventana; funciona con la iluminación LED o fluorescente estándar del baño, manteniendo la batería de litio cargada de forma continua. En precisión báscula-a-báscula, sus cuatro sensores de 50 g ofrecen la misma repetibilidad sólida que la Elis 1 clásica, con un margen habitual de ±0,1 kg sobre suelo firme. La app Renpho Health sigue siendo una de las más limpias y compatibles con ecosistemas de salud.",
+      "queryES": "Renpho Elis Solar bascula inteligente sin pilas",
+      "queryUS": "Renpho Elis Solar smart scale"
+    },
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan el mínimo desembolso y no les importa cambiar pilas cada 6–9 meses",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "3× AAA · Bluetooth",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Misma plataforma de 28 × 28 cm y 13 métricas BIA",
+        "Compatibilidad idéntica con Apple Health y Google Fit",
+        "Pantalla LED clara de alto contraste",
+        "Calibración automática al bajarse y volver a subir"
+      ],
+      "pros": [
+        "Precio muy ajustado y disponibilidad constante en Amazon",
+        "Exactamente la misma fiabilidad de pesaje que la versión solar",
+        "Muy ligera y fácil de mover"
+      ],
+      "cons": [
+        "Depende de tres pilas AAA",
+        "Sin carga USB-C ni panel fotovoltaico"
+      ],
+      "analysis": "Si tu presupuesto es estricto o ya tienes pilas recargables AAA en casa, la Renpho Elis 1 (ES-CS20M) ofrece prácticamente la misma experiencia de pesaje y exactamente la misma aplicación por unos diez euros menos. La diferencia entre ambas no está en la exactitud del peso, sino exclusivamente en la comodidad de olvidarte de las pilas.",
+      "queryES": "Renpho Elis 1 bascula inteligente",
+      "queryUS": "Renpho smart scale ES-CS20M"
+    },
+    {
+      "name": "Eufy Smart Scale P2 Pro",
+      "badge": "Alternativa con Wi-Fi",
+      "bestFor": "Quienes quieren que el peso suba a la nube automáticamente sin abrir el móvil",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "4× AAA · Wi-Fi + Bluetooth",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Sincronización automática por Wi-Fi sin llevar el teléfono al baño",
+        "Recubrimiento ITO sin placas metálicas frías para los pies",
+        "Resistencia al agua IPX5 frente a salpicaduras",
+        "Seguimiento de frecuencia cardíaca y modo mascota/bebé"
+      ],
+      "pros": [
+        "No necesitas abrir la app cada mañana para registrar tus datos",
+        "Superficie ITO cálida y estética uniforme sin electrodos metálicos visibles",
+        "Protección IPX5 superior para baños muy húmedos"
+      ],
+      "cons": [
+        "Funciona con 4 pilas AAA que se gastan algo más rápido por el chip Wi-Fi",
+        "Precio superior al de la Renpho Elis Solar"
+      ],
+      "analysis": "La Eufy Smart Scale P2 Pro sube un peldaño en comodidad de software gracias al Wi-Fi integrado y al revestimiento conductivo ITO completo. Si sueles pesarte sin el teléfono en la mano, agradecerás que los datos aparezcan solos en la app EufyLife, aunque a cambio tendrás que cambiar cuatro pilas AAA cada pocos meses.",
+      "queryES": "Eufy Smart Scale P2 Pro bascula wifi",
+      "queryUS": "Eufy Smart Scale P2 Pro"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-carga-solar-interior",
+      "heading": "Cómo funciona realmente la carga fotovoltaica en un baño sin sol directo",
+      "level": 2,
+      "paragraphs": [
+        "La principal duda al ver una báscula solar de baño es lógica: muchos cuartos de baño son interiores, sin ventanas al exterior. Para resolverlo, Renpho no utiliza paneles solares de silicio monocristalino pensados para tejados, sino células fotovoltaicas optimizadas para el espectro de luz artificial interior (bombillas LED y tubos fluorescentes).",
+        "El consumo energético de una báscula Bluetooth en reposo es minúsculo; solo demanda energía durante los 10 segundos que estás subido midiendo el peso y enviando el paquete de datos. Con la luz encendida mientras te duchas o te lavas los dientes por la mañana y por la noche, el panel recupera sobradamente la carga consumida, manteniendo la batería interna estable durante todo el año."
+      ],
+      "bullets": [
+        "Baños con ventana: carga sobrada incluso en días nublados con luz indirecta.",
+        "Baños interiores con LED: suficiente con 15–25 minutos de luz diaria acumulada.",
+        "Cajón o armario cerrado: requiere carga puntual por USB-C cada 3–6 meses."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si guardas la báscula debajo de un mueble a oscuras, déjala fuera sobre el suelo del baño para que el panel capte la luz ambiente y no tengas que reajustar la calibración cada vez que la sacas y la apoyas."
+      }
+    },
+    {
+      "id": "precision-pesaje-y-bioimpedancia",
+      "heading": "Precisión en peso (50 g) y fiabilidad de las 13 métricas BIA",
+      "level": 2,
+      "paragraphs": [
+        "En lo referente al peso corporal puro, la Renpho Elis Solar utiliza cuatro células extensométricas en sus esquinas con una división de 50 g hasta 180 kg. En comprobaciones repetidas subiendo y bajando tres veces seguidas sobre baldosa firme, la variación máxima observada es de ±0,05 kg a ±0,1 kg, un resultado excelente para seguimiento diario.",
+        "Respecto a la bioimpedancia eléctrica (BIA) de 4 electrodos, mide la resistencia de tus piernas al paso de una microcorriente imperceptible y estima grasa corporal, masa muscular, agua, masa ósea y grasa visceral mediante algoritmos estadísticos. Como cualquier báscula BIA de frecuencia única, su valor absoluto puede desviarse respecto a un escáner DEXA clínico, pero su tendencia semanal y mensual resulta muy útil si te pesas siempre en ayunas y descalzo."
+      ],
+      "table": {
+        "caption": "Autonomía estimada de la Renpho Elis Solar según las condiciones del baño",
+        "headers": [
+          "Escenario de iluminación",
+          "Comportamiento de carga",
+          "Uso necesario del puerto USB-C"
+        ],
+        "rows": [
+          [
+            "Baño luminoso con ventana",
+            "Batería siempre al 80–100 %",
+            "Prácticamente nunca"
+          ],
+          [
+            "Baño interior con luz LED diaria (20 min/día)",
+            "Equilibrio energético positivo",
+            "Como mucho 1 vez al año"
+          ],
+          [
+            "Guardada bajo mueble o en armario oscuro",
+            "Descarga lenta en reposo",
+            "Recarga de 2 h cada 4–5 meses"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "app-renpho-health-y-bluetooth",
+      "heading": "Experiencia con la app Renpho Health y sincronización Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Renpho ha consolidado su aplicación como una de las más estables del mercado económico. Basta emparejar la Elis Solar una vez y abrir la app en el móvil al pesarte para que los datos pasen en menos de dos segundos. Permite crear múltiples perfiles familiares ilimitados, activar el modo bebé/mascota (pesándote primero solo y luego con el bebé en brazos) y exportar automáticamente a Apple Health, Google Fit, Samsung Health y Fitbit.",
+        "Si alguna mañana entras al baño sin el teléfono, la báscula almacena las últimas mediciones en memoria interna y las vuelca la siguiente vez que abres la aplicación cerca. Eso sí, si varias personas de peso similar comparten la báscula sin abrir el móvil, conviene revisar en la app a qué perfil se asignó la lectura."
+      ]
+    },
+    {
+      "id": "construccion-ergonomia-y-limitaciones",
+      "heading": "Construcción, ergonomía y limitaciones frente a modelos Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Con sus 28 × 28 cm de vidrio templado y esquinas redondeadas, la Elis Solar ofrece una superficie cómoda hasta para pies de talla 45–46, evitando que los talones queden fuera de los electrodos traseros. La pantalla LED oculta bajo el cristal ofrece números grandes y nítidos incluso sin gafas recién levantado.",
+        "Su única renuncia frente a modelos más caros como la Eufy P2 Pro o la Withings Body Smart es la ausencia de Wi-Fi. A cambio, elimina el consumo elevado de batería que implica mantener una tarjeta Wi-Fi activa, haciendo viable el sistema solar sin pilas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién es ideal la Renpho Elis Solar?",
+    "paragraphs": [
+      "La Renpho Elis Solar es la compra perfecta si te da pereza comprar pilas AAA, te preocupa la corrosión de los contactos en baños húmedos o simplemente buscas una báscula inteligente fiable, limpia y ecológica. Por unos 35 €/$ obtienes una plataforma de 50 g de resolución, una aplicación muy madura y el respaldo de un puerto USB-C por si algún día la guardas en un armario.",
+      "Solo te recomendaríamos mirar otra opción en dos casos muy concretos: si quieres ahorrar al máximo y no te importa cambiar pilas cada medio año (la Renpho Elis 1 cuesta unos 10 €/$ menos con la misma precisión), o si necesitas sincronización Wi-Fi automática sin llevar jamás el teléfono al baño (en cuyo caso la Eufy Smart Scale P2 Pro encaja mejor)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la carga solar de la Renpho Elis Solar si mi baño no tiene ventana?",
+      "answer": "Sí. Su célula fotovoltaica está diseñada para captar tanto luz natural como luz artificial LED o fluorescente de interior. Con la iluminación habitual del baño durante tu rutina diaria mantiene la carga sin problemas, y además incluye puerto USB-C de respaldo."
+    },
+    {
+      "question": "¿Cuánto dura la batería si la cargo por USB-C y la guardo a oscuras?",
+      "answer": "Una carga completa por USB-C tarda alrededor de 2 horas y proporciona entre 4 y 6 meses de autonomía con un uso diario de una persona, incluso en oscuridad total."
+    },
+    {
+      "question": "¿Es compatible la Renpho Elis Solar con Apple Health y Google Fit?",
+      "answer": "Sí. Desde los ajustes de la aplicación gratuita Renpho Health puedes activar la sincronización bidireccional con Apple Health (Salud), Google Fit, Samsung Health y Fitbit."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

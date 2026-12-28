@@ -1,0 +1,257 @@
+{
+  "id": 83,
+  "slug": "aws-100-aws-600-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "American Weigh Scales AWS-100 y AWS-600: Análisis de Bolsillo",
+  "metaDescription": "Evaluamos las balanzas de bolsillo más duraderas de AWS (100 g × 0.01 g y 600 g × 0.1 g): precisión, tapa protectora, calibración y comparativa con Fuzion.",
+  "primaryKeyword": "american weigh scales aws-100 analisis",
+  "secondaryKeywords": [
+    "balanza bolsillo aws 100 0.01g",
+    "aws-600 0.1g opiniones",
+    "bascula bolsillo resistente"
+  ],
+  "amazonBrandsModels": [
+    "American Weigh Scales AWS-100",
+    "American Weigh Scales AWS-600",
+    "Fuzion 200g x 0.01g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Bolsillo Precisión",
+    "maxCapacity": "100 g / 600 g",
+    "division": "0,01 g / 0,1 g",
+    "calibrationOrLegal": "Uso personal / Joyería no OIML"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1524,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las American Weigh Scales AWS-100 (100 g × 0,01 g) y AWS-600 (600 g × 0,1 g) son un referente clásico entre las balanzas de bolsillo gracias a su robusta tapa abatible que hace de bandeja de pesaje, botones físicos táctiles y una fiabilidad mecánica superior a las copias genéricas baratas. Elige la AWS-100 para joyería, monedas y microdosis al 0,01 g, o la AWS-600 si necesitas pesar porciones de hasta 600 g al 0,1 g.",
+  "comparisonTable": {
+    "caption": "Comparativa de la serie AWS-100 y AWS-600 frente a Fuzion 200g",
+    "headers": [
+      "Modelo",
+      "Capacidad y División",
+      "Pesa de Calibración",
+      "Alimentación",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "AWS-100",
+        "100 g / 0,01 g",
+        "100 g (no incluida siempre)",
+        "2× pilas AAA",
+        "Joyería, oro, monedas, suplementos"
+      ],
+      [
+        "AWS-600",
+        "600 g / 0,1 g",
+        "500 g",
+        "2× pilas AAA",
+        "Especias, café en grano, resina, envíos ligeros"
+      ],
+      [
+        "Fuzion 200g x 0.01g",
+        "200 g / 0,01 g",
+        "50 g (incluida en algunos kits)",
+        "2× pilas AAA",
+        "Alternativa económica con doble techo (200 g)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "American Weigh Scales AWS-100",
+      "badge": "Protagonista · Precisión 0,01 g",
+      "bestFor": "Joyeros, coleccionistas de monedas y dosificación exacta por debajo de 100 g",
+      "capacityMax": "100 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "7,1 × 7,6 cm (plato útil ~6 × 6 cm)",
+      "powerOrConnectivity": "2× pilas AAA · Pantalla LCD retroiluminada azul",
+      "priceRange": "16–24 €/$",
+      "keySpecs": [
+        "Resolución de 0,01 gramos hasta 100 gramos",
+        "Tapa protectora rígida desmontable usable como bandeja",
+        "Unidades: g, oz, ozt, dwt (peniques de oro)",
+        "Garantía limitada de fabricante de 10 años en EE. UU."
+      ],
+      "pros": [
+        "Construcción muy sólida en plástico ABS y plato de acero inoxidable",
+        "Lectura rápida y estable sin bailes erráticos del último dígito",
+        "Botones físicos claros con buena respuesta táctil"
+      ],
+      "cons": [
+        "No incluye pesa de calibración de 100 g en todos los paquetes estándar",
+        "Tope de 100 g algo justo si pesas objetos con recipientes pesados encima"
+      ],
+      "analysis": "La American Weigh Scales AWS-100 lleva más de una década siendo la balanza de bolsillo más recomendada cuando buscas algo que sobreviva en una mochila o caja de herramientas sin perder el cero. Su secreto está en la sencillez: monta una celda de carga bien amortiguada bajo un plato de acero inoxidable cepillado y la protege con una tapa abatible rígida que impide presiones accidentales en el bolsillo. Además, esa misma tapa se puede desencajar y utilizar boca arriba como bandeja de expansión tras pulsar el botón Tara. Incluye unidades específicas de joyería como onzas troy (ozt) y pennyweights (dwt), y su pantalla LCD azul mantiene una legibilidad excelente en interiores.",
+      "queryES": "American Weigh Scales AWS-100 balanza bolsillo",
+      "queryUS": "American Weigh Scales AWS-100 digital pocket scale"
+    },
+    {
+      "name": "American Weigh Scales AWS-600",
+      "badge": "Hermana Mayor · 600 g × 0,1 g",
+      "bestFor": "Quienes necesitan más capacidad (600 g) para especias, café, resinas o jabones",
+      "capacityMax": "600 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "7,1 × 7,6 cm",
+      "powerOrConnectivity": "2× pilas AAA · Pantalla LCD retroiluminada",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 600 gramos en pasos de 0,1 g",
+        "Mismo chasis ultracompacto con tapa protectora",
+        "Unidades: g, oz, ozt, dwt",
+        "Calibración externa sencilla con pesa de 500 g"
+      ],
+      "pros": [
+        "Permite usar vasos o cuencos medianos sin saturar la celda de carga",
+        "Muy resistente a traslados frecuentes y uso diario"
+      ],
+      "cons": [
+        "No distingue centésimas de gramo (0,01 g)",
+        "Tampoco suele incluir la pesa patrón de 500 g de serie"
+      ],
+      "analysis": "La AWS-600 comparte exactamente la misma carcasa, botones y tapa protectora que la AWS-100, pero sustituye la celda de carga por una de 600 gramos con resolución de 0,1 g. Es la elección lógica si pesas granos de café en vaso dosificador, pigmentos para resina epoxi, levadura o hierbas en cantidades mayores donde 100 g se quedan cortos enseguida. Su respuesta de peso es incluso más rápida y menos nerviosa frente a corrientes de aire que el modelo de 0,01 g.",
+      "queryES": "American Weigh Scales AWS-600 balanza",
+      "queryUS": "American Weigh Scales AWS-600 digital pocket scale"
+    },
+    {
+      "name": "Fuzion 200g x 0.01g",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan 200 g de tope con 0,01 g de resolución a menor precio",
+      "capacityMax": "200 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "7,5 × 6,5 cm",
+      "powerOrConnectivity": "2× pilas AAA · Incluye pesa de 50 g en algunos packs",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Capacidad de 200 g con división de 0,01 g",
+        "Función de conteo de piezas (PCS)",
+        "Tapa protectora abatible"
+      ],
+      "pros": [
+        "Duplica la capacidad máxima de la AWS-100 manteniendo el 0,01 g",
+        "Sueño económico e incluye a menudo pesa de 50 g"
+      ],
+      "cons": [
+        "Acabado de bisagra y botones algo más ligero que en la serie AWS original"
+      ],
+      "analysis": "La Fuzion de 200 g × 0,01 g es la alternativa directa si quieres el doble de techo que la AWS-100 manteniendo resolución centesimal y un precio algo inferior. Funciona bien para uso ocasional en casa e incorpora conteo de piezas, aunque la calidad de ensamblaje y el control de calidad a largo plazo de American Weigh Scales siguen un peldaño por encima.",
+      "queryES": "Fuzion balanza bolsillo 200g 0.01g",
+      "queryUS": "Fuzion digital pocket scale 200g 0.01g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-tapa-y-plato",
+      "heading": "Construcción, bisagra protectora y el truco de la tapa-bandeja",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil de la mayoría de balanzas de bolsillo baratas es la rotura de la celda de carga cuando algo presiona el plato dentro de un cajón o mochila. Tanto la AWS-100 como la AWS-600 rodean la zona de pesaje con un borde elevado y cierran herméticamente con una tapa rígida de policarbonato oscuro que descansa sobre el chasis, nunca sobre el sensor.",
+        "Cuando abres la tapa 180 grados o la deslizas lateralmente para retirarla, puedes usarla como bandeja cóncava para pesar polvos, tornillos pequeños o monedas sueltas sin que rueden fuera del plato de acero inoxidable."
+      ],
+      "bullets": [
+        "Tapa abatible desmontable que protege el plato durante el transporte.",
+        "Plato de acero inoxidable de ~6 × 6 cm fácil de limpiar con alcohol isopropílico.",
+        "Patas de goma inferiores que evitan deslizamientos sobre mesas lisas."
+      ]
+    },
+    {
+      "id": "aws-100-vs-aws-600-precision-real",
+      "heading": "AWS-100 frente a AWS-600: precisión real y umbral mínimo de pesaje",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre la AWS-100 y la AWS-600 depende de lo que peses habitualmente. La AWS-100 alcanza 0,01 gramos de resolución y suele activar la lectura a partir de 0,03–0,05 gramos. Si pesas joyas de oro, gemas pequeñas, pólvora de recarga o microdosis de suplementos de 0,2 g, necesitas obligatoriamente la AWS-100.",
+        "Por el contrario, si utilizas un vaso de cristal que ya pesa 120 gramos, la AWS-100 entrará en sobrecarga ('O_Ld') antes de que eches un solo gramo de producto. En ese caso, la AWS-600 te deja margen de sobra hasta 600 gramos con pasos limpios de 0,1 g."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas entre AWS-100 y AWS-600 en uso real",
+        "headers": [
+          "Escenario de uso",
+          "AWS-100 (100 g × 0,01 g)",
+          "AWS-600 (600 g × 0,1 g)"
+        ],
+        "rows": [
+          [
+            "Pesar anillo de oro (3,45 g)",
+            "Excelente (marca 3,45 g exactos)",
+            "Aproximado (redondea a 3,5 g)"
+          ],
+          [
+            "Pesar 18 g de café en vaso de 150 g",
+            "No válida (supera los 100 g)",
+            "Excelente (sobra margen hasta 600 g)"
+          ],
+          [
+            "Contar dosis de 0,15 g de levadura",
+            "Excelente (0,15 g claros)",
+            "Imprecisa (oscila entre 0,1 y 0,2 g)"
+          ],
+          [
+            "Estabilidad con ventilador cerca",
+            "Sensible al aire",
+            "Muy estable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-paso-a-paso-aws",
+      "heading": "Cómo calibrar las AWS-100 y AWS-600 en menos de un minuto",
+      "level": 2,
+      "paragraphs": [
+        "Ambas balanzas salen calibradas de fábrica, pero un golpe en el envío o un cambio brusco de temperatura puede desviar ligeramente el cero o la pendiente. El procedimiento de calibración es idéntico en los dos modelos: con la balanza encendida y en 0.00 g (o 0.0 g), mantén pulsada la tecla 'MODE' durante 3 segundos hasta que aparezca 'CAL'.",
+        "Pulsa 'MODE' una vez más y la pantalla parpadeará pidiendo el peso patrón exacto: 100,0 g en la AWS-100 o 500,0 g en la AWS-600. Coloca suavemente la pesa certificada en el centro del plato, espera dos segundos hasta ver 'PASS' y la calibración quedará guardada en la memoria interna."
+      ],
+      "callout": {
+        "label": "Importante al Calibrar",
+        "text": "Nunca intentes calibrar la AWS-100 con monedas corrientes creyendo que pesan exacto: las monedas usadas acumulan suciedad y desgaste. Utiliza siempre una pesa patrón clase M1 o F2 de 100 g (para AWS-100) o 500 g (para AWS-600)."
+      }
+    },
+    {
+      "id": "pros-contras-y-veredicto",
+      "heading": "Lo mejor, lo peor y cuándo conviene mirar otro modelo",
+      "level": 2,
+      "paragraphs": [
+        "Las AWS-100 y AWS-600 destacan por su durabilidad real: a diferencia de balanzas sin marca que mueren a los tres meses, la electrónica de American Weigh Scales mantiene la linealidad año tras año y cuenta con respaldo de garantía sólido. Su pantalla azul tiene buen contraste y las dos pilas AAA duran meses.",
+        "Sus únicas carencias son la ausencia de carga USB-C, la falta de pesa patrón incluida en la caja básica y un techo de 100 g en la AWS-100 que obliga a usar recipientes ultraligeros (como su propia tapa o un vasito de papel). Si buscas 200 g × 0,01 g con pesa incluida, la Fuzion es una alternativa válida; si buscas 0,001 g (miligramos), necesitarás una Smart Weigh GEM20."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre la AWS-100, la AWS-600 o una alternativa",
+    "paragraphs": [
+      "Hazte una sola pregunta antes de pulsar comprar: ¿necesitas ver la segunda cifra decimal (0,01 g) o te basta con décimas de gramo (0,1 g)? Si pesas metales preciosos, gemas o microingredientes por debajo de 5 gramos, ve a por la AWS-100 junto con una pesa patrón de 100 g.",
+      "Si en cambio pesas porciones de entre 10 y 500 gramos —como café, especias, té o resinas— y valoras poder apoyar una taza ligera encima sin pasar el límite de carga, la AWS-600 te dará mucha más versatilidad diaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La AWS-100 sirve para pesar diamantes o quilates (ct)?",
+      "answer": "Algunas versiones de la AWS-100 incluyen gramos, onzas, onzas troy y pennyweights (dwt), pero no siempre quilates (ct). Además, para pesar diamantes pequeños se recomienda una balanza de miligramos (0,001 g = 0,005 ct), ya que 0,01 g equivale a 0,05 quilates de golpe."
+    },
+    {
+      "question": "¿Por qué la pantalla muestra 'O_Ld' o 'EEEE' al encenderla?",
+      "answer": "'O_Ld' indica sobrecarga (Overload): estás superando los 100 g en la AWS-100 o los 600 g en la AWS-600, o bien algo presiona el plato al encender. Retira el peso y reinicia sobre una superficie totalmente plana."
+    },
+    {
+      "question": "¿Qué pilas usa y cuánto duran?",
+      "answer": "Utiliza 2 pilas AAA estándar (normalmente incluidas). Gracias al apagado automático tras 60 segundos de inactividad, un juego de pilas alcalinas dura varios meses de uso regular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

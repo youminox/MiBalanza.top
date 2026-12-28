@@ -1,0 +1,183 @@
+{
+  "id": 98,
+  "slug": "precision-exactitud-resolucion-d-escalon-e",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Precisión, Exactitud, División (d) y Escalón (e) Explicados",
+  "metaDescription": "Aprende a leer la ficha técnica de cualquier balanza sin confusiones: por qué una resolución de 0.01 g no garantiza exactitud si la linealidad falla.",
+  "primaryKeyword": "diferencia entre precision exactitud resolucion d y escalon e",
+  "secondaryKeywords": [
+    "diferencia entre precision exactitud resolucion d y escalon e",
+    "diferencia entre precision exactitud resolucion d y escalon e guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20 / Balanza Analítica"
+  ],
+  "scaleSpecBadge": {
+    "category": "Fundamentos de Metrología",
+    "maxCapacity": "20 g – 300 kg",
+    "division": "d (real) vs e (legal)",
+    "calibrationOrLegal": "Repetibilidad y Linealidad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1091,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En metrología, la resolución o división real (d) es el salto mínimo que muestra la pantalla (ej. 0,01 g), mientras que el escalón de verificación (e) es el valor legal certificado para comercio. La precisión (repetibilidad) mide si la balanza marca lo mismo al pesar varias veces el mismo objeto, y la exactitud indica qué tan cerca está ese valor de la masa real certificada.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 (Balanza Miligramera 20 g × 0,001 g)",
+      "badge": "Alta Resolución Práctica",
+      "bestFor": "Comprobar en la práctica repetibilidad, resolución de 1 mg y calibración con pesas de 10 g",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (d = 1 mg)",
+      "platformSize": "Ø 5 cm con cortavientos",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "División mínima de pantalla d = 0,001 g",
+        "Incluye dos pesas patrón de 10 g para verificar exactitud y linealidad",
+        "Protector cortavientos abatible",
+        "Calibración externa en dos puntos"
+      ],
+      "pros": [
+        "Excelente repetibilidad dentro de ±0,002 g tras estabilización térmica",
+        "Permite validar la exactitud al momento con sus pesas incluidas"
+      ],
+      "cons": [
+        "Sin certificación OIML legal (uso no comercial)",
+        "Sensible a vibraciones si no está sobre mesa sólida"
+      ],
+      "analysis": "La Smart Weigh GEM20 es un ejemplo perfecto para entender la diferencia entre resolución y exactitud: aunque su pantalla muestra saltos de 0,001 g, en una balanza portátil de 30 euros la exactitud real depende de calibrarla con sus pesas de 10 g en la misma habitación donde vas a pesar y usar el cortavientos.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-vs-exactitud-analogia-diana",
+      "heading": "Precisión (repetibilidad) frente a exactitud: la analogía de la diana",
+      "level": 2,
+      "paragraphs": [
+        "En el lenguaje comercial se usan como sinónimos, pero en ingeniería de pesaje son conceptos independientes. La precisión —técnicamente llamada repetibilidad— es la capacidad de una balanza para entregar el mismo resultado cuando pesas el mismo objeto diez veces seguidas en idénticas condiciones.",
+        "La exactitud es la cercanía de esa lectura al valor verdadero de una pesa patrón OIML certificada. Una balanza puede ser muy precisa (marcar 98,40 g diez veces seguidas para una pesa de 100,00 g) y al mismo tiempo inexacta por estar descalibrada. Con una simple calibración de span corriges la exactitud; en cambio, una balanza con mala repetibilidad tiene un sensor defectuoso o un entorno inestable."
+      ]
+    },
+    {
+      "id": "division-d-y-escalon-e",
+      "heading": "División de escala (d) frente a escalón de verificación (e)",
+      "level": 2,
+      "paragraphs": [
+        "Si miras la placa técnica de una balanza profesional verás dos letras clave: 'd' y 'e'. La división real (d) es el incremento numérico más pequeño que puede mostrar el display digital (por ejemplo, 0,01 g en joyería o 5 g en frutería).",
+        "El escalón de verificación (e) solo existe en balanzas homologadas para comercio o farmacia y define el tamaño del escalón con el que la ley evalúa los errores máximos permitidos. En muchas balanzas de mostrador Clase III, e = d (ambos son 5 g). En balanzas de joyería Clase II de gama alta, es frecuente ver d = 0,001 g y e = 0,01 g (es decir, e = 10d): el último dígito sirve como referencia técnica, pero la transacción legal se redondea al escalón 'e'."
+      ]
+    },
+    {
+      "id": "tabla-resumen-parametros-ficha-tecnica",
+      "heading": "Cómo interpretar los 5 parámetros críticos de una ficha técnica",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar una balanza de precisión o industrial, no te fijes solo en el '0,01 g' del título del anuncio. Revisa estos cinco conceptos para saber qué puedes esperar realmente del equipo:"
+      ],
+      "table": {
+        "caption": "Diccionario técnico para leer fichas de balanzas y básculas",
+        "headers": [
+          "Término",
+          "Símbolo habitual",
+          "Qué significa en la práctica",
+          "Cómo comprobarlo en casa"
+        ],
+        "rows": [
+          [
+            "Capacidad máxima",
+            "Max",
+            "Carga total máxima (incluyendo tara/recipiente)",
+            "No superar nunca para no doblar la galga"
+          ],
+          [
+            "División / Resolución",
+            "d",
+            "Salto mínimo visible en pantalla (ej. 0,01 g)",
+            "Añadir grano a grano hasta ver cambiar el último dígito"
+          ],
+          [
+            "Escalón de verificación",
+            "e",
+            "Unidad legal usada en homologación CE + M",
+            "Solo presente en balanzas verificadas Clase I, II o III"
+          ],
+          [
+            "Repetibilidad",
+            "s / ±",
+            "Dispersión al pesar el mismo objeto varias veces",
+            "Pesar la misma moneda 5 veces seguidas retirándola cada vez"
+          ],
+          [
+            "Linealidad",
+            "±",
+            "Error máximo a lo largo de toda la curva (de 0 a Max)",
+            "Comprobar con pesa al 10 %, 50 % y 90 % de capacidad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-001g-no-garantiza-exactitud",
+      "heading": "Por qué una pantalla de 0,01 g puede tener un error de ±0,05 g",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios asumen que si una balanza muestra dos decimales (0,01 g), su margen de error máximo es de 0,01 g. En balanzas económicas de bolsillo, la resolución electrónica suele ir por delante de la calidad mecánica de la célula de carga.",
+        "Es perfectamente normal que una balanza de 15 euros con d = 0,01 g tenga una linealidad especificada de ±0,03 g o ±0,05 g cerca de su capacidad máxima, o un error de excentricidad (esquinas del platillo) de ±0,04 g si colocas la muestra en un borde en lugar del centro."
+      ],
+      "callout": {
+        "label": "Regla Metrológica",
+        "text": "Si necesitas que tu pesada sea exacta hasta la centésima de gramo (±0,01 g reales), no compres una balanza de d = 0,01 g: compra una balanza de d = 0,001 g para que el error instrumental quede por debajo de tu tolerancia."
+      }
+    },
+    {
+      "id": "excentricidad-y-carga-minima",
+      "heading": "Excentricidad y carga mínima (Min): los dos olvidados",
+      "level": 2,
+      "paragraphs": [
+        "Junto a 'Max', las balanzas serias especifican 'Min' (por ejemplo, Min = 0,5 g en una balanza de d = 0,01 g). Por debajo de la carga mínima, el error relativo respecto al peso de la muestra se dispara y los filtros de estabilidad de la balanza pierden eficacia.",
+        "Por su parte, el error de excentricidad mide cuánto cambia la lectura cuando desplazas la pesa del centro hacia las esquinas del platillo. Colocar siempre la muestra en el centro exacto elimina este desvío al instante."
+      ],
+      "bullets": [
+        "Verifica siempre la repetibilidad antes de confiar en una balanza nueva.",
+        "Usa recipientes ligeros y centrados para no consumir capacidad ni generar excentricidad.",
+        "Recalibra si cambias de ciudad o notas desvíos lineales al 50 % de carga."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia práctica entre 15.000 divisiones y 3.000 divisiones en una balanza?",
+      "answer": "Es el cociente Max / d. Una balanza de 30 kg con división de 10 g tiene 3.000 divisiones (estándar comercial Clase III, muy estable). Una de 30 kg × 1 g tiene 30.000 divisiones y exige un entorno sin viento ni vibraciones para no bailar."
+    },
+    {
+      "question": "¿Si mi balanza tiene d = 0,001 g y e = 0,01 g, cuál es su precisión legal?",
+      "answer": "Su precisión legal para transacciones comerciales o farmacéuticas es el escalón e = 0,01 g. En la pantalla, el último dígito (miligramo) suele mostrarse enmarcado o más pequeño para indicar que es auxiliar."
+    },
+    {
+      "question": "¿Cómo sé si mi balanza tiene mala linealidad?",
+      "answer": "Calíbrala con su pesa de 100 g y luego pesa una pesa de 20 g y otra de 200 g (si su máximo es 200 g). Si en 100 g marca 100,00 g exactos pero en 200 g marca 200,08 g, presenta un error de linealidad de +0,08 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

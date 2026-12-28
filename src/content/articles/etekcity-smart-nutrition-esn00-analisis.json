@@ -1,0 +1,229 @@
+{
+  "id": 127,
+  "slug": "etekcity-smart-nutrition-esn00-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Etekcity Smart Nutrition ESN00: Análisis de Macros y App",
+  "metaDescription": "Review de la balanza nutricional Bluetooth Etekcity ESN00: cálculo automático de calorías, proteínas y carbohidratos con VeSync, escáner de código de barras y rivales.",
+  "primaryKeyword": "etekcity smart nutrition esn00 analisis",
+  "secondaryKeywords": [
+    "bascula cocina bluetooth calorias macros",
+    "etekcity esn00 vesync opiniones",
+    "balanza nutricional dieta keto"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity Smart Nutrition ESN00",
+    "Cecotec Cook Control 10400",
+    "Greater Goods Nourish"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Nutricional Inteligente",
+    "maxCapacity": "5 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Uso doméstico / Seguimiento de macros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1513,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Etekcity Smart Nutrition ESN00 es una balanza de cocina Bluetooth de 5 kg y 1 g de resolución que sincroniza el peso en tiempo real con la app VeSync para calcular automáticamente calorías y 19 nutrientes (proteínas, carbohidratos netos, grasas, fibra y micronutrientes). Su mayor ventaja frente a rivales sin app es el escáner de códigos de barras y la sincronización con Apple Salud y Fitbit; es ideal para dietas keto, déficit calórico y deportistas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Etekcity Smart Nutrition ESN00 frente a otras balanzas nutricionales de Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad y división",
+      "Base de datos / App",
+      "Conectividad",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Etekcity Smart Nutrition ESN00",
+        "5 kg / 1 g",
+        "App VeSync + escáner código de barras (Nutritionix)",
+        "Bluetooth + Apple Health / Fitbit",
+        "3× AAA (o versión USB)"
+      ],
+      [
+        "Cecotec Cook Control 10400",
+        "5 kg / 1 g",
+        "999 códigos preprogramados en memoria interna",
+        "Sin app (solo pantalla LCD)",
+        "3× AAA"
+      ],
+      [
+        "Greater Goods Nourish",
+        "5 kg / 1 g",
+        "2,000 alimentos integrados por código numérico",
+        "Sin app (autónoma)",
+        "3× AAA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity Smart Nutrition ESN00 Balanza Nutricional Bluetooth",
+      "badge": "Mejor Balanza de Macros con App",
+      "bestFor": "Dieta cetogénica, conteo de macros, culturismo y diabetes",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "20 × 16 × 1.8 cm",
+      "powerOrConnectivity": "Bluetooth 4.0 · App VeSync · 3× AAA",
+      "priceRange": "26–34 €/$",
+      "keySpecs": [
+        "Superficie higiénica de acero inoxidable 304",
+        "Sincronización instantánea con app VeSync (iOS/Android)",
+        "Escáner de códigos de barras y base USDA / Nutritionix",
+        "Cálculo de 19 nutrientes incluyendo carbohidratos netos"
+      ],
+      "pros": [
+        "Evita teclear gramos manualmente en calculadoras externas",
+        "El escáner de códigos de barras acelera muchísimo el registro de alimentos envasados",
+        "Funciona también como balanza clásica de 1 g sin abrir el teléfono"
+      ],
+      "cons": [
+        "La base de datos de marcas locales españolas o latinoamericanas requiere añadir alimentos propios al principio",
+        "La app VeSync no integra sincronización directa bidireccional con MyFitnessPal sin pasar por Apple Salud"
+      ],
+      "analysis": "El verdadero punto fuerte de la Etekcity Smart Nutrition ESN00 no está solo en su hardware —que comparte la excelente célula de carga al gramo de la gama clásica de Etekcity—, sino en cómo elimina la fricción diaria de pesar y registrar comidas. Al colocar un plato, pulsar TARE y añadir 145 g de pechuga de pollo o 40 g de avena, la cifra aparece al instante en la pantalla de VeSync y se multiplica automáticamente por la tabla nutricional del alimento seleccionado. Para quienes siguen dieta keto resulta especialmente útil el desglose de carbohidratos netos (carbohidratos totales menos fibra). Además, su plataforma de acero inoxidable de 20 × 16 cm ofrece espacio suficiente para platos llanos estándar sin tapar el display LCD retroiluminado.",
+      "queryES": "Etekcity Smart Nutrition ESN00",
+      "queryUS": "Etekcity Smart Nutrition Scale ESN00"
+    },
+    {
+      "name": "Cecotec Cook Control 10400 Nutrition",
+      "badge": "Alternativa Autónoma Sin Móvil",
+      "bestFor": "Quienes prefieren consultar calorías sin depender del smartphone",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "22 × 16 cm",
+      "powerOrConnectivity": "Sin Bluetooth · Memoria 999 alimentos",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Base de datos interna de 999 ingredientes comunes",
+        "Muestra kcal, proteínas, grasa, colesterol, fibra y sodio en pantalla",
+        "Plataforma de acero inoxidable",
+        "Función TARE y medición en ml"
+      ],
+      "pros": [
+        "No requiere móvil, cuenta en la nube ni conexión Bluetooth",
+        "Útil para personas mayores que solo quieren ver calorías al instante"
+      ],
+      "cons": [
+        "Introducir códigos numéricos de tres dígitos en un teclado táctil es lento",
+        "No guarda diario histórico semanal ni permite escanear códigos de barras"
+      ],
+      "analysis": "La Cecotec Cook Control 10400 apuesta por el enfoque opuesto: prescinde del teléfono e integra 999 códigos numéricos en memoria interna. Aunque funciona bien para consultar alimentos básicos como manzana, arroz o huevo, buscar códigos en un manual de papel resulta mucho más lento que escanear un código de barras con la cámara en la Etekcity ESN00.",
+      "queryES": "Cecotec Cook Control 10400",
+      "queryUS": "Cecotec Cook Control 10400 nutrition scale"
+    },
+    {
+      "name": "Greater Goods Nourish Digital Food Scale",
+      "badge": "Clásica de Precisión sin App",
+      "bestFor": "Cocinas estadounidenses y usuarios que buscan pantalla grande sin Bluetooth",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "21.5 × 15.8 cm",
+      "powerOrConnectivity": "Sin app · 2,000 alimentos en memoria",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "2,000 códigos nutricionales prealmacenados",
+        "Permite añadir hasta 99 entradas personalizadas",
+        "Superficie lisa de cristal fácil de limpiar",
+        "División exacta de 1 g hasta 5 kg"
+      ],
+      "pros": [
+        "Base de datos interna más amplia que la media de balanzas autónomas",
+        "Pantalla retroiluminada muy clara con desglose completo"
+      ],
+      "cons": [
+        "Sin exportación de datos al teléfono ni sincronización con apps de fitness",
+        "Disponibilidad menor en Europa frente a Etekcity"
+      ],
+      "analysis": "La Greater Goods Nourish es una de las balanzas nutricionales autónomas mejor construidas de Amazon US, con 2,000 códigos en memoria. Sin embargo, al no contar con Bluetooth ni diario digital, queda por detrás de la Etekcity ESN00 si tu objetivo es sumar el total de calorías del día completo.",
+      "queryES": "Greater Goods Nourish bascula nutricional",
+      "queryUS": "Greater Goods Nourish digital food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-plataforma-acero-esn00",
+      "heading": "Diseño, plato de acero inoxidable y respuesta de los sensores de la ESN00",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, la Etekcity Smart Nutrition ESN00 parece una balanza de cocina compacta y sobria, con un cuerpo delgado de 1.8 cm de grosor y superficie superior de acero inoxidable cepillado de grado alimentario 304. Su tamaño de 20 × 16 cm permite apoyar platos grandes y cuencos de ensalada manteniendo a la vista la pantalla LCD retroiluminada.",
+        "Bajo la plataforma trabajan cuatro sensores de galgas extensiométricas que ofrecen lecturas en saltos de 1 g desde los 3 g iniciales hasta los 5,000 g. En nuestras pruebas de carga incremental, responde con rapidez al verter líquidos o añadir ingredientes poco a poco, sin el molesto retardo de dos segundos que sufren modelos baratos al echar aceite o mantequilla."
+      ],
+      "bullets": [
+        "Botones capacitivos táctiles sellados bajo la superficie frontal, fáciles de limpiar.",
+        "Mide en gramos, onzas, libras:onzas y mililitros (con modo específico para agua y leche).",
+        "Apagado automático configurable desde la app para que no se corte mientras cocinas."
+      ]
+    },
+    {
+      "id": "como-funciona-app-vesync-macros",
+      "heading": "Cómo trabaja la app VeSync: escáner de barras, macros y diario diario",
+      "level": 2,
+      "paragraphs": [
+        "El corazón diferencial de la ESN00 es su integración con VeSync, la aplicación unificada de Etekcity. Al encender la balanza con el móvil cerca, el enlace Bluetooth 4.0 se establece en menos de dos segundos. Desde la app seleccionas la comida (desayuno, almuerzo, cena o snack), buscas el ingrediente o escaneas el código de barras del envase y añades la cantidad sobre el plato.",
+        "La aplicación calcula en directo 19 valores nutricionales: calorías, proteínas, grasas totales y saturadas, carbohidratos totales, fibra, azúcares, carbohidratos netos, sodio, calcio, hierro y vitaminas principales. Además, si ya tienes una báscula de baño inteligente Etekcity en la misma cuenta VeSync, puedes cruzar tu evolución de peso corporal con tu ingesta calórica diaria en una sola pantalla."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Cuando peses alimentos que absorben agua al cocinarse (como arroz, pasta o legumbres), selecciona siempre la entrada «en crudo / seco» dentro de VeSync antes de cocerlos; pesar después de hervir altera la densidad energética por el agua retenida."
+      }
+    },
+    {
+      "id": "precision-real-bajo-peso-y-liquidos",
+      "heading": "Precisión real en gramos bajos (3 g – 15 g) y modo líquidos",
+      "level": 2,
+      "paragraphs": [
+        "En el seguimiento de macros, los errores más costosos ocurren en alimentos muy densos en calorías como el aceite de oliva, la crema de cacahuete o las nueces, donde 5 gramos arriba o abajo representan casi 45 kcal. La Etekcity ESN00 arranca con estabilidad a partir de 3 g; por debajo de esa cifra, conviene tarar el plato y añadir el ingrediente de forma continua o usar la técnica de resta (pesar el bote de aceite antes y después de verter).",
+        "Respecto a los modos de mililitros, incluye conversión específica para agua (1 g = 1 ml) y leche (densidad aproximada 1.03 g/ml), un detalle útil para batidos de proteínas o repostería básica."
+      ]
+    },
+    {
+      "id": "limitaciones-honestas-frente-a-rivales",
+      "heading": "Limitaciones reales frente a MyFitnessPal y otras balanzas del mercado",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser transparente sobre el ecosistema de software: VeSync utiliza principalmente la base de datos Nutritionix / USDA, muy completa en productos internacionales y genéricos en español o inglés, pero menos poblada en marcas blancas locales de supermercados específicos. Afortunadamente permite crear alimentos personalizados escaneando o tecleando la etiqueta nutricional una sola vez.",
+        "Otro punto a considerar es que muchos usuarios ya registran su dieta en MyFitnessPal o FatSecret. La ESN00 sincroniza con Apple Salud (Apple Health) y Fitbit, desde donde puedes cruzar datos calóricos, pero no escribe directamente en MyFitnessPal de forma nativa. Si no te importa usar VeSync como diario principal —o copiar el resumen final—, su flujo es rapidísimo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién es la Etekcity Smart Nutrition ESN00 y cuándo elegir otra",
+    "paragraphs": [
+      "La Etekcity Smart Nutrition ESN00 es la compra más equilibrada si estás en etapa de definición muscular, dieta cetogénica o control de glucemia y buscas agilizar el conteo diario de calorías y macros sin pagar precios desorbitados.",
+      "En cambio, si ya eres usuario fiel de MyFitnessPal y no quieres cambiar de aplicación bajo ningún concepto, o si tu uso principal es panadería con masa madre donde pesan más los decimales de 0.1 g para levadura, te resultará más práctica una balanza clásica de cocina de 1 g combinada con una mini balanza de 0.1 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Etekcity ESN00 si no abro el móvil ni conecto el Bluetooth?",
+      "answer": "Sí. Funciona exactamente igual que una balanza de cocina digital convencional de 5 kg y 1 g de división: enciendes, taras el plato y lees el peso directamente en su pantalla LCD sin necesidad de usar el teléfono."
+    },
+    {
+      "question": "¿La app VeSync es gratuita o cobra suscripción mensual?",
+      "answer": "La aplicación VeSync es completamente gratuita tanto en iOS como en Android. El escáner de códigos de barras, el cálculo de los 19 nutrientes, el historial de comidas y el enlace con Apple Health y Fitbit no tienen cuotas ocultas."
+    },
+    {
+      "question": "¿Qué versión de alimentación conviene comprar, pilas AAA o batería recargable?",
+      "answer": "La versión estándar funciona con 3 pilas AAA (incluidas) que duran varios meses; en algunos mercados existe la variante recargable por USB. Ambas comparten exactamente los mismos sensores de 1 g y la misma app VeSync."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 146,
+  "slug": "por-que-balanza-digital-cambia-peso-sola-deriva",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Por Qué una Balanza Digital Cambia de Peso Sola (Deriva)",
+  "metaDescription": "Las 6 causas físicas de que los números bailen en pantalla: deriva térmica, corrientes de aire, vibraciones de mesa, pilas débiles y estática.",
+  "primaryKeyword": "por que mi balanza digital cambia de peso sola",
+  "secondaryKeywords": [
+    "por que mi balanza digital cambia de peso sola",
+    "por que mi balanza digital cambia de peso sola guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "Timemore Black Mirror Basic 2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología y Diagnóstico",
+    "maxCapacity": "0.001 g – 5000 g",
+    "division": "Estabilidad y Deriva",
+    "calibrationOrLegal": "Física de galgas extensiométricas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1136,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una balanza digital cambia de peso sola —subiendo o bajando gramos o miligramos sin tocarla— casi siempre se debe a un fenómeno físico externo y no a un fallo electrónico: corrientes de aire, deriva térmica por objetos calientes o fríos, electricidad estática en recipientes plásticos, vibraciones de la mesa o pilas debilitadas. Corrigiendo el entorno y dejando calentar el circuito 60 segundos, el baile de cifras desaparece.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 (con Cortavientos Integrado)",
+      "badge": "Solución Contra Corrientes de Aire",
+      "bestFor": "Evitar oscilaciones en pesajes finos de 0.001 g gracias a su tapa transparente abatible y platillo metálico antiestático",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g",
+      "platformSize": "Plato de 4.5 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Cámara cortavientos transparente que bloquea turbulencias",
+        "Platillo metálico conductor que reduce carga electrostática",
+        "Estuche rígido y dos pesas de 10 g para recalibrar"
+      ],
+      "pros": [
+        "Elimina el principal factor de deriva en miligrameras (el aire)",
+        "Estabilización rápida tras cerrar la tapa"
+      ],
+      "cons": [
+        "Limitada a 20 g de capacidad máxima"
+      ],
+      "analysis": "Si sufres oscilaciones constantes en una báscula abierta sin tapa de 0.01 g o 0.001 g, el problema suele ser simplemente la falta de cortavientos y el uso de recipientes de plástico cargados de estática. Equipos cerrados como la Smart Weigh GEM20 con platillo metálico solucionan ambos puntos de raíz.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-6-causas-deriva-balanza",
+      "heading": "Las 6 causas físicas de la deriva en balanzas digitales y cómo distinguirlas",
+      "level": 2,
+      "paragraphs": [
+        "El corazón de casi todas las básculas digitales domésticas y de taller es una galga extensiométrica: una pieza de aluminio que se flexiona microscópicamente bajo el peso y varía la resistencia eléctrica de un circuito adherido a ella. Como mide deformaciones de micras, cualquier fuerza física o cambio eléctrico altera la lectura.",
+        "Observar cómo se mueven los números en pantalla te da la pista exacta de qué está fallando en tu mesa de trabajo."
+      ],
+      "table": {
+        "caption": "Diagnóstico rápido según el comportamiento de los dígitos en pantalla",
+        "headers": [
+          "Síntoma en Pantalla",
+          "Causa Física Probable",
+          "Solución Inmediata"
+        ],
+        "rows": [
+          [
+            "Sube o baja de forma continua lenta (+0.1, +0.2...)",
+            "Deriva térmica (calor/frío) o evaporación",
+            "Usar tapete térmico y esperar 60 s de precalentamiento"
+          ],
+          [
+            "Oscila rápido arriba y abajo (±0.003 g)",
+            "Corrientes de aire o respiración",
+            "Cerrar cortavientos y apagar ventiladores"
+          ],
+          [
+            "Salta varios gramos de golpe y no para",
+            "Electricidad estática en plástico/polvo",
+            "Usar platillo metálico o vidrio en vez de plástico"
+          ],
+          [
+            "Parpadea o marca valores aleatorios",
+            "Pilas bajas o interferencia móvil (EMI)",
+            "Cambiar a pilas alcalinas nuevas y apartar el móvil"
+          ],
+          [
+            "Vuelve a un número distinto al quitar peso",
+            "Superficie blanda o suciedad bajo el plato",
+            "Colocar en mesa rígida y limpiar ranuras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deriva-termica-objetos-calientes-y-calentamiento",
+      "heading": "Deriva térmica: por qué el café caliente o un plato frío mueven los gramos",
+      "level": 2,
+      "paragraphs": [
+        "Los metales se dilatan con el calor y se contraen con el frío. Si apoyas una taza de espresso a 85 °C o una olla caliente directamente sobre una balanza sin alfombrilla aislante, el calor se transfiere al bloque de aluminio de la célula de carga, deformándolo térmicamente y haciendo que el peso 'camine' poco a poco hacia arriba o hacia abajo.",
+        "El fenómeno inverso también ocurre al encender la báscula: los componentes electrónicos internos necesitan entre 30 y 60 segundos de calentamiento para alcanzar equilibrio térmico. Pesar un segundo después de encender suele generar una ligera deriva en el cero."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Cuando peses líquidos calientes en café o cocina, usa siempre una alfombrilla de silicona o corcho entre el recipiente y la plataforma, y si vas a hacer una medición crítica de 0.01 g, deja la balanza encendida 1 minuto antes de pulsar TARE."
+      }
+    },
+    {
+      "id": "electricidad-estatica-en-recipientes-plasticos",
+      "heading": "Electricidad estática: el enemigo invisible en miligrameras",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez has puesto un vasito de plástico o un papel doblado sobre una balanza de 0.01 g o 0.001 g y has visto que el peso sube sin parar o cambia al acercar la mano, estás presenciando carga electrostática. Los plásticos secos acumulan electrones al rozarse y generan fuerzas de atracción o repulsión electromagnética contra el plato metálico de la báscula.",
+        "La solución es inmediata: sustituye los recipientes plásticos por platillos de acero inoxidable, papel de aluminio o vidrio limpio, y evita trabajar en habitaciones extremadamente secas sin descarga previa."
+      ]
+    },
+    {
+      "id": "corrientes-de-aire-y-vibraciones-mesa",
+      "heading": "Corrientes de aire, ventiladores y vibraciones de mesa",
+      "level": 2,
+      "paragraphs": [
+        "En balanzas con resolución de 0.001 g (1 miligramo), la presión del aire es tan influyente como el propio objeto pesado. Un aire acondicionado en la otra punta de la habitación, una ventana entreabierta o incluso tu propia respiración inclinándote sobre el plato provocan oscilaciones constantes.",
+        "Lo mismo ocurre con vibraciones mecánicas imperceptibles: la torre del ordenador apoyada sobre el mismo escritorio, una lavadora centrifugando en la cocina o el motor de una nevera cercana transmiten ondas a través de la mesa que impiden que la célula de carga se estabilice."
+      ],
+      "bullets": [
+        "Coloca las balanzas de precisión sobre mesas pesadas, preferiblemente cerca de una pata o pared maestra.",
+        "Cierra siempre el cortavientos antes de anotar la lectura definitiva.",
+        "Si pesas líquidos en recipientes abiertos muy calientes, recuerda que la evaporación real de vapor resta décimas de gramo cada pocos segundos."
+      ]
+    },
+    {
+      "id": "pilas-debiles-y-suciedad-en-celula",
+      "heading": "Pilas agotadas, contactos sucios y rozamientos ocultos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de mostrar el aviso de batería baja ('Lo'), unas pilas alcalinas desgastadas o unas pilas recargables de 1.2V entregan un voltaje inestable al amplificador de señal de la báscula. Esa caída de tensión se traduce en lecturas erráticas que suben y bajan sin motivo aparente.",
+        "Por último, revisa con una linterna el espacio estrecho que rodea el plato de pesaje: un grano de café, un cristal de azúcar o un pelo atrapado entre la plataforma y la carcasa crea un puente mecánico que varía la fricción según la temperatura o vibración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista rápida de verificación cuando tu balanza baile de peso",
+    "paragraphs": [
+      "Antes de dar por averiada tu báscula digital, aplica estos cuatro pasos en orden: 1) Cámbiale las pilas por unas alcalinas nuevas de 1.5V o cárgala por USB; 2) Muévela a una mesa firme y nivelada lejos de electrodomésticos que vibren; 3) Limpia el borde bajo el plato; y 4) Deja pasar 60 segundos encendida antes de tarar.",
+      "Si necesitas trabajar habitualmente con centésimas o miligramos sin sufrir oscilaciones, elige siempre un equipo con cámara cortavientos integrada y platillo metálico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi balanza de café pierde gramos poco a poco cuando pongo agua caliente?",
+      "answer": "Por dos motivos reales: la evaporación natural del agua a 93 °C (que pierde varias décimas de gramo por minuto en forma de vapor) y la dilatación térmica del sensor si no utilizas alfombrilla aislante de silicona."
+    },
+    {
+      "question": "¿Las pilas recargables pueden hacer que una balanza cambie de peso sola?",
+      "answer": "Sí, en algunos modelos. Muchas pilas recargables NiMH entregan 1.2V frente a los 1.5V de una alcalina estándar, dejando el circuito de lectura por debajo de su voltaje óptimo de estabilidad."
+    },
+    {
+      "question": "¿Cómo elimino la electricidad estática al pesar polvos en una balanza de 0.001 g?",
+      "answer": "No uses vasos ni cucharas de plástico seco. Emplea el platillo metálico conductor incluido con la balanza o un pequeño cuenco de vidrio, y toca un objeto metálico conectado a tierra antes de manipular la muestra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

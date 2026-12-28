@@ -1,0 +1,256 @@
+{
+  "id": 265,
+  "slug": "mejores-basculas-tanita-guia-compra",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Mejores Básculas Tanita: Comparativa de Modelos y Gamas",
+  "metaDescription": "Analizamos el catálogo de monitores de composición corporal Tanita disponibles en Amazon: desde la compacta BC-730 hasta las profesionales BC-545N y RD-953.",
+  "primaryKeyword": "mejores basculas tanita",
+  "secondaryKeywords": [
+    "tanita bc-545n vs rd-953 vs bc-730",
+    "basculas bioimpedancia tanita amazon",
+    "tanita hogar vs profesional"
+  ],
+  "amazonBrandsModels": [
+    "Tanita BC-545N",
+    "Tanita RD-953",
+    "Tanita BC-730",
+    "Tanita UM-076"
+  ],
+  "scaleSpecBadge": {
+    "category": "Catálogo Marca Tanita",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Algoritmo BIA clínico / Uso hogar y consulta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1328,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores básculas Tanita de Amazon se dividen según el nivel de precisión que busques: la Tanita BC-545N (8 electrodos con manillar retráctil) es la referencia para análisis segmentado de brazos, piernas y tronco sin app; la RD-953 destaca por su doble frecuencia Bluetooth y calidad muscular; la BC-730 es la mejor compacta sin móvil; y la UM-076 es la puerta de entrada económica.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales básculas Tanita disponibles en Amazon",
+    "headers": [
+      "Modelo Tanita",
+      "Electrodos / Tecnología",
+      "Capacidad / División",
+      "Conectividad",
+      "Perfil ideal"
+    ],
+    "rows": [
+      [
+        "Tanita BC-545N",
+        "8 electrodos (segmentada, manillar)",
+        "150 kg / 100 g",
+        "Sin app (pantalla en manillar)",
+        "Deportistas y consultas sin móvil"
+      ],
+      [
+        "Tanita RD-953",
+        "4 electrodos · Doble frecuencia",
+        "200 kg / 50 g (<100 kg)",
+        "Bluetooth (app My Tanita)",
+        "Usuarios que buscan app + 50 g"
+      ],
+      [
+        "Tanita BC-730",
+        "4 electrodos · Frecuencia única",
+        "150 kg / 100 g",
+        "Sin app (LCD directa)",
+        "Baños pequeños y viajes"
+      ],
+      [
+        "Tanita UM-076",
+        "4 electrodos · Frecuencia única",
+        "150 kg / 100 g",
+        "Sin app (LCD directa)",
+        "Uso familiar básico fiable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tanita BC-545N",
+      "badge": "Mejor Análisis Segmentado (8 Electrodos)",
+      "bestFor": "Atletas, preparadores físicos y usuarios exigentes que quieren medir cada extremidad por separado",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 34 cm (con manillar retráctil)",
+      "powerOrConnectivity": "4× pilas AA · Pantalla a color en el manillar",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "8 electrodos (4 en pies + 4 en manillar de mano)",
+        "Lectura segmentada de grasa y músculo en brazo izq/der, pierna izq/der y tronco",
+        "10 mediciones completas en ~15 segundos",
+        "Memoria para 5 usuarios + modo invitado y atleta"
+      ],
+      "pros": [
+        "Mide el tren superior directamente en lugar de estimarlo estadísticamente",
+        "Pantalla en el propio manillar para leer cómodamente sin agacharse",
+        "Algoritmo Tanita muy consistente frente a básculas de 4 electrodos"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni sincronización automática con el móvil",
+        "División de 100 g (no 50 g)"
+      ],
+      "analysis": "La Tanita BC-545N es un clásico indiscutible en consultas de nutrición y hogares de deportistas. Al incorporar cuatro electrodos adicionales en el manillar retráctil, la corriente recorre brazos, piernas y torso de forma real, permitiéndote detectar asimetrías musculares tras una lesión o comprobar si estás ganando masa en el tren superior. Su única pega frente a modelos modernos es la ausencia de Bluetooth: los datos se consultan en la pantalla del manillar y hay que anotarlos manualmente si llevas registro.",
+      "queryES": "Tanita BC-545N bascula segmentada",
+      "queryUS": "Tanita BC-545N segmental body composition"
+    },
+    {
+      "name": "Tanita RD-953",
+      "badge": "Mejor Precisión Conectada (Doble Frecuencia)",
+      "bestFor": "Usuarios que quieren Bluetooth, división de 50 g y medición de calidad muscular",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g (0–100 kg) / 100 g (100–200 kg)",
+      "platformSize": "32,8 × 29,8 cm",
+      "powerOrConnectivity": "Bluetooth · 4× AA · App My Tanita",
+      "priceRange": "155–195 €/$",
+      "keySpecs": [
+        "Bioimpedancia médica de doble frecuencia (reactancia y resistencia)",
+        "Puntuación de Calidad Muscular (Muscle Quality Score)",
+        "Capacidad ampliada hasta 200 kg",
+        "Pantalla con código de colores según estado físico"
+      ],
+      "pros": [
+        "Resolución de 50 g hasta 100 kg, mucho más fina que la mayoría de Tanita",
+        "Tecnología de doble frecuencia más precisa en hidratación intracelular",
+        "Sincronización Bluetooth con My Tanita y Apple Health / Google Fit"
+      ],
+      "cons": [
+        "Solo 4 electrodos (mide de pie a pie, sin manillar)",
+        "La app My Tanita es menos pulida visualmente que Withings o Renpho"
+      ],
+      "analysis": "Si quieres la fiabilidad de los algoritmos japoneses de Tanita pero no renuncias a ver tus gráficas en el teléfono y tener división de 50 g, la RD-953 es el modelo estrella. Su bioimpedancia de doble frecuencia analiza tanto el agua intracelular como extracelular, aportando además el indicador de calidad muscular.",
+      "queryES": "Tanita RD-953 bascula Bluetooth",
+      "queryUS": "Tanita RD-953 dual frequency scale"
+    },
+    {
+      "name": "Tanita BC-730",
+      "badge": "Mejor Compacta Calidad-Precio",
+      "bestFor": "Pisos con poco espacio, equipaje de deportistas y quienes odian depender de apps",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "21,6 × 26 cm",
+      "powerOrConnectivity": "4× AA · Sin Bluetooth",
+      "priceRange": "45–58 €/$",
+      "keySpecs": [
+        "Peso ligero de apenas 1,2 kg",
+        "9 parámetros directos en pantalla (grasa, agua, visceral, masa ósea, TMB)",
+        "Reconocimiento automático de 5 perfiles"
+      ],
+      "pros": [
+        "Muy económica para llevar el algoritmo validado de Tanita",
+        "Cabe debajo de cualquier mueble o en una maleta"
+      ],
+      "cons": [
+        "Plataforma muy pequeña si calzas más de un 44 EU",
+        "Sin conexión al teléfono"
+      ],
+      "analysis": "La BC-730 condensa toda la experiencia de Tanita en una báscula diminuta y asequible. Es perfecta si buscas un dato fiable de grasa corporal y visceral sin configurar Bluetooth ni aplicaciones.",
+      "queryES": "Tanita BC-730 bascula",
+      "queryUS": "Tanita BC-730 compact body scale"
+    },
+    {
+      "name": "Tanita UM-076",
+      "badge": "Entrada Económica Sencilla",
+      "bestFor": "Familias que buscan una báscula robusta con métricas básicas sin complicaciones",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 26 cm",
+      "powerOrConnectivity": "4× AA · Sin Bluetooth",
+      "priceRange": "38–50 €/$",
+      "keySpecs": [
+        "Peso, % grasa corporal, % agua corporal y modo atleta",
+        "Plataforma cómoda de vidrio y plástico resistente",
+        "8 memorias de usuario"
+      ],
+      "pros": [
+        "Plataforma más amplia que la BC-730 a precio similar",
+        "Muy fácil de usar para personas mayores"
+      ],
+      "cons": [
+        "No muestra grasa visceral ni masa muscular en kg en algunos lotes",
+        "Sin conectividad ni retroiluminación"
+      ],
+      "analysis": "La UM-076 es la opción básica de Tanita para quienes solo quieren peso, grasa y agua en una plataforma de tamaño estándar sin pagar funciones avanzadas ni depender del móvil.",
+      "queryES": "Tanita UM-076 bascula",
+      "queryUS": "Tanita UM-076 body fat monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-tanita-cuesta-mas-que-renpho-o-xiaomi",
+      "heading": "Por qué una Tanita cuesta el doble o el triple que una báscula china",
+      "level": 2,
+      "paragraphs": [
+        "Quien entra a Amazon buscando una báscula de bioimpedancia ve modelos de 22 euros que prometen '15 métricas corporales' junto a modelos Tanita de 50 a 200 euros que a veces ni siquiera tienen Bluetooth. La diferencia radica en la validación científica de los algoritmos.",
+        "Tanita lleva décadas colaborando con hospitales y universidades para calibrar sus ecuaciones de impedancia frente a escáneres DEXA (absorciometría de rayos X). Mientras muchas básculas baratas aplican fórmulas genéricas que prácticamente adivinan el músculo a partir del peso y la altura, Tanita ofrece una repetibilidad clínica mucho más seria y honesta."
+      ]
+    },
+    {
+      "id": "bc-545n-vs-rd-953-el-gran-dilema",
+      "heading": "Tanita BC-545N vs RD-953: ¿8 electrodos o doble frecuencia con app?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la duda más frecuente en la gama alta doméstica de la marca. Si entrenas musculación, te estás recuperando de una lesión o tienes mucha masa muscular en el tren superior, la BC-545N con 8 electrodos mide realmente tus brazos y tronco en lugar de extrapolarlos desde las piernas.",
+        "En cambio, si prefieres comodidad diaria, sincronización automática con tu teléfono, una división más fina de 50 gramos y tecnología de doble frecuencia para evaluar mejor la hidratación y calidad muscular, la RD-953 es más práctica en el baño."
+      ],
+      "callout": {
+        "label": "Modo Atleta en Tanita",
+        "text": "Todas las Tanita mencionadas incluyen 'Modo Atleta'. Actívalo únicamente si realizas al menos 10 horas semanales de ejercicio intenso y tienes una frecuencia cardíaca en reposo por debajo de 60 lpm; si lo activas sin cumplir ese perfil, subestimará tu porcentaje de grasa."
+      }
+    },
+    {
+      "id": "tanita-hogar-vs-tanita-profesional-clinica",
+      "heading": "Diferencia entre la gama hogar de Amazon y la gama clínica (MC-780 / DC-360)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene aclarar que las básculas Tanita vendidas en Amazon entre 40 € y 220 € pertenecen a la línea doméstica/semiprofesional. Si eres nutricionista con consulta médica o necesitas certificación sanitaria Clase III / MDD para facturar estudios clínicos oficiales, Tanita comercializa equipos profesionales de columna como las series DC-360 o MC-780 (desde 1.200 € en adelante)."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-pilas-en-tanita",
+      "heading": "Consejos de uso para sacar el máximo partido a tu Tanita",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas Tanita suelen funcionar con 4 pilas AA de 1,5 V. Al igual que otras marcas japonesas, agradecen colocarse siempre sobre suelo duro y plano (nunca moqueta ni alfombra de baño) y pesarse siempre a la misma hora del día en ayunas para evitar oscilaciones por hidratación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué modelo Tanita elegir según tu presupuesto y objetivo",
+    "paragraphs": [
+      "Si tu presupuesto ronda los 45–55 € y quieres precisión clínica sin complicaciones de apps, elige la Tanita BC-730 (si buscas algo compacto) o la UM-076 (si prefieres plataforma más ancha). Si quieres lo mejor de Tanita con Bluetooth y 50 g de división, ve a por la RD-953.",
+      "Y si eres entrenador, deportista avanzado o quieres medir brazos, piernas y tronco por separado con 8 electrodos reales sin depender de ningún teléfono, la Tanita BC-545N sigue siendo la referencia indiscutible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las básculas Tanita de Amazon necesitan conexión al móvil para funcionar?",
+      "answer": "No. De hecho, modelos populares como la BC-730, la UM-076 y la BC-545N no tienen Bluetooth: guardan tu perfil en la memoria interna de la báscula y muestran todos los resultados directamente en su pantalla."
+    },
+    {
+      "question": "¿Qué significa el modo 'Solo Peso' en las básculas Tanita?",
+      "answer": "Permite usar la báscula como una báscula digital convencional sin enviar la microcorriente de bioimpedancia. Es útil para pesarte con calcetines, para invitados rápidos o si alguna persona en casa lleva marcapasos."
+    },
+    {
+      "question": "¿Por qué la Tanita BC-730 mide de 100 g en 100 g y no de 50 g?",
+      "answer": "Tanita reserva la división de 50 g para sus modelos de gama superior como la RD-953 (hasta 100 kg). Para seguimiento de peso y composición corporal a medio plazo, 100 g de resolución es perfectamente suficiente porque el peso corporal varía varios cientos de gramos cada día por agua y comida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

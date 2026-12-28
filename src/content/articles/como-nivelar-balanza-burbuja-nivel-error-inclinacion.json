@@ -1,0 +1,173 @@
+{
+  "id": 194,
+  "slug": "como-nivelar-balanza-burbuja-nivel-error-inclinacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Nivelar una Balanza con Burbuja y Error por Desnivel",
+  "metaDescription": "Cálculo real del error por coseno del ángulo cuando una balanza no está nivelada y procedimiento correcto de ajuste de patas roscadas antes de calibrar.",
+  "primaryKeyword": "como nivelar una balanza con burbuja de nivel",
+  "secondaryKeywords": [
+    "como nivelar una balanza con burbuja de nivel",
+    "como nivelar una balanza con burbuja de nivel guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Kern PCB",
+    "Kern EMB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Precisión y Laboratorio",
+    "maxCapacity": "200 g – 6,000 g",
+    "division": "0.001 g – 0.1 g",
+    "calibrationOrLegal": "Nivelación obligatoria previa a calibración"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1008,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una balanza desnivelada mide siempre menos peso del real porque la célula de carga solo registra la componente perpendicular a su plato (Peso medido = Masa × cos θ). En una balanza analítica de 0.001 g, una inclinación de apenas 1° ya introduce un error sistemático de 0.015 % (15 mg por cada 100 g). Para nivelarla, ajusta las patas roscadas delanteras o traseras hasta centrar la burbuja de aire exactamente dentro del círculo negro antes de calibrar.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Kern PCB",
+      "badge": "Nivelación y Calibración Externa",
+      "bestFor": "Laboratorios, farmacias y joyerías que exigen burbuja de nivel frontal y pies roscados metálicos",
+      "capacityMax": "200 g – 3,500 g según modelo",
+      "precisionDivision": "0.001 g / 0.01 g / 0.1 g",
+      "platformSize": "13 × 13 cm (o Ø 8–10.5 cm)",
+      "powerOrConnectivity": "Adaptador AC · Batería opcional · RS232",
+      "priceRange": "240–390 €/$",
+      "keySpecs": [
+        "Indicador de nivel circular (ojo de buey) integrado en el frontal",
+        "Pies roscados de ajuste fino con contratuerca de bloqueo",
+        "Función de calibración externa (CAL) con pesa patrón",
+        "Cuentapiezas y pesaje porcentual"
+      ],
+      "pros": [
+        "Burbuja de nivel visible sin agacharse junto al teclado",
+        "Patas firmes que no se desajustan por vibraciones"
+      ],
+      "cons": [
+        "Requiere pesa de calibración externa (no incluida en todos los kits)",
+        "Sensible a corrientes de aire si se usa sin cabina en versiones de 1 mg"
+      ],
+      "analysis": "La serie Kern PCB ilustra por qué las balanzas de laboratorio serias montan una burbuja de nivel frontal junto a patas roscadas de paso fino: si mueves el equipo de mesa, puedes volver a centrar el nivel en veinte segundos antes de lanzar el ajuste con pesa patrón.",
+      "queryES": "Kern PCB balanza precision laboratorio",
+      "queryUS": "Kern PCB precision balance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-error-por-coseno-desnivel",
+      "heading": "La física del desnivel: por qué una balanza inclinada marca de menos",
+      "level": 2,
+      "paragraphs": [
+        "Una balanza electrónica mide la fuerza vertical que ejerce un objeto sobre su célula de carga. Si la mesa o el mostrador está inclinado un ángulo θ respecto a la horizontal, el vector peso (mg) se descompone en dos fuerzas: una paralela al plato (mg · sen θ, que no se mide y empuja lateralmente la estructura) y otra perpendicular al plato (mg · cos θ), que es la única que registra el sensor.",
+        "Como el coseno de cualquier ángulo distinto de cero es siempre menor que 1, una balanza desnivelada tiende sistemáticamente a mostrar un peso inferior al real (además de generar fricciones laterales en las guías del paralelogramo). En una báscula de baño de 100 g de división ese error pasa inadvertido; en una balanza de 0.01 g o 0.001 g invalida cualquier pesada."
+      ],
+      "table": {
+        "caption": "Error sistemático teórico por inclinación (Peso medido = Peso real × cos θ)",
+        "headers": [
+          "Ángulo de desnivel",
+          "Factor cos(θ)",
+          "Error en 100 g",
+          "Error en 1,000 g (1 kg)"
+        ],
+        "rows": [
+          [
+            "0.5° (casi imperceptible)",
+            "0.99996",
+            "-0.004 g (-4 mg)",
+            "-0.04 g"
+          ],
+          [
+            "1.0° (burbuja tocando el borde)",
+            "0.99985",
+            "-0.015 g (-15 mg)",
+            "-0.15 g"
+          ],
+          [
+            "2.0° (mesa visiblemente coja)",
+            "0.99939",
+            "-0.061 g (-61 mg)",
+            "-0.61 g"
+          ],
+          [
+            "5.0° (superficie muy inclinada)",
+            "0.99619",
+            "-0.381 g (-381 mg)",
+            "-3.81 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "procedimiento-paso-a-paso-ajuste-patas",
+      "heading": "Cómo ajustar las patas roscadas sin volver loca a la burbuja",
+      "level": 2,
+      "paragraphs": [
+        "Centrar una burbuja de nivel circular (ojo de buey) puede resultar frustrante si giras todas las patas al azar. El truco de técnico metrólogo es recordar que la burbuja de aire siempre flota hacia el punto más alto de la balanza.",
+        "Primero, comprueba que todas las patas tocan la mesa y la balanza no cojea. Si la burbuja está desplazada hacia la esquina delantera derecha, significa que esa esquina está más alta (o la trasera izquierda más baja). Enrosca la pata delantera derecha hacia adentro para bajarla, o desenrosca la trasera izquierda para subirla, moviendo siempre de media vuelta en media vuelta hasta que la burbuja quede completamente centrada dentro del anillo negro."
+      ],
+      "bullets": [
+        "Lleva la burbuja al centro primero en el eje izquierda-derecha y luego en el eje delante-detrás.",
+        "Aprieta la tuerca de bloqueo (contratuerca) si tu balanza la incluye, para que no pierda el nivel al limpiar la mesa."
+      ],
+      "callout": {
+        "label": "Regla de Oro Metrológica",
+        "text": "Nivela SIEMPRE la balanza antes de realizar una calibración con pesa patrón. Si calibras estando desnivelada, compensarás el error del coseno en esa mesa, pero volverá a medir mal en cuanto la muevas."
+      }
+    },
+    {
+      "id": "estabilidad-mesa-y-vibraciones",
+      "heading": "La superficie importa tanto como las patas",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve centrar la burbuja sobre una mesa plegable de plástico que cede un milímetro cada vez que apoyas las manos cerca de la balanza. Para equipos de 0.01 g o 0.001 g, busca una encimera rígida de granito, madera maciza gruesa o mesa de laboratorio apoyada cerca de una pared maestra.",
+        "Evita también colocar la balanza junto a neveras, centrifugadoras o impresoras 3D cuyo motor transmita vibraciones rítmicas al tablero."
+      ]
+    },
+    {
+      "id": "corrientes-aire-y-derivacion-termica-junto-nivel",
+      "heading": "Más allá de la burbuja: corrientes de aire y estabilidad térmica",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la burbuja perfectamente centrada y la mesa nivelada, una balanza de precisión de 0.01 g o 0.001 g puede oscilar si se coloca bajo la salida de aire acondicionado, junto a una ventana abierta o al lado de una estufa. El flujo vertical de aire ejerce una presión equivalente a varios miligramos sobre el plato.",
+        "Asimismo, si acabas de encender una balanza de laboratorio que estuvo desconectada en una habitación fría, deja transcurrir entre 15 y 30 minutos de calentamiento electrónico antes de comprobar el nivel final y ejecutar la calibración con pesa patrón."
+      ],
+      "bullets": [
+        "Utiliza siempre el cortavientos de vidrio o plástico en equipos de 0.001 g.",
+        "Evita la luz solar directa sobre la carcasa para prevenir dilataciones desiguales en la célula."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué cambia la lectura de mi balanza si la muevo de sitio aunque esté tarada?",
+      "answer": "Al cambiar de mesa cambia la inclinación del tablero (desnivel) y, si es un traslado de ciudad o altura importante, también varía ligeramente la aceleración de la gravedad. Por eso debes comprobar la burbuja de nivel y recalibrar tras cada traslado."
+    },
+    {
+      "question": "¿La burbuja debe quedar exactamente en el centro o basta con que toque el círculo?",
+      "answer": "En balanzas comerciales de 5 g basta con que quede íntegramente dentro del círculo de referencia. En balanzas de laboratorio de 0.01 g o 0.001 g debe quedar centrada de forma simétrica dentro del anillo negro."
+    },
+    {
+      "question": "¿Qué hago si mi balanza tiene burbuja pero solo dos patas ajustables?",
+      "answer": "Es habitual: las dos patas traseras son fijas y solo las dos delanteras tienen rosca (o viceversa). Usa las dos patas roscadas para ajustar ambos ejes girando ambas a la vez para subir/bajar el frontal, o una sola para corregir el lateral."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

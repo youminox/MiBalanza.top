@@ -1,0 +1,183 @@
+{
+  "id": 268,
+  "slug": "indice-masa-corporal-imc-limitaciones-composicion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Índice de Masa Corporal (IMC): Cálculo y Por Qué No Basta",
+  "metaDescription": "Fórmula del IMC, tabla de la OMS y por qué falla en personas musculosas o con sarcopenia (delgados metabólicamente obesos), haciendo clave el % de grasa.",
+  "primaryKeyword": "indice de masa corporal imc limitaciones en deportistas",
+  "secondaryKeywords": [
+    "indice de masa corporal imc limitaciones en deportistas",
+    "indice de masa corporal imc limitaciones en deportistas guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Composición Corporal",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "IMC vs Bioimpedancia BIA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Índice de Masa Corporal (IMC = peso en kg / altura en metros²) es una fórmula estadística útil para poblaciones, pero incapaz de distinguir entre músculo, hueso y grasa. Por eso clasifica erróneamente a deportistas musculosos con 'sobrepeso' y oculta el riesgo de personas sedentarias con IMC normal pero poca masa muscular y exceso de grasa visceral. Medir el porcentaje de grasa corporal corrige ese punto ciego.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 / Withings Body Smart",
+      "badge": "Alternativa al IMC Ciego",
+      "bestFor": "Deportistas y usuarios que quieren seguir masa muscular y % de grasa además del IMC",
+      "capacityMax": "180 kg – 200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm / 32,5 × 32,5 cm",
+      "powerOrConnectivity": "Bluetooth / Wi-Fi",
+      "priceRange": "25–99 €/$",
+      "keySpecs": [
+        "Cálculo simultáneo de IMC, % de grasa corporal y masa muscular",
+        "Modo Atleta disponible en apps para ajustar ecuaciones en entrenamientos intensos",
+        "Gráficas históricas de tendencias"
+      ],
+      "pros": [
+        "Permite comprobar si un aumento de peso proviene de músculo o de grasa",
+        "Evita la falsa alarma del IMC en personas con entrenamiento de fuerza"
+      ],
+      "cons": [
+        "La bioimpedancia requiere condiciones constantes de hidratación para ser comparable"
+      ],
+      "analysis": "Mientras una báscula convencional solo te da los kilos para calcular el IMC, una báscula de bioimpedancia añade el porcentaje de grasa, masa muscular y grasa visceral para interpretar qué está ocurriendo realmente en tu cuerpo.",
+      "queryES": "Withings Body Smart bascula bioimpedancia",
+      "queryUS": "Withings Body Smart smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-imc-y-tabla-oms",
+      "heading": "Fórmula del IMC y clasificación oficial de la OMS",
+      "level": 2,
+      "paragraphs": [
+        "El Índice de Masa Corporal fue diseñado en el siglo XIX por el estadístico Adolphe Quetelet para estudiar promedios poblacionales, nunca como herramienta de diagnóstico individual. Su cálculo es muy sencillo: divides tu peso en kilogramos entre tu estatura en metros elevada al cuadrado (IMC = kg / m²). Por ejemplo, alguien de 75 kg y 1,75 m tiene un IMC de 75 / (1,75 × 1,75) = 24,5.",
+        "La Organización Mundial de la Salud (OMS) establece los siguientes tramos generales para adultos:"
+      ],
+      "table": {
+        "caption": "Clasificación estándar del IMC según la OMS (adultos)",
+        "headers": [
+          "Rango de IMC (kg/m²)",
+          "Categoría OMS",
+          "Limitación principal a nivel individual"
+        ],
+        "rows": [
+          [
+            "menos de 18,5",
+            "Bajo peso",
+            "No distingue constitución delgada sana de desnutrición o pérdida muscular"
+          ],
+          [
+            "18,5 – 24,9",
+            "Normopeso",
+            "Puede ocultar perfil 'falso delgado' con grasa visceral elevada"
+          ],
+          [
+            "25,0 – 29,9",
+            "Sobrepeso",
+            "Clasifica aquí a la mayoría de deportistas de fuerza con grasa baja"
+          ],
+          [
+            "≥ 30,0",
+            "Obesidad",
+            "No diferencia distribución subcutánea de grasa abdominal de alto riesgo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-falla-el-imc-en-deportistas",
+      "heading": "Por qué el IMC falla en deportistas y personas musculosas",
+      "level": 2,
+      "paragraphs": [
+        "El tejido muscular es aproximadamente un 18–20 % más denso que el tejido adiposo. Ocupa menos volumen por cada kilogramo, pero pesa más en la báscula. Un atleta de 1,78 m y 86 kg con un 11 % de grasa corporal tiene un físico atlético y una salud metabólica excelente, pero la fórmula del IMC le asigna un 27,1 ('sobrepeso').",
+        "Este sesgo no afecta solo a culturistas: jugadores de rugby, nadadores, escaladores o aficionados habituales al entrenamiento de fuerza superan con facilidad el umbral de 25 kg/m² teniendo cinturas estrechas y bajo riesgo cardiovascular."
+      ],
+      "bullets": [
+        "Si entrenas fuerza y ganas 2 kg de músculo mientras pierdes 2 kg de grasa, tu peso y tu IMC quedan idénticos aunque tu cuerpo haya mejorado radicalmente.",
+        "En aplicaciones de básculas inteligentes, activa el 'Modo Atleta' solo si entrenas de forma intensa más de 10–12 horas semanales y tienes pulso en reposo bajo."
+      ]
+    },
+    {
+      "id": "el-peligro-inverso-obesidad-sarcopenica-y-tofi",
+      "heading": "El peligro opuesto: IMC normal con exceso de grasa (perfil TOFI)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más peligroso del IMC no es asustar a un deportista, sino tranquilizar falsamente a una persona sedentaria. El perfil conocido como TOFI ('Thin Outside, Fat Inside', delgado por fuera pero con grasa por dentro) describe a individuos con IMC de 22 o 23 que, debido a la falta de masa muscular (sarcopenia temprana) y al sedentarismo, presentan porcentajes de grasa corporal superiores al 28–32 % y acumulación visceral.",
+        "Para este grupo, confiar exclusivamente en el IMC de la báscula tradicional retrasa la detección de resistencia a la insulina, hígado graso o dislipemias."
+      ],
+      "callout": {
+        "label": "Métricas Más Útiles",
+        "text": "Combina tres datos sencillos en casa: el porcentaje de grasa corporal estimado por bioimpedancia (BIA), la evolución de la masa muscular y el índice cintura-altura (mantener el perímetro abdominal por debajo de la mitad de tu estatura)."
+      }
+    },
+    {
+      "id": "por-que-las-basculas-inteligentes-siguen-mostrando-imc",
+      "heading": "Por qué las apps siguen mostrando el IMC en primer plano",
+      "level": 2,
+      "paragraphs": [
+        "Todas las aplicaciones de básculas inteligentes (Renpho, Zepp Life, Withings, Garmin, Beurer) calculan y muestran el IMC porque es un estándar médico universal fácil de graficar y comparar. Sin embargo, úsalo únicamente como un dato contextual más junto al porcentaje de grasa y la masa libre de grasa.",
+        "Además, ten en cuenta que el IMC es estrictamente un ratio matemático peso/altura²: no cambia aunque subas descalzo o con calcetines, ni depende de la bioimpedancia."
+      ]
+    },
+    {
+      "id": "rangos-orientativos-de-grasa-corporal",
+      "heading": "Qué porcentajes de grasa corporal usar como referencia real",
+      "level": 2,
+      "paragraphs": [
+        "Para interpretar mejor tu composición corporal más allá del IMC, las referencias saludables orientativas en adultos jóvenes y de mediana edad suelen situarse entre el 10 % y el 20 % en hombres y entre el 18 % y el 28 % en mujeres (subiendo ligeramente con la edad).",
+        "Recuerda que la bioimpedancia doméstica tiene un margen de error absoluto frente a un escáner DEXA, por lo que su verdadero valor reside en observar si tu porcentaje de grasa baja y tu masa muscular se mantiene estable a lo largo de las semanas."
+      ]
+    },
+    {
+      "id": "diferencia-entre-masa-magra-y-masa-grasa-en-bascula",
+      "heading": "Cómo interpretar masa magra, masa muscular y grasa visceral más allá del IMC",
+      "level": 2,
+      "paragraphs": [
+        "Cuando sustituyes la lectura única del IMC por una báscula de bioimpedancia eléctrica (BIA), aparecen tres indicadores mucho más informativos para tu salud metabólica: el porcentaje de grasa corporal total, la masa muscular esquelética y el índice de grasa visceral.",
+        "La grasa subcutánea (bajo la piel) es menos peligrosa a nivel metabólico que la grasa visceral acumulada alrededor del hígado y las vísceras abdominales. Dos personas con el mismo peso y el mismo IMC de 24 pueden tener perfiles completamente opuestos: una con 16 % de grasa y buena masa muscular, y otra con 30 % de grasa y riesgo metabólico elevado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir báscula si ya sabes que el IMC no te sirve",
+    "paragraphs": [
+      "Si entrenas con regularidad o buscas mejorar tu composición corporal (recomposición: perder grasa sin perder músculo), una báscula mecánica o digital básica de solo peso te dará información incompleta. Elige una báscula de bioimpedancia con división de 50 g y plataforma estable.",
+      "Más allá del modelo concreto, pesa siempre en ayunas y combina el porcentaje de grasa de la app con una cinta métrica cada 15 días: si tu cintura baja y tu peso se mantiene, estás ganando salud aunque el IMC no se mueva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El IMC sirve igual para hombres, mujeres y personas mayores?",
+      "answer": "La fórmula es idéntica, pero su interpretación varía. Las mujeres tienen de forma fisiológica un porcentaje de grasa esencial mayor que los hombres con el mismo IMC, y en adultos mayores (más de 65 años) un IMC ligeramente por encima de 25 suele asociarse a mejor reserva muscular que estar cerca de 18,5."
+    },
+    {
+      "question": "¿Cómo calcula mi báscula inteligente el IMC?",
+      "answer": "Simplemente divide el peso que acaba de medir entre el cuadrado de la estatura que introdujiste al crear tu perfil en la aplicación. Si pusiste mal tu altura en la app, el IMC saldrá erróneo."
+    },
+    {
+      "question": "¿Qué es mejor medir: el IMC o el índice cintura-altura?",
+      "answer": "El índice cintura-altura (perímetro de cintura dividido entre estatura en cm) predice mejor el riesgo cardiometabólico que el IMC porque detecta directamente la grasa abdominal y no penaliza a las personas con mucha masa muscular en piernas y espalda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

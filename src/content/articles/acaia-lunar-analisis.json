@@ -1,0 +1,266 @@
+{
+  "id": 13,
+  "slug": "acaia-lunar-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Acaia Lunar: Análisis de la Balanza de Espresso Profesional",
+  "metaDescription": "Review profunda de la Acaia Lunar en aluminio anodizado: latencia de 20 ms, sellado IPX5 contra agua y vapor, modos auto-tara y si compensa su inversión.",
+  "primaryKeyword": "acaia lunar analisis",
+  "secondaryKeywords": [
+    "balanza espresso acaia lunar opiniones",
+    "acaia lunar resistente al agua",
+    "acaia lunar vale la pena"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Lunar",
+    "Felicita Arc",
+    "Timemore Black Mirror Nano"
+  ],
+  "scaleSpecBadge": {
+    "category": "Espresso Profesional y Competición",
+    "maxCapacity": "2000 g",
+    "division": "0.1 g (0.01 g en modo alta resolución)",
+    "calibrationOrLegal": "Aluminio anodizado IPX5 · Calibración 500 g F2"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1791,
+  "requiresImage": true,
+  "image": "/images/articles/acaia-lunar-analisis.webp",
+  "imageAlt": "Balanza de espresso Acaia Lunar en aluminio anodizado negro sobre bandeja de acero inoxidable bajo portafiltro sin fondo",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Acaia Lunar es el estándar de referencia en básculas de espresso profesional gracias a su chasis de aluminio anodizado con sellado IPX5 resistente al agua y vapor, una latencia ultrarrápida de 20 milisegundos y un perfil cuadrado compacto (10.5 × 10.5 cm) que encaja en prácticamente cualquier bandeja de goteo. Su precio es elevado, pero en flujo de trabajo intensivo y durabilidad supera a rivales como la Felicita Arc o la Timemore Nano.",
+  "comparisonTable": {
+    "caption": "Comparativa de balanzas compactas de espresso: Acaia Lunar frente a sus alternativas",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Protección al Agua",
+      "Latencia / División",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "Acaia Lunar (Edición USB-C)",
+        "10.5 × 10.5 × 1.5 cm",
+        "IPX5 (chasis aluminio sellado)",
+        "~20 ms / 0.1 g (0.01 g lab)",
+        "240–290 € / $"
+      ],
+      [
+        "Felicita Arc",
+        "10.5 × 13.5 × 1.5 cm",
+        "Resistente al agua (sellado básico)",
+        "~50 ms / 0.1 g",
+        "135–165 € / $"
+      ],
+      [
+        "Timemore Black Mirror Nano",
+        "10.0 × 11.5 × 2.0 cm",
+        "Resistente a salpicaduras",
+        "~80 ms / 0.1 g",
+        "75–95 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acaia Lunar (Versión USB-C 2021+)",
+      "badge": "Modelo Analizado · Referencia Profesional",
+      "bestFor": "Cafeterías de especialidad, baristas de competición y usuarios domésticos de máquinas espresso de gama alta",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g (configurable a 0.01 g)",
+      "platformSize": "10.5 × 10.5 × 1.5 cm",
+      "powerOrConnectivity": "Batería Li-ion · USB-C · Bluetooth 5.0",
+      "priceRange": "240–290 €/$",
+      "keySpecs": [
+        "Chasis mecanizado en aluminio anodizado resistente a golpes y calor",
+        "Sellado interno IPX5 frente a chorros de agua y vapor de caldera",
+        "Indicador de caudal en tiempo real (g/s) integrado en pantalla",
+        "Seis modos de auto-tara y auto-temporizador configurables"
+      ],
+      "pros": [
+        "Respuesta instantánea de 20 ms que permite cortar la extracción al gramo exacto",
+        "Grosor mínimo de 1.5 cm que deja espacio libre bajo portafiltros con doble salida",
+        "Repuestos oficiales (tapetes, placas internas, baterías) y calibración con pesa de 500 g"
+      ],
+      "cons": [
+        "Inversión muy alta respecto a balanzas funcionales de menos de 100 euros",
+        "Su superficie de 10.5 cm resulta pequeña si también quieres preparar jarras grandes de Chemex"
+      ],
+      "analysis": "La Acaia Lunar justifica su reputación desde el primer contacto físico. Mientras la mayoría de básculas compactas recurren al plástico ABS, la Lunar emplea un bloque de aluminio anodizado con una lámina protectora interna que protege la célula de carga y la placa lógica frente a desbordamientos de espresso o purgas de grupo. La edición actualizada con puerto USB-C suma además el indicador de flujo en tiempo real directamente en el display LED y el indicador de estabilidad de tara. En extracciones cortas de 25 a 30 segundos, donde un retardo de medio segundo equivale a 2 o 3 gramos de café extra en taza, la latencia de 20 milisegundos marca una diferencia real en consistencia. Sus modos automáticos —como el de detección de taza, tara automática e inicio al primer goteo— reducen los toques del barista a cero durante horas punta.",
+      "queryES": "Acaia Lunar balanza espresso",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "Felicita Arc",
+      "badge": "Alternativa Compacta Intermedia",
+      "bestFor": "Usuarios que buscan estética metálica y modos automáticos de espresso a mitad de precio",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 13.5 × 1.5 cm",
+      "powerOrConnectivity": "Batería Li-ion · Micro-USB / USB-C · Bluetooth",
+      "priceRange": "135–165 €/$",
+      "keySpecs": [
+        "Cuerpo de aluminio ligero de 1.5 cm de altura",
+        "Modos de auto-tara y auto-timer para espresso",
+        "Compatible con aplicaciones de registro por Bluetooth",
+        "Incluye pesa de calibración de 100 g en la caja"
+      ],
+      "pros": [
+        "Perfil ultrabajo idéntico al de la Acaia Lunar (15 mm)",
+        "Cuesta aproximadamente un 40 % menos que la Lunar",
+        "Incluye pesa de calibración de fábrica para verificaciones periódicas"
+      ],
+      "cons": [
+        "Sellado frente al agua menos robusto que el IPX5 real de Acaia",
+        "Ecosistema de software y soporte de repuestos más limitado"
+      ],
+      "analysis": "La Felicita Arc es históricamente la rival más directa de la Acaia Lunar en diseño y dimensiones. Comparte el grosor de 15 milímetros y ofrece modos automáticos muy logrados para trabajar con máquinas de espresso comerciales o prosumer. Su punto débil frente a la Acaia radica en la protección a largo plazo contra la humedad constante de la bandeja de goteo y en una velocidad de respuesta ligeramente menos refinada, aunque para uso doméstico exigente cumple con nota.",
+      "queryES": "Felicita Arc balanza cafe",
+      "queryUS": "Felicita Arc coffee scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Alternativa Económica para Espresso",
+      "bestFor": "Entusiastas del espresso en casa que priorizan tamaño mini y lectura de caudal sin gastar 250 euros",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.0 × 11.5 × 2.0 cm",
+      "powerOrConnectivity": "Batería 780 mAh · USB-C (sin Bluetooth)",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Pantalla inclinada de alta legibilidad bajo el grupo",
+        "Lectura de caudal (g/s) integrada",
+        "Botones físicos laterales en lugar de panel frontal",
+        "Alfombrilla térmica de silicona incluida"
+      ],
+      "pros": [
+        "Excelente relación prestaciones-precio por debajo de los 100 €/$",
+        "Botones laterales que no interfieren con la taza durante el pesaje",
+        "Tamaño compacto apto para casi cualquier bandeja doméstica"
+      ],
+      "cons": [
+        "Construcción en policarbonato sin certificación IPX frente a chorros",
+        "Mayor altura (2.0 cm) que puede incomodar en máquinas con poco espacio bajo el portafiltro"
+      ],
+      "analysis": "Si tu presupuesto no contempla una Acaia Lunar, la Timemore Black Mirror Nano ofrece la experiencia más cercana en formato reducido. Incorpora lectura de flujo en gramos por segundo y botones laterales muy cómodos, sacrificando el chasis metálico impermeable y la conectividad Bluetooth de la Acaia para mantener el precio en un tercio.",
+      "queryES": "Timemore Black Mirror Nano",
+      "queryUS": "Timemore Black Mirror Nano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-aluminio-sellado-ipx5",
+      "heading": "Construcción en aluminio anodizado y sellado IPX5 frente a vapor y agua",
+      "level": 2,
+      "paragraphs": [
+        "Una bandeja de goteo de espresso es uno de los entornos más hostiles para la electrónica de precisión: recibe agua a más de 90 °C, residuos ácidos de café, vibraciones constantes de bombas rotativas o vibratorias y humedad ambiental permanente. Acaia diseñó la Lunar específicamente para sobrevivir ahí mediante un chasis mecanizado en aluminio anodizado con una película protectora interna que otorga certificación IPX5.",
+        "Con unas medidas de 10.5 × 10.5 cm y apenas 1.5 cm de altura, la Lunar libera espacio vertical bajo el portafiltro incluso cuando utilizas vasos altos de cappuccino o básculas con tazas de cerámica gruesa. En la base incluye un tapete térmico reversible: su cara acanalada recoge pequeños derrames y aísla la placa térmica de la bandeja caliente de la cafetera."
+      ],
+      "bullets": [
+        "Peso sólido de 265 gramos que evita desplazamientos por la vibración de la bomba de espresso.",
+        "Resistencia comprobada a salpicaduras directas y limpieza frecuente con paño húmedo.",
+        "Puerto USB-C protegido en el lateral para recarga sin necesidad de adaptadores propietarios."
+      ]
+    },
+    {
+      "id": "latencia-20ms-y-precision-extraccion",
+      "heading": "Latencia de 20 ms y precisión real durante la extracción de espresso",
+      "level": 2,
+      "paragraphs": [
+        "En una extracción de espresso típica de 18 g de café seco para obtener 36 g líquidos en 27 segundos, el caudal final ronda entre 1.5 y 2.5 gramos por segundo. Si una báscula económica tarda 300 o 500 milisegundos en actualizar su pantalla tras caer el líquido, el barista pulsa el botón de parada tarde y termina sirviendo 39 o 40 gramos en lugar de 36.",
+        "La electrónica de la Acaia Lunar reduce esa latencia a unos 20 milisegundos. El peso asciende de forma continua y prácticamente instantánea, permitiendo cortar la extracción en el gramo exacto. Además, su firmware permite activar el modo de alta resolución (0.01 g) para calibraciones de laboratorio o pesaje de minerales de agua, manteniendo la capacidad máxima en 2000 gramos."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Si utilizas máquinas con perfiles de presión o flujo integrados (como Decent Espresso o La Marzocco Linea Mini conectada), el Bluetooth 5.0 de la Acaia Lunar permite vincularla directamente para detener la bomba por peso (brew-by-weight) con precisión de décima de gramo."
+      }
+    },
+    {
+      "id": "modos-automaticos-y-calibracion-lunar",
+      "heading": "Modos de trabajo automáticos, indicador de flujo y calibración",
+      "level": 2,
+      "paragraphs": [
+        "La Acaia Lunar incorpora seis modos operativos pensados para agilizar el flujo en barra sin tocar botones innecesariamente. Puedes configurarla para que funcione solo como báscula tradicional, con cronómetro manual, con inicio automático al detectar la primera gota de espresso, o con la función estrella en cafeterías: detección de taza, auto-tara tras estabilizar y arranque automático del reloj al empezar el goteo.",
+        "La calibración periódica es sencilla desde el menú interno utilizando una pesa patrón de 500 g (recomendable clase F2 o M1, aunque muchos usuarios emplean una de 100 g compatible en ajustes básicos). Este mantenimiento garantiza que la deriva estacional por cambios de temperatura en la barra no afecte tus recetas."
+      ],
+      "table": {
+        "caption": "Modos principales de la Acaia Lunar y su aplicación práctica",
+        "headers": [
+          "Modo en Pantalla",
+          "Comportamiento de Tara",
+          "Comportamiento del Cronómetro",
+          "Escenario Ideal"
+        ],
+        "rows": [
+          [
+            "Solo Pesaje",
+            "Manual",
+            "Desactivado",
+            "Dosificación de café en grano o leche"
+          ],
+          [
+            "Dual Display (Peso + Tiempo)",
+            "Manual",
+            "Inicio manual",
+            "Control total en pruebas de molienda"
+          ],
+          [
+            "Auto-Start (Goteo)",
+            "Manual",
+            "Arranca con la primera gota",
+            "Máquinas con preinfusión larga"
+          ],
+          [
+            "Auto-Tare + Auto-Start",
+            "Automática al poner taza",
+            "Arranca con la primera gota",
+            "Servicio rápido de cafetería y rutina diaria"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-vale-la-pena-acaia-lunar",
+      "heading": "¿Realmente vale la pena invertir en una Acaia Lunar?",
+      "level": 2,
+      "paragraphs": [
+        "Con un precio que oscila entre los 240 y 290 €/$ según distribuidor, la Acaia Lunar no es una compra impulsiva. Si preparas un espresso ocasional los fines de semana o si tu método principal es el filtrado en V60 o Chemex, una Timemore Black Mirror Basic 2 o una Nano te dará resultados muy cercanos en taza por menos de un tercio del presupuesto.",
+        "Donde la Lunar amortiza cada euro es en tres perfiles concretos: cafeterías de especialidad donde la balanza pasa ocho horas diarias sobre bandejas húmedas y calientes; usuarios con máquinas compatibles con gravimetría Bluetooth; y baristas domésticos que buscan una herramienta definitiva fabricada en aluminio reparable, pensada para durar muchos años sin obsolescencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Acaia Lunar en Amazon",
+    "paragraphs": [
+      "Al buscar la Acaia Lunar, asegúrate de adquirir la revisión actual con puerto USB-C (identificable por incluir indicador de caudal integrado y mayor estabilidad en el algoritmo de tara). Las unidades antiguas de stock con puerto Micro-USB carecen de algunas mejoras de hardware y firmware de la generación vigente.",
+      "Verifica también si tu bandeja de goteo presenta rejillas con huecos muy anchos o desniveles pronunciados. Aunque el cuerpo de aluminio es rígido, toda balanza de precisión necesita apoyar sus cuatro puntos de base en plano para no distorsionar la célula de carga. Si la rejilla de tu máquina es muy irregular, coloca la almohadilla térmica de silicona debajo o utiliza una pequeña placa niveladora. Por último, guarda siempre el cable USB-C y considera añadir una pesa patrón de 500 g clase M1 o F2 a tu carrito si quieres verificar la exactitud metrológica una vez al año."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Acaia Lunar se puede mojar o lavar bajo el grifo?",
+      "answer": "Tiene certificación IPX5 y recubrimiento interno hidrofóbico, por lo que soporta salpicaduras intensas, derrames de espresso y limpieza con un paño muy húmedo sin estropearse. Sin embargo, no es sumergible (IPX7/IPX8): no la sumerjas en el fregadero ni la introduzcas en el lavavajillas, y mantén cerrado el tapón de goma del puerto USB-C."
+    },
+    {
+      "question": "¿Sirve la Acaia Lunar para preparar café de filtro como V60 o Chemex?",
+      "answer": "Funciona perfectamente a nivel técnico gracias a su precisión de 0.1 g y lectura de caudal, pero su plataforma cuadrada de 10.5 × 10.5 cm es muy pequeña. Al colocar jarras anchas de Chemex o servidores grandes de V60, el recipiente puede tapar parcial o totalmente la pantalla LED. Para filtro diario es más cómoda la Acaia Pearl o la Timemore Basic 2."
+    },
+    {
+      "question": "¿Qué incluye la caja original de la Acaia Lunar?",
+      "answer": "El paquete estándar incluye la balanza Acaia Lunar, un cable de carga USB-C, una almohadilla protectora térmica reversible de silicona, dos tiras protectoras de goma antideslizantes y una pesa de calibración básica de 100 gramos (aunque para la calibración completa de rango se recomienda una pesa externa de 500 g)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "mejores-mini-balanzas-maquina-espresso",
+    "hario-v60-drip-scale-analisis"
+  ]
+}

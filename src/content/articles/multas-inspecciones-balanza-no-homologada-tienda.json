@@ -1,0 +1,173 @@
+{
+  "id": 50,
+  "slug": "multas-inspecciones-balanza-no-homologada-tienda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Multas e Inspecciones por Usar una Balanza Sin Homologar",
+  "metaDescription": "Qué revisan los inspectores de consumo y metrología en tu negocio, sanciones habituales por usar balanzas de 'solo uso interno' y cómo regularizar tu mostrador.",
+  "primaryKeyword": "multas por usar balanza no homologada en tienda",
+  "secondaryKeywords": [
+    "multas por usar balanza no homologada en tienda",
+    "multas por usar balanza no homologada en tienda guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada M"
+  ],
+  "scaleSpecBadge": {
+    "category": "Inspección y Consumo",
+    "maxCapacity": "3 kg – 60 kg",
+    "division": "Clase III Verificada",
+    "calibrationOrLegal": "Inspección Consumo / Metrología"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Usar una balanza sin homologar (etiquetada como 'solo uso interno' o sin marcado CE + M / NOM / INACAL) en venta al público conlleva multas económicas que en España oscilan entre 600 € y más de 3.000 € por infracción grave de metrología legal y consumo, además del precinto inmediato del equipo. En Latinoamérica las sanciones incluyen inmovilización del mostrador y multas proporcionales.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran BFN Comercial Homologada CE + M",
+      "badge": "Evita Sanciones",
+      "bestFor": "Sustituir balanzas domésticas o de uso interno en comercios de alimentación",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "Red 220V + Batería recargable",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Marcado CE + M vigente de fábrica",
+        "Visor trasero obligatorio para que el cliente vea el peso",
+        "Precinto oficial y Declaración de Conformidad incluida",
+        "Plato hondo o plano en acero inoxidable apto para alimentos"
+      ],
+      "pros": [
+        "Cuesta menos que una sola multa mínima de consumo",
+        "Lista para pasar inspecciones sin trámites adicionales el primer periodo"
+      ],
+      "cons": [
+        "No imprime etiquetas adhesivas ni tickets térmicos",
+        "Requiere verificación periódica cada 2 años en España"
+      ],
+      "analysis": "El coste de una balanza homologada de entrada como la Baxtran BFN es varias veces inferior a la sanción más baja por usar un equipo doméstico o de 'solo uso interno' en el mostrador. Además de cumplir con el marcado CE + M, incluye el doble display obligatorio orientado al comprador y la documentación oficial que solicitan los inspectores.",
+      "queryES": "Baxtran BFN balanza comercial homologada",
+      "queryUS": "NTEP legal for trade scale price computing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ocurren-las-inspecciones",
+      "heading": "Cómo llegan las inspecciones de metrología y consumo a tu negocio",
+      "level": 2,
+      "paragraphs": [
+        "Las inspecciones no se limitan a grandes supermercados. Los ayuntamientos, consejerías de consumo y organismos nacionales como PROFECO en México, INACAL en Perú o la SIC en Colombia realizan campañas anuales rotatorias centradas en comercios de proximidad, mercados municipales, mercadillos ambulantes y tiendas de productos a granel.",
+        "Además de las campañas de oficio, basta la reclamación de un único cliente que sospeche que le han cobrado el peso del envase sin tarar o que no pueda ver la pantalla del peso para desencadenar una inspección sorpresa en menos de dos semanas."
+      ]
+    },
+    {
+      "id": "que-revisa-el-inspector-en-cinco-minutos",
+      "heading": "Los 5 puntos exactos que comprueba un inspector en tu mostrador",
+      "level": 2,
+      "paragraphs": [
+        "Una inspección metrológica estándar dura apenas diez minutos y sigue un protocolo muy concreto. No solo miran si la báscula 'pesa bien' con una pesa patrón certificada: revisan la legalidad administrativa y la visibilidad hacia el consumidor."
+      ],
+      "bullets": [
+        "1. Placa de características: presencia de CE + M (Europa) o aprobación de modelo / holograma vigente (Latam).",
+        "2. Estado de los precintos: comprueban que la pegatina o plomo del tornillo de ajuste no esté roto ni manipulado.",
+        "3. Verificación periódica al día: etiqueta adhesiva de la última revisión bien visible (cada 2 años en España, anual en México).",
+        "4. Visor del cliente despejado: el comprador debe leer peso, precio/kg e importe sin obstáculos ni cajas delante.",
+        "5. Prueba con pesas patrón y nivelación: comprueban la burbuja de nivel y colocan pesas OIML en el centro y esquinas del plato."
+      ]
+    },
+    {
+      "id": "tabla-infracciones-y-sanciones-habituales",
+      "heading": "Cuantías y consecuencias habituales según el tipo de infracción",
+      "level": 2,
+      "paragraphs": [
+        "Las leyes de metrología y defensa del consumidor clasifican las faltas en leves, graves y muy graves. Usar una balanza de cocina o una balanza comercial china etiquetada como 'solo uso interno' suele tramitarse directamente como infracción grave cuando media cobro al público."
+      ],
+      "table": {
+        "caption": "Infracciones metrológicas frecuentes y medidas asociadas",
+        "headers": [
+          "Irregularidad detectada",
+          "Calificación habitual",
+          "Consecuencia económica y operativa"
+        ],
+        "rows": [
+          [
+            "Balanza sin homologar ('solo uso interno' o doméstica)",
+            "Infracción grave",
+            "Multa típica de 600 € a 3.000 €+ (o equivalente UMA) e inmovilización inmediata"
+          ],
+          [
+            "Verificación periódica caducada (precinto intacto)",
+            "Infracción leve / grave",
+            "Requerimiento con plazo corto + multa de 150 € a 600 € si hay reincidencia"
+          ],
+          [
+            "Precinto metrológico roto o manipulado",
+            "Infracción muy grave",
+            "Precintado del equipo, sanción elevada y posible apertura de expediente por fraude"
+          ],
+          [
+            "No descontar tara del envase (bandeja/papel) al cobrar",
+            "Infracción de consumo",
+            "Sanción por cobro indebido de peso neto inferior al facturado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-peligro-de-las-balanzas-solo-uso-interno",
+      "heading": "La trampa de las balanzas de 'solo uso interno' en marketplaces",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon y plataformas asiáticas abundan balanzas con doble pantalla y teclas de precios por 35–55 euros que imitan el aspecto de una balanza de frutería profesional. Si lees la letra pequeña de su ficha técnica verás la frase 'No homologada / Solo para uso interno o doméstico'.",
+        "Comprar una de esas balanzas para ahorrar 70 euros en la apertura del negocio es un riesgo financiero innecesario: en cuanto un inspector revise el lateral y no encuentre la etiqueta verde 'M' ni el certificado de conformidad, te prohibirá seguir pesando con ella en ese mismo instante y la multa multiplicará por diez el supuesto ahorro."
+      ],
+      "callout": {
+        "label": "Consejo Legal",
+        "text": "Despeja siempre el visor trasero de tu balanza. Colocar carteles de ofertas, botes o bolsas delante de la pantalla del cliente es motivo directo de sanción aunque la balanza esté perfectamente homologada."
+      }
+    },
+    {
+      "id": "como-regularizar-tu-negocio-rapido",
+      "heading": "Cómo regularizar tu mostrador si ya estás usando una balanza sin verificar",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas que tu equipo actual carece de homologación o tiene la verificación caducada desde hace años, actúa antes de recibir una visita. En el primer caso, sustituye el equipo por una balanza Clase III verificada con factura y Declaración de Conformidad a nombre de tu empresa; puedes dejar la antigua en la trastienda únicamente para recibir mercancía de proveedores.",
+        "Si la balanza sí está homologada pero caducó su revisión periódica, contacta con un Organismo Autorizado de Verificación Metrológica (OAVM) o empresa verificadora acreditada de tu ciudad para que acuda al local, compruebe la exactitud con pesas patrón y coloque el nuevo precinto y etiqueta vigente."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Me pueden multar si tengo una balanza no homologada en la trastienda para controlar stock?",
+      "answer": "No, siempre que esté claramente fuera del área de venta al público y no se utilice para fijar precios ni envasar productos etiquetados por peso. Debe permanecer en almacén o cocina, nunca sobre el mostrador de atención al cliente."
+    },
+    {
+      "question": "¿Qué pasa si cobro el peso de la bandeja de cartón junto con el jamón o la fruta?",
+      "answer": "La ley obliga a vender por peso neto. Cobrar el envase como si fuera producto alimenticio constituye una infracción en materia de defensa de los consumidores. Configura una tecla de tara fija en tu balanza para descontar automáticamente cada tipo de bandeja."
+    },
+    {
+      "question": "¿La garantía del fabricante cubre la multa si compré una balanza sin saber que no estaba homologada?",
+      "answer": "No. La responsabilidad administrativa frente a consumo y metrología recae siempre sobre el titular del establecimiento que utiliza el instrumento en la transacción comercial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

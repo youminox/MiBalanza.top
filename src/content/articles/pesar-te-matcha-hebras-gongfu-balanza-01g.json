@@ -1,0 +1,184 @@
+{
+  "id": 196,
+  "slug": "pesar-te-matcha-hebras-gongfu-balanza-01g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Cómo Pesar Té Matcha y Té en Hebras (Gongfu) al 0.1 g",
+  "metaDescription": "Ratios exactos de matcha ceremonial (2 g / 60 ml), oolong y pu-erh con balanza de 0.1 g y temporizador para infusiones equilibradas sin amargor.",
+  "primaryKeyword": "cuantos gramos de te matcha y te en hebras usar con balanza",
+  "secondaryKeywords": [
+    "cuantos gramos de te matcha y te en hebras usar con balanza",
+    "cuantos gramos de te matcha y te en hebras usar con balanza guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Acaia Lunar"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanzas de Precisión para Té y Café",
+    "maxCapacity": "500 – 2,000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "Temporizador integrado recomendado para Gongfu"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1037,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar té matcha ceremonial (usucha) sin amargor ni grumos, pesa 2.0 gramos de polvo tamizado para 60–70 ml de agua a 75–80 °C. En infusión Gongfu Cha con té en hebras (oolong, pu-erh o té blanco), utiliza entre 5.0 y 7.0 gramos por cada 100 ml de capacidad de tu gaiwan o tetera, controlando los tiempos de infusión cortos con una balanza de 0.1 g con cronómetro.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Ideal Té Matcha y Gongfu",
+      "bestFor": "Dosificar 2.0 g de matcha y controlar infusiones rápidas de 10–25 segundos en Gongfu Cha",
+      "capacityMax": "2,000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "15.2 × 13.0 cm",
+      "powerOrConnectivity": "USB-C recargable",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución de 0.1 g desde 0.5 g (suficiente para 2 g de matcha)",
+        "Temporizador integrado en la misma pantalla",
+        "Base de silicona térmica para apoyar el chawan o gaiwan caliente",
+        "Superficie mate fácil de limpiar"
+      ],
+      "pros": [
+        "Muestra peso y segundos simultáneamente para no pasarse de tiempo en oolong",
+        "Responde al instante al verter 60 ml de agua sobre matcha"
+      ],
+      "cons": [
+        "Por debajo de 0.5 g algunas unidades requieren añadir un pequeño peso previo (no tarar desde 0)",
+        "No mide temperatura del agua"
+      ],
+      "analysis": "Aunque nació para café de filtro, la Timemore Black Mirror Basic 2 es una aliada excelente para la ceremonia del té. Su temporizador visible y su lectura de 0.1 g permiten repetir exactamente la misma intensidad en infusiones múltiples de Gongfu Cha sin depender de cucharillas de bambú imprecisas.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza",
+      "queryUS": "Timemore Black Mirror Basic 2 scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cucharas-y-chasaku-varian-en-te",
+      "heading": "Por qué el chasaku y las cucharaditas engañan al preparar té",
+      "level": 2,
+      "paragraphs": [
+        "En la preparación tradicional del té matcha se habla de 'dos cucharadas de chasaku' (la cucharilla curva de bambú), y en té en hebras de 'una cucharadita por taza'. El problema es que el volumen de las hojas varía muchísimo: un oolong enrollado en bolitas densas (como Tie Guan Yin) puede pesar 6 gramos en una sola cucharadita, mientras que un té blanco Pai Mu Tan de hojas grandes y esponjosas apenas alcanza 1.5 gramos en el mismo volumen.",
+        "Con el polvo de matcha ocurre algo parecido por la compactación y la humedad: un chasaku colmado puede cargar 0.8 g o 1.6 g. Pesar en una balanza de 0.1 g elimina la astringencia excesiva y evita desperdiciar tés ceremoniales costosos."
+      ],
+      "bullets": [
+        "Un error de 0.5 g en una dosis de 2 g de matcha supone un 25 % de variación de intensidad.",
+        "Una balanza de cocina de 1 g no sirve para matcha porque redondea 1.6 g y 2.4 g ambos a '2 g'."
+      ]
+    },
+    {
+      "id": "tabla-ratios-gramos-matcha-y-gongfu",
+      "heading": "Tabla de gramos, agua y tiempos para Matcha y Gongfu Cha",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla como punto de partida técnico y ajusta medio gramo arriba o abajo según tu preferencia de cuerpo."
+      ],
+      "table": {
+        "caption": "Dosis exactas en gramos para té matcha y métodos en hebras (Occidental vs Gongfu)",
+        "headers": [
+          "Tipo de Té / Estilo",
+          "Gramos de Té",
+          "Agua (g / ml)",
+          "Temperatura",
+          "Tiempo 1.ª Infusión"
+        ],
+        "rows": [
+          [
+            "Matcha Usucha (ligero)",
+            "2.0 g",
+            "60 – 70 g",
+            "75 – 80 °C",
+            "Batir 15–20 s con chasen"
+          ],
+          [
+            "Matcha Koicha (espeso)",
+            "4.0 g",
+            "30 – 40 g",
+            "75 °C",
+            "Amasar lento 30 s"
+          ],
+          [
+            "Oolong enrollado (Gongfu)",
+            "6.0 – 7.0 g",
+            "100 g (gaiwan)",
+            "90 – 95 °C",
+            "20 – 25 s (+5 s por pase)"
+          ],
+          [
+            "Pu-erh maduro Shu (Gongfu)",
+            "6.0 – 8.0 g",
+            "100 g (gaiwan)",
+            "95 – 100 °C",
+            "10 – 15 s (tras lavado rápido)"
+          ],
+          [
+            "Té Verde / Blanco (Occidental)",
+            "2.5 – 3.0 g",
+            "250 g (taza)",
+            "75 – 85 °C",
+            "2 – 3 minutos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-umbral-minimo-balanza-01g",
+      "heading": "El truco para pesar 2.0 gramos exactos sin que la balanza se quede en cero",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las balanzas digitales de 0.1 g incorporan un filtro de estabilidad llamado 'zero-tracking' que ignora incrementos minúsculos por debajo de 0.3 o 0.5 gramos cuando el plato está en 0.0 g, pensado para evitar que la lectura baile por corrientes de aire.",
+        "Si intentas espolvorear matcha directamente sobre un bol ya tarado en 0.0 g, la pantalla puede quedarse congelada en cero y de golpe saltar a 0.6 g. La solución es sencilla: coloca el cuenco (chawan) o el platito de té sobre la balanza, anota su peso sin pulsar Tara (por ejemplo 245.0 g) y añade matcha hasta llegar a 247.0 g. Al haber carga previa en la célula, el sensor responde desde el primer 0.1 g."
+      ],
+      "callout": {
+        "label": "Consejo de Ceremonia",
+        "text": "Tamiza los 2.0 gramos de matcha directamente sobre el chawan tarado (o usando el método de peso acumulado) antes de verter los 65 gramos de agua caliente para evitar grumos."
+      }
+    },
+    {
+      "id": "temperatura-del-agua-y-cuidado-de-la-celda",
+      "heading": "Aislamiento térmico al verter agua a 80–95 °C sobre gaiwan o chawan",
+      "level": 2,
+      "paragraphs": [
+        "Al preparar té verde japonés o oolong en sesiones de Gongfu Cha, realizas entre cinco y ocho infusiones consecutivas sobre el mismo recipiente caliente. Si apoyas un chawan de cerámica gruesa o una tetera Kyusu directamente sobre el plato desnudo de una mini balanza de 0,1 g, el calor acumulado dilata la celda de carga y provoca derivas de hasta 0,4 gramos en pocos minutos.",
+        "Coloca siempre la almohadilla de silicona incluida (o un posavasos fino de corcho tarado) entre la tetera y la balanza, y pulsa Tara antes de cada nueva infusión para que el tiempo y los gramos de agua vuelvan a cero con exactitud."
+      ],
+      "callout": {
+        "label": "Tip Gongfu Cha",
+        "text": "En infusiones múltiples muy cortas (10–15 segundos), utiliza el modo temporizador manual de tu balanza y recuerda vaciar por completo el gaiwan antes de volver a apoyarlo para comprobar el peso en seco."
+      }
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos de té matcha se ponen por taza?",
+      "answer": "Para un matcha tradicional (usucha) se usan 2.0 gramos de té por cada 60 a 70 ml de agua. Si preparas un matcha latte con 200 ml de leche, puedes subir a 2.5 o 3.0 gramos disueltos previamente en 40 ml de agua."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina normal de 1 gramo para pesar té?",
+      "answer": "Para teteras grandes de 1 litro funciona de forma aproximada, pero para dosis de 2.0 g de matcha o 5.0 g de Gongfu es muy imprecisa porque su margen de error de ±1 g representa entre un 20 % y un 50 % de la dosis."
+    },
+    {
+      "question": "¿Por qué conviene que la balanza de té tenga temporizador?",
+      "answer": "En el estilo Gongfu Cha las infusiones duran apenas 10 a 25 segundos; pasarse 10 segundos en un té verde o un oolong joven puede liberar taninos amargos. Tener el cronómetro integrado en la balanza te permite controlar peso de agua y segundos en un solo vistazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "id": 187,
+  "slug": "basculas-medicas-tallimetro-columna-consultorios",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Básculas Médicas con Tallímetro y Columna para Consultorios",
+  "metaDescription": "Comparativa de columnas de pesaje clínico con tallímetro mecánico o digital y certificación médica Clase III para consultorios, farmacias y nutrición.",
+  "primaryKeyword": "basculas medicas con tallimetro y columna clinica",
+  "secondaryKeywords": [
+    "bascula farmacia consultorio medico",
+    "seca columna tallimetro",
+    "bascula antropometrica homologada"
+  ],
+  "amazonBrandsModels": [
+    "Seca 700 / 769 con Tallímetro",
+    "Kern MPE Médica Clase III",
+    "Beurer Médica Columna",
+    "Omron BF511"
+  ],
+  "scaleSpecBadge": {
+    "category": "Equipamiento Clínico y Farmacia",
+    "maxCapacity": "200 kg – 250 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Clase III Médica (CE MDD/MDR)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "8 min de lectura",
+  "wordCount": 1500,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para consultorios médicos, clínicas de nutrición y farmacias en Europa o Latinoamérica, las básculas de columna con tallímetro deben contar con aprobación médica Clase III (como la Kern MPE 250K100PM o las columnas Seca 700/769) para garantizar trazabilidad clínica y cálculo fiable del IMC. Si trabajas en un entorno fitness o consulta privada sin exigencia legal de verificación médica, opciones como la Omron BF511 aportan bioimpedancia de 8 sensores a menor coste.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas clínicas con columna, tallímetro y alternativas de consulta",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Certificación médica",
+      "Tallímetro / Bioimpedancia",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Seca 769 / Seca 700 + Tallímetro",
+        "200 kg / 50–100 g",
+        "Clase III (según versión médica)",
+        "Tallímetro telescópico (60–200 cm)",
+        "Hospitales, pediatría y medicina general"
+      ],
+      [
+        "Kern MPE 250K100PM",
+        "250 kg / 100 g",
+        "Clase III Médica (MDD) obligatoria",
+        "Tallímetro integrado + cálculo IMC",
+        "Consultorios, farmacias y endocrinología"
+      ],
+      [
+        "Beurer Médica / Columna Clínica",
+        "200 kg / 100 g",
+        "Uso consultorio / sin Clase III en básicas",
+        "Tallímetro según kit / IMC",
+        "Consultas privadas y centros deportivos"
+      ],
+      [
+        "Omron BF511 (Clínica portátil)",
+        "150 kg / 100 g",
+        "Dispositivo médico CE (sin columna)",
+        "Sin tallímetro · Bioimpedancia 8 puntos",
+        "Nutricionistas deportivos y seguimiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kern MPE 250K100PM Báscula Médica de Columna Clase III",
+      "badge": "Mejor Homologada Clase III",
+      "bestFor": "Consultorios médicos, farmacias y clínicas que exigen verificación oficial Clase III con tallímetro integrado",
+      "capacityMax": "250 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "36,5 × 36 cm (antideslizante de perfil bajo) + columna",
+      "powerOrConnectivity": "Red eléctrica + Batería recargable · Puerto RS-232",
+      "priceRange": "420–560 €/$",
+      "keySpecs": [
+        "Aprobación médica oficial Clase III conforme a normativa europea MDR/MDD",
+        "Tallímetro extraíble integrado en la columna (rango 88 a 205 cm)",
+        "Cálculo automático de Índice de Masa Corporal (IMC) y función Hold",
+        "Ruedas de transporte integradas en la base y nivel de burbuja"
+      ],
+      "pros": [
+        "Cumple todos los requisitos legales de inspección sanitaria en consultorios",
+        "Base amplia de 250 kg apta para pacientes con obesidad severa",
+        "Fácil de mover entre despachos gracias a sus ruedas traseras"
+      ],
+      "cons": [
+        "No mide composición corporal (grasa/músculo) por bioimpedancia",
+        "Inversión elevada frente a básculas domésticas"
+      ],
+      "analysis": "La Kern MPE 250K100PM es una herramienta clínica pensada para durar diez o quince años en un consultorio activo. A diferencia de las básculas de baño adaptadas, incluye verificación médica Clase III de serie, plataforma amplia hasta 250 kg con acceso bajo para pacientes mayores, cálculo inmediato de IMC tras introducir la altura medida en su tallímetro integrado y salida RS-232 para historias clínicas.",
+      "queryES": "Kern MPE 250K100PM bascula medica tallimetro",
+      "queryUS": "Kern MPE medical column scale Class III"
+    },
+    {
+      "name": "Seca 769 / Seca 700 Báscula de Columna con Tallímetro",
+      "badge": "Estándar Hospitalario",
+      "bestFor": "Hospitales, clínicas pediátricas y consultas que prefieren la marca estándar Seca (digital o mecánica)",
+      "capacityMax": "200 kg (769) / 220 kg (700)",
+      "precisionDivision": "50 g (700 mecánica) / 100 g (769)",
+      "platformSize": "29 × 36 cm · Columna robusta con ruedas",
+      "powerOrConnectivity": "Pilas AA o adaptador (769) / Mecánica sin pilas (700)",
+      "priceRange": "380–650 €/$",
+      "keySpecs": [
+        "Marca líder mundial en antropometría hospitalaria",
+        "Disponible en versión digital (Seca 769) o mecánica de pesas deslizantes (Seca 700)",
+        "Tallímetro Seca 220 opcional o integrado de 60 a 200 cm",
+        "Función BMI (IMC), Tara y Hold en modelos electrónicos"
+      ],
+      "pros": [
+        "Precisión y durabilidad contrastada en hospitales públicos y privados",
+        "La Seca 700 mecánica funciona sin pilas ni enchufes toda la vida"
+      ],
+      "cons": [
+        "Precio alto y tallímetro a menudo vendido como accesorio separado según kit",
+        "La versión mecánica requiere destreza para deslizar contrapesos"
+      ],
+      "analysis": "Seca es sinónimo de báscula médica en medio mundo. La Seca 769 digital ofrece movilidad con pilas y cálculo rápido de IMC, mientras que la clásica Seca 700 de brazo con contrapeso ofrece divisiones de 50 gramos sin depender jamás de electricidad ni baterías. Si tu presupuesto alcanza, es la inversión más prestigiosa para una consulta.",
+      "queryES": "Seca 769 bascula columna tallimetro",
+      "queryUS": "Seca 769 column scale height rod"
+    },
+    {
+      "name": "Beurer Báscula Médica / Columna Clínica",
+      "badge": "Alternativa Económica Consulta",
+      "bestFor": "Consultas privadas, centros de estética o gimnasios que buscan formato columna a menor precio",
+      "capacityMax": "200 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "33 × 33 cm (aprox. según modelo)",
+      "powerOrConnectivity": "Red eléctrica / Pilas",
+      "priceRange": "150–260 €/$",
+      "keySpecs": [
+        "Visor elevado en columna para lectura cómoda sin agacharse",
+        "Superficie amplia antideslizante",
+        "Funciones básicas de Tara e IMC según versión",
+        "Diseño ligero fácil de reubicar"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una Kern MPE o Seca",
+        "Mejora la ergonomía frente a una báscula plana de suelo"
+      ],
+      "cons": [
+        "Revisa si el modelo concreto tiene Clase III si estás sujeto a inspección sanitaria",
+        "Materiales menos pesados que las columnas hospitalarias"
+      ],
+      "analysis": "Para consultas privadas de bienestar, centros deportivos o clínicas estéticas donde no se exige certificación médica Clase III obligatoria, las opciones de columna de gama media ofrecen la comodidad de leer el peso a la altura de la vista por mucho menos dinero que un equipo hospitalario.",
+      "queryES": "bascula columna tallimetro consultorio medico",
+      "queryUS": "medical column scale with height rod"
+    },
+    {
+      "name": "Omron BF511 Monitor de Composición Corporal Clínico",
+      "badge": "Alternativa Nutrición / Fitness",
+      "bestFor": "Nutricionistas deportivos y fisioterapeutas que priorizan bioimpedancia de 8 electrodos sobre tallímetro",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 32,7 cm (con manillar de cable retráctil)",
+      "powerOrConnectivity": "4× pilas AA · Sin app (lectura en mano)",
+      "priceRange": "85–120 €/$",
+      "keySpecs": [
+        "Producto sanitario certificado CE con medición manos-pies (8 electrodos)",
+        "Calcula grasa corporal, grasa visceral, músculo esquelético e IMC",
+        "Validada en estudios clínicos frente a DEXA para seguimiento nutricional",
+        "Apta desde los 6 años de edad"
+      ],
+      "pros": [
+        "Aporta composición corporal completa mucho más fiable que básculas de solo pies",
+        "Muy económica y fácil de llevar en visitas a domicilio"
+      ],
+      "cons": [
+        "No tiene columna fija ni tallímetro integrado",
+        "Tope de 150 kg y sin memoria de exportación a PC"
+      ],
+      "analysis": "Aunque no tiene columna ni tallímetro, la Omron BF511 aparece en cientos de consultas de nutrición porque resuelve el punto ciego de las columnas médicas puras: distingue si el paciente está perdiendo grasa o músculo mediante sus 8 electrodos manos-pies con validación médica.",
+      "queryES": "Omron BF511 monitor composicion corporal",
+      "queryUS": "Omron BF511 body composition monitor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "certificacion-medica-clase-iii-cuando-es-obligatoria",
+      "heading": "Certificación médica Clase III (MDD/MDR): cuándo es obligatoria por ley",
+      "level": 2,
+      "paragraphs": [
+        "No todas las básculas blancas con columna son legalmente válidas para un consultorio médico o una farmacia. En España y la Unión Europea, cualquier báscula utilizada en el ejercicio de la medicina para diagnosticar, vigilar pacientes, dosificar fármacos por peso o realizar reconocimientos médicos laborales debe contar obligatoriamente con aprobación médica Clase III (directiva de productos sanitarios MDR/MDD y verificación metrológica CE-M).",
+        "Si compras una báscula de 90 euros sin certificación Clase III para un centro médico acreditado, te arriesgas a una no conformidad en la inspección de sanidad. En cambio, en gimnasios, entrenadores personales o asesorías nutricionales no clínicas, este requisito legal no suele aplicarse."
+      ]
+    },
+    {
+      "id": "tallimetro-mecanico-vs-ultrasonido-en-columna",
+      "heading": "Tallímetro mecánico telescópico vs digital: qué es más fiable",
+      "level": 2,
+      "paragraphs": [
+        "El tallímetro integrado en la columna permite medir peso y estatura en una sola parada del paciente para calcular el IMC al instante. Los modelos mecánicos telescópicos (como los de Kern MPE o Seca 220) utilizan una varilla metálica graduada en milímetros con tope abatible para la cabeza: no necesitan calibración, nunca fallan por falta de pilas y ofrecen precisión de 1–2 mm.",
+        "Algunos modelos modernos añaden tallímetros digitales por ultrasonidos, pero pueden dar errores de 1 a 2 cm en pacientes con pelo muy voluminoso o si no se mantienen perfectamente erguidos. En consulta clínica sigue ganando la varilla mecánica clásica."
+      ],
+      "bullets": [
+        "Rango típico de tallímetro en columna: 60–200 cm (permite medir niños pequeños y adultos altos).",
+        "Asegúrate de que el tope craneal sea plegable para no golpear al paciente al subir o bajar."
+      ]
+    },
+    {
+      "id": "capacidad-200-250kg-y-accesibilidad-pacientes",
+      "heading": "Capacidad de 200–250 kg y plataforma baja para movilidad reducida",
+      "level": 2,
+      "paragraphs": [
+        "En consultorios de medicina general, endocrinología o cirugía bariátrica, una báscula doméstica de 150 kg se queda corta con frecuencia. Las columnas profesionales de Kern y Seca arrancan en 200–250 kg con plataformas anchas (36 × 36 cm) y altura muy reducida respecto al suelo para que personas mayores o con poca estabilidad no tropiecen.",
+        "La presencia de la columna vertical también ofrece un punto de referencia visual y seguridad psicológica, aunque nunca debe utilizarse como barra de apoyo para cargar todo el peso corporal mientras se lee la medición."
+      ],
+      "callout": {
+        "label": "Función Madre/Bebé en Consulta",
+        "text": "Modelos como la Kern MPE o la Seca 769 incluyen función Tara/Madre-Bebé: primero se pesa al adulto, se pulsa Tara a cero y luego se pesa con el niño en brazos para obtener el peso pediátrico en la misma columna."
+      }
+    },
+    {
+      "id": "integracion-con-software-medico-y-ruedas",
+      "heading": "Movilidad entre despachos y conexión RS-232 / inalámbrica",
+      "level": 2,
+      "paragraphs": [
+        "Si compartes la báscula entre dos gabinetes de consulta, exige que incluya ruedas de transporte integradas en la base trasera (inclinando la columna la mueves sin esfuerzo, ya que suelen pesar entre 10 y 15 kg). Además, si tu clínica trabaja con historia clínica digital automatizada, el puerto RS-232 de la Kern MPE permite volcar el peso e IMC directamente al ordenador evitando errores de transcripción."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen para equipar tu consultorio, farmacia o clínica",
+    "paragraphs": [
+      "Si necesitas cumplir inspección sanitaria oficial en España/UE o Latinoamérica, invierte en una báscula verificada Clase III con tallímetro integrado como la Kern MPE 250K100PM o la Seca 769 con kit de tallímetro. Su coste se amortiza en más de una década de servicio sin desviaciones.",
+      "Si eres dietista-nutricionista enfocado en composición corporal y ya tienes tallímetro de pared, combina una báscula clínica de 8 electrodos como la Omron BF511 para aportar datos de grasa visceral y masa muscular en cada revisión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que verificar una báscula médica Clase III?",
+      "answer": "La periodicidad depende de la normativa autonómica o nacional de metrología legal (habitualmente cada 1 o 2 años mediante organismo autorizado de verificación metrológica si se usa en entorno sanitario regulado o farmacia)."
+    },
+    {
+      "question": "¿Es mejor una báscula médica mecánica de contrapeso o una digital?",
+      "answer": "Las digitales con columna son mucho más rápidas, calculan el IMC automáticamente y tienen función Hold para pacientes que tiemblan. Las mecánicas (como Seca 700) tienen la ventaja de no necesitar pilas ni electricidad nunca."
+    },
+    {
+      "question": "¿Las básculas de columna miden la grasa corporal?",
+      "answer": "Por norma general las columnas médicas homologadas Clase III solo miden peso, talla e IMC (para evitar que corrientes eléctricas interfieran con marcapasos de pacientes hospitalarios). Si quieres bioimpedancia clínica, existen modelos específicos como Tanita profesional u Omron BF511."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

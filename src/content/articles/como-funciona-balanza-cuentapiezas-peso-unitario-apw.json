@@ -1,0 +1,178 @@
+{
+  "id": 53,
+  "slug": "como-funciona-balanza-cuentapiezas-peso-unitario-apw",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Funciona una Balanza Cuentapiezas y Muestreo APW",
+  "metaDescription": "Guía paso a paso para contar miles de tornillos, tuercas o piezas electrónicas en segundos minimizando el error de muestra (APW) en inventarios.",
+  "primaryKeyword": "como funciona una balanza cuentapiezas y peso unitario apw",
+  "secondaryKeywords": [
+    "como funciona una balanza cuentapiezas y peso unitario apw",
+    "como funciona una balanza cuentapiezas y peso unitario apw guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems Balanza Cuentapiezas"
+  ],
+  "scaleSpecBadge": {
+    "category": "Conteo Industrial y Almacén",
+    "maxCapacity": "3 kg – 30 kg",
+    "division": "0,1 g – 1 g (resolución interna alta)",
+    "calibrationOrLegal": "Cálculo APW (Average Piece Weight)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1108,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una balanza cuentapiezas funciona calculando primero el Peso Unitario Promedio (APW, Average Piece Weight) a partir de una muestra conocida (por ejemplo, 10, 20 o 50 unidades) y dividiendo después el peso total del lote entre ese APW. Para que el conteo sea exacto, la pieza individual debe pesar al menos igual o más que la división mínima de la balanza y la muestra inicial debe ser representativa.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-ZW-3002 (Balanza Cuentapiezas 30 kg)",
+      "badge": "Conteo Rápido de Almacén",
+      "bestFor": "Ferreterías, talleres e inventarios de tornillería, arandelas y componentes",
+      "capacityMax": "30 kg",
+      "precisionDivision": "1 g (resolución interna superior)",
+      "platformSize": "28 × 21 cm (Acero inox)",
+      "powerOrConnectivity": "Red + Batería interna recargable",
+      "priceRange": "85–125 €/$",
+      "keySpecs": [
+        "Triple pantalla LCD simultánea: Peso total, Peso unitario (APW) y Número de piezas",
+        "Teclado numérico completo para introducir muestras o APW manual",
+        "Función de alarma por cantidad objetivo y acumulación de lotes",
+        "Plato de acero inoxidable desmontable y fácil de limpiar"
+      ],
+      "pros": [
+        "Permite ver de un vistazo el APW calculado y detectar errores de muestreo",
+        "Batería integrada para moverla por los pasillos del almacén durante el inventario"
+      ],
+      "cons": [
+        "Con división de 1 g no es apta para resistencias SMD o piezas menores de 0,5 g",
+        "Sin puerto RS232/USB en la versión básica"
+      ],
+      "analysis": "Una balanza de tres visores como la Steinberg Systems SBS-ZW-3002 transforma un inventario anual de cuatro horas en diez minutos de trabajo. Al mostrar simultáneamente el peso neto, el peso unitario promedio (APW) y la cantidad total, el operario verifica en todo momento que la muestra tomada es coherente antes de volcar la caja entera de tornillos o tuercas.",
+      "queryES": "Steinberg Systems balanza cuentapiezas 30kg",
+      "queryUS": "digital parts counting scale 30kg triple display"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-apw-y-como-calcula-la-balanza",
+      "heading": "Qué es el Peso Unitario Promedio (APW) y la matemática del conteo",
+      "level": 2,
+      "paragraphs": [
+        "Ninguna balanza cuentapiezas tiene ojos ni cuenta objetos uno por uno: lo que hace es pesar con una resolución interna muy superior a la que muestra en pantalla y aplicar una división matemática sencilla. Primero pesa una muestra de N piezas idénticas (por ejemplo, 20 tornillos que pesan 84,0 g) y calcula el APW (84,0 / 20 = 4,20 g por unidad).",
+        "A continuación, cuando colocas una gaveta llena con 1.260 g netos de ese mismo tornillo, el microprocesador divide 1.260 / 4,20 y muestra exactamente 300 piezas en el visor de cantidad. Si el APW tiene un error de apenas 0,05 g por una mala muestra inicial, ese pequeño desvío se multiplicará por 300 o por 3.000 al contar lotes grandes."
+      ]
+    },
+    {
+      "id": "paso-a-paso-para-contar-con-precision",
+      "heading": "Procedimiento paso a paso para contar piezas sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener conteos con precisión superior al 99,5 %, sigue siempre la secuencia estándar de tarado, muestreo y optimización automática:"
+      ],
+      "bullets": [
+        "1. Coloca la caja o gaveta vacía sobre el plato y pulsa 'TARE' para descontar el peso del recipiente.",
+        "2. Cuenta a mano una muestra inicial (10, 20 o 50 piezas; cuanto más ligera o irregular sea la pieza, mayor debe ser la muestra) y ponla en el recipiente.",
+        "3. Introduce el número de piezas de la muestra en el teclado numérico y pulsa la tecla 'SMPL' (Sample / Muestra).",
+        "4. Comprueba el APW que aparece en el visor intermedio; si es válido, ve añadiendo el resto del lote hasta alcanzar la cantidad deseada o vaciar la caja."
+      ],
+      "callout": {
+        "label": "Consejo de Inventario",
+        "text": "Si tu balanza cuenta con función de 'Optimización automática de muestra', empieza con 10 piezas, confirma SMPL, añade luego otras 15–20 piezas cuando te lo indique y el sistema recalculará un APW mucho más exacto promediando la variación natural de fabricación."
+      }
+    },
+    {
+      "id": "reglas-de-oro-tamano-de-muestra-y-resolucion",
+      "heading": "Qué balanza y qué tamaño de muestra necesitas según el peso de la pieza",
+      "level": 2,
+      "paragraphs": [
+        "El límite físico del conteo por peso viene marcado por dos factores: el peso mínimo de la pieza respecto a la división de la balanza y la uniformidad de fabricación (en piezas plásticas inyectadas o tornillos galvanizados hay ligeras tolerancias de peso entre unidades).",
+        "Como regla general de metrología industrial, el peso de una sola pieza debe ser al menos igual a la división de lectura de la balanza (d), y el peso total de la muestra inicial debe superar las 10 divisiones para evitar errores de redondeo."
+      ],
+      "table": {
+        "caption": "Relación recomendada entre peso de la pieza, balanza y tamaño de muestra",
+        "headers": [
+          "Tipo de pieza",
+          "Peso unitario aprox.",
+          "Balanza recomendada (Cap. / Div.)",
+          "Muestra mínima aconsejada"
+        ],
+        "rows": [
+          [
+            "Componentes electrónicos / Juntas tóricas",
+            "0,05 g – 0,5 g",
+            "3 kg / 0,1 g",
+            "50 a 100 unidades"
+          ],
+          [
+            "Tornillería pequeña / Arandelas M4",
+            "0,5 g – 2 g",
+            "6 kg / 0,2 g o 0,5 g",
+            "20 a 50 unidades"
+          ],
+          [
+            "Tornillos medianos / Herrajes / Tapones",
+            "2 g – 15 g",
+            "15 kg – 30 kg / 1 g",
+            "10 a 20 unidades"
+          ],
+          [
+            "Piezas metálicas pesadas / Conectores",
+            "> 20 g",
+            "30 kg – 60 kg / 2 g – 5 g",
+            "10 unidades"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "triple-visor-y-memorias-apw",
+      "heading": "Ventajas del triple visor y de las memorias de APW en almacén",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas cuentapiezas dedicadas integran tres pantallas independientes: Peso Neto, Peso Unitario (APW) y Cantidad de Piezas. Frente a una balanza normal con modo conteo en una sola pantalla, el triple visor evita confusiones y te alerta al instante si la balanza detecta una muestra insuficiente (mensaje 'Add' o icono de error de peso mínimo).",
+        "Además, los modelos de gama media permiten guardar códigos PLU con el APW ya memorizado de tus 20 o 50 referencias más habituales, o incluso teclear directamente el APW conocido (por ejemplo, 3,42 g) sin tener que contar una nueva muestra cada día."
+      ]
+    },
+    {
+      "id": "errores-que-arruinan-el-conteo",
+      "heading": "Causas de error en el conteo por peso y cómo resolverlas",
+      "level": 2,
+      "paragraphs": [
+        "Si cuentas bolsas de piezas con gran variabilidad de peso entre sí (como arandelas estampadas baratas o piezas con restos de rebaba y aceite), una muestra de 10 unidades será insuficiente: sube la muestra a 50 piezas para estabilizar el promedio estadístico.",
+        "Por otro lado, en entornos de almacén con corrientes de aire de muelles de carga abiertos o mesas metálicas que vibran por el paso de carretillas, la lectura oscilará en décimas de gramo y alterará el cálculo del APW. Trabaja sobre una mesa firme y espera siempre al indicador de estabilidad antes de pulsar SMPL."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo contar piezas mezcladas de distinto tamaño en la misma pesada?",
+      "answer": "No. El método APW asume que todas las unidades del lote tienen prácticamente el mismo peso individual. Si mezclas tornillos M6 con M8 en la misma caja, la balanza no puede distinguirlos."
+    },
+    {
+      "question": "¿Qué significa el aviso 'Lack' o 'Add' al hacer la muestra?",
+      "answer": "Indica que el peso total de las piezas de muestra que has puesto es demasiado bajo para que la célula de carga calcule un APW fiable. Añade más unidades a la muestra (duplica o triplica la cantidad) hasta que desaparezca el aviso."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina de 1 g para contar tornillos?",
+      "answer": "No de forma nativa, porque no tiene algoritmo de conteo ni resolución interna fina. Tendrías que hacer la división a mano con calculadora y el error de redondeo de ±1 g sería inaceptable en piezas ligeras."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

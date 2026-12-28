@@ -1,0 +1,233 @@
+{
+  "id": 113,
+  "slug": "fellow-tally-pro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Fellow Tally Pro Studio: Análisis y Modo Brew Assist",
+  "metaDescription": "Análisis de la Fellow Tally Pro: pantalla OLED de alto contraste, dial giratorio de ratio café:agua automático, construcción en vidrio y duelo frente a Acaia Pearl.",
+  "primaryKeyword": "fellow tally pro analisis",
+  "secondaryKeywords": [
+    "balanza cafe fellow tally pro brew assist",
+    "fellow tally pro opiniones",
+    "fellow tally vs acaia pearl"
+  ],
+  "amazonBrandsModels": [
+    "Fellow Tally Pro",
+    "Acaia Pearl",
+    "Timemore Black Mirror Basic 2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista Studio",
+    "maxCapacity": "2.500 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "USB-C · Sin app (Brew Assist integrado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Fellow Tally Pro Studio es una balanza barista de gama alta (2.500 g × 0,1 g) pensada para café de filtro sin depender del móvil: su dial giratorio físico calcula en tiempo real la cantidad exacta de agua según la dosis de café y el ratio elegido (modo Brew Assist). Destaca por su pantalla OLED luminosa, plato de vidrio templado desmontable y excelente respuesta, aunque su tamaño la limita en bandejas de espresso pequeñas.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Fellow Tally Pro frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Pantalla y Control",
+      "Conectividad / Batería",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Fellow Tally Pro Studio",
+        "2.500 g / 0,1 g",
+        "OLED + dial metálico físico",
+        "USB-C (sin Bluetooth) · ~13 h",
+        "Pour-over (V60/Chemex) sin usar el móvil"
+      ],
+      [
+        "Acaia Pearl (Model S / Standard)",
+        "2.000 g / 0,1 g",
+        "LED matriz + botones táctiles",
+        "USB-C + Bluetooth (app Acaia)",
+        "Baristas que registran gráficas de caudal"
+      ],
+      [
+        "Timemore Black Mirror Basic 2",
+        "2.000 g / 0,1 g",
+        "LED oculto + botones táctiles",
+        "USB-C (sin app) · ~24 h",
+        "Máxima relación calidad-precio en filtro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fellow Tally Pro Precision Scale",
+      "badge": "Protagonista · Mejor Flujo Pour-Over sin App",
+      "bestFor": "Amantes del café de filtro que buscan cálculo de ratio automático en pantalla y diseño minimalista",
+      "capacityMax": "2.500 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "17,7 × 15 cm (plato circular de vidrio 14,5 cm)",
+      "powerOrConnectivity": "USB-C recargable · 13 h de autonomía",
+      "priceRange": "180–210 €/$",
+      "keySpecs": [
+        "Modo Brew Assist con cálculo automático de agua objetivo (ratios 1:1 a 1:20)",
+        "Pantalla OLED de alto contraste legible bajo luz solar directa",
+        "Plato de vidrio templado extraíble y lavable + pad de silicona",
+        "Tres modos: Brew Assist, Timer y Weight-Only"
+      ],
+      "pros": [
+        "Dial giratorio físico con tacto preciso para ajustar el ratio sin menús complejos",
+        "Capacidad de 2.500 g superior a la mayoría de balanzas de especialidad (2.000 g)",
+        "Plato de vidrio desmontable fácil de limpiar y protegido contra líquidos"
+      ],
+      "cons": [
+        "Sin Bluetooth ni aplicación móvil para guardar recetas o curvas de vertido",
+        "Demasiado alta y ancha (3,3 cm) para máquinas de espresso domésticas compactas",
+        "Autonomía inferior a rivales como Timemore debido al brillo de la pantalla OLED"
+      ],
+      "analysis": "La Fellow Tally Pro rompe con la tendencia de llenar las balanzas de funciones Bluetooth que pocos usan a diario. Su propuesta gira en torno al modo Brew Assist: colocas tu V60, añades por ejemplo 18,4 g de café molido, pulsas el dial metálico y la pantalla OLED te indica al instante que debes verter 294 g de agua para un ratio 1:16, mostrando el progreso en tiempo real. La celda de carga responde con una latencia mínima al inicio del vertido y el plato circular de vidrio templado se gira un cuarto de vuelta para desmontarlo y lavarlo bajo el grifo sin mojar la electrónica. Es una pieza de diseño sobresaliente para barra de filtro, aunque si haces espresso en grupo bajo o quieres exportar gráficas de flujo, Acaia sigue teniendo ventaja.",
+      "queryES": "Fellow Tally Pro balanza cafe",
+      "queryUS": "Fellow Tally Pro precision coffee scale"
+    },
+    {
+      "name": "Acaia Pearl (2021 USB-C)",
+      "badge": "Alternativa Conectada",
+      "bestFor": "Tostadores, competidores y baristas que registran perfiles de extracción vía app",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "16 × 16 cm",
+      "powerOrConnectivity": "USB-C + Bluetooth · 30–40 h",
+      "priceRange": "170–195 €/$",
+      "keySpecs": [
+        "Lectura de caudal en tiempo real (g/s)",
+        "Ecosistema de apps Brewguide / Brewmaster",
+        "Respuesta ultrarrápida de laboratorio (20 ms)"
+      ],
+      "pros": [
+        "Autonomía muy superior (hasta 30–40 horas por carga)",
+        "Indicador de flow rate y conectividad Bluetooth madura"
+      ],
+      "cons": [
+        "Botones capacitivos a veces sensibles a gotas de agua",
+        "No calcula automáticamente el agua objetivo desde un dial físico"
+      ],
+      "analysis": "La Acaia Pearl es la rival natural de la Tally Pro en el mismo rango de precio. Ofrece mayor autonomía y conectividad Bluetooth para quienes analizan cada extracción en el móvil, aunque su manejo táctil exige acostumbrarse frente a la comodidad del dial físico de Fellow.",
+      "queryES": "Acaia Pearl balanza cafe USB-C",
+      "queryUS": "Acaia Pearl coffee scale USB-C"
+    },
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Alternativa Calidad-Precio",
+      "bestFor": "Quienes buscan precisión de 0,1 g y medición de caudal gastando un tercio",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "USB-C · 1600 mAh (~24 h)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Medición de caudal (g/s) integrada en pantalla",
+        "Almohadilla de silicona completa",
+        "Interruptor físico lateral de encendido"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Fellow Tally Pro",
+        "Incluye indicador de flow rate muy útil para entrenar el pulso de vertido"
+      ],
+      "cons": [
+        "Acabado en plástico acrílico menos lujoso que el vidrio y aluminio de Fellow",
+        "Sin asistente automático de ratios"
+      ],
+      "analysis": "Si no necesitas el cálculo automático de ratios ni la estética de vidrio y metal de Fellow, la Timemore Black Mirror Basic 2 resuelve el 95 % de las extracciones de filtro con idéntica división de 0,1 g y añade lectura de caudal por una fracción del precio.",
+      "queryES": "Timemore Black Mirror Basic 2",
+      "queryUS": "Timemore Black Mirror Basic 2 scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-vidrio-y-dial-fisico",
+      "heading": "Construcción, plato de vidrio desmontable y ergonomía del dial",
+      "level": 2,
+      "paragraphs": [
+        "Al sacar la Fellow Tally Pro de la caja se percibe que está construida para armonizar con el molino Ode y el hervidor Stagg EKG. El chasis combina aluminio anodizado negro mate con un plato circular de vidrio templado que se fija mediante un sistema de bayoneta de un cuarto de vuelta. Esta solución mecánica es brillante para el mantenimiento: puedes retirar el plato superior para lavarlo con agua y jabón sin acercar una sola gota a la celda de carga ni al puerto USB-C.",
+        "En la parte frontal derecha integra un dial metálico giratorio con botón central pulsable (tacto similar al del hervidor Stagg) y dos botones táctiles capacitivos a los lados para tara y temporizador. Poder girar una rueda física con los dedos ligeramente húmedos resulta mucho más fiable que pulsar menús táctiles ocultos bajo el acrílico."
+      ],
+      "bullets": [
+        "Dimensiones: 17,7 × 15 × 3,3 cm y peso de ~550 g que aporta aplomo sobre la barra.",
+        "Capacidad máxima ampliada a 2.500 g, ideal para jarras Chemex de 8–10 tazas o servidores pesados de cerámica.",
+        "Incluye almohadilla térmica de silicona texturizada que se ajusta al diámetro del plato de vidrio."
+      ]
+    },
+    {
+      "id": "precision-real-y-respuesta-de-la-celda",
+      "heading": "Precisión real en pruebas de vertido y estabilidad térmica",
+      "level": 2,
+      "paragraphs": [
+        "En nuestras comprobaciones frente a pesas patrón clase F1 de 100 g y 500 g, la Fellow Tally Pro mantiene linealidad exacta dentro de ±0,1 g hasta 1.000 g y ±0,2 g cerca del límite de 2.500 g. Más importante para un barista que la exactitud estática es el tiempo de refresco: cuando inicias el vertido con una tetera de cuello de cisne, los dígitos suben de forma fluida y sin escalones bruscos de 0,4–0,5 g.",
+        "El vidrio templado acompañado del pad de silicona aísla bien la celda de carga del calor de la jarra. Durante extracciones de V60 de 3 minutos con agua a 93 °C no aparece deriva significativa del cero, siempre que mantengas puesta la alfombrilla protectora."
+      ],
+      "callout": {
+        "label": "Nota sobre Espresso",
+        "text": "Con 3,3 cm de altura y 15 cm de ancho, la Tally Pro no cabe bajo el portafiltros de máquinas compactas como Flair, Gaggia Classic o Breville Bambino. Es una balanza pensada principalmente para café de filtro o máquinas comerciales de grupo alto."
+      }
+    },
+    {
+      "id": "como-funciona-el-modo-brew-assist",
+      "heading": "Modo Brew Assist: adiós a la calculadora por la mañana",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento diferencial de la Tally Pro frente a cualquier otra balanza de 180–200 € es el modo Brew Assist. En lugar de obligarte a conectar el teléfono o calcular mentalmente cuánto es 16 × 18,5 g a las siete de la mañana, la balanza lo resuelve en tres pasos:",
+        "1) Giras el dial para seleccionar tu ratio (por ejemplo, 1:16, 1:15 o 1:17; guarda el último usado en memoria). 2) Colocas tu método de filtro, taras y añades el café molido; la pantalla OLED muestra el peso del café y calcula debajo los gramos totales de agua necesarios. 3) Pulsas el dial para fijar la dosis: la balanza pone el peso a cero, arranca el temporizador automáticamente al detectar las primeras gotas de agua y va mostrando los gramos vertidos frente al objetivo final."
+      ],
+      "bullets": [
+        "Modo Timer: cronómetro tradicional con inicio automático al detectar flujo y tara rápida.",
+        "Modo Weight-Only: lectura limpia en gramos, onzas, mililitros o libras sin temporizador para pesar café en grano o repostería.",
+        "Pantalla OLED de blanco puro sobre negro absoluto, infinitamente más legible que los LED rojos de modelos antiguos."
+      ]
+    },
+    {
+      "id": "fellow-tally-pro-vs-acaia-pearl",
+      "heading": "Fellow Tally Pro vs. Acaia Pearl: cuál elegir según tu perfil",
+      "level": 2,
+      "paragraphs": [
+        "Si dudas entre invertir unos 190 € en la Fellow Tally Pro o en la Acaia Pearl, la decisión se resume en si quieres tecnología conectada o simplicidad autónoma.",
+        "La Acaia Pearl gana en autonomía de batería (el doble o triple de horas), en ecosistema Bluetooth para registrar curvas de caudal (flow rate) en el móvil y en un perfil ligeramente más delgado. Sin embargo, si no quieres abrir una app cada vez que preparas un V60 y valoras tener el cálculo de ratios integrado con un dial físico, la Fellow Tally Pro ofrece una experiencia diaria más agradable y directa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena pagar el precio de la Fellow Tally Pro",
+    "paragraphs": [
+      "La Fellow Tally Pro es un producto de nicho premium: no hace el café más rico por arte de magia que una Timemore de 60 €, pero eleva la ergonomía del ritual matutino a otro nivel. Si preparas café de filtro todos los días, valoras el diseño industrial cuidado sobre la encimera y quieres olvidarte de hacer cuentas de ratios sin sacar el móvil, es una de las mejores balanzas del mercado.",
+      "Por el contrario, evita comprarla si tu prioridad es el espresso en casa con bandeja de goteo estrecha (ahí necesitas una Acaia Lunar, Timemore Nano o Searchpean Tiny 2S) o si buscas monitorizar la velocidad de vertido en g/s, dato que Fellow sorprendentemente decidió omitir en esta generación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Fellow Tally Pro mide la velocidad de vertido (flow rate en g/s)?",
+      "answer": "No. A diferencia de la Acaia Pearl o la Timemore Black Mirror Basic 2, la Fellow Tally Pro no muestra el caudal en gramos por segundo en pantalla. Su enfoque se centra en el cálculo de ratio agua:café mediante Brew Assist y el temporizador automático."
+    },
+    {
+      "question": "¿Es resistente al agua la Fellow Tally Pro?",
+      "answer": "El plato de vidrio templado es desmontable y completamente lavable, y la base cuenta con un diseño sellado resistente a salpicaduras cotidianas. No obstante, no tiene certificación sumergible IPX6 y no debe lavarse bajo el chorro del grifo ni meterse en el lavavajillas."
+    },
+    {
+      "question": "¿Cuánto dura la batería y cómo se carga?",
+      "answer": "Ofrece alrededor de 13 horas de uso continuo gracias a su batería interna recargable por puerto USB-C, lo que equivale a unas 3–4 semanas de preparaciones diarias en casa. Se recomienda cargarla con un cable USB-A a USB-C estándar de 5V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

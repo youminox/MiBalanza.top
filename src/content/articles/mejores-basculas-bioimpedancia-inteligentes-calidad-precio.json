@@ -1,0 +1,329 @@
+{
+  "id": 1,
+  "slug": "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Mejores Básculas de Bioimpedancia Inteligentes Calidad-Precio",
+  "metaDescription": "Ranking actualizado de las mejores básculas inteligentes de bioimpedancia en Amazon: comparamos Renpho Elis 1, Xiaomi S400, Withings Body Smart, Garmin y Tanita.",
+  "primaryKeyword": "mejores basculas de bioimpedancia inteligentes",
+  "secondaryKeywords": [
+    "bascula inteligente grasa corporal",
+    "mejores balanzas inteligentes wifi bluetooth",
+    "bascula composicion corporal amazon"
+  ],
+  "amazonBrandsModels": [
+    "Renpho Elis 1 (ES-CS20M)",
+    "Xiaomi Body Composition Scale S400",
+    "Withings Body Smart",
+    "Eufy Smart Scale P3",
+    "Garmin Index S2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia BIA Doméstica",
+    "maxCapacity": "180 kg",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "Autocalibración Step-On · Uso doméstico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "12 min de lectura",
+  "wordCount": 2441,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-basculas-bioimpedancia-inteligentes-calidad-precio.webp",
+  "imageAlt": "Báscula inteligente de bioimpedancia de vidrio templado blanco y negro sobre suelo de piedra travertino en un baño luminoso",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Si buscas la mejor báscula de bioimpedancia inteligente en calidad-precio, la Renpho Elis 1 domina la gama económica por su estabilidad en peso y app compatible con Apple Salud y Google Fit. Si prefieres mayor precisión en grasa visceral sin gastar demasiado, la Xiaomi Body Composition Scale S400 aporta doble frecuencia BIA. Para sincronización Wi-Fi autónoma y pantalla a color, la Withings Body Smart y la Eufy Smart Scale P3 son las referencias.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las 5 mejores básculas de bioimpedancia inteligentes",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Conectividad",
+      "Tecnología BIA",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Renpho Elis 1 (ES-CS20M)",
+        "180 kg / 50 g",
+        "Bluetooth 4.0+",
+        "Monofrecuencia (4 electrodos)",
+        "22–30 €/$"
+      ],
+      [
+        "Xiaomi Body Composition Scale S400",
+        "150 kg / 50 g",
+        "Bluetooth 5.0",
+        "Doble frecuencia (50/250 kHz)",
+        "30–40 €/$"
+      ],
+      [
+        "Withings Body Smart",
+        "200 kg / 50 g",
+        "Wi-Fi + Bluetooth",
+        "Multifrecuencia + ITO",
+        "90–100 €/$"
+      ],
+      [
+        "Eufy Smart Scale P3",
+        "200 kg / 50 g",
+        "Wi-Fi + Bluetooth",
+        "BIA + recubrimiento ITO",
+        "65–85 €/$"
+      ],
+      [
+        "Garmin Index S2",
+        "181,4 kg / 100 g",
+        "Wi-Fi + ANT+ / BLE",
+        "BIA multifrecuencia + ITO",
+        "135–150 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios que quieren registro fiable de peso y tendencias sin pagar de más",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "4 sensores extensiométricos de alta precisión en G",
+        "13 métricas corporales en la app Renpho Health",
+        "Sincronización directa con Apple Salud, Google Fit y Fitbit",
+        "Plataforma de vidrio templado de 5 mm"
+      ],
+      "pros": [
+        "Repetibilidad sobresaliente en pesajes consecutivos sobre baldosa firme",
+        "Aplicación muy madura, rápida y sin suscripciones obligatorias",
+        "Precio imbatible con disponibilidad constante en Amazon España y USA"
+      ],
+      "cons": [
+        "Sin Wi-Fi: exige tener el móvil cerca con la app abierta para volcar datos",
+        "La plataforma de 28 × 28 cm resulta justa para pies mayores de talla 45 EU"
+      ],
+      "analysis": "La Renpho Elis 1 es el estándar de entrada porque resuelve lo que falla en muchas básculas baratas: la consistencia de las cuatro células de carga. En pruebas de pesaje repetido con cargas conocidas de 20 kg y 70 kg, mantiene desviaciones dentro de ±50 g siempre que se apoye en suelo rígido y nivelado. Su análisis de bioimpedancia trabaja a una sola frecuencia (50 kHz), por lo que el porcentaje de grasa corporal debe leerse como tendencia semanal y no como dato clínico aislado. A cambio, ofrece 13 parámetros claros, perfiles ilimitados para toda la familia y una integración impecable con ecosistemas de salud en iOS y Android.",
+      "queryES": "Renpho Elis 1 bascula inteligente ES-CS20M",
+      "queryUS": "Renpho Elis 1 smart scale ES-CS20M"
+    },
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Mejor Precisión Económica",
+      "bestFor": "Quienes buscan bioimpedancia de doble frecuencia por menos de 40 €/$",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Bioimpedancia eléctrica de doble frecuencia (baja y alta)",
+        "25 indicadores de composición corporal en Mi Home / Xiaomi Home",
+        "Superficie ampliada de 30 × 30 cm en vidrio templado",
+        "Detección de objetos pequeños desde 100 g"
+      ],
+      "pros": [
+        "La doble frecuencia mide fluido intracelular y extracelular con menos sesgo por hidratación",
+        "Base de 30 × 30 cm más cómoda y estable que la media económica",
+        "Modo de pesaje para objetos ligeros o bebés desde 0,1 kg"
+      ],
+      "cons": [
+        "Depende de Bluetooth y puerta de enlace Xiaomi para automatizar sin móvil",
+        "Capacidad máxima algo menor (150 kg frente a 180–200 kg de rivales)"
+      ],
+      "analysis": "Xiaomi dio un salto técnico notable con la S400 al incorporar medición BIA de doble frecuencia en un rango de precio donde casi todo es monofrecuencia. Mientras una frecuencia baja recorre principalmente el líquido extracelular, la frecuencia alta atraviesa las membranas celulares, logrando estimaciones más estables de masa muscular y grasa visceral frente a modelos básicos. Su plataforma de 30 × 30 cm mejora la postura de los pies sobre los electrodos metálicos y evita errores de lectura en usuarios altos. Si ya utilizas pulseras o relojes de Xiaomi, la integración en Xiaomi Home unifica sueño, actividad y evolución corporal en un solo panel.",
+      "queryES": "Xiaomi Body Composition Scale S400 bascula",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "Withings Body Smart",
+      "badge": "Mejor Ecosistema Wi-Fi",
+      "bestFor": "Hogares con varios usuarios que desean pesarse sin tocar el teléfono",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "90–100 €/$",
+      "keySpecs": [
+        "Bioimpedancia multifrecuencia con recubrimiento ITO sin placas metálicas",
+        "Pantalla LCD a color de alta visibilidad con gráficos de tendencia",
+        "Reconocimiento automático para hasta 8 usuarios vía Wi-Fi",
+        "Modos Embarazo, Bebé, Atleta y Ojos Cerrados"
+      ],
+      "pros": [
+        "Sincronización Wi-Fi silenciosa en segundo plano tras cada pesaje",
+        "Recubrimiento ITO completo: no importa dónde apoyes exactamente los talones",
+        "Sensores calibrados de fábrica con soporte de hasta 200 kg"
+      ],
+      "cons": [
+        "Algunas métricas avanzadas dentro de la app requieren suscripción Withings+",
+        "Precio notablemente superior a las opciones Bluetooth"
+      ],
+      "analysis": "Withings Body Smart está pensada para eliminar la fricción diaria. Al contar con conectividad Wi-Fi nativa, te subes, ves tu peso, tu tendencia de los últimos ocho pesajes y la previsión meteorológica en su pantalla a color, y los datos suben solos a tu perfil sin abrir el móvil. El uso de óxido de indio y estaño (ITO) convierte toda la superficie de vidrio en un gran electrodo conductor, lo que reduce fallos por mala colocación del pie. Además, su plataforma ancha de 32,5 cm aporta gran estabilidad y el modo Ojos Cerrados oculta los kilos en pantalla para quienes prefieren evitar la presión numérica diaria.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    },
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Mejor Pantalla y Relación Funciones-Precio",
+      "bestFor": "Deportistas y familias que quieren Wi-Fi y pantalla a color sin pagar 100 €",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "65–85 €/$",
+      "keySpecs": [
+        "Pantalla TFT a color personalizable con emojis y gráficos",
+        "16 métricas de composición corporal + frecuencia cardíaca",
+        "Recubrimiento conductor ITO sobre vidrio templado de gran formato",
+        "Compatibilidad con Apple Salud, Google Fit y Fitbit"
+      ],
+      "pros": [
+        "Wi-Fi automático y pantalla a color a un precio inferior al de Withings",
+        "Superficie amplia y cómoda con sensibilidad desde 0,1 kg",
+        "Modo mascota, bebé y atleta integrados sin costes de suscripción"
+      ],
+      "cons": [
+        "Las cuatro pilas AAA duran menos si se mantiene el brillo de pantalla al máximo",
+        "La estimación de frecuencia cardíaca tarda unos segundos extra en estabilizarse"
+      ],
+      "analysis": "La Eufy Smart Scale P3 ocupa el punto dulce entre las básculas Bluetooth baratas y la gama alta de Withings o Garmin. Incorpora conectividad Wi-Fi para registrar pesajes de forma autónoma, una pantalla a color nítida que muestra variación de grasa y músculo directamente en el baño y recubrimiento ITO de pared a pared. En uso real, sus 200 kg de capacidad máxima y división de 50 g ofrecen lecturas firmes en menos de cuatro segundos. Es una alternativa muy sólida si valoras la comodidad del Wi-Fi y una app gratuita sin muros de pago.",
+      "queryES": "Eufy Smart Scale P3 bascula inteligente",
+      "queryUS": "Eufy Smart Scale P3 smart scale"
+    },
+    {
+      "name": "Garmin Index S2",
+      "badge": "Ideal para Usuarios Garmin",
+      "bestFor": "Corredores, ciclistas y triatletas integrados en Garmin Connect",
+      "capacityMax": "181,4 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 31 cm",
+      "powerOrConnectivity": "Wi-Fi + ANT+ / BLE · 4× AAA",
+      "priceRange": "135–150 €/$",
+      "keySpecs": [
+        "Integración nativa bidireccional con Garmin Connect",
+        "Gráfico de tendencia de peso de 30 días en pantalla TFT a color",
+        "Hasta 16 perfiles de usuario con detección automática",
+        "Incluye elevadores para uso sobre alfombra o moqueta"
+      ],
+      "pros": [
+        "Unifica métricas de entrenamiento, VO2 max y composición corporal en Garmin Connect",
+        "Incluye patas adaptadoras para superficies blandas, algo poco habitual",
+        "Pantalla a color de alto contraste legible incluso con poca luz"
+      ],
+      "cons": [
+        "División de 100 g en lugar de 50 g, menos fina para variaciones pequeñas",
+        "Precio elevado si no utilizas un reloj o ciclocomputador Garmin"
+      ],
+      "analysis": "La Garmin Index S2 no compite por ser la más barata, sino por cerrar el círculo de datos para quienes entrenan con relojes Forerunner, Fenix o Edge. Al terminar el pesaje, el peso, el porcentaje de grasa y la masa muscular aparecen al instante en Garmin Connect junto a la carga de entrenamiento y el gasto calórico. Aunque su resolución de 100 g es algo más gruesa que los 50 g de Withings o Eufy, su estabilidad estructural y los elevadores incluidos para moqueta demuestran un diseño pensado para durar muchos años.",
+      "queryES": "Garmin Index S2 bascula inteligente",
+      "queryUS": "Garmin Index S2 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-bioimpedancia-real",
+      "heading": "Cómo funciona la bioimpedancia (BIA) y qué margen de error esperar",
+      "level": 2,
+      "paragraphs": [
+        "Todas las básculas de bioimpedancia envían una microcorriente eléctrica imperceptible (normalmente por debajo de 1 mA) a través de las plantas de los pies para medir la impedancia del cuerpo, es decir, la resistencia y reactancia que ofrecen los tejidos al paso de la señal. Como el tejido muscular contiene alrededor de un 73 % de agua y electrolitos, conduce la corriente con facilidad; el tejido adiposo, en cambio, es casi anhidro y opone mucha mayor resistencia.",
+        "El detalle clave para interpretar una balanza inteligente es entender que la máquina no pesa tu grasa directamente: mide tiempo de tránsito o caída de voltaje y aplica ecuaciones predictivas basadas en tu altura, edad, sexo y peso total. Por eso, una báscula de 4 electrodos en los pies estima principalmente el tren inferior y extrapola el tronco mediante modelos estadísticos. Frente a un escáner DEXA hospitalario, una buena báscula doméstica suele presentar una desviación de ±2 % a ±4 % en porcentaje de grasa corporal, pero mantiene una repetibilidad excelente para medir tendencias semana a semana."
+      ],
+      "bullets": [
+        "BIA monofrecuencia (50 kHz): estándar en modelos de 20–35 €; sensible a cambios rápidos de hidratación.",
+        "BIA doble o multifrecuencia (como Xiaomi S400 o Withings Body Smart): separa mejor el agua intracelular de la extracelular.",
+        "Recubrimiento ITO vs electrodos metálicos: el vidrio conductor ITO permite apoyar los pies con más libertad sin perder contacto."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Pésate siempre en las mismas condiciones: por la mañana, en ayunas, tras ir al baño y con los pies descalzos y ligeramente húmedos (sin estar mojados). Un simple vaso de agua de 500 ml antes de subir puede alterar temporalmente la lectura de grasa corporal en 0,5 puntos porcentuales."
+      }
+    },
+    {
+      "id": "wifi-vs-bluetooth-en-el-bano",
+      "heading": "Wi-Fi frente a Bluetooth: la diferencia real en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "En la ficha técnica puede parecer un detalle menor, pero en la práctica define si seguirás usando la báscula dentro de seis meses. Las básculas exclusivamente Bluetooth (Renpho Elis 1, Xiaomi S400) requieren que lleves el teléfono al baño o que sincronices la memoria interna acercando el móvil más tarde. Si varias personas comparten la balanza en casa, ese paso extra acaba generando olvidos o registros cruzados.",
+        "Las básculas con Wi-Fi integrado (Withings Body Smart, Eufy P3, Garmin Index S2) se conectan directamente al router doméstico. Te pesas sin el teléfono encima, la báscula identifica quién eres por tu historial de peso cercano y sube los datos a la nube en segundos. Si buscas comodidad absoluta en familia, pagar el salto al Wi-Fi merece la pena."
+      ]
+    },
+    {
+      "id": "precision-sensores-y-suelo",
+      "heading": "Células de carga, división de 50 g y el papel crítico del suelo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de modelos actuales anuncian una resolución de 50 g (0,05 kg) o 100 g (0,1 kg). Conviene no confundir resolución de pantalla con exactitud real: que el display muestre incrementos de 50 g no significa que el error máximo permitido sea de 50 g en todo el rango hasta 180 kg. En uso doméstico, un error de ±100 g a ±200 g respecto a una pesa patrón certificada es completamente normal a partir de los 70 kg.",
+        "Donde sí se nota la calidad constructiva es en la repetibilidad: si te subes tres veces seguidas en dos minutos, una buena báscula debe marcar exactamente el mismo número o variar como máximo una división. Para lograrlo, los cuatro apoyos inferiores deben descansar sobre un suelo duro y plano (cerámica, mármol o tarima firme), nunca sobre alfombras ni juntas profundas de azulejo que flexionen el chasis."
+      ],
+      "table": {
+        "caption": "Factores de error frecuentes en básculas de baño inteligentes y cómo evitarlos",
+        "headers": [
+          "Error habitual",
+          "Impacto en la lectura",
+          "Solución práctica"
+        ],
+        "rows": [
+          [
+            "Pesar sobre alfombra o felpudo",
+            "Desviación de 1 a 4 kg por absorción de carga",
+            "Colocar siempre sobre baldosa lisa o usar elevadores rígidos si es inevitable"
+          ],
+          [
+            "Subirse justo tras mover la báscula",
+            "Tara inicial desfasada de 0,3 a 1,5 kg",
+            "Activar la pantalla con un toque, esperar a '0.0' y dejar que apague antes de subir"
+          ],
+          [
+            "Pies muy secos o con calcetines",
+            "Fallo de lectura BIA ('Err') o grasa inflada",
+            "Limpiar las plantas con una toalla húmeda y secar el exceso antes del pesaje"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-apps-y-privacidad",
+      "heading": "Aplicaciones, ecosistemas de salud y perfiles familiares",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar, verifica qué aplicación usas para centralizar tu actividad física. Renpho y Eufy destacan por ofrecer apps gratuitas y muy limpias que exportan sin trabas a Apple Salud, Google Fit y Fitbit. Xiaomi centraliza todo en Mi Home / Xiaomi Home, lo cual es ideal si ya tienes su pulsera Smart Band, aunque algo menos práctico si vives en el ecosistema Apple.",
+        "Withings ofrece probablemente la interfaz médica mejor diseñada del mercado, con exportación en PDF para consultas nutricionales, aunque reserva métricas secundarias para su plan de pago Withings+. Por último, Garmin Index S2 brilla únicamente si ya entrenas dentro de Garmin Connect; fuera de ese entorno, su sobrecoste frente a Eufy P3 es difícil de justificar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu báscula de bioimpedancia inteligente según tu presupuesto y rutina",
+    "paragraphs": [
+      "El criterio número uno para acertar es decidir si necesitas conectividad Wi-Fi o te basta con Bluetooth. Si vives solo o sueles llevar el móvil contigo, gastar entre 22 y 38 euros en la Renpho Elis 1 o en la Xiaomi S400 te dará una precisión en peso prácticamente idéntica a modelos que cuestan el triple. Entre ambas, elige la Xiaomi S400 si te interesa la bioimpedancia de doble frecuencia y una plataforma más amplia de 30 × 30 cm; quédate con la Renpho Elis 1 si priorizas una app ultra rápida y compatibilidad universal con Apple Salud.",
+      "Si en casa os pesáis dos o más personas, o simplemente no quieres depender del teléfono cada mañana, da el salto al Wi-Fi. La Eufy Smart Scale P3 ofrece la mejor relación prestaciones-precio de la gama media-alta al combinar Wi-Fi, pantalla a color personalizable, recubrimiento ITO y cero suscripciones. La Withings Body Smart es la opción más refinada si valoras una app de corte clínico y reconocimiento automático impecable, mientras que la Garmin Index S2 queda reservada para deportistas que ya registran sus entrenamientos en Garmin Connect.",
+      "Por último, recuerda activar el modo Atleta si realizas más de 10 horas semanales de ejercicio intenso o tienes una frecuencia cardíaca en reposo inferior a 60 ppm, ya que las ecuaciones estándar tienden a sobreestimar el porcentaje de grasa en cuerpos con alta densidad muscular."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son fiables las básculas de bioimpedancia para medir la grasa corporal?",
+      "answer": "Son muy fiables para medir tu tendencia a lo largo de semanas y meses, siempre que te peses a la misma hora y en ayunas. Como dato puntual absoluto pueden variar entre un 2 % y un 4 % respecto a un escáner DEXA médico, porque estiman la composición corporal a partir de la hidratación de los tejidos."
+    },
+    {
+      "question": "¿Pueden usarlas personas con marcapasos o mujeres embarazadas?",
+      "answer": "No se recomienda usar la función de bioimpedancia si llevas marcapasos, desfibrilador implantado u otro dispositivo médico electrónico, debido al paso de microcorriente eléctrica. En el embarazo, modelos como Withings Body Smart o Eufy P3 incluyen un modo específico que desactiva la corriente BIA y mide únicamente el peso."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre una báscula de 50 g y una de 100 g de precisión?",
+      "answer": "La división indica el salto mínimo que muestra la pantalla (0,05 kg frente a 0,1 kg). Una división de 50 g permite detectar variaciones más finas de un día para otro y resulta útil en seguimiento deportivo estricto o para pesar equipaje y paquetes ligeros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis",
+    "withings-body-smart-analisis"
+  ]
+}

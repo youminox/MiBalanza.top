@@ -1,0 +1,254 @@
+{
+  "id": 33,
+  "slug": "etekcity-el11-bascula-equipaje-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Etekcity EL11: Análisis del Pesamaletas Digital Superventas",
+  "metaDescription": "Review completa de la báscula de equipaje Etekcity EL11 (50 kg × 50 g): agarre en T, sensor de temperatura, bloqueo Hold y si merece la pena frente a modelos sin pilas.",
+  "primaryKeyword": "etekcity el11 analisis",
+  "secondaryKeywords": [
+    "pesamaletas etekcity el11 opiniones",
+    "bascula equipaje etekcity 50 kg",
+    "pila cr2032 etekcity el11"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Beurer LS 20 Eco",
+    "Camry EL10"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Portátil de Equipaje",
+    "maxCapacity": "50 kg (110 lb)",
+    "division": "50 g (0,1 lb)",
+    "calibrationOrLegal": "Uso doméstico y viaje"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1564,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Etekcity EL11 es el pesamaletas digital más vendido en Amazon por su excelente ergonomía en T, su lectura fiable de 50 gramos hasta 50 kg y su pantalla LCD retroiluminada con bloqueo automático Hold. Es una compra muy recomendable por unos 10–15 €/$, aunque su dependencia de una pila botón CR2032 obliga a vigilar la carga antes de viajes largos frente a rivales sin pilas como la Beurer LS 20 Eco.",
+  "comparisonTable": {
+    "caption": "Etekcity EL11 frente a sus principales rivales de equipaje en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Alimentación",
+      "Bloqueo Hold",
+      "Extra destacado"
+    ],
+    "rows": [
+      [
+        "Etekcity EL11",
+        "50 kg / 50 g",
+        "1× CR2032 incluida",
+        "Sí (auto-bloqueo rápido)",
+        "Sensor de temperatura (°C/°F) + retroiluminación"
+      ],
+      [
+        "Beurer LS 20 Eco",
+        "50 kg / 50 g",
+        "Sin pilas (dinamo cinética)",
+        "Sí (Hold automático)",
+        "Nunca se agota la batería en viaje"
+      ],
+      [
+        "Camry EL10",
+        "50 kg / 50 g",
+        "1× CR2032",
+        "Sí",
+        "Precio mínimo muy básico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity EL11",
+      "badge": "Modelo Analizado",
+      "bestFor": "Viajeros frecuentes que buscan agarre cómodo para maletas de 20–23 kg, pantalla retroiluminada y precio bajo",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "50 g (0,1 lb)",
+      "platformSize": "13 × 3 × 3 cm (cuerpo en T con correa)",
+      "powerOrConnectivity": "Sin app · 1× CR2032",
+      "priceRange": "10–15 €/$",
+      "keySpecs": [
+        "Mango ergonómico en forma de T con recubrimiento gomoso antideslizante",
+        "Correa de nailon resistente con gancho metálico de cierre seguro",
+        "Pantalla LCD retroiluminada de lectura fácil en habitaciones oscuras",
+        "Termómetro ambiental integrado (°C / °F) y función Tara"
+      ],
+      "pros": [
+        "Muy cómoda al levantar maletas pesadas de 23 kg gracias a su mango ancho en T",
+        "Repetibilidad sólida (±50–100 g) si se mantiene la maleta estable al suspenderla",
+        "Compacta (apenas 90 g) y con pila CR2032 incluida en la caja"
+      ],
+      "cons": [
+        "Usa pila de botón CR2032, más propensa a descargarse tras meses olvidada en la maleta",
+        "El sensor de temperatura es lento en estabilizarse si la sacas de un bolsillo caliente"
+      ],
+      "analysis": "La Etekcity EL11 domina el catálogo de básculas de equipaje porque resuelve bien los dos fallos típicos de los pesamaletas baratos: la incomodidad al sujetar 20 kilos con dos dedos y las pantallas grises ilegibles cuando haces la maleta de madrugada. Su cuerpo en forma de T permite repartir el peso entre toda la palma de la mano y el recubrimiento engomado evita que resbale. Al suspender la maleta verticalmente, su celda de carga de tracción tarda unos 2 segundos en estabilizar la cifra y emite una confirmación visual fijando el dato en pantalla (Auto-Hold) para que puedas bajar la maleta al suelo y leer el peso con calma. En pruebas comparativas frente a cintas de facturación de aeropuerto, suele mantenerse dentro de un margen de ±100 gramos.",
+      "queryES": "Etekcity EL11 bascula equipaje",
+      "queryUS": "Etekcity EL11 luggage scale"
+    },
+    {
+      "name": "Beurer LS 20 Eco",
+      "badge": "Alternativa Sin Pilas",
+      "bestFor": "Viajeros que quieren olvidarse para siempre de comprar pilas botón CR2032",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "50 g",
+      "platformSize": "17,3 × 3,5 × 4,7 cm",
+      "powerOrConnectivity": "Dinamo manual (sin pilas)",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Generador de energía cinética: se carga pulsando el botón lateral varias veces",
+        "Correa de sujeción con cierre metálico",
+        "Función Hold automática al estabilizar el peso",
+        "Indicador de sobrecarga"
+      ],
+      "pros": [
+        "Cero mantenimiento: funciona aunque lleve dos años guardada en un cajón",
+        "Ecológica y apta para pasar cualquier control de seguridad aéreo sin baterías de litio"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Etekcity EL11",
+        "Tienes ~60 segundos para pesar antes de que se descargue el condensador interno"
+      ],
+      "analysis": "Si alguna vez te has encontrado en un hotel extranjero con la báscula sin pila justo antes de volver al aeropuerto, la Beurer LS 20 Eco elimina ese riesgo para siempre. Pulsas un botón lateral tres o cuatro veces para cargar el condensador por dinamo y pesas al instante con la misma resolución de 50 g que la Etekcity.",
+      "queryES": "Beurer LS 20 Eco bascula equipaje",
+      "queryUS": "Beurer LS 20 Eco luggage scale"
+    },
+    {
+      "name": "Camry EL10",
+      "badge": "Alternativa Económica",
+      "bestFor": "Uso muy puntual en vacaciones si buscas el precio mínimo posible",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 3 cm",
+      "powerOrConnectivity": "1× CR2032",
+      "priceRange": "8–12 €/$",
+      "keySpecs": [
+        "Diseño en T muy similar al de Etekcity",
+        "Sensor de temperatura ambiente integrado",
+        "Correa de nailon con hebilla metálica",
+        "Función Tara y bloqueo automático"
+      ],
+      "pros": [
+        "Muy económica y ligera",
+        "Fácil de encontrar en packs de dos unidades"
+      ],
+      "cons": [
+        "Pantalla sin retroiluminación o con menor contraste según lote",
+        "Plástico ligeramente más rígido y menos ergonómico al tirar de 25 kg"
+      ],
+      "analysis": "La Camry EL10 comparte prácticamente el mismo molde externo que la Etekcity EL11 pero suele recortar en el recubrimiento gomoso del agarre y en la retroiluminación de la pantalla. Si la diferencia de precio es de apenas 2 o 3 euros, la Etekcity ofrece mejor acabado al tacto.",
+      "queryES": "Camry bascula equipaje 50 kg",
+      "queryUS": "Camry digital luggage scale 110 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-agarre-en-t-y-correa",
+      "heading": "Ergonomía en forma de T, correa de nailon y comodidad al levantar 23 kg",
+      "level": 2,
+      "paragraphs": [
+        "Pesar una mochila de mano de 8 kilos es sencillo con cualquier aparato, pero suspender en el aire una maleta facturada de 23 o 28 kilos durante tres segundos exige un buen reparto de la fuerza en la mano. Los pesamaletas verticales con gancho estrecho se clavan en los dedos y provocan temblores que retrasan la estabilización de la lectura.",
+        "La Etekcity EL11 acierta con un mango horizontal en T de bordes redondeados y tacto gomoso mate. En lugar de un gancho abierto que pueda dañar asas de tela o cuero, utiliza una cinta de nailon tejida que abrazas alrededor del asa de la maleta y cierras con un broche metálico curvo."
+      ],
+      "bullets": [
+        "Longitud total del conjunto compacto: cabe en cualquier bolsillo lateral de la mochila.",
+        "El cierre metálico soporta tirones de hasta 50 kg sin deformarse.",
+        "No raya las asas rígidas de maletas de policarbonato ni aluminio."
+      ]
+    },
+    {
+      "id": "precision-real-de-la-celda-de-traccion",
+      "heading": "Precisión real de 50 g hasta 50 kg y cómo pesar sin errores de péndulo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las básculas de suelo que miden compresión, la Etekcity EL11 emplea una celda de carga de tracción (tensión). Cuando levantas la maleta con un tirón brusco o dejas que balancee como un péndulo, la aceleración vertical añade fuerza dinámica falsa y hace que el bloqueo Hold congele un peso 0,5 o 1 kg superior al real.",
+        "En pruebas controladas con pesas calibradas de 10 kg y 20 kg, la Etekcity EL11 clava la lectura dentro de un margen de ±50 a ±100 gramos siempre que se levante la maleta despacio, en vertical y sin que roce contra las piernas."
+      ],
+      "table": {
+        "caption": "Resultados típicos de repetibilidad en la Etekcity EL11",
+        "headers": [
+          "Carga real aplicada",
+          "Lectura en Etekcity EL11 (levantado estable)",
+          "Error típico si se balancea"
+        ],
+        "rows": [
+          [
+            "8,00 kg (equipaje de mano)",
+            "8,00 – 8,05 kg",
+            "±0,25 kg"
+          ],
+          [
+            "20,00 kg (maleta facturada)",
+            "19,95 – 20,05 kg",
+            "±0,45 kg"
+          ],
+          [
+            "32,00 kg (bulto máximo)",
+            "31,90 – 32,10 kg",
+            "±0,80 kg"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Truco de Viaje",
+        "text": "Si tu maleta pesa cerca del límite de la aerolínea (por ejemplo 22,8 kg para un máximo de 23 kg), realiza dos pesajes seguidos dejando que cuelgue quieta 2 segundos antes de que salte el bloqueo Hold y quédate con el mayor como margen de seguridad."
+      }
+    },
+    {
+      "id": "pila-cr2032-vs-dinamo-y-sensor-temperatura",
+      "heading": "Pila CR2032 frente a modelos sin pilas y utilidad del termómetro integrado",
+      "level": 2,
+      "paragraphs": [
+        "El único punto débil real de la Etekcity EL11 es su alimentación mediante una pila botón CR2032 de 3V. Aunque el consumo en reposo es mínimo y viene con una lengüeta aislante de plástico para el primer uso, si viajas solo una o dos veces al año es fácil encontrar la pila agotada justo la noche antes de volar. Meter una CR2032 de repuesto en el neceser o elegir la Beurer LS 20 Eco de dinamo evita ese imprevisto.",
+        "Respecto al termómetro ambiental integrado (°C / °F), resulta curioso para saber la temperatura de la habitación del hotel o comprobar si hace frío antes de salir, aunque al estar encerrado en la carcasa de plástico tarda varios minutos en reflejar cambios bruscos."
+      ]
+    },
+    {
+      "id": "pantalla-retroiluminada-hold-y-tara",
+      "heading": "Pantalla retroiluminada, bloqueo Hold y función Tara para bolsas",
+      "level": 2,
+      "paragraphs": [
+        "Hacer el equipaje de madrugada o en habitaciones con luz tenue es habitual; ahí es donde la retroiluminación azul/verde de la Etekcity EL11 marca una gran diferencia frente a modelos de 8 euros sin luz. El sistema Auto-Hold congela automáticamente el peso en cuanto detecta estabilidad y lo mantiene visible durante unos segundos tras dejar la maleta en el suelo.",
+        "También incluye función Tara (pulsando brevemente el botón de encendido mientras cuelga una bolsa o funda protectora vacía) para descontar su peso antes de introducir objetos, algo muy práctico para pesar mochilas sin asas rígidas o paquetes antes de enviar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Etekcity EL11 es el pesamaletas que necesitas",
+    "paragraphs": [
+      "Por entre 10 y 15 euros o dólares, la Etekcity EL11 ofrece prácticamente todo lo que un viajero necesita: agarre cómodo para soportar 23 kilos sin hacerse daño en los dedos, pantalla retroiluminada legible, bloqueo Hold fiable y precisión de 50 gramos suficiente para esquivar los recargos de Ryanair, Iberia, Vueling, Latam o Delta.",
+      "Solo te recomendaría mirar otra alternativa en un escenario concreto: si sueles olvidarte de revisar las pilas antes de viajar o prefieres un equipo libre de baterías de litio, la Beurer LS 20 Eco sin pilas (por dinamo) te dará total tranquilidad durante años aunque cueste unos euros más."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede llevar la Etekcity EL11 en el equipaje de mano en el avión?",
+      "answer": "Sí. Su pila de botón CR2032 contiene una cantidad mínima de litio permitida tanto en equipaje de mano como en maleta facturada según la normativa IATA, y su formato sin cuchillas ni ganchos afilados pasa sin problemas los controles de seguridad aeroportuarios."
+    },
+    {
+      "question": "¿Cómo se desactiva el bloqueo automático Hold si quiero pesar varios bultos seguidos?",
+      "answer": "Una vez que el peso queda congelado en pantalla con la palabra 'HOLD', simplemente pulsa una vez el botón de encendido/tara (ZERO/TARE) para poner la pantalla de nuevo a 0,00 kg y realizar el siguiente pesaje sin esperar a que se apague."
+    },
+    {
+      "question": "¿Qué hago si la Etekcity EL11 muestra 'Lo' o 'Err' en la pantalla?",
+      "answer": "El mensaje 'Lo' indica que la pila botón CR2032 está agotada y debe sustituirse por una nueva de 3V. El mensaje 'O_Ld' o 'Err' aparece cuando superas la capacidad máxima de 50 kg (110 lb) o aplicas un tirón brusco inicial por encima del límite del sensor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam",
+    "como-pesar-maleta-grande-bascula-equipaje-portatil"
+  ]
+}

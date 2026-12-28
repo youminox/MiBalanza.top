@@ -1,0 +1,176 @@
+{
+  "id": 174,
+  "slug": "resolucion-cocina-1g-vs-05g-vs-01g-cuando-dos-balanzas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Resolución en Cocina: 1 g vs 0.5 g vs 0.1 g (¿Necesitas Dos?)",
+  "metaDescription": "Cómo afecta la capacidad máxima a la precisión mínima en cocina y por qué los panaderos y cafeteros suelen combinar una balanza de 5–8 kg con una de 0.1 g.",
+  "primaryKeyword": "diferencia balanza cocina 1g vs 0.1g cual elegir",
+  "secondaryKeywords": [
+    "diferencia balanza cocina 1g vs 0.1g cual elegir",
+    "diferencia balanza cocina 1g vs 0.1g cual elegir guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015 / Balanza Dual 0.1 g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Selección en Cocina",
+    "maxCapacity": "500 g – 15 kg",
+    "division": "1 g vs 0,5 g vs 0,1 g",
+    "calibrationOrLegal": "Relación capacidad / resolución"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1062,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una balanza de cocina de 1 g (capacidad 5–15 kg) es suficiente para el 90 % de recetas cotidianas, harinas, carnes y líquidos. Sin embargo, si preparas pan con levadura seca (menos de 3 g), café de especialidad, repostería molecular (agar, xantana) o especias, necesitas una resolución de 0,1 g. Lo más práctico suele ser combinar una balanza principal de 5–10 kg (1 g) con una mini balanza de 0,1 g.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Báscula de Cocina Dual de Dos Platillos (5 kg × 1 g + 500 g × 0,1 g)",
+      "badge": "Dos en Una",
+      "bestFor": "Cocinas con poco espacio que necesitan pesar tanto harinas en bol como levadura o café",
+      "capacityMax": "5 kg (plato grande) + 500 g (plato pequeño)",
+      "precisionDivision": "1 g / 0,1 g (independientes)",
+      "platformSize": "20 × 15 cm + mini plato Ø 8 cm",
+      "powerOrConnectivity": "USB o 3× AAA",
+      "priceRange": "22–34 €/$",
+      "keySpecs": [
+        "Dos células de carga independientes en un solo cuerpo",
+        "Plato principal de 5 kg o 10 kg con división de 1 g",
+        "Plato auxiliar de 500 g con división real de 0,1 g",
+        "Pantallas separadas o modo suma combinada"
+      ],
+      "pros": [
+        "Ahorra espacio en el cajón frente a guardar dos aparatos separados",
+        "Elimina la zona muerta al dosificar sal, levadura o especias"
+      ],
+      "cons": [
+        "Si se estropea una de las dos células o la placa compartida, pierdes ambas",
+        "El plato de 0,1 g suele ser pequeño para jarras Chemex grandes"
+      ],
+      "analysis": "Para quienes no quieren llenar la encimera de aparatos, las básculas duales de doble plataforma resuelven de un plumazo la física de las células de carga: montan un sensor robusto de 5–10 kg para ollas y boles grandes, y un sensor fino de 500 g × 0,1 g al lado para microingredientes.",
+      "queryES": "bascula cocina doble plato 0.1g y 1g",
+      "queryUS": "dual platform digital kitchen scale 0.1g 1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-existe-una-balanza-barata-de-10kg-x-01g",
+      "heading": "Por qué no es viable una balanza doméstica de 10 kg con precisión de 0,1 g",
+      "level": 2,
+      "paragraphs": [
+        "A menudo surge la duda de por qué no comprar directamente una única balanza de 10 kg × 0,1 g para todo. La respuesta está en las divisiones de la célula de carga: 10.000 g divididos entre 0,1 g equivalen a 100.000 divisiones internas.",
+        "Fabricar un sensor capaz de soportar 10 kilos de masa sin deformarse y, al mismo tiempo, detectar el peso de una décima de gramo de levadura exige convertidores de laboratorio y protección cortavientos que cuestan cientos de euros. Por eso las balanzas de cocina asequibles se reparten entre rango alto (5–20 kg × 1 g) y rango fino (500 g–2 kg × 0,1 g)."
+      ]
+    },
+    {
+      "id": "cuando-basta-1g-y-cuando-hace-falta-05g-o-01g",
+      "heading": "1 g vs 0,5 g vs 0,1 g: qué tipo de cocina exige cada resolución",
+      "level": 2,
+      "paragraphs": [
+        "La resolución adecuada depende directamente de la sensibilidad de tus ingredientes. En guisos, arroces, pasta o pechugas de pollo, un gramo arriba o abajo es completamente imperceptible; en cambio, en café espresso, fermentaciones largas o texturizantes modernos, 1 gramo de margen cambia el resultado:"
+      ],
+      "table": {
+        "caption": "Guía de elección de resolución en cocina según tu actividad",
+        "headers": [
+          "Resolución (d)",
+          "Capacidad típica",
+          "Zona muerta aprox.",
+          "Uso ideal en cocina"
+        ],
+        "rows": [
+          [
+            "1 g",
+            "5 kg – 20 kg",
+            "2 g – 4 g",
+            "Cocina diaria, masas de pan (más de 500 g), conservas, dieta"
+          ],
+          [
+            "0,5 g",
+            "3 kg – 5 kg",
+            "1 g – 2 g",
+            "Repostería doméstica general (compromiso intermedio)"
+          ],
+          [
+            "0,1 g",
+            "500 g – 2 kg",
+            "0,2 g – 0,5 g",
+            "Café (V60/espresso), levadura seca, sal, especias, xantana"
+          ],
+          [
+            "0,01 g",
+            "100 g – 500 g",
+            "0,03 g – 0,05 g",
+            "Cocina molecular extrema, aditivos potentes, coctelería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-papel-intermedio-de-las-balanzas-05g",
+      "heading": "Qué aportan las balanzas de 0,5 g (y sus limitaciones)",
+      "level": 2,
+      "paragraphs": [
+        "Algunas marcas ofrecen modelos de 3 kg o 5 kg con saltos de 0,5 g (o doble rango: 0,5 g hasta 1 kg y 1 g hasta 5 kg). Son un punto intermedio cómodo si haces bizcochos o galletas con frecuencia y quieres algo más de tacto con la sal o la levadura química.",
+        "No obstante, si preparas café de especialidad o panadería de masa madre con hidrataciones precisas, 0,5 g sigue quedándose corto frente a una balanza de 0,1 g."
+      ]
+    },
+    {
+      "id": "ventajas-de-tener-dos-balanzas-separadas",
+      "heading": "Por qué casi todos los cocineros avanzados acaban con dos balanzas",
+      "level": 2,
+      "paragraphs": [
+        "Separar el equipo en dos aparatos independientes —una báscula grande de 5–20 kg × 1 g (como la Etekcity EK6015 o la Soehnle Page Profi 300) y una mini balanza de 0,1 g (como una Timemore o una pocket scale)— tiene tres ventajas claras frente a una balanza dual:",
+        "En primer lugar, si se derrama masa sobre la báscula grande, tu balanza fina de café sigue limpia y a salvo. En segundo lugar, puedes pesar simultáneamente la harina en el bol grande mientras ajustas la sal y la levadura en la pequeña. Y en tercer lugar, la balanza pequeña de 0,1 g cabe en la bandeja de la cafetera espresso."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Si ya tienes una báscula de 1 g en casa y solo te falla con la levadura o el café, no la tires: añade simplemente una mini balanza de 0,1 g (15–30 €) y tendrás cubierto el 100 % de tus recetas."
+      }
+    },
+    {
+      "id": "como-verificar-que-tu-balanza-de-01g-es-real",
+      "heading": "Cómo comprobar que una balanza de 0,1 g no es 'falsa'",
+      "level": 2,
+      "paragraphs": [
+        "Algunas básculas económicas muestran un decimal (.0) en pantalla pero en realidad solo saltan en múltiplos de 0,2 g o 0,5 g, o tienen un filtro tan lento que no reaccionan hasta echar 1 gramo entero. Para comprobarlo, coloca un clip metálico estándar (~0,5 g) y ve añadiendo granos de arroz uno a uno (~0,02–0,03 g): el display debería avanzar suavemente décima a décima."
+      ],
+      "bullets": [
+        "Elige siempre plato de acero inoxidable frente a plástico pintado si pesas alimentos directos.",
+        "Evita superar la capacidad máxima de la balanza de 0,1 g con boles de cerámica pesados.",
+        "Usa la función TARE solo después de que la lectura se estabilice."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Una balanza de 1 g sirve para empezar a hacer pan casero?",
+      "answer": "Sí. Para pesar 500 g de harina y 350 g de agua es perfecta. Solo cuando peses 2 g de levadura seca o 10 g de sal conviene usar el truco de la precarga (poner una taza de 50 g sin pulsar TARE) o una balanza de 0,1 g."
+    },
+    {
+      "question": "¿Qué diferencia hay entre 1 ml y 1 g en las básculas de cocina?",
+      "answer": "En agua pura, 1 ml pesa exactamente 1 g. Pero en aceite (0,92 g/ml), leche (1,03 g/ml) o miel (1,42 g/ml) la densidad cambia. El modo 'ml' de las básculas domésticas suele calcular solo agua o leche estándar; pesa siempre en gramos siguiendo la receta."
+    },
+    {
+      "question": "¿Es mejor una báscula dual o dos balanzas por separado?",
+      "answer": "Si tienes sitio en el cajón, dos balanzas por separado ofrecen mayor durabilidad, independencia si una se moja y mejor ergonomía para café espresso. La báscula dual gana únicamente en cocinas muy pequeñas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 192,
+  "slug": "masa-osea-mineral-bascula-bioimpedancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Masa Ósea en Básculas de Bioimpedancia: Qué Significa Realmente",
+  "metaDescription": "Tabla orientativa de masa mineral ósea estimada según peso corporal y por qué este dato doméstico jamás sustituye a una densitometría médica para osteoporosis.",
+  "primaryKeyword": "que es la masa osea en una bascula inteligente",
+  "secondaryKeywords": [
+    "que es la masa osea en una bascula inteligente",
+    "que es la masa osea en una bascula inteligente guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Eufy Smart Scale P2 Pro"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas Inteligentes y Bioimpedancia",
+    "maxCapacity": "150 – 180 kg",
+    "division": "50 g – 100 g (peso) / 0.1 kg (masa ósea)",
+    "calibrationOrLegal": "Estimación estadística BIA · No diagnóstica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La masa ósea que muestra una báscula inteligente (habitualmente entre 2.0 y 3.7 kg) es una estimación estadística del peso de los minerales óseos del cuerpo (calcio y otros minerales), calculada indirectamente a partir de tu masa libre de grasa, sexo, edad y altura. No mide la densidad del hueso directamente ni sirve para diagnosticar osteopenia u osteoporosis; para eso es imprescindible una densitometría médica DEXA.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Doble Frecuencia 50/250 kHz",
+      "bestFor": "Usuarios que buscan estimaciones de composición corporal más estables mediante BIA dual",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth · 3× pilas AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "25 indicadores corporales incluyendo masa mineral ósea",
+        "Sincronización con Xiaomi Home",
+        "Medición de frecuencia cardíaca"
+      ],
+      "pros": [
+        "Menor variabilidad entre días que básculas monofrecuencia baratas",
+        "Precio muy competitivo para tecnología de doble frecuencia"
+      ],
+      "cons": [
+        "Sigue siendo una estimación matemática de masa ósea, no una prueba médica",
+        "Requiere app Xiaomi Home para ver el desglose completo"
+      ],
+      "analysis": "La Xiaomi S400 mejora la consistencia del cálculo de masa libre de grasa gracias a su doble frecuencia eléctrica, lo que estabiliza la cifra de masa ósea estimada en la app. Aun así, debe interpretarse siempre como un dato orientativo de tendencia general.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calcula-la-bascula-la-masa-osea",
+      "heading": "Cómo calcula realmente una báscula de bioimpedancia la masa ósea",
+      "level": 2,
+      "paragraphs": [
+        "Cuando subes descalzo a una báscula inteligente, la corriente eléctrica de baja intensidad viaja principalmente a través del agua presente en los músculos y tejidos blandos, ya que el hueso cortical es un mal conductor eléctrico. Por tanto, la báscula no 'escanea' tus huesos.",
+        "Lo que hace el algoritmo es medir tu impedancia para calcular la masa libre de grasa (músculo + agua + órganos + hueso) y aplicar una ecuación de regresión poblacional (desarrollada a partir de estudios DEXA) que asigna un porcentaje fijo aproximado de esa masa magra al contenido mineral óseo. Por eso notarás que, cuando ganas músculo o pierdes agua, la cifra de 'masa ósea' sube o baja unas décimas de un día para otro."
+      ],
+      "bullets": [
+        "La masa mineral ósea real representa entre el 3 % y el 5 % del peso corporal total en adultos sanos.",
+        "El peso de todo el esqueleto húmedo (incluyendo médula y colágeno) es mucho mayor, en torno al 12-15 % del peso corporal."
+      ]
+    },
+    {
+      "id": "tabla-valores-orientativos-masa-osea",
+      "heading": "Valores orientativos de masa mineral ósea en básculas domésticas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de fabricantes (Tanita, Omron, Renpho, Xiaomi, Eufy) utilizan rangos de referencia muy similares para clasificar el resultado de masa ósea en su aplicación móvil."
+      ],
+      "table": {
+        "caption": "Rangos típicos de masa mineral ósea estimada según sexo y peso corporal",
+        "headers": [
+          "Sexo",
+          "Peso corporal menos de 50 kg",
+          "Peso 50 – 75 kg",
+          "Peso más de 75 kg"
+        ],
+        "rows": [
+          [
+            "Mujeres",
+            "1.8 – 2.2 kg",
+            "2.2 – 2.6 kg",
+            "2.7 – 3.1 kg"
+          ],
+          [
+            "Hombres",
+            "2.3 – 2.7 kg (hasta 60 kg)",
+            "2.8 – 3.2 kg (60–75 kg)",
+            "3.2 – 3.8 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-con-densitometria-dexa-medica",
+      "heading": "Por qué nunca sustituye a una densitometría ósea (DEXA)",
+      "level": 2,
+      "paragraphs": [
+        "La osteoporosis no se diagnostica pesando los minerales totales de forma indirecta, sino midiendo la densidad mineral ósea (DMO en g/cm²) en zonas críticas como la cadera y la columna lumbar mediante rayos X de baja dosis (DEXA).",
+        "Una persona puede tener una báscula que marque '2.6 kg de masa ósea normal' simplemente porque conserva buena masa muscular, y al mismo tiempo padecer osteopenia severa en el cuello femoral. Si tienes factores de riesgo (menopausia, fracturas previas, déficit prolongado de vitamina D o tratamiento con corticoides), consulta siempre con tu médico para realizar una prueba clínica real."
+      ],
+      "callout": {
+        "label": "Advertencia Clínica",
+        "text": "Desconfía si una báscula doméstica te muestra cambios bruscos de 0.3 kg en masa ósea en una sola semana: el hueso humano tarda meses en remodelarse; ese salto es simplemente variación de hidratación muscular."
+      }
+    },
+    {
+      "id": "como-interpretar-tendencia-sin-obsesionarse",
+      "heading": "Cómo usar este parámetro de forma útil sin obsesionarse",
+      "level": 2,
+      "paragraphs": [
+        "El único valor práctico de esta métrica en casa es acompañar el seguimiento a largo plazo (trimestral o anual) junto con la masa muscular. Si realizas entrenamiento de fuerza y mantienes una ingesta adecuada de proteínas y calcio, verás una estabilidad saludable en tu masa libre de grasa.",
+        "Para reducir el ruido de la medición, pésate siempre en las mismas condiciones: por la mañana, en ayunas, sin calcetines y con la piel de los pies limpia y sin cremas."
+      ]
+    },
+    {
+      "id": "factores-que-alteran-la-lectura-osea-en-casa",
+      "heading": "Factores que alteran la lectura de masa ósea en tu báscula diaria",
+      "level": 2,
+      "paragraphs": [
+        "Como el algoritmo de bioimpedancia deduce la masa mineral ósea a partir de la masa libre de grasa calculada por resistencia eléctrica, cualquier cambio agudo de agua corporal altera también el número de masa ósea en la app.",
+        "Entrenar fuerza de forma intensa, cenar con exceso de sodio, pasar un proceso febril o pesarse justo después de beber un litro de agua modifica la impedancia de las piernas y puede provocar oscilaciones ficticias de 0,1 a 0,2 kg en la lectura ósea sin que tu esqueleto haya cambiado lo más mínimo.",
+        "Por último, ten en cuenta que el entrenamiento de impacto y fuerza progresiva (sentadillas, peso muerto, saltos o carrera moderada) junto con una ingesta suficiente de calcio, vitamina D y proteína es el verdadero estímulo mecánico que preserva la densidad ósea real a lo largo de la vida adulta. La báscula te ayuda a mantener la constancia en tus hábitos semanales, pero el diagnóstico óseo clínico siempre corresponde al equipo médico mediante densitometría."
+      ]
+    },
+    {
+      "id": "diferencias-entre-marcas-al-estimar-hueso",
+      "heading": "Por qué Xiaomi, Renpho, Withings y Tanita muestran cifras distintas",
+      "level": 2,
+      "paragraphs": [
+        "Si te pesas el mismo día en una báscula Tanita y en una Xiaomi o Renpho, es muy habitual observar diferencias de 0,2 a 0,5 kg en la masa ósea estimada. Cada fabricante entrena sus ecuaciones de regresión con distintas poblaciones de referencia (europeas, asiáticas o norteamericanas) y utiliza frecuencias eléctricas ligeramente diferentes.",
+        "Lo importante para ti no es qué marca te da un número más alto, sino utilizar siempre el mismo dispositivo bajo las mismas condiciones de ayuno e hidratación para evaluar tu estabilidad a largo plazo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula inteligente dice que tengo la masa ósea baja?",
+      "answer": "Habitualmente ocurre en personas con peso corporal bajo o poca masa muscular, ya que la fórmula estima el hueso de forma proporcional a la masa magra total. No significa automáticamente que tengas osteoporosis, pero si te preocupa conviene comentarlo con tu médico."
+    },
+    {
+      "question": "¿Es normal que la masa ósea cambie de un día para otro en la app?",
+      "answer": "No es un cambio real del hueso. Es una fluctuación del cálculo eléctrico causada por diferencias en tu nivel de hidratación, ejercicio previo o temperatura de los pies."
+    },
+    {
+      "question": "¿Cuál es el porcentaje normal de masa ósea en una báscula?",
+      "answer": "En contenido mineral óseo (lo que muestran estas básculas), suele situarse entre el 3 % y el 5 % del peso total; por ejemplo, entre 2.4 y 3.2 kg para una persona de 70 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

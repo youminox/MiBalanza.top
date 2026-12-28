@@ -1,0 +1,268 @@
+{
+  "id": 81,
+  "slug": "acaia-pearl-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Acaia Pearl y Pearl S: Análisis para Café Filtrado",
+  "metaDescription": "Análisis de las balanzas de referencia mundial para V60 y Chemex: velocidad de celda de carga, indicador de caudal, modos guiados y durabilidad profesional.",
+  "primaryKeyword": "acaia pearl analisis",
+  "secondaryKeywords": [
+    "balanza acaia pearl pour over",
+    "acaia pearl s opiniones",
+    "acaia pearl vs timemore"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Pearl",
+    "Acaia Pearl S",
+    "Fellow Tally Pro"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista de Precisión (Pour Over)",
+    "maxCapacity": "2 kg (Pearl 2021) · 3 kg (Pearl S)",
+    "division": "0,1 g",
+    "calibrationOrLegal": "USB-C · Calibración externa con pesa 100/500 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1626,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Acaia Pearl (edición 2021) y su hermana mayor Acaia Pearl S son el estándar indiscutible en barras de café de especialidad y campeonatos de V60 o Chemex. Su célula de carga ofrece una respuesta casi instantánea (20 ms), resolución real de 0,1 g, indicador de caudal de vertido en tiempo real (g/s) y batería USB-C de hasta 30–40 horas. Solo la Fellow Tally Pro compite en diseño y cálculo automático de ratios.",
+  "comparisonTable": {
+    "caption": "Acaia Pearl vs. Acaia Pearl S vs. Fellow Tally Pro",
+    "headers": [
+      "Especificación",
+      "Acaia Pearl (2021)",
+      "Acaia Pearl S",
+      "Fellow Tally Pro"
+    ],
+    "rows": [
+      [
+        "Capacidad máxima",
+        "2.000 g (2 kg)",
+        "3.000 g (3 kg)",
+        "2.500 g (2,5 kg)"
+      ],
+      [
+        "División (d)",
+        "0,1 g",
+        "0,1 g (0,5 g >2 kg en algunos modos)",
+        "0,1 g"
+      ],
+      [
+        "Indicador de caudal (g/s)",
+        "Sí (barra LED integrada)",
+        "Sí (numérico en pantalla)",
+        "No (se centra en ratio brew assist)"
+      ],
+      [
+        "Recetas guiadas en pantalla",
+        "No (vía App Brewguide)",
+        "Sí (Brewguide integrado en OLED)",
+        "Modo Brew Assist por ratio"
+      ],
+      [
+        "Conectividad y carga",
+        "Bluetooth + USB-C",
+        "Bluetooth + USB-C",
+        "Sin app + USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acaia Pearl",
+      "badge": "Estándar Mundial Pour Over",
+      "bestFor": "Baristas, cafeterías de especialidad y entusiastas exigentes de V60/Chemex",
+      "capacityMax": "2 kg (2.000 g)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "16 × 16 × 3,2 cm",
+      "powerOrConnectivity": "Bluetooth · Batería USB-C (hasta 30–45 h)",
+      "priceRange": "165–195 €/$",
+      "keySpecs": [
+        "Velocidad de respuesta de 20 ms sin retardo al verter agua",
+        "Barra LED superior de caudal de vertido (Flow-Rate Indicator)",
+        "Modos automáticos: Auto-Start al caer la primera gota y Auto-Tare",
+        "Incluye almohadilla térmica de silicona resistente al agua"
+      ],
+      "pros": [
+        "Lectura fluida y sin saltos cuando viertes con hervidor cuello de cisne",
+        "Construcción robusta con soporte técnico y calibración de grado laboratorio",
+        "Ecosistema maduro de apps Acaia para registrar perfiles de extracción"
+      ],
+      "cons": [
+        "Precio muy elevado frente a alternativas como Timemore Black Mirror (~60 €)",
+        "Su base de 16 × 16 cm es algo grande para bandejas de máquinas espresso compactas"
+      ],
+      "analysis": "La Acaia Pearl (en su versión renovada con USB-C y barra de flujo) es la balanza que ves sobre la barra de prácticamente cualquier tostador de especialidad. ¿Qué justifica pagar más del triple que una balanza de café económica? Principalmente la electrónica de su célula de carga: mientras las balanzas baratas sufren un retardo de 300 a 500 milisegundos —provocando que te pases de los 250 g objetivo porque la pantalla sigue subiendo tras cortar el chorro—, la Acaia Pearl reacciona en 20 ms con una linealidad asombrosa. Su indicador LED de flujo en tiempo real enseña a mantener un vertido constante de 4–6 g/s, y su batería USB-C dura semanas de extracciones diarias.",
+      "queryES": "Acaia Pearl bascula cafe barista",
+      "queryUS": "Acaia Pearl coffee scale 2021"
+    },
+    {
+      "name": "Acaia Pearl S",
+      "badge": "Versión Avanzada 3 kg + OLED",
+      "bestFor": "Tostadores, catas, recetas guiadas sin móvil y jarras Chemex grandes",
+      "capacityMax": "3 kg (3.000 g)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "16 × 16 × 3,2 cm",
+      "powerOrConnectivity": "Bluetooth + Pantalla OLED matricial · USB-C",
+      "priceRange": "220–260 €/$",
+      "keySpecs": [
+        "Capacidad ampliada a 3.000 g para servidores pesados o Batch Brew",
+        "Pantalla OLED de matriz de puntos con texto y recetas guiadas",
+        "Modo Flow-Rate Practice con lectura numérica exacta en g/s",
+        "Modo Espresso, Pour-Over Auto-Start y modo Portafiltro"
+      ],
+      "pros": [
+        "Muestra recetas paso a paso (bloom, primer vertido, segundo vertido) sin mirar el móvil",
+        "Sus 3 kg permiten usar jarras grandes de cristal o prensas francesas pesadas"
+      ],
+      "cons": [
+        "Precio superior a la Pearl estándar; excesiva si solo haces un V60 diario"
+      ],
+      "analysis": "La Acaia Pearl S sustituye el display de siete segmentos de la Pearl clásica por una pantalla OLED matricial capaz de mostrar palabras, barras de progreso y caudal exacto en g/s. Permite cargar recetas de Brewguide directamente en la balanza para que cualquier barista de la cafetería replique exactamente el mismo perfil de vertido, además de ampliar la capacidad hasta los 3 kg.",
+      "queryES": "Acaia Pearl S bascula cafe",
+      "queryUS": "Acaia Pearl S coffee scale"
+    },
+    {
+      "name": "Fellow Tally Pro",
+      "badge": "Alternativa de Diseño y Ratios",
+      "bestFor": "Amantes del diseño en casa que calculan ratios café/agua al vuelo",
+      "capacityMax": "2,5 kg (2.500 g)",
+      "precisionDivision": "0,1 g",
+      "platformSize": "17,7 × 15 × 3,3 cm",
+      "powerOrConnectivity": "Batería USB-C (sin Bluetooth)",
+      "priceRange": "185–210 €/$",
+      "keySpecs": [
+        "Modo Brew Assist: pesas el café y calcula automáticamente el agua objetivo según ratio",
+        "Pantalla OLED de alto contraste con dial giratorio metálico",
+        "Base de pesaje metálica extraíble y fácil de limpiar"
+      ],
+      "pros": [
+        "No necesitas calculadora ni app para ajustar ratios 1:15 o 1:16 cada mañana",
+        "Acabado de aluminio y cristal muy sólido"
+      ],
+      "cons": [
+        "Sin indicador de caudal en tiempo real (g/s) ni conectividad Bluetooth"
+      ],
+      "analysis": "La Fellow Tally Pro compite directamente en precio con la Acaia Pearl apostando por la simplicidad en casa: su modo Brew Assist calcula automáticamente cuánta agua debes verter en función de los gramos de café que hayas puesto en el filtro, aunque renuncia al indicador de flujo g/s y a la conectividad de Acaia.",
+      "queryES": "Fellow Tally Pro bascula cafe",
+      "queryUS": "Fellow Tally Pro precision studio edition scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "velocidad-celula-carga-y-respuesta-20ms",
+      "heading": "Por qué la velocidad de la célula de carga (20 ms) cambia tu V60",
+      "level": 2,
+      "paragraphs": [
+        "En el café filtrado (V60, Kalita Wave, Chemex o AeroPress), el tiempo de contacto y la proporción café-agua definen si la taza resulta dulce y equilibrada o amarga y astringente. Con una balanza de cocina genérica de 1 gramo (o incluso con balanzas baratas de 0,1 g con microprocesador lento), existe un retardo perceptible entre el agua que cae del hervidor y el número que ves en pantalla.",
+        "La Acaia Pearl muestrea y filtra la señal de su célula de carga en unos 20 milisegundos. Esto significa que cuando cortas el chorro al llegar a 250,0 g, el número se detiene prácticamente en el acto en 250,2 g. Esa inmediatez elimina las correcciones tardías y hace que tus extracciones sean reproducibles taza tras taza."
+      ],
+      "bullets": [
+        "Acaia Pearl (2021): incorpora puerto USB-C y procesador mejorado frente a la primera generación micro-USB.",
+        "Incluye resistencia real a salpicaduras (aunque no es sumergible como la Acaia Lunar de aluminio anodizado)."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Usa siempre la almohadilla de silicona incluida sobre el plato acrílico de la Acaia Pearl: además de evitar arañazos con jarras de cerámica, aísla térmicamente la célula de carga del calor del servidor para que el cero no derive durante extracciones largas."
+      }
+    },
+    {
+      "id": "pearl-vs-pearl-s-diferencias-clave",
+      "heading": "Acaia Pearl vs. Acaia Pearl S: qué cambia realmente en el uso diario",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista comparten exactamente la misma carcasa cuadrada de 16 × 16 cm en blanco o negro mate, pero por dentro hay tres diferencias importantes. La primera es la capacidad: la Pearl estándar llega hasta 2.000 gramos (más que suficiente para un V60 individual o un Chemex de 6 tazas), mientras que la Pearl S sube hasta 3.000 gramos.",
+        "La segunda diferencia es la pantalla: la Pearl normal usa un display LED limpio de tiempo y peso junto a una barra superior de puntos que indica la velocidad de vertido; la Pearl S monta una pantalla OLED matricial con mensajes de texto, lectura numérica de caudal en g/s y recetas guiadas paso a paso directamente en la báscula sin depender del smartphone."
+      ],
+      "table": {
+        "caption": "Modos de trabajo principales en Acaia Pearl y Pearl S",
+        "headers": [
+          "Modo de uso",
+          "Qué automatiza",
+          "Ideal para"
+        ],
+        "rows": [
+          [
+            "Solo Peso",
+            "Muestra únicamente gramos (0,1 g)",
+            "Pesar dosis de grano en tolva o monodosis"
+          ],
+          [
+            "Dual Display (Peso + Tiempo)",
+            "Cronómetro manual + lectura de peso",
+            "Control total en V60, Chemex o prensa francesa"
+          ],
+          [
+            "Auto-Start (Gota / Vertido)",
+            "Inicia el cronómetro al detectar el primer flujo",
+            "Flujo rápido en barra o rutina matutina sin pulsar botones"
+          ],
+          [
+            "Auto-Tare + Timer",
+            "Tara la taza y arranca al caer líquido",
+            "Extracciones de espresso en máquinas con bandeja amplia"
+          ],
+          [
+            "Brewguide (solo Pearl S / App)",
+            "Guía tiempos y gramos de cada vertido",
+            "Estandarizar recetas entre varios baristas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-y-mantenimiento-acaia",
+      "heading": "Calibración con pesa F2 de 100 g / 500 g y cuidado de la batería",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las balanzas domésticas cerradas, tanto la Pearl como la Pearl S permiten calibración lineal por parte del usuario en menos de un minuto. Basta con entrar al modo 'CAL' siguiendo las instrucciones del fabricante y colocar una pesa patrón de 100 gramos o 500 gramos (recomendable clase F2 o M1) en el centro del plato.",
+        "Para alargar la vida de la batería interna de litio, evita cargarla con cargadores rápidos USB-C Power Delivery de portátil de alto voltaje si no es necesario; un cargador estándar de 5V/1A o el puerto USB del ordenador carga la Pearl en unas dos horas y protege la electrónica de carga."
+      ]
+    },
+    {
+      "id": "vale-la-pena-frente-a-timemore",
+      "heading": "¿Merece la pena la Acaia Pearl frente a alternativas de 60 €?",
+      "level": 2,
+      "paragraphs": [
+        "Si preparas un café de filtro al día en casa y tu presupuesto es ajustado, una Timemore Black Mirror Basic 2 (~55–65 €) ya ofrece 0,1 g, cronómetro y una velocidad muy decente para uso doméstico. La Acaia Pearl no hará que tu café sepa mejor por arte de magia si el molino o el agua fallan.",
+        "Sin embargo, cuando buscas un equipo definitivo para años, con calibración verificable, servicio de repuestos, lectura sin latencia en 20 ms y un estándar profesional reconocido en cafeterías de todo el mundo, la Acaia Pearl sigue estando un peldaño por encima en tacto, precisión sostenida y durabilidad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Acaia Pearl, Pearl S y Fellow Tally Pro",
+    "paragraphs": [
+      "Elige la Acaia Pearl (edición 2021 USB-C) si quieres la mejor balanza pura para pour over del mercado, con respuesta instantánea de 20 ms, barra de flujo y tamaño perfecto para V60, Kalita y Chemex sin pagar extras que no vas a usar.",
+      "Da el salto a la Acaia Pearl S si necesitas 3 kg de capacidad, quieres ver el caudal exacto en g/s con números o diriges una barra donde varios baristas siguen recetas guiadas en pantalla. Y si prefieres una balanza que calcule automáticamente tus ratios de agua sin conectar ninguna app, echa un vistazo a la Fellow Tally Pro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Acaia Pearl para espresso o es demasiado grande?",
+      "answer": "Funciona con precisión de 0,1 g en espresso, pero su base de 16 × 16 cm resulta demasiado ancha para la bandeja de goteo de muchas máquinas domésticas (como Lelit, Breville/Sage o Gaggia). Para espresso, Acaia fabrica la Acaia Lunar (10,5 × 10,5 cm)."
+    },
+    {
+      "question": "¿Es resistente al agua la Acaia Pearl?",
+      "answer": "Soporta salpicaduras accidentales de agua o café gracias a su diseño sellado superior y a la almohadilla de silicona, pero no es sumergible ni tiene certificación IPX6 total como la Acaia Lunar de aluminio anodizado."
+    },
+    {
+      "question": "¿Con qué pesa se calibra la Acaia Pearl?",
+      "answer": "La Acaia Pearl admite calibración de usuario con una pesa patrón de 100 g o 500 g (y hasta 1.000 g/2.000 g en versiones recientes según el modo de calibración). Conviene usar una pesa de acero inoxidable clase F2 o M1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": 87,
+  "slug": "vevor-bascula-plataforma-industrial-300kg-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Vevor Báscula de Plataforma 300/500 kg: Análisis y Opiniones",
+  "metaDescription": "Review técnica de las plataformas plegables Vevor de 300 y 500 kg en Amazon: estructura de acero al carbono, pantalla LCD, calibración y durabilidad real.",
+  "primaryKeyword": "vevor bascula plataforma industrial 300 kg analisis",
+  "secondaryKeywords": [
+    "bascula plataforma vevor 300 kg opiniones",
+    "vevor 500 kg plegable",
+    "bascula almacen economica"
+  ],
+  "amazonBrandsModels": [
+    "Vevor Plataforma 300 kg",
+    "Steinberg Systems SBS-PF-300",
+    "Rhino BAP-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Plataforma Industrial Plegable",
+    "maxCapacity": "300 kg / 500 kg",
+    "division": "50 g / 100 g",
+    "calibrationOrLegal": "Uso interno / Almacén (no CE-M)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1452,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La báscula de plataforma plegable Vevor (disponible en versiones de 300 kg y 500 kg) es la opción económica más vendida en Amazon para almacenes pequeños, paquetería pesada, talleres y agricultura. Destaca por su mástil abatible con cierre rápido, base de acero al carbono pintado y batería recargable AC/DC. Frente a la Steinberg Systems SBS-PF-300 ofrece un precio más bajo, aunque con acabados de soldadura y cableado algo más sencillos.",
+  "comparisonTable": {
+    "caption": "Vevor Plataforma 300 kg frente a Steinberg Systems SBS-PF-300 y Rhino BAP-300",
+    "headers": [
+      "Modelo",
+      "Capacidad y División",
+      "Tamaño Plataforma",
+      "Construcción",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Vevor Plataforma 300 kg",
+        "300 kg / 50–100 g",
+        "40 × 50 cm (aprox.)",
+        "Acero al carbono pintado, plegable",
+        "Almacenes e-commerce y envíos económicos"
+      ],
+      [
+        "Steinberg Systems SBS-PF-300",
+        "300 kg / 50–100 g",
+        "40 × 50 cm",
+        "Acero pintado + plato inox según versión",
+        "Uso diario en taller con mayor control QC"
+      ],
+      [
+        "Rhino BAP-300",
+        "300 kg / 50 g",
+        "40 × 50 cm",
+        "Acero al carbono + indicador acero",
+        "Mercado Latinoamérica / Uso rudo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Plataforma 300 kg",
+      "badge": "Protagonista · Más Económica",
+      "bestFor": "Tiendas online, almacenes de paquetería, mudanzas y sacos de hasta 300 kg",
+      "capacityMax": "300 kg (también disponible en 500 kg)",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "40 × 50 cm (base plegable)",
+      "powerOrConnectivity": "Batería recargable 4V/6V + Cable corriente AC",
+      "priceRange": "55–85 €/$",
+      "keySpecs": [
+        "Mástil vertical abatible 90° para guardar bajo estanterías o en furgoneta",
+        "Plataforma antideslizante estriada en acero al carbono",
+        "Indicador digital con memorias M1–M7 de precio unitario y Tara",
+        "Cuatro patas niveladoras de goma ajustables"
+      ],
+      "pros": [
+        "Precio imbatible frente a básculas industriales de marcas europeas",
+        "Pliegue rápido del mástil que facilita transportarla en el maletero",
+        "Batería interna que aguanta jornadas completas sin enchufe"
+      ],
+      "cons": [
+        "El cable que sube por el mástil plegable exige cuidado para no pellizcarlo al cerrar",
+        "No está homologada CE-M para transacciones comerciales reguladas"
+      ],
+      "analysis": "La báscula de plataforma plegable Vevor de 300 kg (y su variante hermana de 500 kg) cubre un hueco enorme para pymes, vendedores de Amazon FBA, fincas agrícolas y talleres que necesitan pesar cajas grandes o bidones sin gastar 250 euros. Su estructura de chapa de acero al carbono estriada evita que los paquetes resbalen y soporta bultos voluminosos sobre una base de 40 × 50 cm (o 45 × 60 cm en la de 500 kg). El indicador superior monta dígitos LED/LCD muy visibles y teclas numéricas para calcular importe si se usa en almacén interno. Su punto fuerte es el mástil abatible con pasador metálico: en diez segundos queda plana para meterla detrás de una puerta o subirla a una furgoneta de reparto.",
+      "queryES": "Vevor bascula plataforma industrial 300 kg",
+      "queryUS": "VEVOR digital floor scale 660 lbs 300 kg"
+    },
+    {
+      "name": "Steinberg Systems SBS-PF-300",
+      "badge": "Alternativa Europea",
+      "bestFor": "Quienes prefieren distribución europea, mejor garantía y acabados más cuidados",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "40 × 50 cm",
+      "powerOrConnectivity": "Batería recargable + Adaptador AC",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Superficie robusta de acero inoxidable o acero pintado",
+        "Indicador LED de alto brillo para naves con poca luz",
+        "Control de calidad alemán en calibración inicial"
+      ],
+      "pros": [
+        "Mayor consistencia de ensamblaje y soporte posventa en Europa",
+        "Mejor aislamiento de la pantalla frente a polvo de almacén"
+      ],
+      "cons": [
+        "Cuesta casi el doble que la Vevor equivalente",
+        "En algunos modelos el mástil es fijo (no plegable)"
+      ],
+      "analysis": "La Steinberg Systems SBS-PF-300 juega en una liga de precio superior a la Vevor, pero ofrece a cambio un control de calidad más estricto en las soldaduras de la plataforma, mejores conectores entre la celda de carga y el cabezal, y servicio técnico directo en Europa. Si pesas palets pequeños o bidones a diario durante años, es una inversión más sólida.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma",
+      "queryUS": "Steinberg Systems platform scale 300 kg"
+    },
+    {
+      "name": "Rhino BAP-300",
+      "badge": "Alternativa Latam",
+      "bestFor": "Almacenes, ferreterías y bodegas en México y Latinoamérica",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "40 × 50 cm",
+      "powerOrConnectivity": "Batería recargable (100+ h) + AC",
+      "priceRange": "120–160 €/$",
+      "keySpecs": [
+        "División fina de 50 g hasta 300 kg",
+        "Indicador de acero o ABS reforzado de alta visibilidad",
+        "Mástil plegable con soporte para traslados"
+      ],
+      "pros": [
+        "Amplia red de refacciones y servicio técnico en Latinoamérica",
+        "Lectura rápida con división constante de 50 gramos"
+      ],
+      "cons": [
+        "Disponibilidad limitada en Amazon España/Europa"
+      ],
+      "analysis": "En el mercado americano, la Rhino BAP-300 es la alternativa más directa a la Vevor cuando buscas repuestos locales y mayor rigidez en el cabezal indicador. Ofrece 50 gramos de división hasta los 300 kg y una batería de larga duración pensada para bodegas.",
+      "queryES": "Rhino BAP-300 bascula plataforma 300 kg",
+      "queryUS": "Rhino BAP-300 platform scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-plegable-y-celda-de-carga",
+      "heading": "Estructura de acero al carbono, bisagra del mástil y celda de carga única",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las plataformas industriales de cuatro celdas (una en cada esquina) usadas para palets europeos completos, las básculas plegables económicas de 40 × 50 cm como la Vevor emplean una única celda de carga central de tipo viga a flexión ('single point') atornillada a un bastidor en cruz.",
+        "Esta arquitectura permite mantener el precio por debajo de los 80 euros con una precisión más que suficiente (50 a 100 g) para cajas de paquetería, sacos de pienso o equipaje pesado. Eso sí, al tener una sola celda central, conviene centrar siempre los bultos muy pesados en medio de la chapa estriada y no dejar caer bidones de golpe sobre una esquina."
+      ],
+      "bullets": [
+        "Chapa superior de acero al carbono con relieve antideslizante.",
+        "Mástil abatible sujeto por bisagra con pasador metálico.",
+        "Cuatro patas roscadas de goma para nivelar sobre suelos irregulares."
+      ]
+    },
+    {
+      "id": "300-kg-vs-500-kg-cual-conviene",
+      "heading": "Modelo de 300 kg frente a 500 kg: diferencias de tamaño y resolución",
+      "level": 2,
+      "paragraphs": [
+        "Vevor ofrece esta plataforma en dos capacidades principales: 300 kg (habitualmente con plataforma de 40 × 50 cm y división de 50 g o 100 g) y 500 kg (con plataforma más amplia de 45 × 60 cm y división de 100 g o 200 g). La diferencia no está solo en el tope de peso, sino en la superficie útil para apoyar cajas anchas.",
+        "Si envías cajas estándar de e-commerce de entre 5 y 60 kg, la versión de 300 kg es más manejable y ofrece mejor resolución en pesos bajos. Si pesas motos pequeñas, barriles grandes, ganado menor o sacos de 50 kg apilados, la superficie de 45 × 60 cm del modelo de 500 kg evita que los bultos tapen el mástil."
+      ],
+      "table": {
+        "caption": "Comparativa entre Vevor 300 kg y Vevor 500 kg",
+        "headers": [
+          "Característica",
+          "Vevor 300 kg",
+          "Vevor 500 kg"
+        ],
+        "rows": [
+          [
+            "Capacidad máxima",
+            "300 kg (660 lb)",
+            "500 kg (1.100 lb)"
+          ],
+          [
+            "División mínima habitual",
+            "50 g / 100 g",
+            "100 g / 200 g"
+          ],
+          [
+            "Dimensiones de base",
+            "40 × 50 cm",
+            "45 × 60 cm (o 50 × 60 cm)"
+          ],
+          [
+            "Peso mínimo fiable",
+            "~1–2 kg",
+            "~2–4 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pantalla-teclado-y-bateria",
+      "heading": "Cabezal indicador, funciones de tara y gestión de la batería recargable",
+      "level": 2,
+      "paragraphs": [
+        "El cabezal superior de la Vevor integra tres pequeñas pantallas (peso, precio unitario e importe total), teclado numérico protegido con funda plástica transparente y funciones básicas de Tara, Cero y suma acumulada. Aunque el teclado de precio resulta útil para venta interna al por mayor, en logística de paquetería usarás casi exclusivamente el display de peso y el botón Tara.",
+        "Alimenta el conjunto una batería recargable interna de plomo-ácido de 4 V o 6 V que se recarga directamente mediante cable de corriente AC. Como consejo de mantenimiento, no dejes la batería descargada durante meses en un almacén frío: cárgala al menos una vez cada dos meses para prolongar su vida útil."
+      ],
+      "callout": {
+        "label": "Cuidado al Plegar",
+        "text": "Al abatir el mástil de la Vevor para guardarla, asegúrate de que el cable que une la base con el cabezal no quede atrapado ni mordido en la bisagra metálica; es la causa número uno de averías en básculas plegables."
+      }
+    },
+    {
+      "id": "pros-contras-y-alternativas",
+      "heading": "Lo mejor, lo peor y cuándo invertir en una plataforma superior",
+      "level": 2,
+      "paragraphs": [
+        "Por su precio, la Vevor de 300 kg cumple sobradamente para pesaje interno de mercancía, preparación de envíos con DHL/UPS/Correos y tareas agrícolas ocasionales. Es robusta, estable si se nivelan sus cuatro patas y ocupa poco espacio plegada.",
+        "Sin embargo, no es una báscula certificada para uso médico ni cuenta con homologación CE-M para vender al público por peso. Si buscas mayor calidad de acabado, mejor soporte en Europa o uso intensivo de 8 horas diarias en fábrica, la Steinberg Systems SBS-PF-300 es una opción más duradera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar una plataforma plegable de 300 kg",
+    "paragraphs": [
+      "Comprueba primero las dimensiones de tus cajas más grandes: si miden 60 × 60 cm, una plataforma de 40 × 50 cm chocará con el mástil vertical salvo que uses un elevador debajo (tarado). En ese caso, elige la variante de 500 kg con base más amplia o una báscula de paquetería con indicador separado por cable sin mástil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Vevor de 300 kg para pesar paquetes ligeros de 500 gramos?",
+      "answer": "No es lo ideal. Las plataformas industriales de 300 kg suelen tener un umbral mínimo fiable de entre 1 y 2 kg. Para sobres o cajas pequeñas de menos de 2 kg conviene usar una báscula de sobremesa específica de 30 o 50 kg con división de 5–10 g."
+    },
+    {
+      "question": "¿Se puede usar en exterior bajo la lluvia?",
+      "answer": "No. Aunque la chapa de acero resiste algo de humedad superficial y el cabezal lleva una funda transparente contra salpicaduras, ni el conector ni la celda de carga tienen certificación estanca IP67/IP68 para quedar bajo la lluvia."
+    },
+    {
+      "question": "¿Viene calibrada de fábrica al sacarla de la caja?",
+      "answer": "Sí, llega precalibrada de fábrica. Solo debes nivelar las cuatro patas de goma giratorias hasta que no cojee sobre el suelo y comprobar con un peso conocido (como una garrafa de agua o mancuerna) antes de empezar a trabajar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

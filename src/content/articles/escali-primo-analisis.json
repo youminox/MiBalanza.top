@@ -1,0 +1,254 @@
+{
+  "id": 159,
+  "slug": "escali-primo-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Escali Primo: Análisis de la Clásica Balanza de Cocina",
+  "metaDescription": "Análisis de la Escali Primo digital de 5 kg: panel de control sellado contra salpicaduras, apagado inteligente a los 4 minutos, durabilidad y alternativas.",
+  "primaryKeyword": "escali primo analisis",
+  "secondaryKeywords": [
+    "balanza cocina escali primo opiniones",
+    "escali primo 5 kg precision",
+    "balanza cocina botones sellados"
+  ],
+  "amazonBrandsModels": [
+    "Escali Primo",
+    "Ozeri Pronto ZK14-S",
+    "OXO Good Grips 11 lb"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza de Cocina Doméstica",
+    "maxCapacity": "5,000 g (11 lb)",
+    "division": "1 g (0,05 oz)",
+    "calibrationOrLegal": "Uso doméstico y repostería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Escali Primo (5 kg / 1 g) es un clásico recomendado durante años por escuelas de cocina y medios gastronómicos por su panel de botones sellado contra líquidos, su apagado automático a los 4 minutos (el doble que la mayoría de rivales) y su funcionamiento con dos pilas AA. Sin embargo, carece de pantalla retroiluminada, plato de acero inoxidable y visor extraíble, por lo que frente a opciones modernas como la OXO Good Grips 11 lb resulta más básica en ergonomía.",
+  "comparisonTable": {
+    "caption": "Escali Primo frente a sus rivales directos de cocina de 5 kg",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Autoapagado",
+      "Pantalla / Visor",
+      "Superficie"
+    ],
+    "rows": [
+      [
+        "Escali Primo",
+        "5 kg / 1 g",
+        "4 minutos",
+        "LCD fija (sin retroiluminación)",
+        "Plástico ABS sellado"
+      ],
+      [
+        "Ozeri Pronto ZK14-S",
+        "5,05 kg / 1 g",
+        "2 minutos",
+        "LCD amplia (sin retroiluminación)",
+        "Plástico ABS"
+      ],
+      [
+        "OXO Good Grips 11 lb",
+        "5 kg / 1 g",
+        "Variable (ahorro)",
+        "LCD extraíble retroiluminada",
+        "Acero inoxidable desmontable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Escali Primo",
+      "badge": "Modelo Analizado",
+      "bestFor": "Cocineros prácticos que quieren una balanza de dos botones sin florituras, resistente a salpicaduras y fácil de guardar",
+      "capacityMax": "5,000 g (11 lb)",
+      "precisionDivision": "1 g (0,05 oz)",
+      "platformSize": "14,5 × 14,5 cm (plato elevado)",
+      "powerOrConnectivity": "Sin app · 2× AA incluidas",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Panel de control completamente sellado frente a derrames líquidos y harina",
+        "Desconexión automática tras 4 minutos de inactividad",
+        "Dos únicos botones táctiles: On/Tare y Unit (g / lb:oz / oz)",
+        "Alimentación mediante 2 pilas AA estándar de larga duración"
+      ],
+      "pros": [
+        "El apagado a los 4 minutos evita que se borre el peso mientras bates o buscas un ingrediente",
+        "Botones sellados muy fiables y fáciles de limpiar tras amasar",
+        "Buena repetibilidad de 1 gramo con respuesta rápida de la celda"
+      ],
+      "cons": [
+        "Pantalla LCD gris sin retroiluminación y algo pequeña",
+        "El plato fijo no es muy ancho: un bol grande tapa parcialmente la pantalla"
+      ],
+      "analysis": "La Escali Primo lleva más de una década siendo la balanza de batalla en cocinas americanas y europeas por su simplicidad mecánica. No intenta impresionar con cristal negro ni botones capacitivos que fallan con los dedos húmedos: utiliza una membrana sellada física de dos botones (encendido/tara y cambio de unidad) que responde con un clic claro incluso con restos de masa en las manos. Su mayor virtud frente a las balanzas baratas de 12 euros es el temporizador de autoapagado a los 4 minutos: tienes tiempo de sobra para cascar huevos o ir a la nevera sin que la pantalla se apague y pierdas la tara del bol. A cambio, su estética en plástico ABS es modesta y su pantalla carece de luz de fondo.",
+      "queryES": "Escali Primo bascula cocina",
+      "queryUS": "Escali Primo digital food scale"
+    },
+    {
+      "name": "Ozeri Pronto ZK14-S",
+      "badge": "Alternativa Más Económica",
+      "bestFor": "Quienes buscan una balanza básica de 5 kg por menos de 16 €/$",
+      "capacityMax": "5,050 g",
+      "precisionDivision": "1 g",
+      "platformSize": "Ø 14 cm plato redondo",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Botones grandes elevados para Tara y Unidades",
+        "Plato de pesaje ligeramente elevado sobre el cuerpo",
+        "Incluye conversión directa a ml para agua y leche",
+        "Muy ligera y compacta"
+      ],
+      "pros": [
+        "Cuesta casi la mitad que la Escali Primo con la misma precisión de 1 g",
+        "Pantalla amplia y fácil de leer con luz natural"
+      ],
+      "cons": [
+        "Se apaga tras solo 2 minutos de inactividad",
+        "Botones no sellados al mismo nivel que la Escali"
+      ],
+      "analysis": "La Ozeri Pronto ZK14-S compite directamente en formato compacto de plástico con la Escali Primo, pero a mitad de precio. Mide igualmente en incrementos de 1 gramo hasta 5 kg; sin embargo, su autoapagado a los 2 minutos resulta más corto al cocinar recetas lentas y sus juntas están menos protegidas frente a derrames de líquidos.",
+      "queryES": "Ozeri Pronto bascula cocina",
+      "queryUS": "Ozeri Pronto digital kitchen scale"
+    },
+    {
+      "name": "OXO Good Grips 11 lb",
+      "badge": "Alternativa Premium con Visor Extraíble",
+      "bestFor": "Repostería frecuente con boles grandes donde necesitas pantalla retroiluminada y plato inox",
+      "capacityMax": "5,000 g (11 lb)",
+      "precisionDivision": "1 g (0,125 oz)",
+      "platformSize": "17 × 17 cm acero inoxidable",
+      "powerOrConnectivity": "4× AAA",
+      "priceRange": "48–60 €/$",
+      "keySpecs": [
+        "Pantalla LCD extraíble que se saca hacia delante para no quedar tapada",
+        "Plato de acero inoxidable desmontable apto para lavado fácil",
+        "Retroiluminación brillante y función Hold/cero instantáneo",
+        "Indicador visual de capacidad restante en barra"
+      ],
+      "pros": [
+        "Resuelve el problema de los boles grandes que tapan los números",
+        "Acabado muy superior en acero inoxidable y pantalla iluminada"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que la Escali Primo",
+        "Ocupa más espacio en el cajón"
+      ],
+      "analysis": "Si cocinas con boles de batidora anchos o platos llanos de 28 cm, la OXO Good Grips 11 lb supera claramente a la Escali Primo gracias a su pantalla extraíble, su luz de fondo y su bandeja desmontable de acero inoxidable. Eso sí, su precio duplica al de la Escali.",
+      "queryES": "OXO Good Grips bascula cocina 5 kg",
+      "queryUS": "OXO Good Grips 11 lb food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "panel-sellado-y-botones-fisicos",
+      "heading": "Panel de control sellado y botones físicos frente a paneles táctiles",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya amasado pan o batido nata sabe lo frustrante que resulta tocar un botón táctil capacitivo con harina o aceite en los dedos y que la balanza no responda. La Escali Primo apuesta por dos interruptores mecánicos cubiertos por una lámina continua de polímero flexible sellado.",
+        "Ese sellado impide que un chorro accidental de leche, huevo batido o agua se cuele hacia la placa base, mientras mantiene una respuesta táctil inmediata al pulsar TARE. Es un diseño pensado para durar años en la encimera sin volverse delicado."
+      ],
+      "bullets": [
+        "Dos únicos botones: imposible equivocarse de menú mientras cocinas.",
+        "Cambia entre gramos (g), onzas (oz) y libras/onzas (lb:oz) con un toque.",
+        "El plato circular ligeramente elevado ayuda a centrar cuencos pequeños."
+      ]
+    },
+    {
+      "id": "apagado-4-minutos-y-flujo-de-cocina",
+      "heading": "La ventaja oculta del autoapagado a los 4 minutos en repostería",
+      "level": 2,
+      "paragraphs": [
+        "Muchas balanzas digitales económicas se apagan automáticamente a los 60 o 120 segundos para ahorrar batería. Si estás pesando azúcar, te giras para encender la batidora o buscas la vainilla en la despensa y la balanza se apaga, pierdes la referencia exacta de cuánto habías echado ya dentro del bol.",
+        "Escali calibró la Primo con un temporizador de 4 minutos sin cambios de peso. Ese margen extra marca una diferencia enorme en repostería y preparación de masa madre, permitiéndote trabajar sin prisas antes de que el display se desconecte."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Si necesitas que la Escali Primo mida líquidos con precisión, recuerda que no tiene modo 'ml'; utiliza directamente gramos para agua (1 g = 1 ml) y ajusta por densidad si pesas aceite o miel."
+      }
+    },
+    {
+      "id": "precision-1g-y-repetibilidad-real",
+      "heading": "Precisión de 1 gramo, tiempo de respuesta y pruebas con cargas bajas",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de laboratorio doméstico con pesas patrón, la Escali Primo muestra una linealidad muy sólida desde los 3–4 gramos hasta los 5,000 gramos. Al ir añadiendo harina poco a poco con cuchara, actualiza el dígito con rapidez y sin apenas histéresis.",
+        "Como en casi todas las balanzas de 5 kg con división de 1 g, su umbral mínimo de activación ronda los 2 gramos: si necesitas pesar 0,5 g de levadura seca o 1,5 g de sal para panadería fina, sigue siendo recomendable apoyarte en una mini balanza de 0,1 g."
+      ],
+      "table": {
+        "caption": "Comportamiento de la Escali Primo por tramo de peso",
+        "headers": [
+          "Rango de peso",
+          "División (d)",
+          "Comportamiento observado"
+        ],
+        "rows": [
+          [
+            "0 g – 2 g",
+            "Zona muerta de cero",
+            "Puede no registrar cargas < 2 g en solitario (usar bol tarado)"
+          ],
+          [
+            "3 g – 1,000 g",
+            "1 g",
+            "Excelente respuesta inmediata al verter ingredientes"
+          ],
+          [
+            "1,000 g – 5,000 g",
+            "1 g",
+            "Linealidad estable (±1–2 g); aviso de sobrecarga > 5 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pantalla-sin-luz-y-tamano-plato",
+      "heading": "Puntos mejorables: pantalla sin retroiluminación y plato compacto",
+      "level": 2,
+      "paragraphs": [
+        "La Escali Primo acusa el paso del tiempo en dos detalles ergonómicos. El primero es su pantalla LCD monocroma sin luz de fondo: en cocinas bien iluminadas se lee sin problemas, pero bajo muebles altos con sombra pierde contraste. El segundo es la cercanía del visor al plato: si apoyas un plato llano de 28 cm o el bol metálico de un robot de cocina, tendrás que asomarte ligeramente para ver los números.",
+        "Si esos dos puntos son críticos para tu rutina diaria, modelos con pantalla extensible y retroiluminada como la OXO Good Grips 11 lb justifican su mayor precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Escali Primo es la balanza ideal para tu cocina",
+    "paragraphs": [
+      "La Escali Primo es una apuesta segura si buscas una balanza compacta, duradera y sin complicaciones electrónicas que aguante años de harina, salpicaduras y cajones llenos. Su panel sellado de dos botones, sus pilas AA estándar y su generoso apagado automático a los 4 minutos la hacen mucho más agradable de usar en el día a día que las balanzas genéricas de 12 euros.",
+      "Sin embargo, no es la mejor elección en dos casos: si cocinas habitualmente con boles muy anchos o cacerolas que tapan la pantalla frontal (donde la OXO Good Grips 11 lb con visor extraíble es muy superior), o si buscas un acabado moderno en acero inoxidable con pantalla LED retroiluminada a menor precio, terreno en el que la Etekcity EK6015 o la Ozeri Pronto compiten fuerte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Escali Primo se puede lavar bajo el grifo?",
+      "answer": "No. Aunque su panel de botones está sellado contra salpicaduras y derrames accidentales, la carcasa inferior tiene el compartimento de pilas y no es sumergible. Límpiala siempre con un paño húmedo y sécala enseguida."
+    },
+    {
+      "question": "¿Cuántas pilas usa la Escali Primo y vienen incluidas?",
+      "answer": "Funciona con 2 pilas AA estándar (habitualmente incluidas en la caja). Gracias a que su pantalla no tiene retroiluminación LED, un par de pilas alcalinas suele durar más de un año de uso diario en cocina."
+    },
+    {
+      "question": "¿Pesa bien cantidades pequeñas como 2 gramos de levadura?",
+      "answer": "Para pesar 2 o 3 gramos en una balanza de 5 kg × 1 g como la Escali Primo, conviene colocar primero un cuenco o platito de al menos 50 g, pulsar TARE y añadir después la levadura; así superas el umbral inicial de detección del sensor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

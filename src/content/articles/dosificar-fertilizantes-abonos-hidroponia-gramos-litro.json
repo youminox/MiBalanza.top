@@ -1,0 +1,203 @@
+{
+  "id": 264,
+  "slug": "dosificar-fertilizantes-abonos-hidroponia-gramos-litro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Cómo Pesar Fertilizantes y Sales de Hidroponía Sin Quemar Raíces",
+  "metaDescription": "Uso de balanzas de 0.1 g y 0.01 g para preparar soluciones nutritivas exactas (NPK, quelatos, pH) en huertos urbanos e hidroponía doméstica.",
+  "primaryKeyword": "como pesar fertilizantes y sales hidroponia en gramos",
+  "secondaryKeywords": [
+    "como pesar fertilizantes y sales hidroponia en gramos",
+    "como pesar fertilizantes y sales hidroponia en gramos guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Dosificación Agrícola / Hidroponía",
+    "maxCapacity": "500 g – 2.000 g",
+    "division": "0,01 g – 0,1 g",
+    "calibrationOrLegal": "Uso interno / Soluciones nutritivas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1215,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dosificar fertilizantes sólidos e hidroponía sin quemar las raíces por exceso de conductividad eléctrica (EC), necesitas una balanza con división de 0,1 g para macronutrientes (nitrato de calcio, NPK) y de 0,01 g para micronutrientes o quelatos en depósitos pequeños (< 50 litros). Usar cucharas medidoras por volumen introduce errores de hasta un 40 % debido a la distinta densidad de cada sal.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Gdealer / Etekcity Balanza Bolsillo 500 g × 0,01 g",
+      "badge": "Precisión para Quelatos y Tanques Pequeños",
+      "bestFor": "Pesar dosis de 0,2 g a 50 g de sales minerales y micronutrientes en depósitos de 10–100 L",
+      "capacityMax": "500 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "10 × 10 cm (acero inoxidable)",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "12–18 €/$",
+      "keySpecs": [
+        "Resolución centesimal (0,01 g) ideal para dosis sub-gramo",
+        "Plataforma de acero inoxidable fácil de limpiar",
+        "Tapa protectora que sirve como bandeja de pesaje"
+      ],
+      "pros": [
+        "Permite pesar 0,15 g de quelato de hierro o ácido bórico sin redondeos bruscos",
+        "Muy económica y con función Tara rápida"
+      ],
+      "cons": [
+        "Capacidad limitada a 500 g (no apta para cubos grandes de agua)",
+        "Sensible a corrientes de aire de ventiladores de cultivo"
+      ],
+      "analysis": "En hidroponía doméstica (depósitos de 10 a 40 litros), un error de medio gramo en micronutrientes o en ácido cítrico/fosfórico dispara el pH o la EC. Esta balanza de 500 g × 0,01 g aporta la finura necesaria sin gastar en equipos de laboratorio.",
+      "queryES": "balanza bolsillo 500g 0.01g acero inoxidable",
+      "queryUS": "digital pocket scale 500g 0.01g stainless steel"
+    },
+    {
+      "name": "MyWeigh KD-8000 (8 kg × 1 g)",
+      "badge": "Mejor para Soluciones Madre y Huertos Grandes",
+      "bestFor": "Preparar garrafas concentradas A+B y pesar cubos de fertilizante de 50 g a 5 kg",
+      "capacityMax": "8.000 g",
+      "precisionDivision": "1 g",
+      "platformSize": "19 × 16 cm (acero inoxidable)",
+      "powerOrConnectivity": "Adaptador AC + 3× AA",
+      "priceRange": "48–65 €/$",
+      "keySpecs": [
+        "Escudo protector extraíble contra salpicaduras y polvo químico",
+        "Plato amplio de acero inoxidable desmontable",
+        "Excelente estabilidad frente a fertilizantes en polvo"
+      ],
+      "pros": [
+        "Su protector plástico evita que el polvo higroscópico de los nitratos dañe la pantalla",
+        "Capacidad de 8 kg para depósitos grandes o mezcla por peso de agua"
+      ],
+      "cons": [
+        "División de 1 g demasiado gruesa para dosis pequeñas de menos de 10 g"
+      ],
+      "analysis": "Si preparas soluciones concentradas madre en garrafas de 10 litros o abonas un huerto amplio, la MyWeigh KD-8000 destaca por su protector de salpicaduras y plato inoxidable resistente.",
+      "queryES": "MyWeigh KD-8000 balanza",
+      "queryUS": "MyWeigh KD-8000 digital scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-cucharas-en-hidroponia",
+      "heading": "Por qué las cucharas medidoras queman tus plantas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos cultivadores principiantes miden sus abonos solubles con 'cucharaditas' o tapones dosificadores. El problema físico es que cada sal mineral tiene una densidad aparente distinta y un tamaño de grano diferente. Una cucharadita rasa de sulfato de magnesio (sal de Epsom) pesa unos 5,5 gramos, mientras que la misma cucharadita de quelato de hierro EDTA apenas alcanza 2,2 gramos, y una de nitrato de calcio en perlas varía según cómo se asiente.",
+        "En un depósito hidropónico cerrado (DWC, NFT o coco) donde no hay suelo que amortigüe los excesos, pasarse un 30 % en sales eleva la conductividad eléctrica (EC) por encima de lo que toleran las raíces jóvenes, provocando deshidratación osmótica y puntas quemadas."
+      ],
+      "bullets": [
+        "Pesar en gramos elimina por completo el error de compactación o humedad del abono.",
+        "Permite replicar exactamente la misma receta nutricional semana tras semana y corregir carencias con precisión."
+      ]
+    },
+    {
+      "id": "tabla-resolucion-necesaria-segun-deposito",
+      "heading": "Qué resolución de balanza necesitas según el tamaño de tu depósito",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre una balanza de cocina de 1 g, una de 0,1 g o una de bolsillo de 0,01 g depende directamente del volumen de agua que estés preparando:"
+      ],
+      "table": {
+        "caption": "Resolución recomendada de balanza según litros de solución nutritiva",
+        "headers": [
+          "Volumen de riego / depósito",
+          "Dosis típicas (NPK / Micros)",
+          "Resolución mínima recomendada",
+          "Ejemplo de uso"
+        ],
+        "rows": [
+          [
+            "1 – 10 litros (regadera / maceta)",
+            "0,05 g – 10 g",
+            "0,01 g (centesimal)",
+            "Quelatos, estimuladores, pH Down sólido"
+          ],
+          [
+            "20 – 100 litros (tanque hidropónico)",
+            "1 g – 120 g",
+            "0,1 g (decigramo)",
+            "Nitrato de calcio, MKP, sulfato de magnesio"
+          ],
+          [
+            "200 – 1.000 litros (solución madre / finca)",
+            "50 g – 2.000 g",
+            "1 g (gramo)",
+            "Preparación de tanques concentrados A y B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-seguro-para-pesar-sales-higroscopicas",
+      "heading": "Cómo pesar sales corrosivas sin estropear tu balanza",
+      "level": 2,
+      "paragraphs": [
+        "Los fertilizantes minerales son sales químicas altamente higroscópicas (absorben humedad del aire) y muchas son corrosivas para el aluminio y los contactos electrónicos. Nunca eches nitrato de calcio o sulfato de potasio directamente sobre el plato metálico de la balanza.",
+        "Utiliza siempre barquillas de pesaje desechables, vasitos de plástico o un trozo de papel vegetal doblado:"
+      ],
+      "bullets": [
+        "Coloca el vaso vacío en el centro del plato y pulsa TARE para poner el visor a 0,00 g.",
+        "Añade la sal poco a poco con una espátula limpia hasta alcanzar el peso objetivo.",
+        "Si cae polvo alrededor de la plataforma, retíralo inmediatamente en seco con una brocha suave; nunca pases un trapo mojado sobre sales secas sin apagar y proteger la balanza."
+      ],
+      "callout": {
+        "label": "Nunca mezcles en seco A+B",
+        "text": "Si pesas nitrato de calcio y sulfato de magnesio o fosfato monopotásico, pésalos y disuélvelos siempre en recipientes separados antes de añadirlos al tanque de agua; si los juntas concentrados precipitarán en forma de yeso insoluble."
+      }
+    },
+    {
+      "id": "apagar-ventiladores-y-preparar-solucion-madre",
+      "heading": "El truco de las soluciones madre para no pesar microgramos",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un huerto pequeño en balcón y preparas solo 2 litros de agua cada vez, pesar 0,04 g de micronutrientes en una balanza doméstica resulta lento e impreciso por las corrientes de aire de los extractores o ventiladores (apágalos siempre durante el pesaje).",
+        "La técnica profesional adaptada a casa consiste en preparar una solución madre concentrada 100×: pesas 10,0 g exactos de fertilizante y los disuelves en 1 litro de agua destilada. A partir de ahí, cada 10 ml de esa botella medidos con jeringa equivalen exactamente a 0,10 g de sal seca."
+      ]
+    },
+    {
+      "id": "verificacion-cruzada-con-medidor-ec",
+      "heading": "Control cruzado: balanza en gramos + medidor de EC",
+      "level": 2,
+      "paragraphs": [
+        "La balanza de precisión y el medidor de conductividad eléctrica (EC) se complementan: la balanza asegura que las proporciones entre calcio, nitrógeno, fósforo y potasio sean las correctas, mientras que el medidor de EC confirma la concentración total final antes de regar.",
+        "Si un día el medidor de EC marca un valor muy distinto al habitual para los mismos gramos pesados, revisa primero si la balanza necesita calibración o si tu agua del grifo ha cambiado de dureza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir para tu cultivo o jardín",
+    "paragraphs": [
+      "Si solo cultivas en macetas o hidroponía doméstica de hasta 50 litros, una balanza de bolsillo de 500 g × 0,01 g con platillo de acero inoxidable (12–18 €) cubre el 95 % de tus necesidades y ocupa mínimo espacio.",
+      "Nunca utilices la misma cuchara ni el mismo vaso medidor que usas en la cocina para preparar alimentos si manipulas fertilizantes concentrados, quelatos o reguladores de pH ácidos: dedica una balanza exclusiva al área de cultivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una balanza de cocina de 1 gramo para hidroponía?",
+      "answer": "Solo si preparas depósitos grandes de más de 100–200 litros o soluciones madre concentradas. Para regaderas de 5 o 10 litros, un error de ±1 g en un micronutriente o abono concentrado puede duplicar o triplicar la dosis recomendada y dañar las raíces."
+    },
+    {
+      "question": "¿Qué hago si se derrama fertilizante líquido o en polvo sobre la balanza?",
+      "answer": "Si es polvo seco, apaga la balanza y bárrelo en seco con un pincel antes de pasar un paño apenas húmedo. Si es abono líquido o ácido regulador de pH, sécalo al instante con papel absorbente y limpia el plato inoxidable para evitar picaduras por corrosión."
+    },
+    {
+      "question": "¿Cómo convierto una receta que viene en ppm (partes por millón) a gramos por litro?",
+      "answer": "Una parte por millón (1 ppm) equivale a 1 miligramo por litro (1 mg/L). Si un abono tiene un 10 % de un elemento y necesitas 100 ppm en 10 litros, requerirás 1.000 mg del elemento puro (1 g), lo que equivale a 10 g totales del producto comercial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

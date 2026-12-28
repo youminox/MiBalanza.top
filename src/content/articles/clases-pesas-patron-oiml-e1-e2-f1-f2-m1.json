@@ -1,0 +1,247 @@
+{
+  "id": 114,
+  "slug": "clases-pesas-patron-oiml-e1-e2-f1-f2-m1",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Clases de Pesas Patrón OIML (E1, E2, F1, F2, M1): Cuál Elegir",
+  "metaDescription": "Tabla de tolerancias máximas en miligramos según norma OIML R111 para saber si tu balanza requiere pesas clase M1, F1 o E2 y cómo manipularlas sin guantes.",
+  "primaryKeyword": "clases de pesas patron oiml f1 m1 diferencias",
+  "secondaryKeywords": [
+    "clases de pesas patron oiml f1 m1 diferencias",
+    "clases de pesas patron oiml f1 m1 diferencias guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Norma OIML R111-1",
+    "maxCapacity": "1 mg – 50 kg",
+    "division": "E1 · E2 · F1 · F2 · M1",
+    "calibrationOrLegal": "Trazabilidad Metrológica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1484,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las clases de pesas patrón OIML R111 (E1, E2, F1, F2, M1, M2 y M3) definen el error máximo permitido de una masa de calibración. Para acertar, el error máximo de la pesa debe ser como máximo un tercio (1/3) de la división de lectura (d) de tu balanza: las balanzas de 0,1 g o 1 g usan clase M1, las de 0,01 g y 0,001 g exigen clase F1, y las analíticas de 0,1 mg requieren clase E2.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Juego de Pesas de Calibración OIML Clase M1 (1 g – 500 g)",
+      "badge": "Estándar para 0,1 g y 0,01 g Básicas",
+      "bestFor": "Calibrar balanzas de cocina de precisión, joyería económica (0,1 g) y café",
+      "capacityMax": "500 g (set 1000 g total)",
+      "precisionDivision": "Clase M1 (±5 mg en 100 g)",
+      "platformSize": "Estuche acolchado con pinzas",
+      "powerOrConnectivity": "Acero inoxidable / latón cromado",
+      "priceRange": "18–28 €/$",
+      "keySpecs": [
+        "Incluye masas de 1 g a 500 g para cubrir múltiples puntos",
+        "Pinzas de plástico o acero con punta protegida",
+        "Acabado cromado resistente a la corrosión"
+      ],
+      "pros": [
+        "Precio accesible para mantenimiento rutinario",
+        "Cubre calibración de 100 g, 200 g y 500 g en balanzas de bolsillo"
+      ],
+      "cons": [
+        "Tolerancia insuficiente para balanzas analíticas o miligrameras exigentes (0,001 g)",
+        "Sin certificado DAkkS / ENAC individual en kits económicos"
+      ],
+      "analysis": "Un juego de clase M1 es la opción práctica para comprobar balanzas de 0,1 g y equipos de barista o paquetería ligera. Permite verificar tanto el punto de calibración (span) como la linealidad a distintas cargas sin disparar el presupuesto.",
+      "queryES": "juego pesas calibracion M1 acero inoxidable",
+      "queryUS": "calibration weight set M1 stainless steel grams"
+    },
+    {
+      "name": "Pesa Patrón Individual F1 Acero Inoxidable 100 g",
+      "badge": "Imprescindible en Miligrameras (0,001 g)",
+      "bestFor": "Balanzas de 0,01 g y 0,001 g (joyería fina, formulación y laboratorio)",
+      "capacityMax": "100 g",
+      "precisionDivision": "Clase F1 (±0,5 mg en 100 g)",
+      "platformSize": "Cilindro pulido espejo con estuche",
+      "powerOrConnectivity": "Acero inoxidable austenítico no magnético",
+      "priceRange": "22–38 €/$",
+      "keySpecs": [
+        "Tolerancia 10 veces más estricta que la clase M1",
+        "Acero inoxidable de baja susceptibilidad magnética",
+        "Estuche rígido individual con espuma"
+      ],
+      "pros": [
+        "Error máximo de ±0,5 mg en 100 g, compatible con divisiones de 0,001 g",
+        "Superficie pulida que minimiza la acumulación de polvo y humedad"
+      ],
+      "cons": [
+        "Requiere manipulación obligatoria con pinzas o guantes de algodón",
+        "Si se cae o raya pierde su tolerancia nominal"
+      ],
+      "analysis": "Usar una pesa M1 en una balanza de 0,001 g introduce un error de calibración mayor que la propia resolución del sensor. Esta pesa F1 de 100 g en acero no magnético garantiza que el ajuste de ganancia del equipo sea fiel en todo su rango.",
+      "queryES": "pesa patron F1 100g acero inoxidable",
+      "queryUS": "F1 class 100g calibration weight stainless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-oro-un-tercio-oiml",
+      "heading": "La regla de oro del 1/3 para elegir la clase OIML correcta",
+      "level": 2,
+      "paragraphs": [
+        "La Organización Internacional de Metrología Legal (OIML) regula en su recomendación R111-1 la precisión, el material, la densidad y el acabado superficial de las pesas patrón desde 1 miligramo hasta 50 kilogramos. Comprar la clase más cara sin necesitarla es tirar el dinero, pero usar una clase inferior arruina el ajuste de la balanza.",
+        "En metrología aplicada se utiliza la regla del tercio (1/3): el error máximo permitido (EMP) de la pesa patrón nunca debe superar un tercio de la división de verificación (e) o división real (d) de la balanza que vas a calibrar. Por ejemplo, si calibras una balanza de 100 g × 0,01 g con una pesa de 100 g, la división es 10 mg; un tercio son 3,3 mg. Como una pesa M1 de 100 g tiene una tolerancia de ±5 mg, se queda corta en rigor técnico y conviene saltar a clase F2 (±1,6 mg) o F1 (±0,5 mg)."
+      ],
+      "bullets": [
+        "Clase E1: patrón primario nacional o de laboratorios de calibración acreditados (sin cavidad de ajuste).",
+        "Clase E2: calibración de balanzas analíticas de 0,0001 g (0,1 mg) y microbalanzas.",
+        "Clase F1: estándar en balanzas de precisión de 0,001 g (1 mg) y 0,01 g de laboratorio o joyería.",
+        "Clase F2: puente económico para balanzas de 0,01 g o verificación de pesas M1.",
+        "Clase M1: calibración de balanzas de 0,1 g, 1 g, básculas comerciales Clase III y equipos industriales."
+      ]
+    },
+    {
+      "id": "tabla-tolerancias-oiml-r111",
+      "heading": "Tabla de tolerancias máximas OIML R111 (en miligramos)",
+      "level": 2,
+      "paragraphs": [
+        "Las diferencias entre clases son enormes en términos metrológicos. De M1 a F1 la exigencia se multiplica por diez; de F1 a E2 vuelve a reducirse por tres. En la tabla siguiente puedes comprobar el error máximo permitido (± mg) según la masa nominal:"
+      ],
+      "table": {
+        "caption": "Error máximo permitido (± mg) según norma OIML R111-1",
+        "headers": [
+          "Valor nominal",
+          "Clase E1",
+          "Clase E2",
+          "Clase F1",
+          "Clase F2",
+          "Clase M1"
+        ],
+        "rows": [
+          [
+            "1 g",
+            "±0,010 mg",
+            "±0,030 mg",
+            "±0,10 mg",
+            "±0,3 mg",
+            "±1,0 mg"
+          ],
+          [
+            "10 g",
+            "±0,020 mg",
+            "±0,060 mg",
+            "±0,20 mg",
+            "±0,6 mg",
+            "±2,0 mg"
+          ],
+          [
+            "50 g",
+            "±0,030 mg",
+            "±0,10 mg",
+            "±0,30 mg",
+            "±1,0 mg",
+            "±3,0 mg"
+          ],
+          [
+            "100 g",
+            "±0,05 mg",
+            "±0,16 mg",
+            "±0,50 mg",
+            "±1,6 mg",
+            "±5,0 mg"
+          ],
+          [
+            "200 g",
+            "±0,10 mg",
+            "±0,30 mg",
+            "±1,0 mg",
+            "±3,0 mg",
+            "±10 mg"
+          ],
+          [
+            "500 g",
+            "±0,25 mg",
+            "±0,80 mg",
+            "±2,5 mg",
+            "±8,0 mg",
+            "±25 mg"
+          ],
+          [
+            "1 kg",
+            "±0,5 mg",
+            "±1,6 mg",
+            "±5,0 mg",
+            "±16 mg",
+            "±50 mg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "materiales-y-cavidad-de-ajuste",
+      "heading": "Acero austenítico, latón y cavidad de ajuste: por qué importan",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pesas plateadas están hechas del mismo metal. Las pesas de clase E1, E2 y F1 se fabrican en acero inoxidable austenítico no magnético de densidad controlada (~7,95 g/cm³). Si una pesa fuera ligeramente ferromagnética, interactuaría con los imanes de las celdas de restauración de fuerza electromagnética (presentes en balanzas analíticas como Kern o Sartorius), falseando el peso en varios miligramos.",
+        "Además, las pesas de clase E1 y E2 son monobloque macizas, sin cavidad interna de ajuste, porque cualquier rosca o tapón atraparía humedad microscópica. En cambio, muchas pesas F1, F2 y M1 de 50 g o más incorporan un pequeño tornillo en la base o en el cuello para introducir virutas de ajuste durante la fabricación y recalibración."
+      ],
+      "callout": {
+        "label": "Precaución con el latón cromado",
+        "text": "Evita usar pesas baratas de hierro fundido o latón cromado con acabado opaco en balanzas de 0,01 g o 0,001 g: el cromado se descascara con el tiempo y su susceptibilidad magnética altera las lecturas de alta resolución."
+      }
+    },
+    {
+      "id": "como-manipular-pesas-sin-arruinar-su-precision",
+      "heading": "Cómo manipular pesas patrón sin contaminar su masa",
+      "level": 2,
+      "paragraphs": [
+        "Tocar una pesa F1 o E2 con los dedos desnudos transfiere grasa cutánea, sales y humedad. Una simple huella dactilar pesa entre 0,05 mg y 0,2 mg: suficiente para sacar de tolerancia una pesa E2 de 100 g (±0,16 mg) o contaminar una pesa F1 de 10 g (±0,20 mg).",
+        "Sigue este protocolo básico de manipulación:"
+      ],
+      "bullets": [
+        "Usa siempre pinzas con puntas recubiertas de PTFE o silicona para pesas pequeñas (≤ 50 g).",
+        "Para pesas mayores (100 g a 1 kg), utiliza guantes limpios de algodón o papel libre de pelusa; evita guantes de látex con polvo.",
+        "Aclimatación térmica: si la pesa viene de un almacén frío, déjala al menos 2 horas junto a la balanza antes de calibrar. Una diferencia de temperatura genera corrientes de convección sobre el platillo que alteran el peso aparente."
+      ]
+    },
+    {
+      "id": "cuando-necesitas-certificado-dakks-o-enac",
+      "heading": "Cuándo basta una pesa sin certificado y cuándo exigir trazabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Si calibras una balanza de joyería personal, una miligramera de aficionado o una báscula de café, una pesa F1 o M1 de fabricante reconocido sin certificado individual cumple perfectamente su cometido y cuesta entre 15 y 35 euros.",
+        "Por el contrario, si trabajas bajo normativa ISO 9001, buenas prácticas de laboratorio (GLP), farmacia formuladora o control de calidad industrial, la auditoría te exigirá un certificado de calibración emitido por un laboratorio acreditado (ENAC en España, DAkkS en Alemania, EMA en México o OAA en Argentina) donde conste el número de serie grabado en la pesa, su valor real medido y su incertidumbre expandida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué pesa comprar según la resolución de tu balanza",
+    "paragraphs": [
+      "Revisa en el manual de tu balanza qué masa exacta pide el modo CAL (normalmente 100 g, 200 g o 500 g en equipos de bolsillo, y 1 kg o 2 kg en balanzas de mesa). No compres un set de muchas piezas pequeñas intentando sumar 100 g juntando cinco pesas de 20 g: al apilar pesas se suman también sus tolerancias individuales y el error de excentricidad del platillo.",
+      "Para balanzas de 0,1 g o 1 g elige una pesa unitaria M1; para equipos de 0,01 g opta por F2 o F1; y para miligrameras de 0,001 g invierte sin dudarlo en clase F1 de acero inoxidable no magnético con estuche rígido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pesa de clase M1 para calibrar una balanza de 0,001 g?",
+      "answer": "No es recomendable. Una pesa M1 de 100 g puede tener hasta ±5 mg de error, lo que equivale a 5 divisiones de una balanza de 0,001 g (1 mg). Para mantener la exactitud de una miligramera necesitas una pesa de clase F1, cuyo error máximo en 100 g es de solo ±0,5 mg."
+    },
+    {
+      "question": "¿Con qué frecuencia debo recalibrar o comprobar las pesas patrón?",
+      "answer": "En uso doméstico o de taller sin certificación oficial, una pesa de acero inoxidable bien guardada conserva su masa durante años mientras no sufra golpes ni corrosión. En entornos ISO o de laboratorio acreditado se recomienda recalibrar las pesas patrón cada 1 a 2 años."
+    },
+    {
+      "question": "¿Por qué no debo limpiar una pesa patrón con alcohol o estropajos?",
+      "answer": "Los abrasivos arrancan metal y reducen permanentemente la masa de la pesa. Si una pesa F1 o E2 se ensucia con polvo, retíralo suavemente con una pera de aire o un pincel de pelo muy suave. Solo en casos de grasa evidente se emplea alcohol isopropílico puro dejando estabilizar la pesa 24 horas antes de usarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

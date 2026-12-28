@@ -1,0 +1,195 @@
+{
+  "id": 154,
+  "slug": "control-diario-peso-seco-insuficiencia-cardiaca-renal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Control Diario de Peso en Casa por Retención de Líquidos",
+  "metaDescription": "Cómo llevar un diario de peso matutino fiable para tu cardiólogo o nefrólogo y qué señales de aumento rápido en 48 horas requieren consulta médica.",
+  "primaryKeyword": "control diario de peso retencion liquidos insuficiencia cardiaca",
+  "secondaryKeywords": [
+    "control diario de peso retencion liquidos insuficiencia cardiaca",
+    "control diario de peso retencion liquidos insuficiencia cardiaca guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Soehnle Style Sense Safe 300",
+    "Withings Body Smart"
+  ],
+  "scaleSpecBadge": {
+    "category": "Seguimiento Clínico Doméstico",
+    "maxCapacity": "180 – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Control matutino de peso seco"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En pacientes con insuficiencia cardíaca o enfermedad renal crónica, el control diario del peso en ayunas detecta la retención de líquidos antes de que aparezcan edemas visibles o falta de aire. Para que el registro sea fiable para tu médico, pésate cada mañana tras orinar y sin ropa pesada sobre la misma báscula fija en suelo rígido; una subida brusca de 1 kg en 24 horas o de 2 kg en 2–3 días suele ser señal de alarma para contactar con tu equipo sanitario.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Soehnle Style Sense Safe 300",
+      "badge": "Recomendada Sin App",
+      "bestFor": "Pacientes mayores que necesitan plataforma ancha, números grandes retroiluminados y cero complejidad",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "35 × 30 cm cristal de seguridad",
+      "powerOrConnectivity": "Sin app · 3× AAA",
+      "priceRange": "30–40 €/$",
+      "keySpecs": [
+        "Superficie extra ancha que aporta estabilidad al subir",
+        "Dígitos LCD grandes de 4,5 cm retroiluminados",
+        "Sin corriente eléctrica de bioimpedancia (100 % segura con marcapasos o DAI)",
+        "Repetibilidad fiable de 100 gramos"
+      ],
+      "pros": [
+        "Muy segura para personas con equilibrio delicado o dispositivos cardíacos implantados",
+        "Fácil de leer sin agacharse"
+      ],
+      "cons": [
+        "Requiere anotar el dato en una libreta de seguimiento diario"
+      ],
+      "analysis": "Para el control clínico en casa, la prioridad absoluta es la seguridad física y la repetibilidad. Al carecer de bioimpedancia, la Soehnle Style Sense Safe 300 no emite microcorrientes eléctricas (totalmente compatible con marcapasos o desfibriladores) y ofrece una base ancha y muy estable.",
+      "queryES": "Soehnle Style Sense Safe 300 bascula bano",
+      "queryUS": "Soehnle Style Sense Safe 300 digital scale"
+    },
+    {
+      "name": "Withings Body Smart (en Modo Marcapasos)",
+      "badge": "Recomendada con Registro Automático Wi-Fi",
+      "bestFor": "Pacientes o familiares cuidadores que quieren ver la gráfica de peso a distancia y exportar PDF",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "89–105 €/$",
+      "keySpecs": [
+        "Envía cada pesaje automáticamente por Wi-Fi a la app del móvil",
+        "Modo Marcapasos que desactiva por completo la bioimpedancia",
+        "Exportación directa de historial en PDF para llevar al cardiólogo",
+        "Control visual de postura en pantalla (50 g de división)"
+      ],
+      "pros": [
+        "Permite a hijos o cuidadores vigilar subidas bruscas de peso desde otra casa",
+        "Genera informes médicos ordenados por fechas con un clic"
+      ],
+      "cons": [
+        "Requiere configuración inicial con smartphone y red Wi-Fi"
+      ],
+      "analysis": "Cuando un familiar cuidador supervisa la evolución a distancia, la Withings Body Smart activada en Modo Marcapasos (solo peso, sin corriente BIA) automatiza el diario matutino y evita olvidos al anotar en papel.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-peso-detecta-retencion-antes-que-los-sintomas",
+      "heading": "Por qué la báscula detecta la sobrecarga de líquidos días antes que los síntomas",
+      "level": 2,
+      "paragraphs": [
+        "En situaciones de insuficiencia cardíaca o renal, el organismo puede acumular entre 2 y 4 litros de líquido adicional antes de que el paciente note hinchazón evidente en los tobillos o dificultad respiratoria al acostarse. Dado que 1 litro de agua pesa exactamente 1 kilogramo, una balanza doméstica fiable actúa como un sensor precoz de descompensación.",
+        "En nefrología y diálisis se habla específicamente de 'peso seco': el peso ideal del paciente cuando no existe exceso de líquido extracelular ni deshidratación. Mantenerse cerca de ese valor de referencia permite ajustar diuréticos o pautas de ingesta hídrica a tiempo y evitar ingresos hospitalarios."
+      ]
+    },
+    {
+      "id": "protocolo-estandarizado-pesaje-matutino",
+      "heading": "Protocolo estandarizado de pesaje matutino para evitar falsas alarmas",
+      "level": 2,
+      "paragraphs": [
+        "Un cambio de 800 gramos entre un pesaje con zapatos después de comer y otro descalzo al despertar no refleja retención real de líquidos, sino ruido de medición. Para que tu cardiólogo o nefrólogo pueda confiar en tus datos, el pesaje debe seguir siempre exactamente las mismas condiciones.",
+        "Coloca la báscula en un punto fijo de suelo duro y nivelado (nunca sobre alfombra ni tarima que flexe). Si alguien la mueve para limpiar el suelo, realiza un primer encendido en vacío pisando suavemente para que vuelva a 0,0 kg antes de subirte."
+      ],
+      "bullets": [
+        "Pésate todos los días a la misma hora, recién levantado.",
+        "Hazlo siempre después de orinar y antes de desayunar o tomar la medicación con agua.",
+        "Usa la misma ropa ligera (o desnudo/en pijama fino) y sin calzado.",
+        "Utiliza siempre la misma báscula; cambiar de aparato introduce diferencias de calibración de hasta 1 kg."
+      ]
+    },
+    {
+      "id": "senales-de-alarma-24-48-horas",
+      "heading": "Qué variaciones de peso requieren contactar con tu médico",
+      "level": 2,
+      "paragraphs": [
+        "Las fluctuaciones de ±200 o ±300 gramos de un día para otro entran dentro de la variabilidad normal del tránsito intestinal y la tolerancia de la báscula. Lo que preocupa a los equipos médicos es la ganancia rápida y sostenida en pocos días.",
+        "Como referencia orientativa en las unidades de insuficiencia cardíaca, un aumento de 1 kg en 24 horas o de 2 kg en 2 a 3 días (48–72 horas) suele ser motivo para llamar a tu consulta o enfermería de seguimiento, aunque siempre debes respetar el umbral personalizado que te haya marcado tu especialista."
+      ],
+      "table": {
+        "caption": "Interpretación práctica de cambios de peso en el diario matutino",
+        "headers": [
+          "Variación observada",
+          "Interpretación habitual",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "±0,2 a 0,4 kg en 24 h",
+            "Variación fisiológica normal",
+            "Anotar en el registro y seguir pauta"
+          ],
+          [
+            "+1,0 kg en 24 horas",
+            "Posible retención aguda de líquidos",
+            "Vigilar síntomas (tobillos, disnea) y consultar si persiste"
+          ],
+          [
+            "+2,0 kg en 48–72 horas",
+            "Signo de alarma de sobrecarga hídrica",
+            "Contactar con cardiología/nefrología según plan médico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "precauciones-con-basculas-bioimpedancia-y-marcapasos",
+      "heading": "Precauciones importantes con básculas de bioimpedancia y marcapasos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pacientes cardíacos portan marcapasos, desfibriladores automáticos implantables (DAI) o dispositivos de resincronización. Las básculas inteligentes con bioimpedancia (BIA) envían una microcorriente eléctrica a través del cuerpo para estimar la grasa y el agua corporal.",
+        "Por principio de precaución clínica, si llevas cualquier implante electrónico activo debes usar una báscula digital convencional solo peso (sin electrodos BIA) o activar expresamente el 'Modo Marcapasos / Solo Peso' en modelos avanzados como Withings para bloquear la corriente eléctrica."
+      ],
+      "callout": {
+        "label": "Nota Médica Importante",
+        "text": "Este artículo tiene carácter informativo y metrológico. No modifiques nunca la dosis de tus diuréticos por tu cuenta ante una subida de peso sin contar con una pauta previa por escrito de tu cardiólogo o nefrólogo."
+      }
+    },
+    {
+      "id": "como-llevar-el-diario-de-peso",
+      "heading": "Cómo estructurar tu libreta o registro digital para la consulta",
+      "level": 2,
+      "paragraphs": [
+        "Llevar el peso anotado junto a la tensión arterial matutina y cualquier síntoma relevante (como necesitar una almohada extra para dormir o notar el calzado más apretado) multiplica el valor de la visita médica. Una tabla sencilla con fecha, peso en kilos con un decimal y observaciones permite al especialista detectar tendencias en diez segundos.",
+        "Si prefieres evitar el papel, las básculas Wi-Fi configuradas en modo solo peso permiten que un familiar revise la gráfica desde su móvil y genere un PDF limpio antes de cada revisión."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve una báscula mecánica de aguja para controlar la retención de líquidos?",
+      "answer": "No es recomendable. Las básculas mecánicas suelen tener divisiones de 1 kg y fricción interna, lo que impide detectar con claridad subidas progresivas de 300 o 500 gramos diarios. Una digital fiable con división de 100 g o 50 g es mucho más segura."
+    },
+    {
+      "question": "¿El porcentaje de agua corporal de una báscula inteligente mide mi retención clínica?",
+      "answer": "No sustituye al control de peso bruto ni a la valoración médica. Además, las básculas de bioimpedancia domésticas no deben usarse con corriente activa si llevas marcapasos o DAI. Para el seguimiento médico, el dato clave es el peso total en kilogramos."
+    },
+    {
+      "question": "¿Qué hago si un día me peso más tarde de lo habitual?",
+      "answer": "Pésate igualmente siguiendo el orden habitual (tras orinar y antes de comer), pero anota al lado la hora aproximada o si ya habías bebido agua, para que tu médico no interprete ese desfase horario como un aumento real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

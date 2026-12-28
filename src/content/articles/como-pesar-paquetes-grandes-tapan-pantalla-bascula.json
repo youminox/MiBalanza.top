@@ -1,0 +1,171 @@
+{
+  "id": 134,
+  "slug": "como-pesar-paquetes-grandes-tapan-pantalla-bascula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Pesar Cajas Grandes que Tapan la Pantalla de tu Báscula",
+  "metaDescription": "Uso de la función Hold, elevadores tarados de caja estrecha y visores remotos con cable para leer el peso sin doblarte ni cometer errores.",
+  "primaryKeyword": "como pesar cajas grandes que tapan la pantalla de la bascula",
+  "secondaryKeywords": [
+    "como pesar cajas grandes que tapan la pantalla de la bascula",
+    "como pesar cajas grandes que tapan la pantalla de la bascula guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Dymo S100 USB",
+    "Steinberg Systems SBS-PF-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas de Paquetería y Envíos",
+    "maxCapacity": "50 – 300 kg",
+    "division": "20 g – 100 g",
+    "calibrationOrLegal": "Función Hold + Tara + Visor Remoto"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1098,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar una caja voluminosa que oculta el visor de una báscula compacta tienes tres soluciones fiables: activar la función Hold (retención de lectura tras retirar el paquete), colocar un elevador rígido y estrecho sobre la plataforma antes de pulsar Tara para levantar la caja por encima del display, o utilizar una báscula con visor remoto por cable fijado a la pared.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Dymo S100 USB",
+      "badge": "Visor Desmontable + USB",
+      "bestFor": "Vendedores ecommerce que pesan cajas medianas y grandes hasta 100 kg junto al ordenador",
+      "capacityMax": "100 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "USB · Adaptador AC · 3× AAA",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "Pantalla LCD desmontable con cable retráctil",
+        "Función Hold integrada y tecla Tara",
+        "Asa incorporada para llevar la báscula al paquete",
+        "Lectura directa en PC mediante conexión USB"
+      ],
+      "pros": [
+        "El visor se separa de la base para leerlo cómodamente con cajas anchas",
+        "No requiere agacharse ni retirar el paquete para ver el peso"
+      ],
+      "cons": [
+        "División de 100 g algo gruesa para sobres muy ligeros",
+        "Cable del visor relativamente corto si trabajas de pie con la báscula en el suelo"
+      ],
+      "analysis": "La Dymo S100 resuelve de raíz el problema de las cajas que tapan la pantalla gracias a su visor desmontable conectado por cable. Además, si la enchufas por USB al ordenador de envíos, puedes leer el peso directamente en la pantalla del PC sin siquiera mirar el display de la báscula.",
+      "queryES": "Dymo S100 bascula paqueteria 100 kg",
+      "queryUS": "Dymo S100 digital USB shipping scale 220 lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "problema-mecanico-cajas-sobredimensionadas",
+      "heading": "Por qué apoyar mal una caja ancha falsea el peso además de tapar el visor",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una caja de cartón sobresale mucho de la plataforma de una báscula doméstica o postal, el inconveniente no es solo visual. Si la base de la caja toca la mesa, la pared o el suelo en alguno de sus bordes, parte de la fuerza se descarga fuera de las células de carga y la lectura será inferior al peso real, lo que acaba generando recargos por discrepancia en la agencia de transporte.",
+        "Incluso cuando la caja no roza nada, inclinarla hacia atrás para asomarse al display desplaza el centro de gravedad de forma brusca y bloquea la estabilización electrónica. Por eso conviene aplicar un método ordenado en lugar de levantar esquinas a pulso."
+      ],
+      "bullets": [
+        "Asegúrate de que ningún borde de la caja toque la pared ni objetos cercanos.",
+        "Comprueba que la báscula apoya sus cuatro patas sobre una superficie dura y nivelada."
+      ]
+    },
+    {
+      "id": "metodo-elevador-tarado-bascula-domestica",
+      "heading": "Método 1: El truco del elevador rígido con función Tara",
+      "level": 2,
+      "paragraphs": [
+        "Si ya tienes una báscula de plataforma plana con el visor integrado en el borde frontal (o incluso una báscula de baño digital precisa), puedes solucionarlo en segundos sin gastar un euro. Busca una caja pequeña y resistente, un bloque de madera maciza o un taburete bajo cuya base quepa íntegramente dentro del plato de pesaje sin tapar la pantalla.",
+        "Coloca ese elevador centrado sobre la báscula, enciéndela o pulsa Tara para dejar el marcador en 0.0 kg, y deposita encima la caja grande. Al quedar elevada 15 o 20 centímetros, el paquete no ocultará el visor ni rozará la mesa, manteniendo el centro de gravedad centrado sobre los sensores."
+      ],
+      "callout": {
+        "label": "Precaución de Seguridad",
+        "text": "Resta siempre el peso del elevador de la capacidad máxima de la báscula. Si tu equipo soporta 50 kg y usas un bloque de 3 kg, la carga útil real del paquete no debe superar los 47 kg."
+      }
+    },
+    {
+      "id": "metodo-funcion-hold-retencion-peso",
+      "heading": "Método 2: Aprovechar la función Hold (retención de lectura)",
+      "level": 2,
+      "paragraphs": [
+        "Muchas básculas postales y de almacén incorporan un botón etiquetado como HOLD. Su funcionamiento es sencillo: al colocar la caja grande, esperas dos segundos a que el pitido o el icono de estabilidad indique que el sensor fijó la medida, retiras el paquete y la cifra permanece congelada en la pantalla durante unos 10 a 30 segundos.",
+        "Conviene distinguir entre el Hold manual y el Auto-Hold. En el manual debes pulsar la tecla justo antes o durante el pesaje; en el automático, la báscula bloquea el valor en cuanto detecta estabilidad por encima de un umbral mínimo. Si tu báscula no tiene Hold y solo dispones de una báscula de baño sin memoria, un truco clásico es pesar la caja vacía contigo en brazos y restar tu peso, aunque el margen de error sube a 200-300 gramos."
+      ]
+    },
+    {
+      "id": "comparativa-soluciones-segun-volumen",
+      "heading": "Qué método elegir según tu volumen semanal de envíos",
+      "level": 2,
+      "paragraphs": [
+        "No tiene sentido invertir en una plataforma industrial con columna si solo envías dos cajas grandes al mes. La siguiente tabla resume qué solución resulta más práctica según tu ritmo de trabajo."
+      ],
+      "table": {
+        "caption": "Soluciones recomendadas según frecuencia de pesaje y tamaño de caja",
+        "headers": [
+          "Frecuencia de envíos",
+          "Tamaño habitual",
+          "Solución recomendada",
+          "Precisión esperada"
+        ],
+        "rows": [
+          [
+            "1–3 cajas al mes",
+            "Hasta 30 kg",
+            "Elevador rígido + Tara en báscula plana",
+            "± 50 – 100 g"
+          ],
+          [
+            "5–20 cajas por semana",
+            "Hasta 100 kg",
+            "Báscula con visor remoto por cable (ej. Dymo S100)",
+            "± 50 – 100 g"
+          ],
+          [
+            "Más de 20 cajas al día",
+            "Palés / 150–300 kg",
+            "Plataforma de suelo con visor en pared o columna",
+            "± 50 – 100 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "visor-remoto-y-bascula-al-paquete",
+      "heading": "Método 3: Visor remoto desmontable o llevar la báscula al paquete",
+      "level": 2,
+      "paragraphs": [
+        "Cuando envías pedidos a diario, usar elevadores improvisa inestabilidad y te hace perder tiempo. En ese escenario compensa dar el salto a una báscula con indicador separado mediante cable extensible o inalámbrico. Fijas el visor a la altura de los ojos en la pared o sobre la mesa de embalaje, dejando la plataforma libre en el suelo para deslizar cajas pesadas sin levantarlas del todo.",
+        "También es clave recordar que en paquetería el peso real convive con el peso volumétrico: aunque leas 8.4 kg exactos en tu visor remoto, si la caja mide 60 × 50 × 40 cm, la transportadora te tarificará por volumen. Tener la lectura libre de obstáculos te permite ajustar el tamaño de la caja antes de imprimir la etiqueta."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo usar una báscula de baño para pesar cajas grandes?",
+      "answer": "Sí, de forma puntual funciona usando un elevador centrado y tarando el peso de ese soporte al encenderla, o pesándote tú primero y luego con la caja en brazos. Ten en cuenta que las básculas de baño tienen un umbral mínimo de arranque de 3 a 5 kg y un error típico de ±100 a 200 g."
+    },
+    {
+      "question": "¿Qué pasa si una esquina de la caja sobresale del plato de la báscula?",
+      "answer": "Mientras la caja no toque ninguna superficie externa (mesa, pared o suelo) y el centro de gravedad quede razonablemente centrado sobre la plataforma, la célula de carga registrará el peso total correctamente sin pérdida de exactitud."
+    },
+    {
+      "question": "¿Cómo activo el botón Hold si la caja tapa también los botones?",
+      "answer": "En la mayoría de básculas postales debes pulsar HOLD antes de colocar el paquete (o activar el modo Auto-Hold en configuración). Si los botones quedan ocultos, la única alternativa cómoda es un modelo con visor remoto conectado por cable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

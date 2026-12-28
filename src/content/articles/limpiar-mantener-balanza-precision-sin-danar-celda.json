@@ -1,0 +1,199 @@
+{
+  "id": 226,
+  "slug": "limpiar-mantener-balanza-precision-sin-danar-celda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Limpiar y Mantener una Balanza de Precisión (0.01 / 0.001 g)",
+  "metaDescription": "Protocolo seguro de limpieza del plato, cabina cortavientos y teclado sin presionar la celda de carga ni filtrar disolventes al circuito.",
+  "primaryKeyword": "como limpiar una balanza de precision sin danarla",
+  "secondaryKeywords": [
+    "como limpiar una balanza de precision sin danarla",
+    "como limpiar una balanza de precision sin danarla guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Mantenimiento de Precisión",
+    "maxCapacity": "20 g – 2,200 g",
+    "division": "0.001 g – 0.01 g",
+    "calibrationOrLegal": "Cuidado de célula de carga y paravientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1034,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar una balanza de precisión de 0.01 g o 0.001 g sin dañar su célula de carga, apágala y desenchúfala primero, retira siempre el plato de acero inoxidable desmontable para limpiarlo aparte, nunca presiones hacia abajo ni uses aire comprimido directo sobre el eje del sensor, y utiliza un pincel antiestático o paño de microfibra apenas humedecido en agua destilada o alcohol isopropílico suave (evitando acetona en plásticos y paneles acrílicos).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Ohaus Scout STX Balanza de Precisión Portátil",
+      "badge": "Fácil Mantenimiento + Tope 10×",
+      "bestFor": "Usuarios que limpian con frecuencia y temen sobrecargar la célula",
+      "capacityMax": "220 g – 2,200 g",
+      "precisionDivision": "0.001 g – 0.01 g",
+      "platformSize": "12 cm / 17 × 14 cm",
+      "powerOrConnectivity": "AC + 4× AA",
+      "priceRange": "360–540 €/$",
+      "keySpecs": [
+        "Plato de acero inoxidable fácilmente extraíble",
+        "Anillo protector frente a derrames alrededor del eje",
+        "Protección contra sobrecarga hasta 10× al limpiar o manipular"
+      ],
+      "pros": [
+        "Soporta presiones accidentales al limpiar sin deformar el sensor",
+        "Bloqueo de transporte inferior para traslados seguros"
+      ],
+      "cons": [
+        "Inversión profesional elevada"
+      ],
+      "analysis": "Muchas balanzas de 0.01 g mueren precisamente durante la limpieza cuando alguien frota con fuerza el plato puesto. El diseño de plato extraíble y tope mecánico 10× de la Ohaus Scout STX protege la célula de carga frente a descuidos habituales.",
+      "queryES": "Ohaus Scout STX",
+      "queryUS": "Ohaus Scout STX"
+    },
+    {
+      "name": "Smart Weigh GEM20 Balanza Miligramera",
+      "badge": "Mantenimiento Sencillo con Platillo",
+      "bestFor": "Pesaje de polvos finos usando cazoleta protectora",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g",
+      "platformSize": "5.5 cm diámetro",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Incluye platillo metálico extraíble para no ensuciar el plato fijo",
+        "Cúpula paravientos que protege del polvo ambiental",
+        "Incluye pinzas y pesas patrón"
+      ],
+      "pros": [
+        "Lavar el platillo auxiliar evita tocar directamente el sensor miligramero",
+        "Muy fácil de mantener libre de residuos con un pincel suave"
+      ],
+      "cons": [
+        "No soporta presión directa sobre el plato pequeño"
+      ],
+      "analysis": "En balanzas miligrameras económicas como la Smart Weigh GEM20, la regla de oro de mantenimiento es no verter jamás polvos directamente sobre el plato de pesaje: usa siempre su cazoleta o papel de pesaje tarado.",
+      "queryES": "Smart Weigh GEM20",
+      "queryUS": "Smart Weigh GEM20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-oro-proteger-celda-carga",
+      "heading": "Por qué frotar el plato puesto puede destruir una célula de carga",
+      "level": 2,
+      "paragraphs": [
+        "En una balanza de 0.01 g o 0.001 g, el corazón del equipo es una viga metálica mecanizada con paredes finísimas o un sistema de compensación electromagnética diseñado para detectar fuerzas de apenas un miligramo (equivalente al peso de una pestaña o un grano de sal).",
+        "Si presionas con un trapo hacia abajo o aplicas fuerza lateral mientras frotas una mancha pegada sobre el plato montado, puedes superar el límite elástico del aluminio o fracturar las galgas extensiométricas. El resultado será una balanza que ya no vuelve a cero o muestra deriva constante."
+      ],
+      "bullets": [
+        "Retira siempre el plato de acero inoxidable levantándolo verticalmente antes de limpiarlo.",
+        "Nunca soples ni dispares aire comprimido en aerosol hacia el orificio del eje: el propelente frío y la presión introducen polvo debajo de la membrana sellante.",
+        "No uses acetona, disolventes ni limpiadores con amoníaco sobre cabinas paravientos de metacrilato o pantallas LCD."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-plato-cabina-carcasa",
+      "heading": "Protocolo seguro por zonas: plato, pozo del eje y cabina paravientos",
+      "level": 2,
+      "paragraphs": [
+        "Divide la limpieza en tres zonas independientes para evitar que cualquier líquido o polvo entre en la electrónica."
+      ],
+      "table": {
+        "caption": "Guía de limpieza segura por componente en balanzas de precisión",
+        "headers": [
+          "Componente",
+          "Herramienta / Producto seguro",
+          "Procedimiento correcto",
+          "Qué evitar siempre"
+        ],
+        "rows": [
+          [
+            "Plato de acero (desmontado)",
+            "Agua tibia + jabón neutro o alcohol 70 %",
+            "Lavar fuera de la balanza y secar 100 % antes de recolocar",
+            "Frotar fuerte con el plato puesto en el eje"
+          ],
+          [
+            "Zona bajo el plato (eje)",
+            "Pincel de pelo suave antiestático",
+            "Barrer suavemente hacia afuera inclinando con cuidado",
+            "Aire comprimido a presión o aspirador tocando el eje"
+          ],
+          [
+            "Cabina paravientos (vidrio/acrílico)",
+            "Microfibra + limpiacristales sin alcohol/amoníaco",
+            "Pulverizar en el paño, nunca sobre la balanza",
+            "Acetona o papel áspero que genere estática"
+          ],
+          [
+            "Teclado y carcasa",
+            "Paño apenas húmedo con agua destilada",
+            "Limpiar sin presionar en exceso los botones",
+            "Empapar juntas o rendijas del display"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si pesas polvos secos y notas que las cifras bailan en la cabina tras limpiar el paravientos de plástico, probablemente generaste carga electrostática al frotar con un trapo seco; pasa un paño ligeramente humedecido o un ionizador antiestático."
+      }
+    },
+    {
+      "id": "mantenimiento-periodico-nivel-y-calibracion",
+      "heading": "Mantenimiento periódico: nivelación, calentamiento y pesas patrón",
+      "level": 2,
+      "paragraphs": [
+        "Además de la limpieza física, una balanza de laboratorio o joyería requiere comprobar tres puntos cada mes: que la burbuja de nivel esté centrada en su círculo (ajustando las patas roscadas), que la superficie esté libre de vibraciones de neveras o motores, y que la calibración siga dentro de tolerancia usando una pesa patrón limpia manipulada con pinzas.",
+        "Nunca toques las pesas de calibración de acero inoxidable con los dedos desnudos: los aceites de la piel añaden décimas de miligramo y pueden oxidar pesas económicas."
+      ]
+    },
+    {
+      "id": "proteccion-sobrecargas-y-almacenamiento-seguro",
+      "heading": "Protección contra sobrecargas accidentales y almacenamiento entre usos",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la limpieza superficial, la causa más frecuente de pérdida de linealidad en balanzas de bolsillo y laboratorio es el almacenamiento descuidado. Apilar cuadernos, herramientas o frascos encima de una balanza guardada en un cajón somete a la célula de carga a una compresión continua que deforma permanentemente la viga de aluminio.",
+        "Conserva siempre la tapa rígida puesta o guarda la balanza dentro de su estuche acolchado en posición horizontal. Si la vas a trasladar en mochila o maleta, asegúrate de que nada presione el plato central y vuelve a verificar el cero con una pesa patrón al llegar al destino."
+      ],
+      "bullets": [
+        "No dejes pesas de calibración ni recipientes pesados descansando sobre el plato tras apagarla.",
+        "Sustituye las pilas en cuanto aparezca el aviso de voltaje bajo para evitar fugas alcalinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué diseño facilita la limpieza en balanzas de precisión",
+    "paragraphs": [
+      "Elige siempre modelos cuyo plato metálico pueda levantarse sin tornillos y que incluyan un anillo o faldón antiderrames alrededor del vástago central.",
+      "Si manipulas resinas, pigmentos o reactivos químicos, utiliza siempre papeles de pesaje (weighing papers) o barquillos desechables tarados para reducir al mínimo la necesidad de limpiar la balanza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un aspirador de mano para quitar polvo caído debajo del plato?",
+      "answer": "Con mucha precaución y a distancia, usando boquilla con cepillo suave sin tocar jamás el eje ni aplicar succión fuerte directa sobre la abertura de la célula de carga."
+    },
+    {
+      "question": "¿Hay que recalibrar la balanza después de limpiarla?",
+      "answer": "Siempre es recomendable hacer una verificación rápida con una pesa patrón tras desmontar y volver a colocar el plato, especialmente en resoluciones de 0.001 g."
+    },
+    {
+      "question": "¿Por qué no debo usar papel de cocina normal para limpiar la cabina paravientos?",
+      "answer": "La celulosa seca raya con el tiempo los paravientos de acrílico y genera electricidad estática, que en balanzas de 0.001 g atrae o repele el plato provocando lecturas inestables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

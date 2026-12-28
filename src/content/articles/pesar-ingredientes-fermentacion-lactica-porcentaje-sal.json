@@ -1,0 +1,244 @@
+{
+  "id": 252,
+  "slug": "pesar-ingredientes-fermentacion-lactica-porcentaje-sal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Fermentación Láctica en Balanza: Cómo Calcular el 2% de Sal",
+  "metaDescription": "Método profesional por peso total (verdura + agua) para chucrut, kimchi y encurtidos seguros y crujientes sin medir sal a ojo.",
+  "primaryKeyword": "como calcular y pesar 2 por ciento de sal para fermentados",
+  "secondaryKeywords": [
+    "como calcular y pesar 2 por ciento de sal para fermentados",
+    "como calcular y pesar 2 por ciento de sal para fermentados guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Fermentación Segura · Porcentaje del Panadero / Salmuera",
+    "maxCapacity": "5 kg – 8 kg (tarros de vidrio grandes)",
+    "division": "1 g (o 0,1 g para frascos pequeños)",
+    "calibrationOrLegal": "Cálculo sobre peso neto total (verdura + agua)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1238,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una fermentación láctica segura, debes pesar en balanza tanto la verdura como el agua que la cubre y calcular el 2 % al 2,5 % de sal sobre esa suma total (no solo sobre el agua ni midiendo en cucharadas). Por ejemplo, si un frasco contiene 600 g de pepinillos y 400 g de agua (1.000 g en total), necesitas exactamente 20 gramos de sal sin yodo.",
+  "comparisonTable": {
+    "caption": "Porcentajes de sal recomendados en fermentación láctica según alimento",
+    "headers": [
+      "Tipo de fermentado",
+      "Porcentaje de sal",
+      "Base del cálculo",
+      "Gramos de sal por cada 1.000 g"
+    ],
+    "rows": [
+      [
+        "Chucrut (col en su propio jugo)",
+        "2,0 % – 2,2 %",
+        "Solo peso neto de la col cortada",
+        "20 g – 22 g"
+      ],
+      [
+        "Encurtidos en salmuera (pepinillos/zanahoria)",
+        "2,0 % – 2,5 %",
+        "Peso de la verdura + peso del agua",
+        "20 g – 25 g"
+      ],
+      [
+        "Salsas picantes (chiles / jalapeños)",
+        "2,5 % – 3,0 %",
+        "Peso de chiles + aromáticos + agua",
+        "25 g – 30 g"
+      ],
+      [
+        "Aceitunas o clima muy caluroso (>28 °C)",
+        "3,0 % – 3,5 %",
+        "Peso total (fruto + agua)",
+        "30 g – 35 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Favorita Panaderos y Fermentadores",
+      "bestFor": "Frascos grandes de vidrio de 2–5 litros y cálculo directo de porcentajes",
+      "capacityMax": "8 kg (8.000 g)",
+      "precisionDivision": "1 g",
+      "platformSize": "17,5 × 17,5 cm",
+      "powerOrConnectivity": "Adaptador AC + Pilas AA",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Modo Porcentaje del Panadero integrado en la pantalla",
+        "Capacidad de 8 kg para botes de vidrio pesados llenos de agua",
+        "Protector plástico extraíble frente a salpicaduras de salmuera"
+      ],
+      "pros": [
+        "Soporta tarros pesados de fermentación sin error de sobrecarga",
+        "Permite desactivar el autoapagado mientras troceas verdura"
+      ],
+      "cons": [
+        "División de 1 g (para tarros mini de 200 g conviene complementar con 0,1 g)"
+      ],
+      "analysis": "La MyWeigh KD-8000 es un clásico entre quienes hacen masa madre y fermentados caseros gracias a su aguante de 8 kg, su funda protectora contra salpicaduras de salmuera y su modo de cálculo porcentual directo.",
+      "queryES": "MyWeigh KD-8000 bascula cocina 8 kg",
+      "queryUS": "MyWeigh KD-8000 bakers math scale"
+    },
+    {
+      "name": "Etekcity EK6015",
+      "badge": "Opción Económica Inox",
+      "bestFor": "Fermentados en tarros de 500 ml a 1 litro",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Plato de acero inoxidable resistente a la sal",
+        "Función tara rápida",
+        "Lectura en gramos y mililitros"
+      ],
+      "pros": [
+        "Muy fácil de limpiar tras pesar sal fina o gruesa"
+      ],
+      "cons": [
+        "Autoapagado rápido si tardas mucho en llenar el tarro"
+      ],
+      "analysis": "Si fermentas en tarros estándar de 1 litro, la Etekcity EK6015 ofrece la precisión de 1 gramo necesaria para equilibrar salmueras sin gastar mucho.",
+      "queryES": "Etekcity EK6015 bascula cocina",
+      "queryUS": "Etekcity EK6015 food scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-medir-sal-en-cucharadas",
+      "heading": "Por qué medir la sal por volumen (cucharadas) arruina tus fermentados",
+      "level": 2,
+      "paragraphs": [
+        "Las recetas antiguas suelen decir 'una cucharada de sal por cada taza de agua'. El problema metrológico es enorme: una cucharada de sal fina de mesa pesa alrededor de 18 gramos, mientras que una cucharada de sal marina gruesa o en escamas puede pesar apenas 10 o 12 gramos por los huecos de aire entre cristales.",
+        "Si te quedas por debajo del 1,5 % real de sal, las bacterias lácticas (Lactobacillus) no inhiben a tiempo a levaduras indeseadas o mohos, y las verduras se ablandan o desarrollan malos olores. Si te pasas del 4–5 %, el fermento queda excesivamente salado y tarda semanas en arrancar. Pesar en balanza elimina la incertidumbre."
+      ],
+      "bullets": [
+        "Usa siempre sal pura sin yodo ni antiaglomerantes (sal marina, sal kosher pura o sal de roca).",
+        "El agua debe estar libre de cloro (filtrada o reposada 24 h)."
+      ]
+    },
+    {
+      "id": "metodo-peso-total-verdura-mas-agua",
+      "heading": "El método profesional del peso total (verdura + agua) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Muchos principiantes preparan una salmuera al 2 % solo con agua (20 g de sal en 1 litro de agua) y la vierten sobre un tarro lleno de zanahorias. Error: en cuanto las zanahorias sueltan su propia agua por ósmosis, la concentración real de sal en el frasco cae al 0,8 % o 1 %, dejando el fermento desprotegido.",
+        "El método seguro que utilizan chefs y microbiólogos alimentarios es muy fácil con una balanza: 1) Coloca el tarro vacío sobre la balanza y pulsa TARE (0 g). 2) Introduce toda la verdura cortada. 3) Cubre la verdura con agua hasta 2 cm del borde. 4) Lee el peso total neto en pantalla (verdura + agua), por ejemplo 850 g. 5) Multiplica 850 × 0,02 = 17 gramos de sal. 6) Disuelve esos 17 gramos en un poco del agua y devuelve al tarro."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si vas a fermentar en un tarro muy pequeño (250–350 g totales), necesitarás unos 5–7 gramos de sal. En cargas tan bajas, una balanza de 0,1 g resulta más exacta que una de 1 g."
+      }
+    },
+    {
+      "id": "chucrut-fermentacion-en-seco",
+      "heading": "Fermentación en seco (chucrut y kimchi): cálculo directo sobre la col",
+      "level": 2,
+      "paragraphs": [
+        "En elaboraciones como el chucrut clásico no añades agua externa, porque la propia col blanca o lombarda contiene más de un 90 % de agua. En ese caso, pesa el bol vacío, pulsa TARE, añade la col cortada en tiras (por ejemplo, 1.200 g) y calcula el 2 % directo: 1.200 × 0,02 = 24 gramos de sal.",
+        "Masajea la col con esos 24 gramos durante 5 a 10 minutos hasta que suelte su propia salmuera natural y al prensarla en el tarro quede completamente sumergida bajo el líquido."
+      ]
+    },
+    {
+      "id": "tabla-rapida-calculo-2-porciento",
+      "heading": "Tabla rápida de sal al 2 % y 2,5 % sin calculadora",
+      "level": 2,
+      "paragraphs": [
+        "Para agilizar el trabajo en cocina cuando tienes varios frascos en marcha, esta tabla te permite saber al instante cuántos gramos de sal añadir según lo que marque tu balanza:"
+      ],
+      "table": {
+        "caption": "Gramos de sal según peso total (verdura + agua) en balanza",
+        "headers": [
+          "Peso total en balanza (g)",
+          "Sal al 2,0 % (g)",
+          "Sal al 2,5 % (g)",
+          "Sal al 3,0 % (g)"
+        ],
+        "rows": [
+          [
+            "500 g",
+            "10 g",
+            "12,5 g",
+            "15 g"
+          ],
+          [
+            "750 g",
+            "15 g",
+            "18,8 g",
+            "22,5 g"
+          ],
+          [
+            "1.000 g (1 kg)",
+            "20 g",
+            "25 g",
+            "30 g"
+          ],
+          [
+            "1.500 g (1,5 kg)",
+            "30 g",
+            "37,5 g",
+            "45 g"
+          ],
+          [
+            "2.000 g (2 kg)",
+            "40 g",
+            "50 g",
+            "60 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-corrosion-sal-en-balanza",
+      "heading": "Cómo proteger tu balanza de la corrosión por salmuera",
+      "level": 2,
+      "paragraphs": [
+        "La sal y el agua ácida de los fermentados atacan rápidamente las juntas de plástico y las células de carga de aluminio si se derraman dentro de la carcasa. Pesa la sal aparte en un vasito de chupito o papel de horno tarado, y pasa un paño húmedo y seco por el plato de acero inoxidable nada más terminar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir si fermentas con frecuencia en casa",
+    "paragraphs": [
+      "Busca una balanza con plato de acero inoxidable o funda protectora lavable y al menos 5 kg de capacidad para que el peso propio de un tarro grande de vidrio (que ya pesa 600–800 g vacío) no sature la escala. La MyWeigh KD-8000 (8 kg) con protector plástico es la favorita de los aficionados avanzados.",
+      "Si sueles hacer frascos pequeños de 300 ml o salsas picantes en micro-lotes, complementa tu equipo con una balanza de 0,1 g para clavar gramos decimales de sal y especias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El 2 % de sal se calcula solo sobre el peso del agua o sobre verdura + agua?",
+      "answer": "Debe calcularse siempre sobre la suma total del peso de la verdura más el peso del agua que la cubre. Si solo calculas el 2 % sobre el agua, al mezclarse con el líquido interior de la verdura la concentración caerá por debajo del 1 % y puede estropearse."
+    },
+    {
+      "question": "¿Qué pasa si pongo un 2,5 % o 3 % de sal en lugar del 2 %?",
+      "answer": "En verano o con temperaturas superiores a 26 °C, subir al 2,5 % o 3 % ralentiza ligeramente la fermentación pero aporta mayor seguridad microbiológica y mantiene los pepinillos más crujientes."
+    },
+    {
+      "question": "¿Sirve una balanza de cocina normal de 1 gramo de precisión para fermentar?",
+      "answer": "Sí, para frascos de 500 g en adelante una división de 1 gramo es perfectamente válida (un margen de ±0,5 g en 20 g de sal apenas cambia el porcentaje del 2,0 % al 2,05 %)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

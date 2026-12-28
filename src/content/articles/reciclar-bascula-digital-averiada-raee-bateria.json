@@ -1,0 +1,173 @@
+{
+  "id": 230,
+  "slug": "reciclar-bascula-digital-averiada-raee-bateria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Reciclar una Báscula Digital Averiada (Punto Limpio RAEE)",
+  "metaDescription": "Por qué nunca debe ir al contenedor de resto, cómo extraer con seguridad pilas de botón o baterías de plomo internas y reutilización del cristal.",
+  "primaryKeyword": "donde tirar y reciclar una bascula digital rota raee",
+  "secondaryKeywords": [
+    "donde tirar y reciclar una bascula digital rota raee",
+    "donde tirar y reciclar una bascula digital rota raee guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Reciclaje RAEE y Seguridad Ambiental",
+    "maxCapacity": "Todas las gamas (doméstica e industrial)",
+    "division": "Gestión de residuos electrónicos",
+    "calibrationOrLegal": "Directiva RAEE / Puntos Limpios"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula digital averiada NUNCA debe tirarse al contenedor gris de resto ni al amarillo de envases: está clasificada como Residuo de Aparatos Eléctricos y Electrónicos (RAEE) porque contiene placas de circuito impreso, pantallas LCD y células de carga con metales y soldaduras. Antes de entregarla en un Punto Limpio municipal o en una tienda de electrodomésticos (que está obligada a recogerla gratis al comprar una nueva), extrae las pilas alcalinas, pilas de botón CR2032 o baterías internas de plomo-ácido/litio para depositarlas en su contenedor específico.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Báscula Mecánica Seca 750 Viva (Sin Electrónica ni Baterías)",
+      "badge": "Alternativa Duradera Sin RAEE Electrónico",
+      "bestFor": "Quienes quieren evitar baterías, pantallas LCD y obsolescencia electrónica",
+      "capacityMax": "150 kg",
+      "precisionDivision": "1,000 g",
+      "platformSize": "31.7 × 47.7 cm",
+      "powerOrConnectivity": "100 % Mecánica · Sin pilas",
+      "priceRange": "95–125 €/$",
+      "keySpecs": [
+        "Cuerpo íntegro de acero reciclable sin placas electrónicas",
+        "No requiere pilas alcalinas ni baterías de litio",
+        "Vida útil de décadas con mantenimiento mínimo"
+      ],
+      "pros": [
+        "Cero residuos de pilas o baterías durante toda su vida útil",
+        "Construcción reparable y metálica"
+      ],
+      "cons": [
+        "División gruesa de 1 kg frente a 50–100 g de las digitales"
+      ],
+      "analysis": "Si estás cansado de desechar básculas digitales económicas cada dos años por sulfatación de pilas o fallos de pantalla, una báscula mecánica robusta como la Seca 750 Viva elimina los componentes electrónicos frágiles y dura décadas.",
+      "queryES": "Seca 750 Viva bascula mecanica",
+      "queryUS": "Seca 750 Viva mechanical scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-bascula-es-raee",
+      "heading": "Por qué una báscula digital es residuo RAEE y no plástico ni vidrio común",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera una báscula de baño parezca simplemente una lámina de vidrio templado o plástico ABS, en su interior alberga una placa electrónica con microcontrolador, pantalla de cristal líquido (LCD), cableado y cuatro galgas extensiométricas adheridas con resinas epoxi y soldaduras metálicas.",
+        "Arrojarla al contenedor de envases (amarillo) o al iglú de vidrio (verde) contamina las plantas de reciclaje: el vidrio templado de seguridad de una báscula tiene un punto de fusión y tratamiento distinto al vidrio de botellas y frascos, por lo que estropea lotes enteros de reciclado si se mezcla."
+      ],
+      "bullets": [
+        "Nunca tires una báscula de vidrio templado al contenedor verde de botellas.",
+        "Las básculas comerciales e industriales antiguas suelen llevar baterías selladas de plomo-ácido de 6V o 4V altamente contaminantes."
+      ]
+    },
+    {
+      "id": "extraccion-pilas-y-baterias-internas",
+      "heading": "Cómo extraer pilas de botón, litio o baterías de plomo antes de reciclar",
+      "level": 2,
+      "paragraphs": [
+        "La separación de la fuente de alimentación evita incendios en plantas de tratamiento y fugas de metales pesados. El procedimiento varía según el tipo de báscula."
+      ],
+      "table": {
+        "caption": "Dónde depositar cada componente de una báscula averiada",
+        "headers": [
+          "Tipo de báscula / componente",
+          "Batería habitual",
+          "Dónde entregar la batería",
+          "Dónde entregar el cuerpo"
+        ],
+        "rows": [
+          [
+            "Báscula cocina / equipaje",
+            "Pilas AAA / AA o botón CR2032",
+            "Contenedor de pilas (supermercado/punto limpio)",
+            "Contenedor RAEE pequeño electrodoméstico"
+          ],
+          [
+            "Báscula barista / recargable USB",
+            "Batería interna Li-Po / Li-Ion",
+            "No perforar; entregar entera en RAEE o extraer conector",
+            "Punto Limpio (sección RAEE con batería)"
+          ],
+          [
+            "Báscula comercial / industrial",
+            "Batería plomo-ácido 4V/6V",
+            "Punto Limpio (residuo peligroso / baterías plomo)",
+            "Punto Limpio RAEE o gestor autorizado"
+          ],
+          [
+            "Báscula mecánica analógica",
+            "Ninguna",
+            "No aplica",
+            "Punto Limpio (chatarra metálica / voluminosos)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu báscula tiene batería interna de litio recargable por USB (como Timemore, Felicita o Acaia) y no sabes abrirla, NO intentes apalancar la batería con un destornillador metálico: perforar una celda de litio provoca ignición instantánea. Llévala entera al Punto Limpio indicando que contiene batería integrada."
+      }
+    },
+    {
+      "id": "donde-entregar-espana-y-latam",
+      "heading": "Dónde entregarla gratis en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España y la Unión Europea, la normativa RAEE garantiza dos vías gratuitas: los Puntos Limpios municipales (fijos o móviles de barrio) y los comercios de electrónica o grandes superficies. Si compras una báscula nueva en una tienda física u online, el vendedor está obligado a recoger la antigua de forma gratuita (regla 1×1); además, las tiendas grandes de más de 400 m² de zona de venta deben aceptar pequeños aparatos menores de 25 cm aunque no compres nada.",
+        "En Latinoamérica (México, Colombia, Argentina, Chile), busca los centros de acopio de residuos electrónicos municipales, campañas «Reciclatrón» o puntos verdes de cadenas de supermercados y tiendas tecnológicas."
+      ]
+    },
+    {
+      "id": "reutilizacion-piezas-o-borrado-datos-smart",
+      "heading": "Antes de tirarla: borrado de datos en básculas Wi-Fi y aprovechamiento de piezas",
+      "level": 2,
+      "paragraphs": [
+        "Si la báscula que vas a desechar es un modelo inteligente con Wi-Fi y aplicación móvil (como Withings, Huawei, Garmin o Renpho), recuerda desvincular el dispositivo desde la aplicación y restaurarlo a valores de fábrica si vas a donarlo o venderlo para piezas, evitando que queden credenciales de red Wi-Fi almacenadas en la memoria flash.",
+        "En básculas de cristal templado cuya electrónica ha muerto pero el vidrio sigue intacto, muchos aficionados reutilizan la lámina superior como tabla higiénica de corte para repostería o base de trabajo para manualidades tras retirar la carcasa plástica inferior."
+      ],
+      "callout": {
+        "label": "Seguridad con Litio",
+        "text": "Si una báscula recargable por USB-C presenta la carcasa abombada por hinchazón de la batería interna de litio, no la perfores ni la aplastes: llévala directamente al Punto Limpio indicando que contiene batería dañada."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo alargar la vida de tu próxima báscula para generar menos RAEE",
+    "paragraphs": [
+      "Más del 60 % de las básculas digitales que acaban en el Punto Limpio fallan por sulfatación de pilas olvidadas o por derrames de agua al limpiarlas. Retira las pilas si vas a guardar el equipo varios meses y usa pilas recargables NiMH de baja autodescarga.",
+      "Antes de desechar una báscula que «no enciende», limpia los contactos metálicos del portapilas con un bastoncillo y vinagre blanco o alcohol isopropílico: muchas veces vuelve a funcionar al instante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo tirar el plato de vidrio roto de una báscula de baño al contenedor verde de vidrio?",
+      "answer": "No. El vidrio templado de seguridad contiene tratamientos térmicos y láminas o pinturas que no son compatibles con el horno de reciclado de envases de vidrio. Debe ir al Punto Limpio."
+    },
+    {
+      "question": "¿Qué hago si las pilas antiguas se sulfataron y soltaron polvo blanco dentro?",
+      "answer": "Usa guantes de nitrilo o látex, retira las pilas con cuidado, deposítalas en un punto de recogida de pilas y limpia los bornes si vas a intentar repararla; si está inservible, entrégala en el Punto Limpio."
+    },
+    {
+      "question": "¿Una empresa puede tirar básculas industriales al contenedor normal?",
+      "answer": "No. Las empresas deben entregar las básculas industriales y comerciales averiadas a través de un gestor autorizado de residuos RAEE o en el punto limpio industrial correspondiente, obteniendo justificante si forman parte de inventario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

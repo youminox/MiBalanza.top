@@ -1,0 +1,179 @@
+{
+  "id": 178,
+  "slug": "histeresis-linealidad-error-excentricidad-esquinas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Prueba de Esquinas (Excentricidad), Linealidad e Histéresis",
+  "metaDescription": "Cómo hacer en 3 minutos el test profesional de las 5 posiciones sobre el platillo para comprobar si tu balanza pesa igual en el centro y en los bordes.",
+  "primaryKeyword": "que es error de excentricidad linealidad e histeresis en balanzas",
+  "secondaryKeywords": [
+    "que es error de excentricidad linealidad e histeresis en balanzas",
+    "que es error de excentricidad linealidad e histeresis en balanzas guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "Kern EMB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología y Ensayos OIML",
+    "maxCapacity": "20 g – 5 kg",
+    "division": "0,001 g – 0,1 g",
+    "calibrationOrLegal": "Test de 5 puntos (Excentricidad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1293,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El error de excentricidad mide si la balanza marca distinto al mover una pesa del centro a las cuatro esquinas del platillo; la linealidad mide si el error se mantiene constante en cargas bajas, medias y altas; y la histéresis mide si la lectura varía al llegar a un peso subiendo (cargando) frente a bajando (descargando). Puedes comprobar los tres parámetros en 3 minutos usando una pesa patrón OIML y la prueba estándar de las 5 posiciones.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Kit de Pesas Patrón de Calibración OIML M1 / F1",
+      "badge": "Herramienta de Diagnóstico",
+      "bestFor": "Comprobar excentricidad, linealidad e histéresis en balanzas de precisión, joyería y cocina",
+      "capacityMax": "1 g a 500 g (según juego)",
+      "precisionDivision": "Tolerancia certificada clase F1/M1",
+      "platformSize": "Estuche acolchado con pinzas incluidas",
+      "powerOrConnectivity": "Acero inoxidable no magnético",
+      "priceRange": "15–30 €/$",
+      "keySpecs": [
+        "Masas escalonadas (10 g, 20 g, 50 g, 100 g, 200 g) para probar linealidad",
+        "Acero inoxidable resistente a la corrosión para mantener la masa estable",
+        "Incluye pinzas para no transferir grasa ni humedad de los dedos",
+        "Compatible con cualquier balanza de precisión o laboratorio"
+      ],
+      "pros": [
+        "Permite verificar el estado real de cualquier balanza en menos de 3 minutos",
+        "Sirve tanto para diagnóstico de esquinas como para recalibración de span"
+      ],
+      "cons": [
+        "Requiere manipularlas con pinzas o guantes limpios para no alterar miligramos"
+      ],
+      "analysis": "Sin una masa de referencia estable es imposible distinguir si tu balanza tiene un problema de excentricidad, de linealidad o simplemente está descalibrada. Un estuche básico de pesas patrón OIML en acero inoxidable te permite ejecutar la prueba de las 5 esquinas y comprobar la curva de respuesta desde el 10 % hasta el 100 % de la capacidad de tu equipo.",
+      "queryES": "kit pesas patron calibracion balanza precision",
+      "queryUS": "calibration weight set digital scale OIML"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-de-esquinas-o-excentricidad-5-posiciones",
+      "heading": "Qué es el error de excentricidad y cómo hacer la prueba de las 5 esquinas",
+      "level": 2,
+      "paragraphs": [
+        "El error de excentricidad (o carga descentrada) aparece cuando una balanza marca un valor distinto al colocar exactamente el mismo objeto en el centro del platillo frente a colocarlo en uno de sus cuatro cuadrantes o esquinas. Esto ocurre cuando la célula de carga de viga simple no compensa bien los momentos de torsión o cuando una de las patas de apoyo está coja.",
+        "Para hacer el test profesional según la norma OIML R76 en 3 minutos, utiliza una pesa patrón equivalente aproximadamente a un tercio (1/3) de la capacidad máxima de tu balanza (por ejemplo, una pesa de 100 g para una balanza de 300 g):"
+      ],
+      "bullets": [
+        "1. Nivelación: comprueba que la burbuja esté centrada y pon la balanza a cero (0.00 g).",
+        "2. Posición 1 (Centro): coloca la pesa en el centro exacto y anota la lectura (ej. 100,00 g).",
+        "3. Posiciones 2, 3, 4 y 5 (Cuadrantes): desplaza la pesa sucesivamente al centro de cada cuadrante (frontal izquierdo, frontal derecho, trasero derecho y trasero izquierdo) sin rozar el borde plástico.",
+        "4. Compara: la diferencia entre cualquiera de las 4 esquinas y el centro no debería superar 1 o 2 divisiones (e) en una balanza de buena calidad."
+      ]
+    },
+    {
+      "id": "linealidad-por-que-acierta-en-100g-y-falla-en-500g",
+      "heading": "Qué es la linealidad: por qué una balanza puede acertar en 100 g y fallar en 500 g",
+      "level": 2,
+      "paragraphs": [
+        "La calibración de un solo punto ajusta la pendiente recta entre el cero y la pesa patrón (por ejemplo, 100 g). Sin embargo, las células de carga mecánicas y sus galgas extensométricas no son perfectamente lineales en todo su recorrido: pueden curvarse ligeramente a mitad de rango o cerca del máximo.",
+        "La linealidad mide la máxima desviación entre la lectura real y la recta teórica ideal a lo largo de toda la capacidad. Para comprobarla, pesa cargas crecientes en escalones (por ejemplo 20 %, 50 %, 80 % y 100 % de la capacidad máxima). Si marca 0,00 g de error en 100 g, pero falla en +0,4 g al poner 500 g, tu balanza sufre falta de linealidad (algo habitual en modelos muy baratos y corregible solo en balanzas con calibración multipunto)."
+      ]
+    },
+    {
+      "id": "histeresis-memoria-elastica-del-sensor",
+      "heading": "Qué es la histéresis: el efecto 'memoria' al cargar y descargar",
+      "level": 2,
+      "paragraphs": [
+        "La histéresis es la diferencia de lectura para un mismo peso según hayas llegado a él aumentando la carga desde cero o reduciendo la carga desde el máximo. Se debe a la fricción interna microscópica y al comportamiento elástico de la aleación de aluminio o acero de la célula de carga.",
+        "Para probarla rápidamente: coloca una pesa de 100 g (anota la lectura, por ejemplo 100,00 g), añade encima otra de 200 g para llevarla cerca del máximo, retira la de 200 g dejando solo la de 100 g de nuevo y observa si vuelve exactamente a 100,00 g o se queda ligeramente clavada en 100,03 g."
+      ],
+      "table": {
+        "caption": "Resumen de los 3 ensayos metrológicos clave que puedes hacer en casa",
+        "headers": [
+          "Parámetro",
+          "Qué evalúa",
+          "Cómo se prueba en 1 minuto",
+          "Causa habitual del fallo"
+        ],
+        "rows": [
+          [
+            "Excentricidad",
+            "Igualdad de peso en centro y bordes",
+            "1 pesa (1/3 máx.) en centro + 4 cuadrantes",
+            "Golpe lateral en el platillo o suelo desnivelado"
+          ],
+          [
+            "Linealidad",
+            "Precisión en todo el rango (bajo/medio/alto)",
+            "Masas crecientes (25 %, 50 %, 75 %, 100 %)",
+            "Célula de carga fatigada o sobrecarga previa"
+          ],
+          [
+            "Histéresis",
+            "Retorno elástico al subir vs bajar carga",
+            "Pesar A → añadir B → quitar B y releer A",
+            "Material de baja calidad o suciedad bajo el plato"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "repetibilidad-la-cuarta-prueba-esencial",
+      "heading": "Repetibilidad: el cuarto indicador que delata una célula dañada",
+      "level": 2,
+      "paragraphs": [
+        "Junto a los tres anteriores, la repetibilidad evalúa si la balanza devuelve el mismo número cuando colocas y retiras la misma pesa 5 veces seguidas en el centro exacto del platillo.",
+        "Si una balanza tiene mala repetibilidad (por ejemplo marca 50,02 g, luego 49,95 g y después 50,08 g sin corrientes de aire), ninguna calibración podrá arreglarla: suele indicar pila agotada, suciedad rozando el vástago del platillo o una galga extensométrica dañada por una caída."
+      ],
+      "callout": {
+        "label": "Nota de Taller",
+        "text": "Antes de descartar una balanza por mal resultado en la prueba de esquinas, levanta el platillo metálico (si es desmontable) y sopla o limpia con un pincel cualquier miga, polvo o pelusa atrapada en los bordes del soporte."
+      }
+    },
+    {
+      "id": "diferencia-practica-balanza-economica-vs-laboratorio",
+      "heading": "Por qué una balanza de laboratorio cuesta diez veces más que una de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "Dos balanzas pueden anunciar '0,01 g de resolución' en Amazon costando una 15 euros y la otra 250 euros (como una Kern EMB o PCB). La diferencia real entre ambas está precisamente en la excentricidad, la linealidad y la histéresis.",
+        "Una balanza económica suele acertar en el centro justo tras calibrarla con su pesa única, pero puede desviarse ±0,05 g en las esquinas o mostrar histéresis tras dos minutos de carga continua. Una balanza de laboratorio garantiza que la lectura sea idéntica en cualquier punto del platillo y tras cientos de ciclos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo usar estos criterios al estrenar una balanza nueva",
+    "paragraphs": [
+      "Cada vez que compres una balanza de precisión de 0,01 g o 0,001 g (o una balanza de cocina de 1 g), dedica tres minutos durante la primera semana a hacer la prueba de las 5 esquinas y la de repetibilidad antes de que pase el plazo de devolución.",
+      "Si una esquina se desvía más de 3 o 4 divisiones respecto al centro sobre una mesa nivelada, devuelve la unidad porque se trata de un defecto mecánico de montaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede corregir el error de excentricidad (esquinas) mediante el botón CAL?",
+      "answer": "No. El botón CAL solo ajusta la sensibilidad general en el centro del plato. El error de excentricidad es físico (limado mecánico en la célula de carga de fábrica), aunque siempre puedes minimizarlo colocando el objeto en el centro exacto del platillo."
+    },
+    {
+      "question": "¿Qué peso usar en la prueba de esquinas si no tengo pesas OIML?",
+      "answer": "Para balanzas de cocina (5 kg × 1 g) puedes usar una botella cerrada de agua de 1 litro (~1.020 g) o un paquete cerrado de arroz de 1 kg, fijándote en si la cifra cambia al moverlo del centro hacia los cuatro lados."
+    },
+    {
+      "question": "¿Es normal algo de histéresis en balanzas de baño o equipaje?",
+      "answer": "Sí, en básculas domésticas económicas de 50 g o 100 g de división es normal una ligera histéresis de ±1 división tras soportar cargas altas, sin que afecte al uso cotidiano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

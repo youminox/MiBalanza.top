@@ -1,0 +1,172 @@
+{
+  "id": 92,
+  "slug": "medir-peso-bola-remolque-caravana-nose-weight-bascula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Cómo Medir el Peso en la Bola de Remolque o Caravana (Lanza)",
+  "metaDescription": "Por qué el peso vertical en la lanza (50–75 kg habituales) evita el temido efecto tijera en carretera y cómo medirlo con báscula de lanza o báscula de baño + listón.",
+  "primaryKeyword": "como medir el peso en la lanza de la caravana con bascula",
+  "secondaryKeywords": [
+    "como medir el peso en la lanza de la caravana con bascula",
+    "como medir el peso en la lanza de la caravana con bascula guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Milenco Báscula de Lanza Calibrada"
+  ],
+  "scaleSpecBadge": {
+    "category": "Caravaning y Remolques",
+    "maxCapacity": "100 kg – 150 kg",
+    "division": "1 kg – 2 kg",
+    "calibrationOrLegal": "Control Nose Weight / Carga vertical S"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1144,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir el peso en la lanza (nose weight) de una caravana o remolque, sitúa el conjunto en suelo horizontal con la rueda jockey recogida, coloca una báscula de lanza telescópica justo bajo el cabezal de enganche (a la misma altura que la bola del coche) y lee la carga vertical. El valor seguro suele situarse entre el 5 % y el 7 % del peso total del remolque (habitualmente 50–75 kg en turismos).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Milenco Báscula de Lanza Calibrada (hasta 130 kg)",
+      "badge": "Estándar Caravaning",
+      "bestFor": "Propietarios de caravanas y remolques que comprueban la lanza antes de cada viaje",
+      "capacityMax": "130 kg",
+      "precisionDivision": "2 kg (escala calibrada)",
+      "platformSize": "Base ancha antideslizante + cabezal cónico",
+      "powerOrConnectivity": "Mecánica de resorte calibrado (sin pilas)",
+      "priceRange": "28–42 €/$",
+      "keySpecs": [
+        "Encaja directamente dentro de la copa del estabilizador AL-KO o Winterhoff",
+        "Base inferior ensanchada para no hundirse en grava o césped de camping",
+        "Sin electrónica ni baterías que fallen tras meses en el arcón",
+        "Lectura directa de 30 kg a 130 kg con marca de zona segura"
+      ],
+      "pros": [
+        "Mide exactamente a la altura real de la bola del coche sin montajes improvisados",
+        "Indestructible y lista para guardar en el arcón delantero"
+      ],
+      "cons": [
+        "La resolución de 2 kg no sirve para pesar objetos ligeros fuera del remolque",
+        "Requiere apoyar sobre terreno firme para no falsear la verticalidad"
+      ],
+      "analysis": "Medir la lanza apoyando el cabezal sobre una báscula de baño doméstica de vidrio templado es arriesgado si no se distribuye la carga con una tabla, además de que suele partir el cristal al menor movimiento lateral. Una báscula específica de lanza como la Milenco encaja en la copa del enganche, reproduce la altura exacta de la bola de tu vehículo y ofrece una lectura instantánea sin depender de pilas.",
+      "queryES": "bascula peso lanza caravana milenco",
+      "queryUS": "trailer tongue weight scale 300lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-peso-en-la-lanza",
+      "heading": "Por qué el peso en la lanza evita el efecto tijera (laceo) en autopista",
+      "level": 2,
+      "paragraphs": [
+        "Cargar una caravana o un remolque de carga no consiste únicamente en no superar su Masa Máxima Autorizada (MMA). La distribución longitudinal respecto al eje determina cómo se comportará el conjunto al adelantar un camión a 90 km/h o al recibir una racha de viento lateral.",
+        "Si cargas demasiado peso detrás del eje de la caravana, la lanza tiende a levantarse (peso negativo o inferior a 25 kg), descargando el eje trasero del coche y provocando un peligroso balanceo lateral conocido como laceo o efecto tijera. Por el contrario, superar el límite vertical máximo de la bola (valor S en la placa del enganche, normalmente 75 kg en turismos y 100–140 kg en SUV/4×4) hunde la suspensión trasera, levanta el morro del coche y reduce la capacidad de frenada y dirección."
+      ]
+    },
+    {
+      "id": "como-medir-con-bascula-de-lanza-paso-a-paso",
+      "heading": "Cómo medir correctamente con una báscula específica de lanza",
+      "level": 2,
+      "paragraphs": [
+        "Medir la carga vertical con la rueda jockey apoyada en el suelo es un error clásico que falsea por completo el dato, porque la rueda jockey está retrasada respecto al cabezal y soporta un porcentaje mayor por efecto palanca.",
+        "Sigue este protocolo de 4 pasos en suelo llano y con el freno de mano del remolque echado:"
+      ],
+      "bullets": [
+        "1. Calza las ruedas del remolque y nivela el chasis horizontalmente (como quedaría enganchado al coche).",
+        "2. Introduce el extremo superior de la báscula de lanza dentro del hueco de la bola del enganche (o bajo la parte plana del cabezal si usas adaptador).",
+        "3. Recoge lentamente la rueda jockey hasta que quede suspendida en el aire y todo el peso delantero descanse verticalmente sobre la báscula.",
+        "4. Lee el peso en la escala (idealmente entre 50 y 75 kg si el máximo de tu bola es 75 kg) y vuelve a bajar la rueda jockey antes de retirar la báscula."
+      ]
+    },
+    {
+      "id": "metodo-casero-bascula-bano-y-liston",
+      "heading": "Método alternativo con báscula de baño doméstica y listón de madera",
+      "level": 2,
+      "paragraphs": [
+        "Si no dispones de báscula de lanza, puedes usar una báscula de baño mecánica o digital (de al menos 150 kg de capacidad), pero nunca apoyes la punta metálica del cabezal ni la rueda jockey directamente sobre el vidrio templado: concentrarías 70 kg en dos centímetros cuadrados y estallarías el cristal o dañarías una célula de carga.",
+        "Coloca una tabla de madera gruesa (de unos 30 × 30 cm) sobre la báscula para repartir la presión entre los cuatro sensores, sitúa un listón vertical cortado a la altura exacta de la bola de tu coche (aproximadamente 40–43 cm desde el suelo) y apoya el cabezal encima del listón antes de subir la rueda jockey."
+      ],
+      "callout": {
+        "label": "Truco Matemático",
+        "text": "Si tu báscula de baño solo llega a 120 kg o quieres evitar riesgos, puedes medir bajo la rueda jockey o usar un tablón puente entre dos puntos (un ladrillo fijo y la báscula a igual distancia) y multiplicar la lectura por 2."
+      }
+    },
+    {
+      "id": "tabla-valores-seguros-peso-lanza",
+      "heading": "Valores recomendados de peso en lanza según tipo de remolque",
+      "level": 2,
+      "paragraphs": [
+        "Debes respetar siempre el menor de tres límites: la carga vertical máxima homologada para el enganche de tu coche (valor S), el límite del propio cabezal del remolque y el límite del neumático o chasis. Como norma práctica, busca el 5–7 % del peso real cargado:"
+      ],
+      "table": {
+        "caption": "Guía orientativa de carga vertical en bola (Nose Weight) por tipo de vehículo",
+        "headers": [
+          "Tipo de remolque / caravana",
+          "Peso real cargado",
+          "Peso ideal en lanza (5–7 %)",
+          "Límite habitual en placa coche"
+        ],
+        "rows": [
+          [
+            "Remolque ligero sin freno",
+            "400 – 750 kg",
+            "25 – 50 kg",
+            "50 – 75 kg"
+          ],
+          [
+            "Caravana compacta / Turismo medio",
+            "900 – 1.200 kg",
+            "50 – 70 kg",
+            "75 kg (estándar turismo)"
+          ],
+          [
+            "Caravana grande / SUV o Todoterreno",
+            "1.400 – 1.800 kg",
+            "75 – 100 kg",
+            "85 – 120 kg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-corregir-el-peso-en-ruta",
+      "heading": "Cómo ajustar el peso en lanza moviendo la carga dentro de la caravana",
+      "level": 2,
+      "paragraphs": [
+        "Si la medición supera el máximo permitido, no hace falta vaciar la caravana: traslada objetos pesados del arcón delantero (como bombonas de propano llenas, garrafas de agua o el avance) hacia el suelo justo encima del eje central, que es el punto neutro que no sobrecarga la lanza ni provoca efecto péndulo.",
+        "Si por el contrario el peso en lanza es demasiado bajo (< 40 kg en una caravana de 1.000 kg), mueve peso desde los armarios traseros hacia la parte delantera del eje hasta situarte en la franja estable."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué no sirve medir el peso directamente debajo de la rueda jockey?",
+      "answer": "Porque la rueda jockey está situada más cerca del eje que el cabezal de enganche. Por ley de la palanca, la lectura bajo la rueda jockey suele ser entre un 15 % y un 25 % superior al peso real que soportará la bola del coche."
+    },
+    {
+      "question": "¿Puedo usar una báscula digital de baño normal para medir la lanza?",
+      "answer": "Sí, pero únicamente si interpones una tabla rígida sobre la plataforma para repartir el peso entre las cuatro esquinas y activas la pantalla antes de apoyar el listón (si la dejas en '0.0' y apaga, muchas requieren un toque previo antes de cargar)."
+    },
+    {
+      "question": "¿Dónde consulto el peso vertical máximo que soporta mi coche?",
+      "answer": "En la placa metálica o adhesiva remachada junto a la propia bola de remolque (busca 'Max Vertical Load' o 'S: 75 kg') y en el manual de usuario del vehículo. Nunca excedas el menor de los dos valores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

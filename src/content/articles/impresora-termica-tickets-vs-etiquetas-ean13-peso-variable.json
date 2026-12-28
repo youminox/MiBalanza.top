@@ -1,0 +1,241 @@
+{
+  "id": 72,
+  "slug": "impresora-termica-tickets-vs-etiquetas-ean13-peso-variable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Balanza con Ticket Térmico vs Etiquetas Adhesivas EAN-13",
+  "metaDescription": "Cuándo te conviene imprimir ticket resumen de compra (frutería tradicional) y cuándo necesitas etiquetas de código de barras de peso variable para autoservicio.",
+  "primaryKeyword": "diferencia balanza con ticket y balanza con etiquetas codigo barras",
+  "secondaryKeywords": [
+    "diferencia balanza con ticket y balanza con etiquetas codigo barras",
+    "diferencia balanza con ticket y balanza con etiquetas codigo barras guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran PTI Ticket Homologada",
+    "Epelsa TouchScale Serie K"
+  ],
+  "scaleSpecBadge": {
+    "category": "Guía Técnica · Metrología Comercial",
+    "maxCapacity": "15 kg / 30 kg (Multirrango)",
+    "division": "2 g / 5 g / 10 g",
+    "calibrationOrLegal": "Clase III · CE-M / NOM / INTI obligatorio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1274,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una balanza con impresora de tickets emite un comprobante continuo de papel térmico (57 mm) para cobrar directamente en el mostrador, ideal en fruterías tradicionales y mercadillos. En cambio, una balanza etiquetadora imprime pegatinas autoadhesivas con código de barras EAN-13 de peso variable, indispensables cuando el cliente pesa su compra en sección o recoge bandejas envasadas para pagar después en caja central.",
+  "comparisonTable": {
+    "caption": "Diferencias operativas entre balanza de ticket continuo y balanza etiquetadora EAN-13",
+    "headers": [
+      "Criterio operativo",
+      "Impresora de Tickets",
+      "Etiquetadora Adhesiva EAN-13"
+    ],
+    "rows": [
+      [
+        "Consumible térmico",
+        "Rollo de papel continuo 57/58 mm sin adhesivo",
+        "Rollo de etiquetas troqueladas con papel siliconado"
+      ],
+      [
+        "Sensor interno extra",
+        "Sensor de fin de papel",
+        "Sensor óptico de hueco (gap) + rebobinador"
+      ],
+      [
+        "Punto de cobro",
+        "En el mismo mostrador donde se pesa",
+        "En caja central mediante lector de código de barras"
+      ],
+      [
+        "Coste por impresión",
+        "Muy bajo (~0,003–0,005 € por ticket)",
+        "Mayor (~0,01–0,02 € por etiqueta)"
+      ],
+      [
+        "Información legal",
+        "Desglose de líneas, IVA, NIF y total",
+        "Peso neto, €/kg, importe, lote, caducidad y alérgenos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baxtran PTI Ticket Homologada",
+      "badge": "Referencia en Ticket Legal",
+      "bestFor": "Comercios atendidos en mostrador con cobro directo y puestos de mercado",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "36 × 23,5 cm",
+      "powerOrConnectivity": "Red + Batería 60 h · RS-232",
+      "priceRange": "240–310 €",
+      "keySpecs": [
+        "Verificación metrológica CE-M incluida",
+        "Impresora térmica de ticket 57 mm",
+        "Batería interna recargable",
+        "Memoria para 100 PLUs"
+      ],
+      "pros": [
+        "Coste operativo mínimo en rollos de papel térmico",
+        "Lista para pasar inspección de consumo sin accesorios extra"
+      ],
+      "cons": [
+        "No admite etiquetas autoadhesivas ni códigos EAN-13 de peso variable"
+      ],
+      "analysis": "Para una frutería de barrio, una pescadería o un puesto ambulante donde el propio vendedor pesa y cobra al momento, invertir en una etiquetadora compleja suele ser innecesario. La Baxtran PTI ofrece impresión térmica rápida de tickets desglosados con cabecera fiscal y verificación CE-M de serie.",
+      "queryES": "Baxtran PTI balanza comercial ticket homologada",
+      "queryUS": "Baxtran commercial ticket printing scale"
+    },
+    {
+      "name": "Epelsa TouchScale Serie K",
+      "badge": "Híbrida Ticket + Etiqueta EAN-13",
+      "bestFor": "Supermercados, charcuterías y tiendas con caja central o envasado",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "2 g / 5 g o 5 g / 10 g",
+      "platformSize": "37 × 27 cm",
+      "powerOrConnectivity": "Ethernet, Wi-Fi, USB",
+      "priceRange": "1.150–1.550 €",
+      "keySpecs": [
+        "Impresión dual de tickets continuos y etiquetas adhesivas",
+        "Generación de códigos EAN-13 de peso o importe variable",
+        "Pantalla táctil capacitiva para el vendedor"
+      ],
+      "pros": [
+        "Permite trabajar tanto en mostrador atendido como en envasado previo",
+        "Gestión completa de alérgenos y trazabilidad"
+      ],
+      "cons": [
+        "Inversión inicial elevada frente a una balanza de solo ticket"
+      ],
+      "analysis": "Cuando el local combina venta asistida y bandejas preenvasadas en vitrina, un equipo híbrido como la Epelsa TouchScale permite alternar entre rollo de ticket o etiqueta adhesiva EAN-13 desde el mismo mostrador.",
+      "queryES": "Epelsa TouchScale balanza comercial etiquetadora",
+      "queryUS": "Epelsa TouchScale label printing scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-codigo-ean13-peso-variable",
+      "heading": "Cómo funciona por dentro un código de barras EAN-13 de peso variable",
+      "level": 2,
+      "paragraphs": [
+        "Un código EAN-13 convencional de un producto envasado (como un paquete de pasta) identifica siempre la misma referencia fija. En cambio, una balanza etiquetadora genera códigos EAN-13 dinámicos de 13 dígitos en el instante en que retiras el producto del plato, codificando dentro de la propia barra el artículo y cuánto debe cobrar la caja.",
+        "La estructura estándar utilizada en España y gran parte de Latinoamérica consta de un prefijo de dos dígitos (habitualmente '20', '21', '22' o '28') que avisa al software TPV de que se trata de un artículo variable; cinco dígitos siguientes para el código PLU del producto; cinco dígitos para el importe total en céntimos o el peso en gramos; y un decimotercer dígito de control calculado automáticamente."
+      ],
+      "table": {
+        "caption": "Estructura típica de un código de barras EAN-13 de peso/precio variable",
+        "headers": [
+          "Posición",
+          "Longitud",
+          "Significado",
+          "Ejemplo (2,450 kg de manzanas PLU 00142)"
+        ],
+        "rows": [
+          [
+            "Dígitos 1–2",
+            "2 dígitos",
+            "Prefijo de balanza / tipo de lectura",
+            "20 (indica código por peso)"
+          ],
+          [
+            "Dígitos 3–7",
+            "5 dígitos",
+            "Código PLU del artículo en el TPV",
+            "00142"
+          ],
+          [
+            "Dígitos 8–12",
+            "5 dígitos",
+            "Peso en gramos (o importe en céntimos)",
+            "02450 (equivale a 2.450 g)"
+          ],
+          [
+            "Dígito 13",
+            "1 dígito",
+            "Dígito de control (checksum módulo 10)",
+            "7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mecanica-interna-y-consumibles",
+      "heading": "Diferencias mecánicas: sensor óptico de hueco y rebobinador de soporte",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera ambas máquinas parezcan idénticas, el módulo de impresión térmica de una etiquetadora es bastante más complejo. En una impresora de tickets, el motor simplemente empuja un rollo continuo de papel térmico contra el cabezal y el operario corta la tira con una sierra dentada.",
+        "En una etiquetadora, cada etiqueta autoadhesiva está separada de la siguiente por un espacio de 2 a 3 milímetros llamado 'gap'. Un sensor óptico infrarrojo detecta ese salto de transparencia para detener el papel en el milímetro exacto, despegar la etiqueta mediante una barra peladora y enrollar el papel soporte siliconado sobrante en un eje recogedor interno."
+      ],
+      "bullets": [
+        "Si colocas un rollo de etiquetas mal calibrado, el sensor salta dos etiquetas de golpe o imprime cortado.",
+        "El polvo de papel y los restos de pegamento obligan a limpiar el rodillo de goma y el cabezal cada semana con alcohol isopropílico."
+      ]
+    },
+    {
+      "id": "cuando-elegir-solo-ticket",
+      "heading": "Cuándo te conviene una balanza de solo ticket térmico",
+      "level": 2,
+      "paragraphs": [
+        "La balanza de ticket continuo es la opción más rentable cuando todo el ciclo de venta ocurre en el mismo mostrador: el cliente pide tres artículos, tú los vas pesando y acumulando en la memoria del vendedor, pulsas 'Total', cobras en efectivo o datáfono y entregas un único comprobante resumen con el desglose de pesos, precios por kilo e impuestos.",
+        "Además de ahorrar dinero en consumibles —un rollo continuo cuesta una fracción de lo que cuesta un rollo de etiquetas troqueladas—, reduce los tiempos muertos de cambio de bobina y evita atascos de adhesivo en ambientes húmedos como pescaderías o puestos al aire libre."
+      ]
+    },
+    {
+      "id": "cuando-es-obligatoria-la-etiquetadora",
+      "heading": "Cuándo es indispensable una balanza etiquetadora adhesiva",
+      "level": 2,
+      "paragraphs": [
+        "Necesitas etiquetas autoadhesivas EAN-13 en dos escenarios claros: primero, en tiendas de autoservicio o supermercados donde el comprador pesa su fruta en la sección y paga al salir en una línea de cajas distinta. Segundo, en charcuterías, carnicerías o tiendas gourmet que envasan bandejas por la mañana para exhibirlas en vitrinas refrigeradas.",
+        "En el caso de productos preenvasados, la normativa alimentaria exige además incluir en la etiqueta la denominación de venta, lista de ingredientes con alérgenos destacados, peso neto, fecha de envasado o caducidad y lote, algo que solo permiten las etiquetadoras con memoria ampliada de textos."
+      ]
+    },
+    {
+      "id": "homologacion-y-precision-legal",
+      "heading": "Requisitos legales comunes: homologación CE-M, NOM e INTI",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si emites tickets como si pegas etiquetas EAN-13, si el peso determina el importe que paga el consumidor, la balanza debe estar homologada (Clase III con marcado CE-M en España y Europa, NOM-010-SCFI en México o INTI/LATU en el Cono Sur). Un error habitual consiste en pensar que al pagar en caja ya no hace falta verificación en la balanza de sección: la ley exige que el instrumento de pesaje original esté verificado y precintado."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Antes de comprar una etiquetadora, confirma con el proveedor de tu programa TPV si la caja lee códigos EAN-13 por peso (prefijo 20/21) o por importe (prefijo 22/28) para configurar el formato correcto desde el primer día."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de decisión rápida para tu mostrador",
+    "paragraphs": [
+      "Elige ticket térmico continuo si pesas y cobras en el mismo punto, manejas menos de 100 referencias diarias y quieres el mínimo gasto en papel y mantenimiento. Modelos homologados como la Baxtran PTI cubren este flujo con total solvencia.",
+      "Elige etiquetadora EAN-13 si tienes caja registradora separada de la zona de pesaje, vendes bandejas preparadas en frío o necesitas imprimir tablas de alérgenos y trazabilidad en cada envase."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo imprimir tickets normales en una balanza etiquetadora?",
+      "answer": "Sí, la mayoría de balanzas etiquetadoras profesionales (como Epelsa o Kretz) permiten cambiar el modo de trabajo en el menú para usar rollo de papel continuo como si fuera una impresora de tickets tradicional."
+    },
+    {
+      "question": "¿Qué pasa si uso una balanza de solo ticket y quiero conectar un escáner en caja?",
+      "answer": "Una balanza de solo ticket no suele generar códigos de barras individuales por artículo ni pegatinas adhesivas, por lo que obligaría al cajero a teclear los importes manualmente o a cobrar directamente en el mostrador."
+    },
+    {
+      "question": "¿Cuánto duran los rollos térmicos antes de borrarse la tinta?",
+      "answer": "El papel y las etiquetas térmicas no usan tinta, sino un recubrimiento químico sensible al calor. En condiciones normales duran meses, pero si se exponen a calor directo, luz solar intensa o plásticos PVC de film transparente pueden oscurecerse o perder contraste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

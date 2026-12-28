@@ -1,0 +1,184 @@
+{
+  "id": 176,
+  "slug": "tasa-metabolica-basal-tmb-edad-metabolica-bascula",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Tasa Metabólica Basal (TMB) y Edad Metabólica: ¿Son Fiables?",
+  "metaDescription": "Cómo estiman las básculas tu gasto calórico en reposo (fórmulas Katch-McArdle y Mifflin-St Jeor) y por qué la edad metabólica es un índice motivacional orientativo.",
+  "primaryKeyword": "como calcula la bascula la tasa metabolica basal y edad metabolica",
+  "secondaryKeywords": [
+    "como calcula la bascula la tasa metabolica basal y edad metabolica",
+    "como calcula la bascula la tasa metabolica basal y edad metabolica guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Tanita RD-953",
+    "Withings Body Comp"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia y Metabolismo",
+    "maxCapacity": "180 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Estimación matemática (kcal/día)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1208,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula de bioimpedancia no mide tu metabolismo directamente: estima tu Tasa Metabólica Basal (TMB) aplicando ecuaciones predictivas (como Katch-McArdle o Mifflin-St Jeor) a partir de tu peso, altura, edad, sexo y masa magra estimada. La 'edad metabólica' es un índice comercial que compara tu TMB frente al promedio estadístico de tu grupo de edad; sirve como referencia motivacional de tendencia, pero no tiene validez diagnóstica clínica.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tanita RD-953 Báscula de Bioimpedancia Doble Frecuencia",
+      "badge": "Referencia en TMB",
+      "bestFor": "Usuarios que buscan la estimación de TMB y masa muscular más consistente en entorno doméstico",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g (0–100 kg) / 100 g (100–200 kg)",
+      "platformSize": "32,8 × 29,8 cm (cristal templado con electrodos)",
+      "powerOrConnectivity": "Bluetooth · 4× pilas AA",
+      "priceRange": "150–190 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (baja y alta) para estimar masa libre de grasa",
+        "Cálculo de TMB (kcal) basado en masa muscular real estimada y no solo peso total",
+        "Puntuación de calidad muscular y edad metabólica Tanita",
+        "Reconocimiento automático de hasta 4 usuarios por color LED"
+      ],
+      "pros": [
+        "Mayor coherencia en masa magra que básculas Bluetooth genéricas de 25 €",
+        "La TMB responde de forma lógica cuando aumentas masa muscular y bajas grasa",
+        "División de 50 gramos hasta 100 kg"
+      ],
+      "cons": [
+        "No tiene Wi-Fi; requiere abrir la app My Tanita por Bluetooth",
+        "Precio sensiblemente superior al de marcas como Renpho o Xiaomi"
+      ],
+      "analysis": "Como la Tasa Metabólica Basal calculada por una báscula depende directamente de cuánto acierte al estimar tu masa libre de grasa, los modelos de doble frecuencia como la Tanita RD-953 ofrecen cifras mucho más estables que las básculas económicas de frecuencia única. Si entrenas fuerza y quieres ver cómo evoluciona tu gasto basal estimado mes a mes, su consistencia marca la diferencia.",
+      "queryES": "Tanita RD-953 bascula bioimpedancia",
+      "queryUS": "Tanita RD-953 dual frequency scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-realmente-la-tasa-metabolica-basal",
+      "heading": "Qué es la Tasa Metabólica Basal (TMB) y por qué la báscula no la mide",
+      "level": 2,
+      "paragraphs": [
+        "La Tasa Metabólica Basal representa las kilocalorías diarias que consume tu organismo en reposo absoluto (en ayunas y temperatura neutra) para mantener funciones vitales como el latido cardíaco, la respiración, el tono muscular y la actividad cerebral. En medicina y fisiología del deporte, la única forma de medirla directamente es mediante calorimetría indirecta (analizando el consumo de oxígeno y producción de CO₂ con una mascarilla metabólica).",
+        "Una báscula de baño jamás mide intercambio de gases: lo que hace es introducir tus datos de perfil (sexo, edad, estatura) junto con el peso y el porcentaje de masa magra obtenido por bioimpedancia en una fórmula matemática para darte una estimación en kilocalorías."
+      ]
+    },
+    {
+      "id": "formulas-matematicas-que-usan-las-basculas",
+      "heading": "Las ecuaciones detrás de tu app: Mifflin-St Jeor vs Katch-McArdle",
+      "level": 2,
+      "paragraphs": [
+        "Dependiendo del fabricante (Tanita, Withings, Renpho, Garmin o Xiaomi), la aplicación utiliza ecuaciones ligeramente distintas. Las apps más simples se basan en Mifflin-St Jeor (que solo usa peso, altura, edad y sexo), mientras que las básculas con bioimpedancia más seria emplean Katch-McArdle o ecuaciones propietarias ligadas a la masa libre de grasa (MLG).",
+        "La gran ventaja de incluir la masa magra es que el músculo consume más energía en reposo que el tejido adiposo: dos personas de 80 kg —una con 12 % de grasa y otra con 32 %— no tienen la misma TMB real."
+      ],
+      "table": {
+        "caption": "Comparativa de métodos para estimar o medir la Tasa Metabólica Basal",
+        "headers": [
+          "Método",
+          "Variables utilizadas",
+          "Margen de error habitual",
+          "Utilidad práctica"
+        ],
+        "rows": [
+          [
+            "Calorimetría indirecta (clínica)",
+            "Consumo real de O₂ y producción CO₂",
+            "±2 % – 5 % (referencia)",
+            "Diagnóstico nutricional y deporte élite"
+          ],
+          [
+            "Fórmula Katch-McArdle (con MLG)",
+            "370 + (21,6 × Masa Libre de Grasa en kg)",
+            "±8 % – 12 %",
+            "Muy útil en personas musculosas si la MLG es buena"
+          ],
+          [
+            "Fórmula Mifflin-St Jeor",
+            "Peso total, altura, edad y sexo",
+            "±10 % – 15 %",
+            "Población general sedentaria o moderada"
+          ],
+          [
+            "Báscula bioimpedancia doméstica",
+            "Algoritmo propietario + impedancia pies",
+            "±10 % – 20 %",
+            "Seguimiento de tendencia a medio plazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "la-verdad-sobre-la-edad-metabolica",
+      "heading": "La verdad sobre la 'Edad Metabólica': qué significa cuando marca +5 o -8 años",
+      "level": 2,
+      "paragraphs": [
+        "El concepto de 'edad metabólica' fue popularizado comercialmente por Tanita y adoptado después por casi todas las apps de básculas inteligentes. No existe ningún marcador biológico universal llamado así en endocrinología.",
+        "Lo que hace el algoritmo es tomar tu TMB estimada y compararla con la TMB media estadística de personas de distintas edades en su base de datos. Si tienes 40 años pero posees buena masa muscular y poca grasa, tu TMB será similar a la de un adulto medio de 32 años, y la app mostrará 'Edad metabólica: 32'. Si tienes exceso de grasa y poco músculo, tu TMB por kilo será baja y mostrará una edad superior."
+      ],
+      "callout": {
+        "label": "Cómo Interpretarla Sin Errores",
+        "text": "Si tu edad metabólica baja 2 o 3 años tras cuatro meses de entrenamiento de fuerza, significa que tu proporción de masa magra respecto al peso total ha mejorado. Nunca la tomes como un indicador médico de envejecimiento orgánico."
+      }
+    },
+    {
+      "id": "por-que-cambia-tu-tmb-de-un-dia-a-otro",
+      "heading": "Por qué la TMB de la báscula salta 40 kcal de la noche a la mañana",
+      "level": 2,
+      "paragraphs": [
+        "Si te pesas por la mañana en ayunas y luego después de cenar o entrenar, verás que tanto el porcentaje de grasa como la TMB cambian en la aplicación. Esto ocurre porque la bioimpedancia mide la resistencia eléctrica del agua corporal: si estás deshidratado o acabas de beber un litro de agua, el cálculo de masa magra oscila entre 1 y 2 kilos y arrastra consigo la TMB.",
+        "Para que el dato de TMB y edad metabólica sea útil como tendencia, pésate siempre a la misma hora (idealmente recién levantado, tras ir al baño y antes de desayunar)."
+      ],
+      "bullets": [
+        "Recuerda que la TMB NO incluye tu gasto por caminar, trabajar ni hacer deporte (para calcular calorías totales diarias se multiplica la TMB por un factor de actividad entre 1,2 y 1,7)."
+      ]
+    },
+    {
+      "id": "cuando-fiarse-y-cuando-ajustar-calorias",
+      "heading": "Cómo usar el dato de TMB para planificar tu alimentación con sentido común",
+      "level": 2,
+      "paragraphs": [
+        "Si estás diseñando un déficit calórico o un superávit para ganar músculo, usa la TMB de tu báscula como punto de partida inicial, multiplícala por tu factor de actividad real y observa cómo evoluciona tu peso medio semanal durante 14 días.",
+        "Si tu peso no baja tras dos semanas comiendo esas calorías, tu gasto real es ligeramente menor al estimado por la ecuación y basta con recortar 150–200 kcal diarias sin obsesionarte con el número exacto que muestra la app."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula elegir si quieres seguir TMB y masa muscular con seriedad",
+    "paragraphs": [
+      "Las básculas económicas de frecuencia única (20–35 €) calculan una TMB aceptable si eres constante con el horario de pesaje, pero tienden a sobreestimar cambios bruscos cuando varía tu hidratación.",
+      "Si buscas mayor estabilidad en la estimación de masa libre de grasa (que es la base de la TMB), valora modelos de doble frecuencia o multifrecuencia como la Tanita RD-953 o la Withings Body Smart."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué dos básculas distintas me dan una TMB con 150 kcal de diferencia?",
+      "answer": "Cada fabricante utiliza su propia ecuación predictiva y su propio algoritmo de bioimpedancia para estimar la masa muscular. Lo importante es comparar la evolución siempre en la misma báscula y aplicación."
+    },
+    {
+      "question": "¿Si bajo de peso, mi TMB también baja en la báscula?",
+      "answer": "Sí, es fisiológicamente normal: un cuerpo con menos masa total requiere menos energía en reposo para mantenerse. Sin embargo, si pierdes grasa conservando o ganando músculo mediante entrenamiento de fuerza, la caída de la TMB será mucho menor."
+    },
+    {
+      "question": "¿La edad metabólica puede bajar por debajo de los 18 años?",
+      "answer": "Depende de la aplicación: algunas fijan un suelo mínimo (por ejemplo 12 o 18 años) mientras que otras simplemente muestran 'menor que tu edad' o un tope de -15 años respecto a tu edad real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

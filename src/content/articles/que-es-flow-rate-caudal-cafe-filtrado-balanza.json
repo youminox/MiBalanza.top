@@ -1,0 +1,177 @@
+{
+  "id": 68,
+  "slug": "que-es-flow-rate-caudal-cafe-filtrado-balanza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Qué Es el Flow Rate (g/s) en Café Filtrado y Cómo Mejorarlo",
+  "metaDescription": "Por qué verter a 4 g/s produce una taza distinta que verter a 9 g/s, cómo interpretar el caudal en Timemore y Acaia y control de agitación.",
+  "primaryKeyword": "que es flow rate en balanzas de cafe pour over",
+  "secondaryKeywords": [
+    "que es flow rate en balanzas de cafe pour over",
+    "que es flow rate en balanzas de cafe pour over guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Barista · Flow Rate (g/s)",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Caudal en tiempo real"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El flow rate o caudal de vertido mide cuántos gramos de agua por segundo (g/s) caen de tu tetera sobre la cama de café molido. Controlar esta métrica en balanzas como la Timemore Black Mirror Basic 2 o la Acaia Pearl te permite regular la agitación turbulenta: un caudal lento de 3–5 g/s favorece la dulzura y claridad, mientras que vertidos agresivos de 8–10 g/s aumentan la extracción y pueden provocar amargor.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Recomendada para Flow Rate",
+      "bestFor": "Baristas que quieren visualizar g/s en tiempo real sin gastar 180 €/$",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "USB-C · Auto-timer + g/s",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Indicador dedicado de flujo en gramos por segundo en pantalla LED",
+        "Resolución constante de 0,1 g con baja latencia",
+        "Temporizador automático al empezar a verter",
+        "Tapete térmico de silicona y batería USB-C"
+      ],
+      "pros": [
+        "Muestra directamente el caudal en g/s sin necesitar aplicación móvil",
+        "Ideal para entrenar la estabilidad de pulso con tetera de cuello de cisne",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Actualiza el caudal con un ligero suavizado frente a una Acaia",
+        "Tamaño algo grande para espresso compacto"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 es la puerta de entrada más práctica para entrenar el control de caudal en V60, Kalita o Origami. Su lectura en g/s integrada te da una referencia objetiva inmediata en cada vertido.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-caudal-en-pour-over",
+      "heading": "La física del caudal: por qué 4 g/s y 9 g/s saben distinto en taza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando preparas un café filtrado en V60, Kalita Wave o Chemex con la misma dosis de café (15 g), el mismo molido y la misma cantidad total de agua (250 g), el resultado en taza puede pasar de dulce y floral a astringente y plano únicamente cambiando la velocidad a la que inclinas la tetera. Esa velocidad es el flow rate, expresado en gramos por segundo (g/s).",
+        "Un chorro grueso a 9 o 10 g/s golpea la cama de café con mucha energía cinética, remueve los finos hacia el fondo del filtro de papel (obstruyendo el paso del agua y alargando el tiempo total) y genera una extracción desigual. Por el contrario, un hilo de agua controlado a 4–5 g/s penetra con suavidad, mantiene estable la temperatura del cono y permite una percolación uniforme sin atascos."
+      ],
+      "bullets": [
+        "Caudal bajo (2–4 g/s): baja turbulencia, menos migración de finos, taza más limpia y dulce.",
+        "Caudal medio (5–7 g/s): equilibrio estándar para la mayoría de recetas de V60 en dos o tres pulsos.",
+        "Caudal alto (8–12 g/s): alta agitación útil solo para mojar rápido en el blooming o corregir subextracciones."
+      ]
+    },
+    {
+      "id": "tabla-caudales-segun-fase-y-metodo",
+      "heading": "Qué flow rate usar en cada fase de tu receta de café filtrado",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas mantener exactamente el mismo caudal desde el segundo cero hasta el final de la infusión. De hecho, las recetas más consistentes combinan un vertido inicial ágil para saturar todo el café seco durante la preinfusión (blooming) con vertidos principales más pausados y estables."
+      ],
+      "table": {
+        "caption": "Rangos orientativos de flow rate (g/s) por fase y método de filtrado",
+        "headers": [
+          "Fase / Método",
+          "Caudal recomendado",
+          "Objetivo en taza"
+        ],
+        "rows": [
+          [
+            "Preinfusión (Blooming) en V60",
+            "6 – 8 g/s",
+            "Mojar rápido los 30–45 g iniciales para liberar CO₂ de forma homogénea"
+          ],
+          [
+            "Vertido principal V60 / Origami",
+            "4 – 6 g/s",
+            "Mantener altura de agua estable sin arrastrar finos al papel"
+          ],
+          [
+            "Kalita Wave (fondo plano)",
+            "4 – 5,5 g/s",
+            "Evitar desbordamiento lateral y lograr cama plana"
+          ],
+          [
+            "Chemex (filtro grueso)",
+            "5 – 7 g/s",
+            "Sostener temperatura térmica sin saturar la salida de aire"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu balanza no muestra g/s en pantalla, puedes calcular tu caudal medio fácilmente: para verter 100 g de agua a 5 g/s necesitas exactamente 20 segundos de reloj."
+      }
+    },
+    {
+      "id": "como-interpretan-timemore-y-acaia-el-flujo",
+      "heading": "Cómo calculan el caudal las balanzas Timemore y Acaia",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas con medidor de flujo dividen el incremento de masa detectado entre la ventana de tiempo de muestreo. Modelos como la Timemore Black Mirror Basic 2 y la Nano aplican un ligero promedio móvil cada fracción de segundo para que la cifra en g/s sea legible y no baile de forma ilegible con el pulso de tu mano.",
+        "La Acaia Pearl y la Acaia Lunar trabajan con frecuencias de muestreo superiores (~20 ms) y permiten incluso visualizar una barra gráfica de caudal o grabar la curva completa de vertido por Bluetooth. Aun así, para aprender a estabilizar tu muñeca, la lectura numérica directa de la Timemore es más que suficiente."
+      ]
+    },
+    {
+      "id": "relacion-entre-caudal-altura-y-agitacion",
+      "heading": "Altura de vertido y patrón circular: el compañero invisible del flow rate",
+      "level": 2,
+      "paragraphs": [
+        "El número en g/s no actúa aislado; depende también de la altura a la que sostienes la tetera respecto a la superficie del agua. Si viertes a 5 g/s desde 15 cm de altura, el chorro rompe en gotas y penetra profundo agitando mucho el fondo; si viertes los mismos 5 g/s pegado a 3 cm del agua, el flujo es laminar y apenas remueve los posos.",
+        "Intenta mantener la boquilla de tu tetera de cuello de cisne lo más cerca posible del borde del cono sin tocar el café, dibuja espirales lentas del centro hacia el exterior sin lavar las paredes de papel y vigila el indicador de g/s de reojo."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-entrenar-el-caudal",
+      "heading": "Tres errores frecuentes al empezar a medir el flow rate",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es quedarse hipnotizado mirando la pantalla de la báscula en lugar de mirar dónde cae el agua en el filtro, acabando por verter sobre el borde de papel. Usa el dato de g/s solo como referencia periférica durante los primeros 3 o 4 segundos de cada pulso hasta memorizar la inclinación de tu tetera.",
+        "También es común obsesionarse con mantener un número fijo al decimal (por ejemplo, exactamente 5,0 g/s): una oscilación natural entre 4,5 y 5,5 g/s es completamente normal y produce tazas idénticas. Por último, recuerda que cada tetera tiene una geometría de cuello distinta y un nivel de llenado que cambia la presión del chorro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo aplicar el control de caudal desde tu próximo café",
+    "paragraphs": [
+      "Medir el flow rate transforma el café filtrado de un ejercicio de intuición en una receta repetible. Mantener tus vertidos principales entre 4 y 6 g/s reduce la astringencia, evita que los finos atoren el filtro y mejora notablemente la dulzura.",
+      "Si estás buscando una balanza que incorpore esta lectura directamente en el visor sin complicarte con aplicaciones, la Timemore Black Mirror Basic 2 es la opción más equilibrada para cualquier barra doméstica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es imprescindible tener una balanza con flow rate para hacer buen V60?",
+      "answer": "No es imprescindible, pero acelera muchísimo el aprendizaje. Sin indicador de g/s puedes cronometrar cuánto tardas en verter cada tramo de 50 g o 100 g, aunque verlo en tiempo real te corrige al instante si estás vertiendo demasiado rápido."
+    },
+    {
+      "question": "¿Cuál es el flow rate ideal para un V60 de una taza (15 g de café / 250 g de agua)?",
+      "answer": "Un rango muy fiable es verter el blooming (45 g) a unos 6–7 g/s para mojar rápido, y realizar los vertidos principales manteniendo un caudal constante entre 4,5 y 5,5 g/s."
+    },
+    {
+      "question": "¿Por qué cambia mi flow rate aunque incline la tetera siempre igual?",
+      "answer": "A medida que se vacía la tetera disminuye la columna de agua interna y baja la presión de salida. Por eso hacia el final de la extracción hay que inclinar ligeramente más la muñeca para sostener los mismos g/s."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": 101,
+  "slug": "steinberg-systems-sbs-pw-301c-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-comerciales-negocios",
+  "title": "Steinberg Systems SBS-PW-301C (30 kg × 1 g): Análisis",
+  "metaDescription": "Evaluación de la balanza de mostrador Steinberg SBS-PW-301C: resolución de 1 g, doble pantalla LED de alto brillo, batería recargable y aviso de uso interno vs CE.",
+  "primaryKeyword": "steinberg systems sbs-pw-301c analisis",
+  "secondaryKeywords": [
+    "balanza mostrador steinberg 30 kg 1g",
+    "sbs-pw-301c opiniones",
+    "balanza comercial uso interno"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-PW-301C",
+    "Vevor Comercial 40 kg",
+    "Baxtran BFN Homologada CE"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mostrador Uso Interno (30 kg × 1 g)",
+    "maxCapacity": "30 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Solo uso interno (no homologada CE+M)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Steinberg Systems SBS-PW-301C destaca por ofrecer 30 kg de capacidad con una fina resolución de 1 g, doble pantalla LED roja de alto brillo y batería recargable por un precio muy competitivo. Sin embargo, es fundamental tener en cuenta que NO cuenta con verificación metrológica CE + M: es excelente para almacén, cocina industrial, inventario o control interno, pero ilegal para cobrar al peso al público.",
+  "comparisonTable": {
+    "caption": "Steinberg Systems SBS-PW-301C frente a Vevor 40 kg y Baxtran BFN Homologada",
+    "headers": [
+      "Especificación",
+      "Steinberg SBS-PW-301C",
+      "Vevor Comercial 40 kg",
+      "Baxtran BFN Homologada"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "30 kg / 1 g",
+        "40 kg / 2 g – 5 g",
+        "15 kg o 30 kg / 5 g – 10 g"
+      ],
+      [
+        "Homologación CE + M",
+        "No (solo uso interno)",
+        "No (solo uso interno)",
+        "Sí (Clase III legal comercio)"
+      ],
+      [
+        "Doble display",
+        "Sí (LED rojo delante/detrás)",
+        "Sí (LCD o LED según versión)",
+        "Sí (LCD retroiluminado)"
+      ],
+      [
+        "Plato de pesaje",
+        "Acero inox ~34 × 24 cm",
+        "Acero inox ~33 × 23 cm",
+        "Acero inox 30 × 23 cm"
+      ],
+      [
+        "Precio aproximado",
+        "55–75 €/$",
+        "40–55 €/$",
+        "115–155 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PW-301C",
+      "badge": "Modelo Analizado · Control Interno",
+      "bestFor": "Obradores, control de porciones, recepción de mercancía, apicultura y ferias no reguladas",
+      "capacityMax": "30 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "34 × 24 cm (Acero inox)",
+      "powerOrConnectivity": "Red 230V + Batería interna recargable",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Resolución fina de 1 g en todo el rango hasta 30 kg (30.000 divisiones)",
+        "Doble visor LED rojo de alta luminosidad (delantero y trasero)",
+        "7 memorias directas de precio (M1–M7) + cálculo de importe y suma",
+        "Batería interna recargable de larga autonomía y patas regulables con nivel"
+      ],
+      "pros": [
+        "Resolución de 1 g muy superior a los 5 g o 10 g habituales en balanzas de 30 kg",
+        "Display LED rojo perfectamente legible bajo luz solar directa o en naves oscuras",
+        "Buena calidad de acabado en acero inoxidable frente a clones genéricos"
+      ],
+      "cons": [
+        "Sin homologación metrológica CE + M: no válida para venta directa al público en UE",
+        "No imprime tickets ni etiquetas adhesivas"
+      ],
+      "analysis": "La Steinberg Systems SBS-PW-301C es una herramienta de trabajo muy capaz si tienes claro dónde puedes usarla. Su punto fuerte técnico es ofrecer 1 gramo de resolución hasta 30 kilogramos, algo poco habitual en este rango de precio y sumamente útil en obradores de panadería, preparación de raciones, apicultura (pesaje de miel) o control de calidad en almacén. La doble pantalla LED roja brilla con intensidad incluso en exteriores, y su batería interna permite trabajar horas sin enchufes. Eso sí, al carecer de placa CE + M, nunca debe usarse en el mostrador de una tienda para cobrar al peso.",
+      "queryES": "Steinberg Systems SBS-PW-301C balanza 30 kg",
+      "queryUS": "Steinberg Systems digital scale 30kg 1g"
+    },
+    {
+      "name": "Vevor Balanza Comercial 40 kg",
+      "badge": "Alternativa Ultra Económica",
+      "bestFor": "Control interno básico de bultos o cosechas con presupuesto mínimo",
+      "capacityMax": "40 kg",
+      "precisionDivision": "2 g – 5 g",
+      "platformSize": "33 × 23 cm",
+      "powerOrConnectivity": "Red + Batería recargable",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Capacidad ampliada hasta 40 kg",
+        "Memorias de precio y tara",
+        "Plato inoxidable desmontable",
+        "Uso exclusivamente interno"
+      ],
+      "pros": [
+        "Precio muy bajo y 10 kg extra de tope",
+        "Cumple en pesajes aproximados de almacén"
+      ],
+      "cons": [
+        "Menor resolución (2–5 g) y control de calidad más irregular que Steinberg",
+        "Tampoco está homologada para comercio"
+      ],
+      "analysis": "Si solo necesitas comprobar sacos o cajas de hasta 40 kg en una finca o almacén y no te importa perder la resolución de 1 g, la Vevor ahorra unos 15–20 euros. Para formulaciones de obrador donde 1 o 2 gramos importan, la Steinberg SBS-PW-301C es más fina.",
+      "queryES": "Vevor balanza comercial 40 kg",
+      "queryUS": "Vevor digital price computing scale 40kg"
+    },
+    {
+      "name": "Baxtran BFN Comercial Homologada CE + M",
+      "badge": "Alternativa Legal para Tienda",
+      "bestFor": "Fruterías, carnicerías y tiendas abiertas al público sujetas a inspección",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g (Clase III)",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "Red + Batería 60 h",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Verificación metrológica CE + M de fábrica incluida",
+        "Precintos oficiales y Declaración de Conformidad UE",
+        "Doble display para vendedor y comprador",
+        "Memorias PLU y cambio a devolver"
+      ],
+      "pros": [
+        "100 % legal para vender al público sin riesgo de multas",
+        "Respaldo técnico nacional y verificación periódica renovable"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que la Steinberg SBS-PW-301C",
+        "División legal de 5 g / 10 g (menos fina que 1 g)"
+      ],
+      "analysis": "Si tu objetivo es poner una balanza en el mostrador de una tienda para cobrar fruta, carne, té o graneles a tus clientes, olvida la Steinberg y compra directamente una balanza homologada como la Baxtran BFN. La diferencia de precio es insignificante comparada con la multa mínima de consumo.",
+      "queryES": "Baxtran BFN balanza comercial homologada",
+      "queryUS": "NTEP certified commercial price scale 30kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-1g-y-pantalla-led-roja",
+      "heading": "Resolución de 1 g hasta 30 kg y doble pantalla LED de alto brillo",
+      "level": 2,
+      "paragraphs": [
+        "Lo que separa a la Steinberg Systems SBS-PW-301C de una balanza de almacén corriente es su escalón de lectura: ofrece 1 gramo de división en todo el recorrido hasta 30 kilogramos. En la práctica, esto te permite usar un único equipo en la cocina industrial o el taller para pesar tanto una especia o aditivo de 15 g como una olla o cubo de 22 kg.",
+        "Sus dos pantallas (frontal y trasera) utilizan segmentos LED rojos de gran contraste en lugar del típico LCD gris sin luz. Bajo los fluorescentes de un almacén o en un puesto al aire libre, los números rojos se leen sin reflejos a varios metros de distancia."
+      ],
+      "bullets": [
+        "Nivel de burbuja integrado y cuatro patas roscadas para nivelar sobre mesas irregulares.",
+        "Teclado protegido con lámina impermeable frente a salpicaduras y polvo de harina.",
+        "Funciones TARE, ZERO, suma de pesadas (ADD) y 7 memorias rápidas M1–M7."
+      ]
+    },
+    {
+      "id": "uso-interno-vs-homologacion-ce-m",
+      "heading": "Aviso legal imprescindible: por qué es solo para uso interno",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la SBS-PW-301C tiene teclas de precio por kilo, cálculo de importe total y doble pantalla trasera, NO está verificada metrológicamente (carece del marcado CE + M de la Directiva 2014/31/UE). De hecho, el propio fabricante lo advierte en su ficha técnica.",
+        "En España y la Unión Europea, usarla para calcular el precio de venta delante de un cliente en frutería, carnicería o mercado está prohibido y conlleva multas de consumo e inmovilización del equipo. Úsala exclusivamente para control interno de producción, inventario, recepción de proveedores, dosificación en obrador o estimación de envíos."
+      ],
+      "callout": {
+        "label": "Advertencia Legal",
+        "text": "Si necesitas cobrar al peso al público, elige un modelo con placa CE + M (Europa), NOM vigente (México) o verificación INACAL (Perú). La Steinberg SBS-PW-301C es exclusivamente para control interno."
+      }
+    },
+    {
+      "id": "autonomia-bateria-y-plato-inoxidable",
+      "heading": "Batería recargable, plato de acero inoxidable y estabilidad",
+      "level": 2,
+      "paragraphs": [
+        "Su batería interna de plomo-ácido/litio recargable con cable de red integrado proporciona decenas de horas de trabajo continuo (con modo de ahorro que atenúa el LED cuando no hay cambios). Esto permite trasladarla por pasillos de almacén o usarla en mesas sin toma de corriente cercana.",
+        "El plato de acero inoxidable (aproximadamente 34 × 24 cm) se desmonta sin herramientas para lavarlo cómodamente en el fregadero tras trabajar con ingredientes grasos o húmedos."
+      ]
+    },
+    {
+      "id": "cuando-compensa-frente-a-otras-basculas",
+      "heading": "Cuándo elegir la Steinberg SBS-PW-301C frente a una balanza de plataforma",
+      "level": 2,
+      "paragraphs": [
+        "Frente a una báscula industrial de plataforma de 300 kg (como la SBS-PF-300), la SBS-PW-301C ofrece una precisión 50 veces mayor (1 g frente a 50 g) en un formato compacto de sobremesa.",
+        "Es la elección idónea cuando tus bultos nunca superan los 30 kg pero necesitas exactitud al gramo."
+      ],
+      "table": {
+        "caption": "Usos recomendados y no recomendados de la Steinberg SBS-PW-301C",
+        "headers": [
+          "Aplicación",
+          "¿Adecuada?",
+          "Motivo técnico / legal"
+        ],
+        "rows": [
+          [
+            "Obrador de panadería / pastelería (uso interno)",
+            "Sí (Excelente)",
+            "30 kg de capacidad con 1 g de precisión en plato inox"
+          ],
+          [
+            "Control de recepción de mercancía / almacén",
+            "Sí (Excelente)",
+            "Batería portátil y LED legible a distancia"
+          ],
+          [
+            "Venta al público por peso en frutería o tienda",
+            "No (Prohibida)",
+            "Carece de homologación metrológica CE + M"
+          ],
+          [
+            "Pesaje de paquetes > 30 kg",
+            "No",
+            "Requiere báscula de plataforma de 150–300 kg"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿deberías comprar la Steinberg Systems SBS-PW-301C?",
+    "paragraphs": [
+      "Compra la Steinberg Systems SBS-PW-301C si buscas una balanza robusta de sobremesa de hasta 30 kg con resolución de 1 gramo para cocina profesional, obrador, apicultura, mezclas químicas o control interno de almacén. En ese terreno supera con claridad a las básculas de cocina domésticas y ofrece una lectura LED mucho más cómoda que los modelos baratos.",
+      "Por el contrario, si estás montando una tienda física abierta al público donde vas a cobrar al peso, descártala desde el minuto uno y invierte en una balanza verificada Clase III como la Baxtran BFN para cumplir la normativa desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar la Steinberg SBS-PW-301C en mi frutería si no imprimo ticket?",
+      "answer": "No. La obligación de usar una balanza homologada CE + M aplica a cualquier venta al público donde el precio se determine por peso, independientemente de si entregas ticket impreso o calculas el importe de palabra."
+    },
+    {
+      "question": "¿Cómo se calibra si se desajusta con el tiempo?",
+      "answer": "Incluye un menú de calibración interna protegido mediante combinación de teclas de servicio, requiriendo pesas patrón OIML M1 (habitualmente 5 kg o 10 kg) para reajustar el span."
+    },
+    {
+      "question": "¿La batería se puede usar mientras está conectada a la corriente?",
+      "answer": "Sí. Puedes trabajar con ella enchufada a la red eléctrica de forma continua mientras mantiene la carga de la batería interna como respaldo ante cortes de luz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 86,
+  "slug": "seguridad-dinamometros-ganchos-grua-carga-wll-grilletes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Seguridad en Ganchos Pesadores de Grúa: WLL y Factor de Carga",
+  "metaDescription": "Inspección de grilletes, pestillos de seguridad, prohibición de cargas dinámicas bruscas y verificación periódica para evitar accidentes en izaje.",
+  "primaryKeyword": "seguridad en dinamometros y basculas de gancho grua wll",
+  "secondaryKeywords": [
+    "seguridad en dinamometros y basculas de gancho grua wll",
+    "seguridad en dinamometros y basculas de gancho grua wll guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Seguridad Industrial e Izaje",
+    "maxCapacity": "300 kg – 5.000+ kg",
+    "division": "100 g – 2 kg",
+    "calibrationOrLegal": "Factor de seguridad y WLL"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En básculas de gancho y dinamómetros de grúa, la seguridad depende de respetar el Límite de Carga de Trabajo (WLL) grabado en el equipo, evitar cargas dinámicas por tirones bruscos (que multiplican la fuerza real sobre la celda de carga hasta 3 veces) e inspeccionar visualmente antes de cada izaje el grillete superior, el perno de carga y el pestillo de seguridad del gancho inferior.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-KW-1000",
+      "badge": "Gancho Pesador Robusto 1.000 kg",
+      "bestFor": "Pesaje suspendido en almacenes, talleres mecánicos y agricultura hasta 1 tonelada",
+      "capacityMax": "1.000 kg",
+      "precisionDivision": "200 g / 500 g",
+      "platformSize": "Gancho y grillete en acero aleado",
+      "powerOrConnectivity": "Batería recargable + Mando a distancia",
+      "priceRange": "110–150 €/$",
+      "keySpecs": [
+        "Carcasa de aluminio fundido resistente a impactos",
+        "Grillete superior reforzado y gancho giratorio con pestillo de seguridad",
+        "Carga máxima de rotura superior al 400 % del WLL",
+        "Mando a distancia para tarar y fijar lectura (Hold) a distancia segura"
+      ],
+      "pros": [
+        "Permite operar Tara y Hold desde varios metros sin acercarse bajo la carga",
+        "Pestillo metálico con muelle en el gancho inferior"
+      ],
+      "cons": [
+        "No apto para pesaje comercial legal ni elevación continua de cargas sobre personas"
+      ],
+      "analysis": "Un dinamómetro de grúa fiable como el Steinberg Systems de 1.000 kg combina una carcasa de aluminio fundido con herrajes de acero aleado y mando a distancia. Poder leer y tarar la carga sin colocarse debajo del bulto suspendido es una de las mejores prácticas de seguridad en taller.",
+      "queryES": "Steinberg Systems bascula gancho grua 1000 kg",
+      "queryUS": "Steinberg Systems crane scale 1000 kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-wll-y-factor-de-seguridad",
+      "heading": "Qué significa el WLL (Working Load Limit) y el factor de seguridad en izaje",
+      "level": 2,
+      "paragraphs": [
+        "Toda báscula colgante o dinamómetro de grúa serio lleva grabado el WLL (Working Load Limit o Límite de Carga de Trabajo): es la masa máxima que el equipo está autorizado a sostener en condiciones normales de elevación vertical estática.",
+        "Por debajo del WLL, los fabricantes industriales diseñan el cuerpo, el grillete y la celda de carga en S o pasador con un factor de seguridad típico de 4:1 o 5:1. Eso significa que un gancho pesador con WLL de 1.000 kg debería resistir sin romperse al menos 4.000 kg en prueba destructiva de laboratorio. Sin embargo, ese margen no está pensado para que cargues 1.500 kg, sino para absorber microimperfecciones y envejecimiento del metal."
+      ]
+    },
+    {
+      "id": "peligro-de-cargas-dinamicas-y-tirones",
+      "heading": "Por qué las cargas dinámicas y tirones bruscos destruyen la celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente en obra y almacén consiste en pensar que si un saco pesa 800 kg, un dinamómetro de 1.000 kg va sobrado aunque el polipasto arranque de golpe o el bulto caiga diez centímetros antes de tensar la eslinga. En física, una frenada o tirón brusco genera una fuerza dinámica instantánea que puede duplicar o triplicar el peso estático.",
+        "Ese pico de impacto de 2.400 kg supera la capacidad nominal de la celda de carga (típicamente limitada al 120–150 % antes de deformación plástica), doblando el sensor de forma irreversible o fracturando el pasador del grillete."
+      ],
+      "table": {
+        "caption": "Lista de inspección obligatoria antes de suspender carga con báscula de gancho",
+        "headers": [
+          "Elemento a revisar",
+          "Criterio de rechazo inmediato",
+          "Riesgo si se ignora"
+        ],
+        "rows": [
+          [
+            "Pestillo de seguridad del gancho",
+            "Ausente, doblado o sin retorno de muelle",
+            "Salida accidental de la eslinga al apoyar la carga"
+          ],
+          [
+            "Apertura de garganta del gancho",
+            "Ensanchada > 10 % respecto a medida original",
+            "Indicio de sobrecarga previa; riesgo de apertura total"
+          ],
+          [
+            "Grillete superior y bulón",
+            "Holgura excesiva, rosca dañada o fisuras",
+            "Rotura súbita por cizallamiento"
+          ],
+          [
+            "Pantalla / Lectura en vacío",
+            "No vuelve a 0 kg o muestra error 'OL' previo",
+            "Celda de carga fatigada o deformada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inspeccion-grilletes-pestillos-y-angulo",
+      "heading": "Inspección de grilletes, pestillos y prohibición de tiro lateral",
+      "level": 2,
+      "paragraphs": [
+        "Los dinamómetros de grúa están diseñados exclusivamente para trabajar a tracción vertical pura, alineados con el eje de gravedad. Si tiras de una carga en diagonal (tiro lateral) o apoyas el cuerpo de aluminio de la báscula contra una viga mientras sube, sometes la celda de carga a esfuerzos de flexión y torsión para los que no fue calculada.",
+        "Verifica también que el pestillo metálico del gancho inferior cierre por completo sobre la eslinga o cadena y que el pasador del grillete superior lleve su chaveta o tuerca bloqueada."
+      ],
+      "bullets": [
+        "Realiza siempre izajes verticales suaves sin aceleraciones bruscas.",
+        "Nunca permanezcas ni pases por debajo de una carga suspendida.",
+        "Utiliza un grillete giratorio adecuado si la carga tiende a rotar sobre su eje."
+      ]
+    },
+    {
+      "id": "uso-como-bascula-vs-equipo-izaje-permanente",
+      "heading": "Diferencia entre pesar una carga y usar la báscula como eslabón permanente",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula de gancho es un instrumento de medición, no un accesorio estructural para mantener toneladas colgadas durante horas o días. Dejar un peso máximo suspendido de forma prolongada provoca fluencia lenta en las galgas extensiométricas y fatiga innecesaria.",
+        "Eleva la carga unos centímetros del suelo solo el tiempo necesario para que estabilice la lectura (o utiliza la función Hold / mando a distancia) y vuelve a posarla suavemente."
+      ],
+      "callout": {
+        "label": "Seguridad Operativa",
+        "text": "Si una báscula de gancho sufre un impacto fuerte contra una pared o una caída desde altura, retírala de servicio inmediatamente hasta verificar que la carcasa y el perno de carga no presentan grietas y que mantiene linealidad con pesas conocidas."
+      }
+    },
+    {
+      "id": "verificacion-periodica-y-calibracion",
+      "heading": "Verificación periódica y control de baterías",
+      "level": 2,
+      "paragraphs": [
+        "En entornos industriales donde se pesan big-bags, bobinas o chatarra, conviene comprobar la exactitud del dinamómetro cada 6 o 12 meses colgando una masa conocida verificada (como una pesa patrón o un palet previamente pesado en plataforma calibrada).",
+        "Asimismo, vigila el estado de la batería recargable: trabajar con voltaje bajo puede apagar la pantalla en mitad de una maniobra, obligando a repetir el izaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un gancho pesador seguro para tu capacidad real",
+    "paragraphs": [
+      "Dimensiona siempre la capacidad máxima de tu báscula de gancho al menos un 25–30 % por encima de la carga más pesada que vayas a levantar habitualmente. Si tus bultos rondan los 450–500 kg, no compres un dinamómetro de 500 kg al límite; elige un modelo de 1.000 kg con chasis de aluminio o acero y mando a distancia para mantenerte fuera de la zona de caída."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un gancho pesador barato de 300 kg para levantar motores de coche?",
+      "answer": "Sí para pesar el motor en estático mientras lo sostiene la pluma hidráulica sin tirones, siempre que el motor más el aparejo no superen los 250–300 kg y el gancho tenga grillete de acero y pestillo de seguridad íntegro."
+    },
+    {
+      "question": "¿Qué indica el aviso 'OL' o 'Err' en una báscula de grúa?",
+      "answer": "Indica sobrecarga (Overload): la carga instantánea, sumada a posibles tirones de elevación, ha superado el límite seguro de la celda de carga. Baja la carga inmediatamente."
+    },
+    {
+      "question": "¿Es obligatorio que el gancho pesador esté homologado CE-M?",
+      "answer": "Para control interno de almacén, logística o taller no hace falta homologación metrológica CE-M (aunque sí marcado CE de seguridad de maquinaria). Si facturas al cliente por el peso medido con el gancho, entonces sí requiere verificación CE-M."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

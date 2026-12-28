@@ -1,0 +1,218 @@
+{
+  "id": 128,
+  "slug": "porcentaje-grasa-corporal-mujeres-hombres-edad-tabla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Porcentaje de Grasa Corporal en Mujeres y Hombres por Edad",
+  "metaDescription": "Tablas de referencia clínica de grasa esencial, atleta, saludable y exceso según sexo y franja de edad para interpretar correctamente tu báscula inteligente.",
+  "primaryKeyword": "porcentaje de grasa corporal normal hombres y mujeres por edad",
+  "secondaryKeywords": [
+    "porcentaje de grasa corporal normal hombres y mujeres por edad",
+    "porcentaje de grasa corporal normal hombres y mujeres por edad guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Interpretación de Bioimpedancia (BIA)",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "0.1 % grasa corporal",
+    "calibrationOrLegal": "Rangos clínicos ACSM / Gallagher"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un porcentaje de grasa corporal saludable varía según sexo y edad: en mujeres jóvenes (20–39 años) el rango normal se sitúa entre el 21 % y el 32 % (subiendo al 24–35 % entre 40 y 59 años), mientras que en hombres de 20–39 años oscila entre el 8 % y el 19 % (11–21 % entre 40 y 59 años). Las mujeres necesitan biológicamente más grasa esencial (10–13 % frente al 2–5 % masculino) para funciones hormonales.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Bioimpedancia Doble Frecuencia Asequible",
+      "bestFor": "Seguimiento doméstico fiable de porcentaje de grasa y músculo",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g (peso) / 0.1 % (grasa)",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth · App Mi Home · 3× AAA",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Bioimpedancia eléctrica de doble frecuencia (50 kHz / 250 kHz)",
+        "25 indicadores de composición corporal",
+        "Correlación mejorada frente a modelos de frecuencia única",
+        "Modo peso estático para objetos y bebés"
+      ],
+      "pros": [
+        "La doble frecuencia mide agua intracelular y extracelular con menor sesgo",
+        "Excelente relación entre precio y consistencia de tendencia semanal"
+      ],
+      "cons": [
+        "Solo 4 electrodos en los pies (estima el tren superior por algoritmo)",
+        "No tiene conectividad Wi-Fi directa"
+      ],
+      "analysis": "Para aplicar las tablas de grasa corporal sin volverte loco con saltos aleatorios de un día para otro, necesitas una báscula que utilice al menos bioimpedancia de doble frecuencia. La Xiaomi S400 destaca en la gama económica precisamente por incorporar frecuencias alta y baja, reduciendo las variaciones causadas por cambios leves de hidratación respecto a básculas de una sola frecuencia.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "RENPHO Elis 1 Báscula Inteligente Bluetooth",
+      "badge": "Top Ventas para Tendencias Semanales",
+      "bestFor": "Usuarios que sincronizan datos con Apple Health, Google Fit o Samsung Health",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · App Renpho Health · 3× AAA",
+      "priceRange": "22–29 €/$",
+      "keySpecs": [
+        "4 electrodos de alta sensibilidad y división de 50 g",
+        "Gráficas claras de evolución semanal y mensual",
+        "Perfiles ilimitados para toda la familia",
+        "Modo atleta configurable"
+      ],
+      "pros": [
+        "Aplicación muy pulida con exportación directa a apps de salud",
+        "División de peso de 50 g más fina que la media de su precio"
+      ],
+      "cons": [
+        "Bioimpedancia de frecuencia única más sensible a si acabas de beber agua",
+        "Requiere abrir la app con el móvil cerca para registrar cada pesaje"
+      ],
+      "analysis": "La RENPHO Elis 1 es la puerta de entrada más popular para monitorizar peso y porcentaje de grasa en casa. Aunque su bioimpedancia de frecuencia única puede desviarse entre un 2 % y un 4 % frente a una densitometría DEXA clínica, mantiene una excelente repetibilidad si te pesas siempre en ayunas y descalzo.",
+      "queryES": "RENPHO bascula inteligente",
+      "queryUS": "RENPHO smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cambia-grasa-con-edad-y-sexo",
+      "heading": "Por qué el rango saludable de grasa corporal cambia según sexo y edad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Índice de Masa Corporal (IMC), que solo relaciona peso y estatura sin distinguir entre músculo y tejido adiposo, el porcentaje de grasa corporal refleja qué proporción real de tu masa total corresponde a reservas lipídicas. Dos personas de 1.75 m y 80 kg tienen el mismo IMC (26.1, catalogado como sobrepeso), pero un levantador de pesas puede estar al 12 % de grasa mientras una persona sedentaria alcanza el 28 %.",
+        "La biología femenina exige una reserva lipídica mayor para sostener la función endocrina, la fertilidad y la densidad ósea: mientras la grasa esencial mínima en hombres ronda el 2–5 %, en mujeres se sitúa entre el 10 % y el 13 %. Además, con el paso de los años se produce un ligero descenso fisiológico de masa muscular (sarcopenia gradual) y una redistribución adiposa, por lo que los rangos clínicos saludables se amplían progresivamente a partir de los 40 y 60 años."
+      ],
+      "bullets": [
+        "Grasa esencial: mínimo fisiológico necesario para proteger órganos y regular hormonas.",
+        "Rango atleta: habitual en deportes de resistencia o estética, difícil de sostener todo el año.",
+        "Rango saludable (Fitness / Normal): equilibrio óptimo de salud metabólica y cardiovascular."
+      ]
+    },
+    {
+      "id": "tablas-grasa-corporal-mujeres-hombres",
+      "heading": "Tablas de referencia clínica por sexo y franja de edad",
+      "level": 2,
+      "paragraphs": [
+        "Los valores siguientes combinan las referencias clínicas del American Council on Exercise (ACE) y los estudios poblacionales de Gallagher et al., utilizados por la mayoría de fabricantes de básculas médicas como Tanita y Withings para clasificar el estado corporal según sexo y década de edad."
+      ],
+      "table": {
+        "caption": "Porcentaje de grasa corporal (%) en Mujeres y Hombres según franja de edad",
+        "headers": [
+          "Sexo y Edad",
+          "Bajo / Esencial",
+          "Atleta / Fitness",
+          "Saludable (Normal)",
+          "Sobrepeso / Exceso"
+        ],
+        "rows": [
+          [
+            "Mujeres 20–39 años",
+            "< 21 % (esencial 10–13 %)",
+            "14 – 20 %",
+            "21 – 32 %",
+            "33 – 38 % (≥ 39 % alto)"
+          ],
+          [
+            "Mujeres 40–59 años",
+            "< 23 %",
+            "17 – 22 %",
+            "23 – 34 %",
+            "35 – 39 % (≥ 40 % alto)"
+          ],
+          [
+            "Mujeres 60+ años",
+            "< 24 %",
+            "19 – 23 %",
+            "24 – 36 %",
+            "37 – 41 % (≥ 42 % alto)"
+          ],
+          [
+            "Hombres 20–39 años",
+            "< 8 % (esencial 2–5 %)",
+            "6 – 13 %",
+            "8 – 19 %",
+            "20 – 24 % (≥ 25 % alto)"
+          ],
+          [
+            "Hombres 40–59 años",
+            "< 11 %",
+            "9 – 15 %",
+            "11 – 21 %",
+            "22 – 27 % (≥ 28 % alto)"
+          ],
+          [
+            "Hombres 60+ años",
+            "< 13 %",
+            "11 – 17 %",
+            "13 – 24 %",
+            "25 – 29 % (≥ 30 % alto)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-medir-sin-errores-en-bascula-bia",
+      "heading": "Cómo obtener lecturas consistentes en tu báscula de bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas inteligentes domésticas no miden la grasa directamente como un escáner DEXA; miden la resistencia eléctrica (impedancia) de tu cuerpo al paso de una microcorriente imperceptible. Como el agua y el músculo conducen muy bien la electricidad y la grasa opone resistencia, cualquier cambio brusco en tu hidratación altera el porcentaje mostrado.",
+        "Si te pesas después de entrenar o tras beber medio litro de agua, verás fluctuaciones artificiales de hasta 2 o 3 puntos porcentuales en cuestión de horas. Para usar las tablas anteriores con rigor, estandariza siempre las condiciones de medición."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Pésate siempre por la mañana, en ayunas, tras ir al baño y antes de ducharte. Coloca los pies descalzos y secos sobre los electrodos sin que los muslos o los tobillos se toquen entre sí para no acortar el recorrido de la corriente."
+      }
+    },
+    {
+      "id": "modo-atleta-y-tendencias-semanales",
+      "heading": "Cuándo activar el Modo Atleta y por qué importa la media semanal",
+      "level": 2,
+      "paragraphs": [
+        "Muchas aplicaciones incluyen un interruptor llamado «Modo Atleta». Este ajuste cambia la ecuación matemática interna asumiendo mayor densidad muscular y distinta hidratación intracelular, pensado para personas que realizan más de 10 horas semanales de ejercicio intenso y mantienen una frecuencia cardíaca en reposo inferior a 60 latidos por minuto. Activarlo sin cumplir ese perfil subestimará tu grasa real.",
+        "Más importante que obsesionarse con un número aislado es observar la media móvil de 7 días. Si tu media baja del 23.4 % al 22.8 % en un mes mientras tu peso se mantiene estable, estás ganando músculo y perdiendo grasa simultáneamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en una báscula para seguir tu porcentaje de grasa",
+    "paragraphs": [
+      "Si quieres interpretar estas tablas con la mayor fidelidad posible en casa, prioriza básculas con bioimpedancia de doble frecuencia (como Xiaomi S400 o Tanita RD-953) o sistemas de 8 electrodos con manillar (como Withings Body Scan) frente a modelos básicos de frecuencia única.",
+      "Verifica también que la plataforma sea suficientemente ancha para apoyar ambos talones sin tocar los bordes y que la aplicación permita registrar notas o consultar promedios semanales, evitando así decisiones impulsivas ante fluctuaciones puntuales de retención de líquidos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula inteligente marca un porcentaje de grasa distinto por la mañana y por la noche?",
+      "answer": "La bioimpedancia depende del nivel de agua corporal y de su distribución por gravedad. A lo largo del día, el líquido se acumula en las piernas y varía tras comer o beber, haciendo que la lectura nocturna suela mostrar entre un 1 % y un 2.5 % menos de grasa que la matinal en ayunas."
+    },
+    {
+      "question": "¿Es peligroso tener un porcentaje de grasa demasiado bajo?",
+      "answer": "Sí. Situarse por debajo de la grasa esencial (menos del 10–12 % en mujeres o del 4–5 % en hombres) puede provocar alteraciones hormonales, amenorrea, pérdida de densidad ósea, fatiga crónica y debilitamiento del sistema inmunitario."
+    },
+    {
+      "question": "¿Pueden usar básculas de grasa corporal las personas con marcapasos o embarazadas?",
+      "answer": "No se recomienda el modo de bioimpedancia en portadores de marcapasos o implantes electrónicos médicos por la emisión de microcorriente eléctrica. En embarazo, aunque la corriente es mínima, los cambios de líquido invalidan el algoritmo, por lo que conviene activar el modo «Solo peso»."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

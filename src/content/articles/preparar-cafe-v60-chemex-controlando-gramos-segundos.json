@@ -1,0 +1,178 @@
+{
+  "id": 48,
+  "slug": "preparar-cafe-v60-chemex-controlando-gramos-segundos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Guía V60 y Chemex Paso a Paso Controlando Gramos y Segundos",
+  "metaDescription": "Receta estructurada con bloom (2.5× peso de café) y vertidos escalonados usando balanza de 0.1 g y temporizador para lograr dulzor y claridad en taza.",
+  "primaryKeyword": "como hacer cafe v60 y chemex pesando vertidos",
+  "secondaryKeywords": [
+    "como hacer cafe v60 y chemex pesando vertidos",
+    "como hacer cafe v60 y chemex pesando vertidos guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Barista · Filtro",
+    "maxCapacity": "2 kg",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Temporizador integrado · Tasa de flujo (g/s)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1142,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar V60 o Chemex con consistencia, usa un ratio base de 1:16 (por ejemplo, 15 g de café y 240 g de agua en V60, o 30 g y 480 g en Chemex). Inicia el temporizador de la balanza de 0,1 g al verter el bloom (2,5 veces el peso del café, durante 45 segundos) y completa la extracción con dos o tres vertidos circulares hasta terminar entre 2:45 y 3:45 minutos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Estándar Barista Calidad-Precio",
+      "bestFor": "Extracciones V60, Chemex y Aeropress con control de gramos por segundo",
+      "capacityMax": "2 kg",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "USB-C recargable · 1600 mAh",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Medidor en tiempo real de flujo de vertido (g/s)",
+        "Respuesta instantánea sin retardo al verter agua",
+        "Temporizador automático al detectar las primeras gotas",
+        "Almohadilla de silicona térmica e impermeable incluida"
+      ],
+      "pros": [
+        "Lectura de tasa de flujo (g/s) clave para no agitar de más la cama de café",
+        "Batería USB-C de larga duración y botón físico de corte de corriente"
+      ],
+      "cons": [
+        "Algo grande para bandejas estrechas de máquinas espresso domésticas",
+        "Los botones táctiles pueden ser sensibles si cae agua fuera de la silicona"
+      ],
+      "analysis": "En métodos de filtro como Hario V60 y Chemex, una balanza de cocina convencional de 1 g resulta lenta y poco precisa para controlar el bloom. La Timemore Black Mirror Basic 2 ofrece resolución de 0,1 g con refresco casi inmediato y añade un indicador de flujo en gramos por segundo (g/s). Mantener un caudal constante de 4 a 6 g/s evita canalizaciones en la molienda y permite repetir exactamente la misma taza dulce cada mañana.",
+      "queryES": "Timemore Black Mirror Basic 2 bascula cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pesar-gramos-y-segundos",
+      "heading": "Por qué medir por volumen falla y qué aporta la balanza de 0,1 g",
+      "level": 2,
+      "paragraphs": [
+        "Dos cucharadas soperas de café en grano pueden pesar 12 g en un tueste oscuro muy poroso o 17 g en un tueste claro denso cultivado a gran altitud. Si no pesas la dosis en seco ni el agua total vertida, tu ratio de extracción oscilará cada día entre un café aguado y uno amargo.",
+        "Al colocar la jarra y el cono sobre una balanza de 0,1 g con temporizador integrado, controlas las tres variables físicas de la extracción por goteo: dosis de café, masa total de agua (no mililitros estimados a ojo) y tiempo de contacto en segundos."
+      ]
+    },
+    {
+      "id": "diferencia-v60-y-chemex-en-balanza",
+      "heading": "Diferencias prácticas entre Hario V60 y Chemex al dosificar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos utilizan conos de 60 grados, la geometría interna y el papel cambian la velocidad de drenaje. La V60 tiene estrías en espiral que separan el papel fino de las paredes, permitiendo que el aire escape y el agua fluya rápido: pide una molienda media-fina y tiempos totales de 2:30 a 3:00 minutos.",
+        "La Chemex utiliza filtros de papel mucho más gruesos que retienen casi todos los aceites y microfinos, además de no tener estrías laterales. Como el flujo es más lento, exige una molienda media-gruesa (similar a sal gruesa) y dosis mayores (30 g a 45 g) con tiempos totales entre 3:30 y 4:30 minutos."
+      ],
+      "table": {
+        "caption": "Receta base comparada para V60 (1 taza) y Chemex (2–3 tazas)",
+        "headers": [
+          "Parámetro",
+          "Hario V60 (1:16)",
+          "Chemex (1:16)"
+        ],
+        "rows": [
+          [
+            "Dosis de café seco",
+            "15,0 g (molienda media-fina)",
+            "30,0 g (molienda media-gruesa)"
+          ],
+          [
+            "Preinfusión / Bloom (0:00 – 0:45)",
+            "38 g – 40 g de agua (2,5×)",
+            "75 g – 80 g de agua (2,5×)"
+          ],
+          [
+            "Segundo vertido (0:45 – 1:30)",
+            "Subir hasta 150 g totales",
+            "Subir hasta 280 g totales"
+          ],
+          [
+            "Vertido final (1:30 – 2:00)",
+            "Completar hasta 240 g",
+            "Completar hasta 480 g"
+          ],
+          [
+            "Tiempo total de drenaje",
+            "2:45 – 3:05 min",
+            "3:45 – 4:15 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-bloom-y-la-desgasificacion",
+      "heading": "El bloom (preinfusión): la regla de 2,5× el peso del café",
+      "level": 2,
+      "paragraphs": [
+        "El café recién tostado contiene dióxido de carbono atrapado en su estructura celular. Si viertes los 240 g de agua de golpe, el gas escapa formando burbujas que repelen el agua y generan canales secos por donde la extracción queda desigual y agria.",
+        "La solución técnica es el bloom: tras poner a cero (TARE) la balanza con el café ya nivelado en el filtro, inicia el cronómetro y vierte en espiral exactamente entre 2 y 3 veces el peso del café (por ejemplo, 38 g para 15 g de café). Remueve suavemente el cono con un giro de muñeca para mojar todo el lecho y espera hasta el segundo 0:45 antes del siguiente vertido."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si tu balanza mide tasa de flujo (g/s), procura verter entre 4 g/s y 6 g/s con hervidor cuello de cisne. Superar los 10 g/s remueve demasiado las partículas finas hacia el fondo y puede obstruir el filtro."
+      }
+    },
+    {
+      "id": "vertidos-escalonados-y-tiempo-objetivo",
+      "heading": "Cómo estructurar los vertidos principales sin perder el ritmo",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar a 0:45 segundos, realiza un vertido continuo en círculos concéntricos desde el centro hacia afuera, sin tocar nunca las paredes del papel (el agua que baja por el papel sin atravesar el café diluye la bebida). En una V60 de 15 g, lleva la balanza hasta 150 g antes del minuto 1:25.",
+        "Deja bajar ligeramente el nivel de agua y ejecuta el último vertido suave hasta alcanzar los 240 g totales alrededor del minuto 1:50. Da un pequeño giro al cono para que las paredes queden limpias y la cama de café repose plana al terminar de gotear sobre los 2:55 minutos."
+      ],
+      "bullets": [
+        "Si termina antes de 2:20 y sabe ácido o salado: afina un par de clics el molino en la siguiente taza.",
+        "Si pasa de 3:30 en V60 y sabe seco o astringente: engrosa ligeramente la molienda.",
+        "Mantén siempre fija la temperatura del agua (92–94 °C para tuestes claros/medios) mientras ajustas la molienda."
+      ]
+    },
+    {
+      "id": "cuidados-de-la-balanza-en-barra",
+      "heading": "Protección térmica y limpieza de tu balanza durante la extracción",
+      "level": 2,
+      "paragraphs": [
+        "El agua a 93 °C y las jarras de vidrio calientes transfieren calor directo a las células de carga de aluminio, lo que puede provocar una ligera deriva térmica de 0,2 a 0,5 g durante extracciones largas en Chemex.",
+        "Utiliza siempre la alfombrilla de silicona aislante que incluyen las balanzas barista, nunca apoyes una Chemex recién hervida directamente sobre el plástico o acrílico del platillo y seca cualquier salpicadura antes de guardar el equipo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Sirve una balanza de cocina de 1 g para preparar V60 o Chemex?",
+      "answer": "Sirve para empezar si pesas dosis de 20 g o más, pero las balanzas de cocina de 1 g suelen tener un retardo de 1 a 2 segundos al actualizar la pantalla mientras viertes. Una balanza de 0,1 g responde al instante y evita que te pases de agua en el bloom."
+    },
+    {
+      "question": "¿El peso del café en la bebida final es igual al agua vertida?",
+      "answer": "No. Los posos de café absorben aproximadamente el doble de su propio peso en agua. Si viertes 240 g de agua sobre 15 g de café, obtendrás unos 210 g de bebida final en la jarra."
+    },
+    {
+      "question": "¿Debo tarar la balanza con el filtro húmedo antes de echar el café?",
+      "answer": "Sí. Enjuaga primero el filtro con agua caliente para quitar el sabor a papel y precalentar la jarra, vacía esa agua, coloca el café molido en el cono y pulsa TARE antes de iniciar el cronómetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

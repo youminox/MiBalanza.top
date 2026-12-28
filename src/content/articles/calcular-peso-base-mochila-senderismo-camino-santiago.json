@@ -1,0 +1,210 @@
+{
+  "id": 124,
+  "slug": "calcular-peso-base-mochila-senderismo-camino-santiago",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Peso Base de tu Mochila de Senderismo y Camino de Santiago",
+  "metaDescription": "Cómo auditar cada prenda y accesorio con tu balanza de cocina para mantener la mochila por debajo del 10% de tu peso corporal y evitar lesiones.",
+  "primaryKeyword": "como calcular peso base mochila senderismo camino de santiago",
+  "secondaryKeywords": [
+    "como calcular peso base mochila senderismo camino de santiago",
+    "como calcular peso base mochila senderismo camino de santiago guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Auditoría de Equipo Ultraligero",
+    "maxCapacity": "5 kg (cocina) / 50 kg (equipaje)",
+    "division": "1 g (piezas) / 10–50 g (mochila)",
+    "calibrationOrLegal": "Cálculo de peso base (Base Weight)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1316,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso base (Base Weight) de una mochila es la suma exacta de todo el equipo que cargas en la espalda, excluyendo consumibles (agua, comida y combustible) y la ropa que llevas puesta. Para calcularlo con rigor, pesa cada prenda y accesorio por separado en una balanza de cocina de 1 g, súmalos en una hoja de cálculo y verifica el total montado con una báscula colgante de equipaje. En el Camino de Santiago se recomienda no superar el 10 % de tu peso corporal.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Digital Portátil de Equipaje (50 kg)",
+      "badge": "Comprobación de Mochila Completa",
+      "bestFor": "Verificar el peso total cargado antes de salir o en aeropuertos",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 cm (colgante)",
+      "powerOrConnectivity": "1× CR2032 · Sensor de temperatura",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Correa con gancho resistente hasta 50 kg",
+        "Función tara y retención automática de lectura",
+        "Peso propio de solo 90 gramos",
+        "Pantalla LCD retroiluminada"
+      ],
+      "pros": [
+        "Permite pesar la mochila armada con agua y comida en segundos",
+        "Cabe en cualquier bolsillo lateral si viajas en avión al punto de inicio",
+        "Muy precisa por encima de 2 kg con error mínimo"
+      ],
+      "cons": [
+        "Su división de 50 g no sirve para auditar calcetines, cables o botiquín",
+        "Requiere mantener el brazo firme hasta que pita la lectura"
+      ],
+      "analysis": "Aunque el desglose pieza por pieza debe hacerse en una balanza de cocina al gramo, la Etekcity EL11 cumple una función insustituible: comprobar el peso real final de la mochila con las botellas de agua llenas y la comida del día antes de cruzar la puerta de casa o facturarla en el aeropuerto. Su correa rodea el asa superior de la mochila sin dañar las costuras y congela el dato en pantalla para que puedas bajarla antes de leer.",
+      "queryES": "Etekcity EL11 bascula equipaje",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    },
+    {
+      "name": "Etekcity EK6015 Balanza Digital de Precisión 1 g",
+      "badge": "Auditoría Gramo a Gramo",
+      "bestFor": "Pesar cada prenda, electrónica, aseo y botiquín en casa",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "21.5 × 17.5 cm",
+      "powerOrConnectivity": "2× AAA · Acero inoxidable",
+      "priceRange": "14–19 €/$",
+      "keySpecs": [
+        "Resolución de 1 g ideal para material ligero",
+        "Función TARE para pesar grupos dentro de una bolsa",
+        "Capacidad de 5 kg suficiente para la mochila vacía o saco"
+      ],
+      "pros": [
+        "Descubre dónde se esconden los kilos innecesarios de tu equipo",
+        "Permite comparar pesos reales frente a las fichas optimistas de los fabricantes"
+      ],
+      "cons": [
+        "No sirve para pesar mochilas cargadas por encima de 5 kg"
+      ],
+      "analysis": "Los fabricantes suelen declarar pesos aproximados sin incluir fundas, correas o hebillas. Pasar todo tu material por una balanza de 1 g como la Etekcity EK6015 revela enseguida por qué tu mochila pesa 1.5 kg más de lo que imaginabas: un neceser de 420 g, una batería externa de 380 g y una toalla gruesa de 310 g suman más de un kilo silencioso.",
+      "queryES": "Etekcity EK6015 bascula cocina 1g",
+      "queryUS": "Etekcity EK6015 digital kitchen scale 1g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-peso-base-vs-total",
+      "heading": "Diferencia entre Peso Base, Peso Consumible y Peso Total en ruta",
+      "level": 2,
+      "paragraphs": [
+        "En senderismo técnico y peregrinaje de larga distancia se distinguen tres métricas que no conviene mezclar. El Peso Base (Base Weight) agrupa todo lo que llevas dentro y colgado de la mochila de forma permanente: la propia mochila, saco o sábana, esterilla si la usas, ropa de repuesto, chubasquero, botiquín, electrónica y documentación.",
+        "Por otro lado está el Peso Consumible (agua, fruta, frutos secos, barritas), que varía hora a hora conforme bebes y comes, y el Peso Portado en el cuerpo (botas, pantalones, camiseta y bastones que no descansan sobre los hombros). Separar el Peso Base te permite optimizar tu equipo de forma permanente y saber exactamente cuánto lastre extra añades cada mañana al llenar 1.5 litros de agua."
+      ],
+      "bullets": [
+        "Peso Base objetivo para el Camino de Santiago (albergues): entre 4.5 kg y 6.5 kg.",
+        "Peso Total con agua y comida del día: idealmente por debajo del 10 % de tu peso corporal.",
+        "Cada litro de agua añade exactamente 1,000 gramos (1 kg) a la carga sobre tus rodillas."
+      ]
+    },
+    {
+      "id": "metodo-auditoria-balanza-1g",
+      "heading": "Protocolo paso a paso para auditar tu equipo con una balanza de 1 g",
+      "level": 2,
+      "paragraphs": [
+        "Extiende todo el material que planeas llevar encima de la cama, sin dejar fuera ni un cable USB ni un tubo de crema solar. Enciende tu balanza de cocina sobre una mesa firme, coloca una caja o bolsa grande si las prendas son voluminosas y pulsa TARE para fijar el cero.",
+        "Ve pesando cada objeto de uno en uno y anótalo en una hoja de cálculo o en herramientas específicas como LighterPack agrupado por categorías: mochila, descanso, vestimenta, higiene/botiquín y electrónica. Descubrirás rápidamente que las pequeñas comodidades («por si acaso») representan entre el 25 % y el 35 % del peso total."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Pesa la mochila vacía con su funda impermeable incluida antes de empezar; muchas mochilas comerciales de 40 litros pesan entre 1,300 g y 1,750 g en báscula real, frente a modelos ligeros que rondan los 750–950 g."
+      }
+    },
+    {
+      "id": "tabla-referencia-camino-santiago",
+      "heading": "Tabla orientativa de pesos por categoría para el Camino de Santiago",
+      "level": 2,
+      "paragraphs": [
+        "Si caminas entre albergues sin tienda de campaña ni hornillo, lograr un peso base contenido es mucho más sencillo de lo que parece. La siguiente tabla muestra un desglose realista en gramos para mantener una mochila cómoda, segura y ligera durante etapas de 20 a 30 kilómetros diarios."
+      ],
+      "table": {
+        "caption": "Desglose objetivo de Peso Base (en gramos) para rutas de albergue",
+        "headers": [
+          "Categoría",
+          "Equipo tradicional (g)",
+          "Equipo optimizado (g)",
+          "Dónde se ahorra peso"
+        ],
+        "rows": [
+          [
+            "Mochila (35–40 L) + funda",
+            "1,650 g",
+            "950 g",
+            "Chasis ligero sin cremalleras múltiples"
+          ],
+          [
+            "Descanso (saco ligero / sábana)",
+            "950 g",
+            "450 g",
+            "Sábana de seda o saco plumón verano"
+          ],
+          [
+            "Ropa de repuesto + lluvia",
+            "2,400 g",
+            "1,450 g",
+            "2 mudas técnicas secado rápido + poncho"
+          ],
+          [
+            "Aseo, toalla y botiquín",
+            "850 g",
+            "380 g",
+            "Botes de 30 ml, toalla microfibra S"
+          ],
+          [
+            "Electrónica y documentos",
+            "750 g",
+            "370 g",
+            "Cargador GaN multipuerto + cable corto"
+          ],
+          [
+            "TOTAL PESO BASE",
+            "6,600 g (6.6 kg)",
+            "3,600 g (3.6 kg)",
+            "Ahorro real de 3 kg en hombros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-pesar-mochila",
+      "heading": "Errores típicos al pesar la mochila en báscula de baño",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente intenta calcular el peso de su mochila subiéndose primero sin ella a una báscula de baño y volviendo a subirse con la mochila puesta para restar las dos cifras. Aunque da una idea aproximada, las básculas de baño tienen divisiones de 100 g y margen de error acumulativo en dos pesadas sucesivas, lo que puede ocultar desviaciones de hasta 300–400 gramos.",
+        "Además, apoyar la mochila directamente sobre el cristal de una báscula de baño suele repartir el peso de forma irregular sobre los cuatro sensores de las esquinas y provocar lecturas inestables. Para el peso final de la mochila armada, una báscula colgante de equipaje de 50 g ofrece un resultado mucho más limpio y directo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanzas usar para preparar tu ruta sin gastar de más",
+    "paragraphs": [
+      "No necesitas comprar equipamiento especializado para calcular tu peso base con exactitud profesional. Cualquier balanza digital de cocina con resolución de 1 g y capacidad de 5 kg que ya tengas en casa sirve para auditar todo tu vestuario, botiquín y electrónica en veinte minutos.",
+      "Complementarla con una pequeña báscula colgante de equipaje de 10 a 15 euros te permitirá comprobar el peso definitivo con agua y comida, además de viajar tranquilo sabiendo que tu mochila cumple las restricciones de equipaje de mano en vuelos de ida o vuelta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto debe pesar como máximo mi mochila en el Camino de Santiago?",
+      "answer": "La regla general de prevención de lesiones recomienda que el peso total cargado (mochila más agua y comida) no supere el 10 % de tu peso corporal. Si pesas 70 kg, tu límite saludable está en 7 kg totales, lo que implica un peso base de unos 5 kg a 5.5 kg."
+    },
+    {
+      "question": "¿El agua y la comida cuentan dentro del Peso Base?",
+      "answer": "No. Por definición, el Peso Base incluye únicamente el equipo permanente que no se consume durante la etapa. El agua, la comida y el combustible se contabilizan aparte como peso consumible para poder comparar configuraciones de equipo de forma justa."
+    },
+    {
+      "question": "¿Puedo usar una báscula de equipaje de 50 g para pesar prendas sueltas?",
+      "answer": "No es recomendable. Por debajo de 500 g, muchas básculas colgantes de equipaje tienen poca sensibilidad y redondean en saltos de 50 g, lo que impide distinguir entre una camiseta de 120 g y otra de 160 g. Usa siempre una balanza de 1 g para piezas sueltas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

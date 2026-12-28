@@ -1,0 +1,204 @@
+{
+  "id": 152,
+  "slug": "conectar-balanza-mostrador-tpv-pos-rs232-usb-ethernet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Cómo Conectar tu Balanza de Mostrador al TPV / POS (RS-232 / USB)",
+  "metaDescription": "Protocolos de comunicación ($5, Epelsa, Baxtran, Toledo), adaptadores RS-232 a USB con chip FTDI y configuración de baudios para evitar errores de cobro.",
+  "primaryKeyword": "como conectar una balanza comercial al software tpv pos",
+  "secondaryKeywords": [
+    "como conectar una balanza comercial al software tpv pos",
+    "como conectar una balanza comercial al software tpv pos guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran PTI",
+    "Adaptador USB a RS-232 FTDI"
+  ],
+  "scaleSpecBadge": {
+    "category": "Conectividad TPV / POS",
+    "maxCapacity": "15 – 30 kg",
+    "division": "e = 5 g / 10 g",
+    "calibrationOrLegal": "Protocolos RS-232, USB y Ethernet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1201,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar una balanza comercial al TPV (POS), enlaza su puerto serie DB9 mediante un cable RS-232 cruzado (null-modem) o directo según fabricante y, si tu ordenador carece de puerto serie nativo, utiliza un adaptador RS-232 a USB con chip FTDI. Después, iguala en ambos dispositivos los parámetros de comunicación (habitualmente 9600 baudios, 8 bits de datos, sin paridad y 1 bit de parada) y selecciona el protocolo compatible (como $5, Epelsa o Toledo).",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Baxtran PTI (versión con salida RS-232)",
+      "badge": "Balanza Recomendada para TPV",
+      "bestFor": "Fruterías y tiendas de alimentación que quieren enviar el peso al software POS sin teclear",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g (Clase III)",
+      "platformSize": "330 × 230 mm acero inoxidable",
+      "powerOrConnectivity": "RS-232 · Red 220V + Batería",
+      "priceRange": "150–210 €/$",
+      "keySpecs": [
+        "Homologación CE + M válida para venta al público",
+        "Puerto serie RS-232 compatible con protocolos estándar de TPV",
+        "Doble visor (torre opcional) para comprador y vendedor",
+        "Plato de acero inoxidable"
+      ],
+      "pros": [
+        "Configuración sencilla de protocolos habituales en España",
+        "Evita errores humanos al pasar el peso a la caja"
+      ],
+      "cons": [
+        "Requiere cable RS-232 específico o adaptador USB-FTDI aparte",
+        "No incluye impresora de tickets integrada"
+      ],
+      "analysis": "La Baxtran PTI en su variante con salida RS-232 es una de las opciones más económicas para integrar pesaje legal CE+M dentro de un software TPV en Windows o Linux sin tener que invertir en una balanza registradora Ethernet de gama alta.",
+      "queryES": "Baxtran PTI RS-232 balanza comercial",
+      "queryUS": "legal for trade RS-232 POS scale"
+    },
+    {
+      "name": "Cable Adaptador USB a RS-232 con Chip FTDI",
+      "badge": "Accesorio Imprescindible",
+      "bestFor": "Conectar cualquier balanza comercial con puerto DB9 a un TPV moderno sin puerto serie",
+      "capacityMax": "N/A",
+      "precisionDivision": "Hasta 921 kbps",
+      "platformSize": "Cable 1 – 1,5 m",
+      "powerOrConnectivity": "USB-A a DB9 Macho (FTDI FT232RL)",
+      "priceRange": "14–22 €/$",
+      "keySpecs": [
+        "Chipset original FTDI con drivers estables en Windows 10/11 y Linux",
+        "Mantiene el mismo número de puerto COM tras reiniciar el TPV",
+        "Blindaje contra interferencias eléctricas de mostrador"
+      ],
+      "pros": [
+        "No pierde la conexión ni cambia de puerto COM como los chips clónicos baratos",
+        "Instalación Plug & Play en la mayoría de terminales POS"
+      ],
+      "cons": [
+        "A veces requiere añadir un cambiador de género o cable null-modem según el pinout de la balanza"
+      ],
+      "analysis": "El 80 % de los fallos al enlazar una balanza al TPV se deben a adaptadores USB-Serie genéricos de 5 euros que se desconectan o cambian de puerto COM al reiniciar. Usar un adaptador con chip FTDI auténtico ahorra horas de soporte técnico en tienda.",
+      "queryES": "adaptador USB a RS232 FTDI DB9",
+      "queryUS": "USB to RS232 adapter FTDI DB9"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tipos-conexion-rs232-usb-ethernet",
+      "heading": "Interfaces físicas en balanzas comerciales: RS-232, USB y Ethernet",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los TPV modernos funcionan con puertos USB o red local, la inmensa mayoría de balanzas homologadas de mostrador (Baxtran, Epelsa, Dibal, Ohaus o Mettler Toledo) siguen utilizando el estándar industrial RS-232 mediante conector DB9 de 9 pines o conector RJ11/RJ45 tipo teléfono.",
+        "Algunas balanzas más recientes incluyen USB nativo (que internamente emula un puerto COM virtual) o conexión Ethernet RJ45 pensada para trabajar en red con varios TPV o gestionar precios PLU desde un servidor central. Antes de comprar cables, identifica exactamente qué conector lleva tu balanza en la base."
+      ],
+      "bullets": [
+        "RS-232 (DB9): el más universal; permite tiradas de cable de hasta 10–15 metros sin pérdida de señal.",
+        "USB directo: cómodo en distancia corta (< 3 m), aunque más sensible a desconexiones por estática.",
+        "Ethernet TCP/IP: ideal para supermercados o carnicerías con múltiples balanzas conectadas al mismo software."
+      ]
+    },
+    {
+      "id": "pinout-cable-directo-vs-null-modem",
+      "heading": "Cable directo frente a Null-Modem (cruzado) y el peligro de los chips baratos",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los bloqueos más frustrantes ocurre cuando conectas el cable y el TPV no recibe ni un solo carácter. En RS-232, el pin 2 (RX, recepción) y el pin 3 (TX, transmisión) deben coincidir correctamente: si tanto la balanza como el PC transmiten por el mismo pin, necesitarás un cable cruzado (null-modem) que intercambie los pines 2 y 3.",
+        "Si tu TPV no tiene puerto DB9 trasero y usas un conversor a USB, evita los cables económicos con chips clónicos Prolific sin firma digital. Exige siempre un adaptador con chipset FTDI (FT232RL), ya que conserva el número de puerto COM (por ejemplo COM3) tras cada reinicio de Windows."
+      ]
+    },
+    {
+      "id": "protocolos-comunicacion-tpv-espana-latam",
+      "heading": "Protocolos de comunicación más usados ($5, Epelsa, Baxtran, Toledo)",
+      "level": 2,
+      "paragraphs": [
+        "La conexión física no basta: la balanza y el software TPV deben hablar el mismo idioma. El programa de caja suele enviar un carácter de petición (como '$' o 'W') y la balanza responde con una trama ASCII que contiene el peso estable y el estado de cero.",
+        "En España y Europa, el protocolo '$5' (estándar heredado de TPV tipo NCR/Samsung/Casio) y los protocolos propios de Epelsa, Dibal o Baxtran son los más soportados. En América Latina y Estados Unidos predominan el protocolo Toledo (8217/MT-SICS) y CAS."
+      ],
+      "table": {
+        "caption": "Parámetros serie habituales por fabricante y protocolo TPV",
+        "headers": [
+          "Protocolo / Marca",
+          "Baudios (Baud Rate)",
+          "Trama (Data / Parity / Stop)",
+          "Modo de envío"
+        ],
+        "rows": [
+          [
+            "Protocolo $5 (estándar comercio)",
+            "9600",
+            "8 - N - 1",
+            "Bajo petición del TPV (polling)"
+          ],
+          [
+            "Baxtran / Dibal RS-232",
+            "9600",
+            "8 - N - 1",
+            "Continuo o al estabilizar / petición"
+          ],
+          [
+            "Epelsa (Serie K / Touch)",
+            "9600 / 19200",
+            "8 - N - 1",
+            "Petición TPV o envío manual tecla"
+          ],
+          [
+            "Mettler Toledo / CAS",
+            "9600",
+            "7 - E - 1 u 8 - N - 1",
+            "Comando 'W' o continuo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-baudios-y-pruebas-putty",
+      "heading": "Cómo verificar si llega señal al PC antes de culpar al TPV",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ajustes complejos en tu programa de facturación, comprueba a nivel de sistema operativo si la balanza transmite datos. En Windows, abre el Administrador de dispositivos, localiza el apartado 'Puertos (COM y LPT)' y anota el número asignado (ej. COM4).",
+        "Después, abre un terminal serie gratuito como PuTTY o RealTerm, selecciona Serial, introduce ese puerto COM y la velocidad de 9600 baudios. Si al colocar un peso de 1 kg sobre el plato o pulsar la tecla de envío en la balanza aparecen cifras legibles en la ventana negra, el cable y los drivers funcionan perfectamente."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si en PuTTY aparecen símbolos raros como 'ÿÿ¿x' en lugar de números, el cable está bien conectado pero la velocidad en baudios o la paridad (8N1 vs 7E1) no coinciden entre la balanza y el ordenador."
+      }
+    },
+    {
+      "id": "errores-comunes-cobro-y-homologacion",
+      "heading": "Errores típicos de cobro en caja y requisitos de homologación",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con el cable funcionando, un fallo clásico es configurar la balanza en modo de envío continuo sin filtrar la estabilidad. Si el cajero pulsa cobrar mientras la fruta aún está oscilando en el plato, el TPV puede capturar un peso inestable o erróneo. Configura siempre el protocolo en modo 'bajo petición solo con peso estable'.",
+        "Por último, recuerda que conectar una balanza a un TPV para facturar al público exige que la balanza esté homologada CE + M (en la UE) o certificada por el organismo metrológico local, y que el propio software TPV muestre el peso con las unidades reglamentarias."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Por qué mi TPV dice 'Puerto COM ocupado' o deja de leer la balanza al reiniciar?",
+      "answer": "Suele ocurrir al usar adaptadores USB-RS232 económicos sin chip FTDI, ya que Windows les asigna un puerto COM distinto al encender el PC, o porque otro programa (como un cajón portamonedas o visor antiguo) está bloqueando ese mismo COM."
+    },
+    {
+      "question": "¿Puedo conectar una balanza USB doméstica o de paquetería a un TPV de alimentación?",
+      "answer": "Técnicamente algunas básculas USB funcionan como teclado HID o puerto COM, pero legalmente está prohibido utilizarlas para vender productos al peso al público porque carecen de homologación metrológica CE + M."
+    },
+    {
+      "question": "¿Qué distancia máxima soporta un cable RS-232 de balanza sin perder datos?",
+      "answer": "El estándar RS-232 a 9600 baudios funciona con total fiabilidad hasta unos 10–15 metros usando cable apantallado de buena calidad. Si necesitas cubrir más distancia en tienda, conviene pasar a conexión Ethernet."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

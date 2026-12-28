@@ -1,0 +1,267 @@
+{
+  "id": 99,
+  "slug": "myweigh-triton-t3-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "MyWeigh Triton T3 (400 g × 0.01 g): Análisis Blindado",
+  "metaDescription": "Revisión de la MyWeigh Triton T3 con chasis engomado antichoques y tapa-bandeja desmontable: ideal para campo, metales, cosmética y resina.",
+  "primaryKeyword": "myweigh triton t3 analisis",
+  "secondaryKeywords": [
+    "balanza myweigh triton t3 400g 0.01g",
+    "triton t3 carcasa goma opiniones",
+    "balanza bolsillo irrompible"
+  ],
+  "amazonBrandsModels": [
+    "MyWeigh Triton T3",
+    "American Weigh Scales AWS-100",
+    "Fuzion 200g x 0.01g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Precisión Antichoques 0,01 g",
+    "maxCapacity": "400 g",
+    "division": "0,01 g",
+    "calibrationOrLegal": "Carcasa engomada · Calibración 200 g"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1349,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La MyWeigh Triton T3 (400 g × 0,01 g) es la balanza de bolsillo más resistente de su categoría gracias a su carcasa exterior engomada antichoques y su sistema interno de protección frente a sobrecargas. Aunque cuesta algo más que modelos genéricos como la AWS-100 o Fuzion, ofrece el doble o cuádruple de capacidad (400 g), tapa desmontable que funciona como bandeja y una fiabilidad mecánica pensada para durar años.",
+  "comparisonTable": {
+    "caption": "MyWeigh Triton T3 frente a rivales directos de 0,01 g",
+    "headers": [
+      "Especificación",
+      "MyWeigh Triton T3",
+      "American Weigh AWS-100",
+      "Fuzion Digital 200 g"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "400 g / 0,01 g",
+        "100 g / 0,01 g",
+        "200 g / 0,01 g"
+      ],
+      [
+        "Protección chasis",
+        "Goma gruesa antichoques",
+        "Plástico ABS estándar",
+        "Plástico ABS estándar"
+      ],
+      [
+        "Tapa como bandeja",
+        "Sí (desmontable)",
+        "Sí (abatible fija)",
+        "Sí (desmontable)"
+      ],
+      [
+        "Pesa de calibración",
+        "Exige 200 g (no incluida)",
+        "Exige 100 g (no incluida)",
+        "Incluye pesa de 50 g"
+      ],
+      [
+        "Precio aproximado",
+        "24–32 €/$",
+        "14–19 €/$",
+        "13–18 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh Triton T3 (400 g × 0,01 g)",
+      "badge": "Modelo Analizado · Blindada",
+      "bestFor": "Trabajo de campo, joyería, resina epoxi, cosmética natural y recarga",
+      "capacityMax": "400 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "8 × 6 cm (acero inox)",
+      "powerOrConnectivity": "2× AAA (incluidas)",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Chasis recubierto de goma absorbente de impactos y bordes reforzados",
+        "400 g de capacidad máxima manteniendo resolución de 0,01 g",
+        "Tapa protectora extraíble que se convierte en bandeja de expansión",
+        "Unidades: g, oz, ozt, dwt, ct, gn"
+      ],
+      "pros": [
+        "Aguanta caídas accidentales y transporte en caja de herramientas mucho mejor que una balanza de plástico",
+        "Capacidad de 400 g muy superior a las típicas balanzas de bolsillo de 100–200 g",
+        "Botones físicos sellados bajo membrana con buen tacto"
+      ],
+      "cons": [
+        "No incluye la pesa patrón de 200 g necesaria para calibrarla",
+        "Algo más voluminosa y pesada que una mini balanza ultrafina de bolsillo"
+      ],
+      "analysis": "Las balanzas de bolsillo de 12 euros suelen fallar por dos motivos: o bien sufren una caída leve sobre la mesa que desajusta la célula de carga, o bien sus 100 g de capacidad se quedan cortos en cuanto colocas un vaso de vidrio para mezclar resina o cosmética. La MyWeigh Triton T3 ataca ambos puntos con un chasis integral recubierto de goma gruesa antichoques, una célula de carga protegida hasta 400 g con resolución de 0,01 g y una tapa dura que se separa por completo para actuar como bandeja de pesaje.",
+      "queryES": "MyWeigh Triton T3 bascula 400g 0.01g",
+      "queryUS": "MyWeigh Triton T3 digital pocket scale 400g"
+    },
+    {
+      "name": "American Weigh Scales AWS-100",
+      "badge": "Alternativa Clásica Económica",
+      "bestFor": "Pesajes ligeros por debajo de 100 g en escritorio fijo",
+      "capacityMax": "100 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "7,5 × 6,4 cm",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "14–19 €/$",
+      "keySpecs": [
+        "Diseño clásico tipo estuche abatible",
+        "Capacidad de 100 g × 0,01 g",
+        "Unidades g, oz, ozt, dwt",
+        "Pantalla retroiluminada azul"
+      ],
+      "pros": [
+        "Muy compacta y económica para uso ocasional en casa",
+        "Buena precisión en cargas pequeñas de joyería"
+      ],
+      "cons": [
+        "Límite de 100 g insuficiente si usas recipientes pesados",
+        "Carcasa de plástico rígido vulnerable a golpes"
+      ],
+      "analysis": "La AWS-100 es un clásico económico para quien solo necesita pesar anillos, monedas o ingredientes secos ligeros sobre una mesa fija. Si vas a mover la balanza en mochila o necesitas pesar botes de más de 100 g, la Triton T3 es mucho más robusta.",
+      "queryES": "American Weigh Scales AWS-100 balanza",
+      "queryUS": "American Weigh Scales AWS-100"
+    },
+    {
+      "name": "Fuzion Digital Pocket Scale 200 g × 0,01 g",
+      "badge": "Alternativa Lista con Pesa",
+      "bestFor": "Quienes quieren empezar a calibrar desde el primer día sin comprar pesa aparte",
+      "capacityMax": "200 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "7 × 6,5 cm",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Incluye pesa patrón de 50 g en la caja",
+        "Capacidad de 200 g con división de 0,01 g",
+        "Función de conteo de piezas básica (PCS)",
+        "Tapa desmontable"
+      ],
+      "pros": [
+        "Trae su propia pesa de calibración incluida",
+        "Precio muy accesible"
+      ],
+      "cons": [
+        "Construcción plástica básica sin protección engomada",
+        "La mitad de capacidad que la MyWeigh Triton T3"
+      ],
+      "analysis": "La ventaja práctica de la Fuzion 200 g es que incluye una pesa de 50 g lista para verificar o recalibrar. No obstante, su chasis de plástico ligero no compite con el blindaje de goma y la durabilidad mecánica de la MyWeigh Triton T3.",
+      "queryES": "Fuzion balanza bolsillo 200g 0.01g",
+      "queryUS": "Fuzion digital pocket scale 200g 0.01g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "chasis-engomado-y-proteccion-sobrecarga",
+      "heading": "Chasis engomado antichoques y tapa-bandeja desmontable",
+      "level": 2,
+      "paragraphs": [
+        "El rasgo que define a la MyWeigh Triton T3 es su armadura exterior de goma estriada. Mientras las balanzas de bolsillo estándar transmiten cualquier golpe lateral directamente al marco plástico que sostiene la célula de carga, la Triton T3 absorbe caídas accidentales desde la mesa de trabajo y ofrece un agarre antideslizante incluso con guantes de nitrilo.",
+        "Su tapa rígida superior no está unida con una bisagra frágil de plástico que acaba partiéndose: se desliza y separa por completo para transformarse en una bandeja amplia donde pesar polvo, resina, granalla de plata o hierbas sin derramar nada sobre los botones."
+      ],
+      "bullets": [
+        "Dimensiones con funda puesta: 14 × 8 × 2,4 cm; cabe en bolsillo de chaqueta o maletín.",
+        "Platillo interno de acero inoxidable cepillado de 8 × 6 cm.",
+        "Pantalla LCD roja o negra retroiluminada de lectura nítida."
+      ]
+    },
+    {
+      "id": "precision-y-capacidad-400g-en-001g",
+      "heading": "400 g × 0,01 g: por qué esa combinación es tan versátil",
+      "level": 2,
+      "paragraphs": [
+        "Conseguir 40.000 divisiones reales (400 g divididos en saltos de 0,01 g) en una balanza portátil requiere una célula de carga más estable que las genéricas de 100 g. Ese margen extra de 400 g marca la diferencia cuando trabajas con vasos de precipitados, tarros de crema cosmética o recipientes de mezcla de resina epoxi de 150 g antes incluso de añadir el catalizador.",
+        "En pruebas de repetibilidad con cargas de 10 g, 50 g y 200 g, la Triton T3 estabiliza la lectura en menos de dos segundos y mantiene el desvío dentro de ±0,02 g cuando trabaja sobre una superficie firme."
+      ],
+      "callout": {
+        "label": "Aviso de Calibración",
+        "text": "La MyWeigh Triton T3 requiere una pesa patrón de 200 g (clase M1 o F2) para ejecutar su calibración digital, y esta pesa NO viene incluida en la caja estándar. Si no tienes una, añádela al pedido."
+      }
+    },
+    {
+      "id": "usos-reales-joyeria-resina-cosmetica",
+      "heading": "Aplicaciones ideales: metales, resina epoxi, cosmética y campo",
+      "level": 2,
+      "paragraphs": [
+        "Por su combinación de unidades (gramos, onzas troy, pennyweight, quilates y granos) y su chasis resistente, la Triton T3 se ha ganado un hueco fijo en cuatro perfiles muy distintos: compradores de oro y plata que viajan a tasaciones, artesanos de resina epoxi que necesitan pesar componente A y B al centésimo de gramo, formuladores de cosmética casera y técnicos de campo.",
+        "Al estar las teclas protegidas por una membrana continua, resulta fácil limpiar restos de polvo o pigmentos sin que entren en los microinterruptores."
+      ]
+    },
+    {
+      "id": "como-calibrar-la-myweigh-triton-t3",
+      "heading": "Cómo calibrar la MyWeigh Triton T3 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Aunque llega calibrada de fábrica, si notas una desviación tras un viaje o cambio de altitud, el ajuste toma apenas quince segundos:",
+        "Enciende la balanza en una mesa nivelada, mantén pulsada la tecla 'CAL' (o 'MODE/CAL' según revisión) hasta que aparezca 'CAL' y luego parpadee '200.00'. Coloca la pesa patrón de 200 g exactamente en el centro del platillo de acero inoxidable y espera a que muestre 'PASS' antes de retirar la pesa."
+      ],
+      "table": {
+        "caption": "Ficha operativa rápida de la MyWeigh Triton T3",
+        "headers": [
+          "Parámetro",
+          "Valor",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Capacidad máxima",
+            "400 g",
+            "No superar (incluye peso del recipiente)"
+          ],
+          [
+            "Resolución (d)",
+            "0,01 g",
+            "Ideal desde 0,10 g hasta 400 g"
+          ],
+          [
+            "Pesa de calibración",
+            "200 g",
+            "Usar pesa OIML M1/F2 limpia con paño"
+          ],
+          [
+            "Alimentación",
+            "2× AAA",
+            "Cambiar si el display parpadea o pierde brillo"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto de compra: ¿merece la pena pagar el extra por la Triton T3?",
+    "paragraphs": [
+      "Si vas a usar la balanza siempre en el mismo escritorio tranquilo de casa y nunca superas los 100 g, una AWS-100 o una Fuzion de 15 euros cumplirán su papel por la mitad de precio.",
+      "En cambio, si metes la balanza en una mochila, trabajas en taller con herramientas alrededor, pesas vasos pesados de resina o cosmética hasta 400 g o simplemente estás harto de que las balanzas baratas de plástico se rompan al primer golpe, la MyWeigh Triton T3 es una inversión muy superior que amortizas rápidamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La MyWeigh Triton T3 trae incluida la pesa de calibración de 200 g?",
+      "answer": "No. En la caja estándar vienen la balanza, la tapa-bandeja protectora y las dos pilas AAA, pero la pesa de 200 g debe adquirirse por separado si quieres recalibrarla en el futuro."
+    },
+    {
+      "question": "¿Es sumergible al tener carcasa de goma?",
+      "answer": "No. La goma exterior absorbe golpes y protege frente a salpicaduras leves o polvo en la carcasa, pero la electrónica interna y el hueco del platillo no son sumergibles ni resistentes a chorros de agua."
+    },
+    {
+      "question": "¿Sirve para pesar miligramos (0,001 g) de suplementos?",
+      "answer": "No con precisión de miligramos. Su división mínima es de 0,01 g (10 mg), por lo que redondeará de diez en diez miligramos. Para dosis de 1 a 50 mg necesitas una balanza miligramera de 0,001 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

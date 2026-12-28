@@ -1,0 +1,257 @@
+{
+  "id": 85,
+  "slug": "torrey-l-pcr-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Torrey L-PCR (20 / 40 kg): Análisis Comercial Profesional",
+  "metaDescription": "Análisis de la báscula Torrey L-PCR en acero inoxidable grado alimenticio: 100 memorias PLU, conexión PC/TPV, durabilidad en carnicerías y comparativa con Rhino.",
+  "primaryKeyword": "torrey l-pcr analisis",
+  "secondaryKeywords": [
+    "bascula comercial torrey l-pcr 20 40 kg",
+    "torrey l-pcr opiniones",
+    "bascula acero inoxidable carniceria"
+  ],
+  "amazonBrandsModels": [
+    "Torrey L-PCR 40",
+    "Rhino BAR-8X",
+    "Baxtran BFN Homologada CE"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Comercial Peso-Precio",
+    "maxCapacity": "20 kg / 40 kg",
+    "division": "2 g / 5 g (según versión)",
+    "calibrationOrLegal": "NTEP / NOM (Latam) · Verificar CE en UE"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Torrey L-PCR (disponible en versiones de 20 kg y 40 kg) es una de las básculas comerciales más fiables para carnicerías, pescaderías, fruterías y tiendas de abarrotes gracias a su gabinete íntegramente fabricado en acero inoxidable de grado alimenticio, 100 memorias PLU de precios y batería recargable de hasta 100 horas. Frente a la Rhino BAR-8X destaca en robustez y soporte de puerto serie RS-232 para TPV; en la Unión Europea, revisa si tu comercio exige certificación CE-M como la Baxtran BFN.",
+  "comparisonTable": {
+    "caption": "Torrey L-PCR frente a Rhino BAR-8X y Baxtran BFN en uso comercial",
+    "headers": [
+      "Modelo",
+      "Capacidad y División",
+      "Material Gabinete",
+      "Memorias PLU y TPV",
+      "Certificación / Mercado"
+    ],
+    "rows": [
+      [
+        "Torrey L-PCR 40",
+        "40 kg / 5 g (20 kg / 2 g)",
+        "Acero inoxidable grado alimenticio",
+        "100 PLU + puerto RS-232 a PC/TPV",
+        "NTEP / NOM (muy usada en Latam y USA)"
+      ],
+      [
+        "Rhino BAR-8X",
+        "40 kg / 5 g",
+        "Plástico ABS con plato inoxidable",
+        "Memorias directas + sin puerto TPV avanzado",
+        "Uso comercial básico económico"
+      ],
+      [
+        "Baxtran BFN Homologada CE",
+        "15 / 30 kg / 5–10 g",
+        "ABS resistente + plato inox",
+        "PLU básicos según versión",
+        "Homologada CE-M obligatoria en España/UE"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Torrey L-PCR 40",
+      "badge": "Protagonista · Acero Inoxidable",
+      "bestFor": "Carnicerías, pollerías, mercados y fruterías con trabajo húmedo e intenso",
+      "capacityMax": "40 kg (versión 20 kg también disponible)",
+      "precisionDivision": "5 g (2 g en modelo 20 kg)",
+      "platformSize": "28 × 37 cm (plato amplio)",
+      "powerOrConnectivity": "Batería recargable (100 h) + Cable AC · Puerto RS-232",
+      "priceRange": "180–240 €/$",
+      "keySpecs": [
+        "Gabinete completo en acero inoxidable resistente a salpicaduras y limpieza",
+        "Doble display LCD retroiluminado (operador y cliente) en torre o cuerpo",
+        "100 memorias programables de precios (PLU) con 8 teclas rápidas",
+        "Puerto de comunicación serial RS-232 para conectar a caja registradora o PC"
+      ],
+      "pros": [
+        "Soporta jornadas duras en ambientes húmedos sin oxidarse ni agrietarse",
+        "Autonomía real de hasta 100 horas sin luz eléctrica para mercados ambulantes",
+        "Función de suma acumulada, cálculo de cambio y tara de recipientes"
+      ],
+      "cons": [
+        "En España/UE no sustituye a una báscula con verificación metrológica CE-M si vendes al público",
+        "El puerto RS-232 requiere adaptador USB-Serial en ordenadores modernos"
+      ],
+      "analysis": "La Torrey L-PCR es un caballo de batalla clásico en el comercio minorista de América Latina y Estados Unidos, y con razón. Mientras las básculas comerciales económicas usan carcasas de plástico ABS que acaban amarilleando o rajándose con los golpes de cajas de fruta o hielo, la L-PCR blinda toda su estructura en acero inoxidable de grado alimenticio. Su plato de 28 × 37 cm ofrece espacio sobrado para bandejas grandes de carne o bolsas de verdura, y su doble pantalla de cristal líquido retroiluminada permite tanto al vendedor como al cliente leer peso, precio unitario e importe total con claridad. Incorpora 100 memorias PLU, función de cambio en caja y puerto RS-232 para enviar el peso directamente a software punto de venta.",
+      "queryES": "Torrey L-PCR 40 bascula comercial",
+      "queryUS": "Torrey L-PCR 40 lb price computing scale"
+    },
+    {
+      "name": "Rhino BAR-8X",
+      "badge": "Alternativa Económica",
+      "bestFor": "Pequeños puestos ambulantes o tiendas con presupuesto ajustado",
+      "capacityMax": "40 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "25 × 35 cm",
+      "powerOrConnectivity": "Batería recargable integrada + AC",
+      "priceRange": "75–110 €/$",
+      "keySpecs": [
+        "Capacidad de 40 kg en incrementos de 5 gramos",
+        "Plato de acero inoxidable sobre chasis ABS",
+        "Doble display LED/LCD para vendedor y cliente"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que la Torrey L-PCR",
+        "Ligera para transportar diariamente en mercados móviles"
+      ],
+      "cons": [
+        "Carcasa de plástico menos resistente a golpes e impactos húmedos",
+        "Sin conectividad RS-232 para TPV"
+      ],
+      "analysis": "Si estás empezando un puesto de frutas o una tienda de barrio con presupuesto limitado, la Rhino BAR-8X cumple bien la función básica de peso-precio-importe hasta 40 kg. Sin embargo, frente a la Torrey L-PCR pierde claramente en durabilidad de carcasa y en conectividad con PC.",
+      "queryES": "Rhino BAR-8X bascula comercial",
+      "queryUS": "Rhino BAR-8X commercial price scale"
+    },
+    {
+      "name": "Baxtran BFN Homologada CE",
+      "badge": "Homologada UE (CE-M)",
+      "bestFor": "Comercios en España y Unión Europea que necesitan sello legal de venta al público",
+      "capacityMax": "15 / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "23 × 30 cm",
+      "powerOrConnectivity": "Batería interna recargable + Alimentador",
+      "priceRange": "130–185 €/$",
+      "keySpecs": [
+        "Certificación metrológica europea CE-M de serie",
+        "Doble display peso-precio-importe para operador y cliente",
+        "Plato desmontable en acero inoxidable"
+      ],
+      "pros": [
+        "Cumple al 100 % con las inspecciones de metrología legal en España y UE",
+        "Excelente relación calidad-precio en equipo homologado"
+      ],
+      "cons": [
+        "No tiene cuerpo completo en acero inoxidable como la Torrey",
+        "Menor capacidad de memorias PLU que la L-PCR"
+      ],
+      "analysis": "Para tiendas de alimentación situadas en España o cualquier país de la Unión Europea, la normativa exige que toda báscula de venta directa al público cuente con verificación CE-M vigente. En ese escenario, la Baxtran BFN homologada es la alternativa legal obligatoria frente a modelos importados sin marcado CE-M.",
+      "queryES": "Baxtran BFN bascula comercial homologada CE",
+      "queryUS": "Baxtran BFN commercial scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-acero-inoxidable-grado-alimenticio",
+      "heading": "Gabinete en acero inoxidable: por qué marca la diferencia en carnicerías",
+      "level": 2,
+      "paragraphs": [
+        "En una carnicería, pescadería o pollería, la báscula está expuesta a sangre, salmuera, grasa y limpiezas frecuentes con paños húmedos y desinfectantes. Las básculas con carcasa de plástico ABS acaban sufriendo grietas en los botones de membrana o filtraciones por las juntas de la pantalla.",
+        "La Torrey L-PCR destaca precisamente porque todo su cuerpo exterior está fabricado en acero inoxidable de grado alimenticio con teclado sellado de membrana táctil. Resiste la corrosión de líquidos orgánicos y se limpia en segundos al cierre del turno sin perder su aspecto profesional."
+      ],
+      "bullets": [
+        "Teclado sellado resistente a salpicaduras y manos húmedas.",
+        "Plato desmontable de 28 × 37 cm con bordes suavizados para higiene alimentaria.",
+        "Patas niveladoras regulables y burbuja de nivel frontal."
+      ]
+    },
+    {
+      "id": "capacidades-20kg-vs-40kg-y-precision",
+      "heading": "Versión de 20 kg (2 g) frente a 40 kg (5 g): cuál elegir según tu producto",
+      "level": 2,
+      "paragraphs": [
+        "Torrey comercializa la L-PCR en dos escalas principales: el modelo de 20 kg (40 lb) con división de 2 gramos (o 5 g en algunas configuraciones) y el modelo de 40 kg (80 lb) con división de 5 gramos. La elección depende directamente del ticket medio y el tipo de mercancía.",
+        "Si vendes productos de alto valor por kilo como embutidos ibéricos, quesos curados, especias a granel o carnes selectas donde 4 gramos importan en el precio final, la versión de 20 kg con división de 2 g ofrece mayor exactitud. Si pesas sacos de patatas, cajas de fruta o piezas enteras grandes, la versión de 40 kg evita sobrecargas."
+      ],
+      "table": {
+        "caption": "Comparativa entre las dos variantes de capacidad de la Torrey L-PCR",
+        "headers": [
+          "Parámetro",
+          "Torrey L-PCR 20 kg",
+          "Torrey L-PCR 40 kg"
+        ],
+        "rows": [
+          [
+            "Capacidad máxima",
+            "20 kg (40 lb)",
+            "40 kg (80 lb)"
+          ],
+          [
+            "División mínima",
+            "2 g / 5 g (según calibración)",
+            "5 g (0,01 lb)"
+          ],
+          [
+            "Peso mínimo recomendado",
+            "40 g",
+            "100 g"
+          ],
+          [
+            "Uso ideal",
+            "Charcutería, queso, café a granel, especias",
+            "Frutería, carnicería de volumen, almacén"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "memorias-plu-bateria-y-conexion-tpv",
+      "heading": "100 memorias PLU, autonomía de 100 horas y conexión a PC/TPV",
+      "level": 2,
+      "paragraphs": [
+        "Para agilizar la atención cuando hay fila en el mostrador, la Torrey L-PCR permite guardar hasta 100 precios preprogramados (PLU) y asignar los 8 artículos más vendidos a teclas de acceso directo. Además, calcula el cambio a devolver al cliente si introduces el billete con el que paga y acumula varios pesajes en una sola cuenta.",
+        "En la parte inferior incorpora un puerto serie RS-232 compatible con cajas registradoras y software de punto de venta (TPV) para volcar el peso automáticamente sin errores de tecleo manual. Su batería interna recargable ofrece hasta 100 horas de trabajo continuo, ideal para ferias o cortes de luz."
+      ],
+      "callout": {
+        "label": "Nota Legal (España vs Latam)",
+        "text": "Antes de comprar para venta directa al público, verifica la normativa de tu país: en México y EE. UU. las versiones Torrey cuentan con aprobaciones NOM / NTEP; en España y la UE necesitas obligatoriamente un equipo con verificación metrológica CE-M vigente."
+      }
+    },
+    {
+      "id": "pros-contras-y-veredicto",
+      "heading": "Lo mejor, lo peor y cuándo elegir otra marca",
+      "level": 2,
+      "paragraphs": [
+        "La Torrey L-PCR es una inversión pensada para durar años en mostradores exigentes. Su chasis de acero inoxidable, la batería de 100 horas y la conexión RS-232 justifican el sobreprecio frente a básculas plásticas económicas como la Rhino BAR-8X.",
+        "Sus dos únicas pegas son que no imprime etiquetas de código de barras EAN-13 (solo calcula peso-precio-importe en pantalla y envía por puerto serie) y que en la Unión Europea debes comprobar la homologación CE-M antes de instalarla cara al público, donde modelos como la Baxtran BFN son la opción directa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo confirmar si la Torrey L-PCR es la báscula adecuada para tu negocio",
+    "paragraphs": [
+      "Si trabajas en México, Latinoamérica o Estados Unidos y buscas una báscula resistente a la humedad para carnicería, cremería o frutería sin necesidad de impresora de tickets integrada, la Torrey L-PCR de 20 o 40 kg es una apuesta segura y con repuestos fáciles de conseguir.",
+      "En cambio, si necesitas emitir etiquetas adhesivas con código de barras para autoservicio o estás en España y requieres verificación CE-M de fábrica, orienta tu compra hacia una balanza homologada europea o una balanza etiquetadora específica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Torrey L-PCR imprime tickets o etiquetas adhesivas?",
+      "answer": "No. La serie L-PCR es una báscula electrónica de peso-precio-importe con pantalla doble y puerto RS-232 para conectar a PC o caja registradora, pero no lleva impresora térmica integrada."
+    },
+    {
+      "question": "¿Viene con torre (mástil) o con pantalla en la base?",
+      "answer": "Existe tanto en versión sin torre (displays integrados en el cuerpo frontal y trasero, muy cómoda para mostradores bajos) como en versión con torre trasera elevada para que el cliente vea el precio por encima de productos altos."
+    },
+    {
+      "question": "¿Cómo se conecta al ordenador si mi PC solo tiene puertos USB?",
+      "answer": "Solo necesitas un cable adaptador estándar de RS-232 (DB9) a USB con chip FTDI o Prolific y configurar los baudios de lectura en tu software de punto de venta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

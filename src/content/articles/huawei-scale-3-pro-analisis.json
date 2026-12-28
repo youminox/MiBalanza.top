@@ -1,0 +1,249 @@
+{
+  "id": 217,
+  "slug": "huawei-scale-3-pro-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Huawei Scale 3 Pro: Análisis de 8 Electrodos y Wi-Fi",
+  "metaDescription": "Análisis de la Huawei Scale 3 Pro con manillar desmontable: doble frecuencia, informe segmentado detallado, conectividad Wi-Fi + Bluetooth y compatibilidad iOS/Android.",
+  "primaryKeyword": "huawei scale 3 pro analisis",
+  "secondaryKeywords": [
+    "bascula huawei scale 3 pro 8 electrodos",
+    "huawei scale 3 pro wifi",
+    "huawei health bascula"
+  ],
+  "amazonBrandsModels": [
+    "Huawei Scale 3 Pro",
+    "Renpho MorphoScan",
+    "Xiaomi Body Composition Scale S400"
+  ],
+  "scaleSpecBadge": {
+    "category": "Bioimpedancia Segmentada 8 Electrodos",
+    "maxCapacity": "150 kg",
+    "division": "100 g (0,1 kg)",
+    "calibrationOrLegal": "Uso doméstico (Doble frecuencia)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1422,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Huawei Scale 3 Pro es la báscula inteligente de 8 electrodos con mejor relación calidad-precio del mercado. Combina un manillar retráctil para medir brazos, piernas y tronco por separado con bioimpedancia de doble frecuencia (20 kHz y 100 kHz), superficie de cristal ITO sin placas frías y doble conectividad Wi-Fi + Bluetooth. Frente a la Renpho MorphoScan solo cede en la resolución de peso (100 g frente a 50 g), pero suele costar algo menos.",
+  "comparisonTable": {
+    "caption": "Huawei Scale 3 Pro frente a Renpho MorphoScan y Xiaomi S400",
+    "headers": [
+      "Modelo",
+      "Electrodos y BIA",
+      "Capacidad y División",
+      "Conectividad",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Huawei Scale 3 Pro",
+        "8 electrodos · Doble frecuencia",
+        "150 kg / 100 g",
+        "Wi-Fi + Bluetooth (Huawei Salud)",
+        "Mejor calidad-precio en análisis segmentado"
+      ],
+      [
+        "Renpho MorphoScan",
+        "8 electrodos · Doble frecuencia",
+        "180 kg / 50 g",
+        "Wi-Fi + Bluetooth (Renpho Health)",
+        "Resolución de 50 g y carga USB-C"
+      ],
+      [
+        "Xiaomi Scale S400",
+        "4 electrodos · Doble frecuencia",
+        "150 kg / 100 g",
+        "Solo Bluetooth (Xiaomi Home)",
+        "Presupuesto económico (~25 €) sin manillar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huawei Scale 3 Pro",
+      "badge": "Protagonista · Mejor Calidad-Precio",
+      "bestFor": "Deportistas y usuarios de salud que buscan 8 electrodos y Wi-Fi sin gastar 300 €",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 32 cm",
+      "powerOrConnectivity": "3× pilas AA · Wi-Fi 2,4 GHz + Bluetooth · App Huawei Salud",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "8 electrodos con manillar retráctil (4 en plataforma ITO + 4 en mango)",
+        "Bioimpedancia de doble frecuencia (20 kHz / 100 kHz)",
+        "22 indicadores corporales con desglose de 5 segmentos",
+        "Reconocimiento automático de usuario por Wi-Fi sin abrir la app"
+      ],
+      "pros": [
+        "Superficie continua de vidrio ITO cómoda y sin chapas metálicas heladas",
+        "Informe segmentado muy claro de músculo y grasa por extremidad y tronco",
+        "Sincronización Wi-Fi automática: te pesas sin llevar el móvil al baño"
+      ],
+      "cons": [
+        "División de 100 gramos (frente a los 50 g de la Renpho MorphoScan)",
+        "En algunos móviles Android requiere instalar la app Huawei Salud vía AppGallery o APK"
+      ],
+      "analysis": "La Huawei Scale 3 Pro democratizó la bioimpedancia segmentada que antes solo ofrecían equipos de 200 a 400 euros como Tanita o Withings. Su plataforma de 32 × 32 cm recubierta de óxido de indio y estaño (ITO) resulta amplia, estable y estéticamente impecable. Al sujetar el manillar retráctil, la báscula ejecuta una medición en dos frecuencias eléctricas (20 kHz para fluidos extracelulares y 100 kHz para atravesar las membranas celulares), reduciendo el error por hidratación. Lo mejor de su experiencia diaria es el Wi-Fi: una vez configurada, te subes descalzo por la mañana sin el teléfono y los 22 datos (incluido el mapa muscular de brazo izquierdo, derecho, tronco y piernas) aparecen automáticamente en tu cuenta de Huawei Salud.",
+      "queryES": "Huawei Scale 3 Pro bascula 8 electrodos",
+      "queryUS": "Huawei Scale 3 Pro 8 electrodes smart scale"
+    },
+    {
+      "name": "Renpho MorphoScan",
+      "badge": "Alternativa 50 g + USB-C",
+      "bestFor": "Usuarios de iPhone / Apple Salud que prefieren división de 50 g y batería USB-C",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "31 × 31 cm",
+      "powerOrConnectivity": "Batería USB-C · Wi-Fi + Bluetooth",
+      "priceRange": "110–145 €/$",
+      "keySpecs": [
+        "8 electrodos con manillar retráctil y doble frecuencia",
+        "División más fina de 50 gramos hasta 180 kg",
+        "Sincronización directa con Apple Salud y Google Fit"
+      ],
+      "pros": [
+        "Resolución de 50 g superior a la Huawei Scale 3 Pro",
+        "App Renpho Health disponible directamente en Google Play Store sin pasos extra"
+      ],
+      "cons": [
+        "Suele costar unos 15–25 € más que la Huawei en oferta"
+      ],
+      "analysis": "La Renpho MorphoScan es la competidora más directa de la Huawei Scale 3 Pro. Aporta tres ventajas claras: resolución de 50 gramos en lugar de 100 g, carga por USB-C en lugar de pilas AA y una aplicación presente sin restricciones en Google Play Store con integración nativa en Apple Salud. Si valoras esos tres puntos, merece la diferencia.",
+      "queryES": "Renpho MorphoScan bascula 8 electrodos",
+      "queryUS": "Renpho MorphoScan 8 electrode scale"
+    },
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Alternativa Económica (4 Electrodos)",
+      "bestFor": "Quienes buscan doble frecuencia por ~25 € y no necesitan desglose por extremidades",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth 5.0",
+      "priceRange": "24–32 €/$",
+      "keySpecs": [
+        "Doble frecuencia BIA (50 kHz + 250 kHz) en formato solo pies",
+        "25 indicadores corporales en Xiaomi Home"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que la Huawei Scale 3 Pro",
+        "Plataforma amplia de 30 × 30 cm"
+      ],
+      "cons": [
+        "Sin manillar: no mide brazos ni tronco de forma directa",
+        "Sin conectividad Wi-Fi"
+      ],
+      "analysis": "Si tu presupuesto está en torno a 25–30 euros y no necesitas saber si tu brazo izquierdo tiene más músculo que el derecho, la Xiaomi S400 ofrece doble frecuencia en un formato muy económico. No obstante, para un análisis completo del tren superior, la Huawei Scale 3 Pro está un peldaño por encima.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-ito-y-manillar-retractil",
+      "heading": "Superficie de cristal ITO y manillar retráctil: ergonomía en el baño",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los detalles más agradables de la Huawei Scale 3 Pro es su cubierta superior de vidrio templado con recubrimiento conductor ITO (óxido de indio y estaño). A diferencia de las básculas con cuatro placas metálicas de acero que resultan heladas al pisarlas en invierno y obligan a encajar los pies en un punto exacto, toda la superficie ITO conduce la señal eléctrica de forma uniforme y limpia.",
+        "El manillar superior descansa imantado en el borde frontal de la báscula y se extrae mediante un cable retráctil. Al sujetarlo con los pulgares sobre los electrodos superiores y los dedos sobre los traseros, la corriente recorre todo el cuerpo en unos 15 segundos."
+      ],
+      "bullets": [
+        "Base amplia de 32 × 32 cm apta para tallas de pie grandes (hasta >46).",
+        "Manillar ergonómico con cuatro electrodos independientes para palmas y pulgares.",
+        "Pantalla LED oculta bajo el cristal que muestra peso, grasa corporal y ritmo cardíaco."
+      ]
+    },
+    {
+      "id": "doble-frecuencia-e-informe-segmentado",
+      "heading": "Doble frecuencia (20 kHz / 100 kHz) y mapa muscular segmentado",
+      "level": 2,
+      "paragraphs": [
+        "Al combinar 8 electrodos con doble frecuencia, la Huawei Scale 3 Pro genera un informe muy completo en la aplicación Huawei Salud: muestra por separado el porcentaje de grasa y los kilogramos de masa muscular esquelética del brazo izquierdo, brazo derecho, pierna izquierda, pierna derecha y tronco.",
+        "En pruebas comparativas frente a equipos clínicos, su correlación en tendencias semanales es alta, y la doble frecuencia ayuda a que un día de ligera deshidratación o retención tras entrenar no dispare artificialmente el porcentaje de grasa."
+      ],
+      "table": {
+        "caption": "Métricas clave que ofrece la Huawei Scale 3 Pro en su informe segmentado",
+        "headers": [
+          "Categoría de métrica",
+          "Indicadores incluidos",
+          "Utilidad práctica"
+        ],
+        "rows": [
+          [
+            "Composición global",
+            "Peso, % Grasa, Masa Muscular, Agua, Proteína, Mineral óseo",
+            "Seguimiento semanal de recomposición corporal"
+          ],
+          [
+            "Análisis segmentado (5 zonas)",
+            "Grasa y músculo en cada brazo, pierna y tronco",
+            "Detectar asimetrías tras lesiones o hipertrofia"
+          ],
+          [
+            "Salud metabólica",
+            "Grasa visceral, Tasa metabólica basal (TMB), Ritmo cardíaco",
+            "Control de riesgo cardiovascular y ajuste calórico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "wifi-bluetooth-y-compatibilidad-ios-android",
+      "heading": "Conectividad Wi-Fi + Bluetooth y compatibilidad real con iOS y Android",
+      "level": 2,
+      "paragraphs": [
+        "La conectividad Wi-Fi de 2,4 GHz es la función que más comodidad aporta en el día a día: tras la configuración inicial por Bluetooth, la báscula reconoce automáticamente quién se sube según su peso histórico y envía la lectura a la nube de Huawei en segundos sin que tengas que llevar el teléfono al baño.",
+        "Conviene tener en cuenta un matiz en Android: en teléfonos que no son Huawei (como Samsung, Pixel o Xiaomi), la versión más reciente de la app Huawei Salud suele descargarse a través de AppGallery o mediante enlace oficial de Huawei en lugar de Google Play Store. En iPhone (iOS), en cambio, está disponible directamente en la App Store."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Recoge siempre el manillar acompañándolo suavemente con la mano hasta su alojamiento magnético en la base. Soltarlo de golpe para que el resorte tire del cable puede fatigar las soldaduras internas con el paso de los años."
+      }
+    },
+    {
+      "id": "pros-contras-y-veredicto",
+      "heading": "Lo mejor, lo peor y cuándo elegir la Renpho MorphoScan",
+      "level": 2,
+      "paragraphs": [
+        "La Huawei Scale 3 Pro ofrece una calidad constructiva, precisión segmentada de 8 electrodos y comodidad Wi-Fi difíciles de igualar en su rango de 95 a 130 euros. Es una compra sobresaliente para deportistas amateurs y usuarios de iPhone o Huawei.",
+        "Si prefieres evitar instalar AppGallery en un móvil Android, quieres saltos de 50 gramos en lugar de 100 g o prefieres recargar por USB-C en vez de usar 3 pilas AA, la Renpho MorphoScan es su rival natural."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Huawei Scale 3 Pro encaja contigo",
+    "paragraphs": [
+      "Elige la Huawei Scale 3 Pro si quieres dar el salto de una báscula básica de solo pies a una medición segmentada real de cuerpo entero sin pagar los 380 € de una Withings Body Scan. Asegúrate de contar con Wi-Fi de 2,4 GHz en casa para aprovechar la sincronización automática y recuerda pesarte siempre descalzo, en ayunas y con los brazos separados unos 30 grados del torso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Huawei Scale 3 Pro con iPhone y Apple Salud?",
+      "answer": "Sí. La aplicación Huawei Salud está disponible en la App Store para iPhone y permite sincronizar el peso y el porcentaje de grasa corporal con Apple Salud."
+    },
+    {
+      "question": "¿Pueden usarla varias personas en casa con privacidad?",
+      "answer": "Sí, admite múltiples cuentas y perfiles de usuario (hasta 10 miembros por cuenta), reconociendo automáticamente a cada persona al subir por su rango de peso."
+    },
+    {
+      "question": "¿Cuánto duran las 3 pilas AA en modo Wi-Fi?",
+      "answer": "Con un pesaje diario de una o dos personas, un juego de pilas alcalinas AA de buena calidad dura entre 5 y 8 meses antes de mostrar el aviso de batería baja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

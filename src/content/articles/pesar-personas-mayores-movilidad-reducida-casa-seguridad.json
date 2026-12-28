@@ -1,0 +1,163 @@
+{
+  "id": 138,
+  "slug": "pesar-personas-mayores-movilidad-reducida-casa-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Cómo Pesar a Personas Mayores o con Movilidad Reducida en Casa",
+  "metaDescription": "Alternativas seguras para cuidadores: plataformas extrabajas antideslizantes, básculas con barandilla, sillas pesa-personas y precauciones contra caídas.",
+  "primaryKeyword": "como pesar personas mayores con movilidad reducida en casa",
+  "secondaryKeywords": [
+    "como pesar personas mayores con movilidad reducida en casa",
+    "como pesar personas mayores con movilidad reducida en casa guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Seca 803 Clara",
+    "Ade M320600 con columna / plataforma ancha"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas Médicas y Asistenciales",
+    "maxCapacity": "150 – 200 kg",
+    "division": "100 g",
+    "calibrationOrLegal": "Superficie antideslizante + perfil extrabajo (< 3.5 cm)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar con seguridad a personas mayores o con movilidad reducida en casa, evita las básculas de baño estrechas de cristal templado resbaladizo. Utiliza plataformas extrabajas y anchas con superficie de goma antideslizante (como la Seca 803), coloca la báscula junto a una pared o silla firme para dar apoyo lateral sin descargar peso, o recurre a una báscula con barandilla o silla pesa-personas si no pueden mantenerse de pie.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Seca 803 Clara",
+      "badge": "Seguridad Antideslizante",
+      "bestFor": "Adultos mayores que caminan con ayuda y necesitan una base ancha, baja y estable",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "31.6 × 32.6 cm",
+      "powerOrConnectivity": "4× pilas AAA",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Superficie integral de goma estriada antideslizante",
+        "Perfil bajo de solo 3.7 cm para subir sin tropiezos",
+        "Dígitos LCD grandes de 28 mm de fácil lectura",
+        "Activación por toque suave (Step-On)"
+      ],
+      "pros": [
+        "Mucho más segura que el cristal templado si los pies están húmedos o con calcetines",
+        "Base amplia y robusta que no bascula al pisar cerca del borde"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth automática para el móvil del cuidador",
+        "Precio superior al de una báscula doméstica básica"
+      ],
+      "analysis": "La Seca 803 traslada la ergonomía de consulta médica al domicilio. Su recubrimiento de caucho texturizado ofrece agarre real para personas con inestabilidad plantar, y la base ancha evita el típico efecto de vuelco cuando alguien apoya primero un pie en el borde antes de subir el otro.",
+      "queryES": "Seca 803 bascula antideslizante",
+      "queryUS": "Seca 803 digital floor scale non-slip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "riesgos-bascula-bano-convencional",
+      "heading": "Por qué las básculas de baño de cristal son peligrosas para mayores",
+      "level": 2,
+      "paragraphs": [
+        "En geriatría y cuidados domiciliarios, el control semanal del peso es fundamental para detectar retención de líquidos en insuficiencia cardíaca, desnutrición o efectos de medicación. Sin embargo, pedir a una persona con equilibrio frágil que suba a una báscula doméstica estándar de 28 × 28 cm de vidrio templado conlleva un riesgo alto de caída.",
+        "El vidrio liso resulta extremadamente resbaladizo con calcetines o pies ligeramente húmedos. Además, muchas básculas baratas tienen patas pequeñas muy centradas que hacen que la esquina ceda si la persona apoya todo su peso en un talón al subir. Si además el modelo emite corriente de bioimpedancia (BIA) y la persona lleva marcapasos, ese tipo de báscula queda descartado salvo que pueda desactivarse el modo BIA."
+      ],
+      "bullets": [
+        "Evita plataformas de cristal brillante sin bandas de goma.",
+        "Descarta básculas de bioimpedancia si el paciente tiene marcapasos o desfibrilador implantado."
+      ]
+    },
+    {
+      "id": "soluciones-segun-grado-movilidad",
+      "heading": "Qué tipo de báscula elegir según el grado de movilidad",
+      "level": 2,
+      "paragraphs": [
+        "La elección del equipo debe adaptarse a si la persona puede mantenerse erguida unos segundos de forma autónoma, si necesita apoyarse o si utiliza silla de ruedas."
+      ],
+      "table": {
+        "caption": "Opciones de pesaje domiciliario según capacidad física del paciente",
+        "headers": [
+          "Grado de movilidad",
+          "Equipo recomendado",
+          "Precaución clave"
+        ],
+        "rows": [
+          [
+            "Camina con bastón o poca ayuda",
+            "Plataforma ancha antideslizante de perfil bajo (< 4 cm)",
+            "Colocar junto a pared o barandilla fija para seguridad psicológica"
+          ],
+          [
+            "Se mantiene de pie solo con apoyo",
+            "Báscula médica con pasamanos/barandilla integrada",
+            "Verificar que la barandilla forme parte de la estructura tarada o no falsee el peso"
+          ],
+          [
+            "Usuario de silla de ruedas",
+            "Plataforma amplia con rampa + función Tara",
+            "Pesar la silla vacía primero y guardar el valor como Pretara"
+          ],
+          [
+            "Encamado o sin bipedestación",
+            "Grúa de transferencia con báscula colgante o silla pesa-personas",
+            "Comprobar estabilidad del arnés y bloqueo de ruedas antes de elevar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-seguro-cuidador-paso-a-paso",
+      "heading": "Protocolo paso a paso para pesar sin caídas ni lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de iniciar el pesaje, sitúa la báscula sobre suelo duro y plano (baldosa o madera, nunca sobre alfombra o moqueta, que absorben fuerza y provocan balanceo). Colócala paralela a una pared sólida o a una silla pesada con respaldo firme por si la persona necesita tocar un punto de referencia visual.",
+        "Pide a la persona que suba despacio con calzado cómodo de suela fina o descalza sobre superficie de goma seca. Si necesita rozar ligeramente la pared con la yema de los dedos para equilibrarse, el error será mínimo; en cambio, si se apoya con fuerza sobre un andador que está fuera de la báscula, el peso mostrado será falso porque parte de la carga se descarga en el andador."
+      ],
+      "callout": {
+        "label": "Consejo para Cuidadores",
+        "text": "Si utilizas un andador o bastón, nunca lo apoyes fuera de la plataforma mientras lees el número. Para una lectura válida, la persona debe soltar el apoyo durante 2 segundos mientras el modo Hold fija el peso, o bien utilizar una báscula con pasamanos integrado sobre las propias células de carga."
+      }
+    },
+    {
+      "id": "pesar-en-silla-de-ruedas-en-casa",
+      "heading": "Cómo pesar en casa a una persona en silla de ruedas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no es posible ponerse de pie, existen básculas portátiles planas de gran formato (habitualmente de 80 × 80 cm con rampas laterales abatibles) capaces de soportar 250 o 300 kg. El procedimiento es sencillo: subes la silla de ruedas vacía, activas los frenos y pulsas Tara (o anotas su peso exacto, por ejemplo 16.4 kg, para introducirlo como Pretara).",
+        "A continuación, subes a la persona sentada en la misma silla sin cojines añadidos ni bolsas colgadas que no estuvieran en el tarado inicial, aplicas los frenos sobre la plataforma y obtienes el peso corporal neto con precisión de 100 gramos."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo pesar a una persona mayor usando una báscula de bioimpedancia?",
+      "answer": "Solo si no lleva marcapasos ni otros dispositivos médicos electrónicos implantados, ya que la bioimpedancia envía una microcorriente eléctrica por los pies. Además, las plataformas de vidrio con electrodos metálicos suelen ser más resbaladizas que las básculas médicas de goma."
+    },
+    {
+      "question": "¿Cuánto cambia el peso si la persona se apoya en un bastón fuera de la báscula?",
+      "answer": "Puede variar entre 3 y 12 kg dependiendo de cuánta fuerza descargue en el brazo, invalidando el seguimiento médico. Si necesita apoyo continuo, es preferible una báscula con barandilla conectada a la estructura de pesaje o pesarla sentada."
+    },
+    {
+      "question": "¿A qué hora conviene pesar a una persona mayor para controlar retención de líquidos?",
+      "answer": "Siempre a la misma hora, preferiblemente por la mañana en ayunas tras ir al baño y con ropa ligera similar, anotando variaciones bruscas de más de 1.5 kg en 48 horas para consultarlas con su médico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

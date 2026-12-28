@@ -1,0 +1,192 @@
+{
+  "id": 108,
+  "slug": "pesar-bicicleta-completa-componentes-taller-precision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Cómo Pesar tu Bicicleta Completa y Componentes al Gramo",
+  "metaDescription": "Método colgante con gancho protegido para la bici entera, balanza de 1 g para cubiertas/sillines y dónde se ahorra peso real sin comprometer seguridad.",
+  "primaryKeyword": "como pesar una bicicleta completa y componentes con precision",
+  "secondaryKeywords": [
+    "como pesar una bicicleta completa y componentes con precision",
+    "como pesar una bicicleta completa y componentes con precision guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Etekcity EK6015"
+  ],
+  "scaleSpecBadge": {
+    "category": "Ciclismo y Taller Mecánico",
+    "maxCapacity": "50 kg (bici) / 5 kg (piezas)",
+    "division": "50 g (bici) / 1 g (piezas)",
+    "calibrationOrLegal": "Gancho protegido + Tara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1254,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar una bicicleta completa con precisión de 10 a 50 gramos, utiliza una báscula colgante digital (o de equipaje de hasta 50 kg) sujeta a un caballete de taller o barra fija, pasando una correa textil suave por debajo de los raíles del sillín para no rayar el cuadro de carbono. Para componentes sueltos (cubiertas, cámaras, sillines o casetes), emplea una balanza de cocina de 5 kg con división de 1 gramo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Colgante Digital 50 kg",
+      "badge": "Para Bicicleta Completa",
+      "bestFor": "Ciclistas que quieren comprobar el peso real de su bici de carretera, gravel, MTB o e-bike",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "Correa de nailon con hebilla (sin gancho metálico desnudo)",
+      "powerOrConnectivity": "1× CR2032 · Pantalla LCD retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Soporta desde bicicletas ligeras de 6,8 kg hasta e-bikes de 26 kg",
+        "La correa textil evita dañar cuadros de carbono o pintura mate",
+        "Bloqueo automático Hold al estabilizar la bicicleta en el aire",
+        "Función TARE para descontar un gancho o eslinga auxiliar"
+      ],
+      "pros": [
+        "Mucho más económica que las básculas específicas de marcas ciclistas",
+        "La correa blanda protege la tija y los raíles del sillín",
+        "Fácil de colgar de un gancho de techo o del brazo de un caballete"
+      ],
+      "cons": [
+        "División de 50 g (suficiente para bici entera, no para tornillería)",
+        "Si la sujetas a pulso con e-bikes de 24 kg cuesta mantenerla quieta sin soporte"
+      ],
+      "analysis": "No necesitas pagar 60 euros por una báscula de taller con logotipo ciclista para saber exactamente cuánto pesa tu montaje. Una báscula colgante de 50 kg con correa como la Etekcity EL11 ofrece división de 50 gramos, soporta sin despeinarse tanto una escaladora de 7 kilos como una e-MTB de 25 kilos, y sustituye el gancho metálico agresivo por una cinta de nailon segura para el carbono.",
+      "queryES": "Etekcity EL11 bascula colgante 50 kg",
+      "queryUS": "Etekcity EL11 digital hanging scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-colgar-bicicleta-sin-danar-carbono",
+      "heading": "Método colgante seguro para bicicletas de carretera, MTB y e-bikes",
+      "level": 2,
+      "paragraphs": [
+        "El error más peligroso al pesar una bicicleta es enganchar un gancho metálico duro directamente al tubo superior del cuadro de carbono: una concentración puntual de carga con ligero balanceo puede astillar la laca o fisurar las fibras.",
+        "La forma correcta es suspender la bicicleta desde un punto estructural diseñado para soportar carga vertical: los raíles del sillín (justo detrás de la nuez de la tija) o mediante una eslinga textil ancha pasada por la parte delantera del sillín y la potencia si quieres mantenerla horizontal. Nunca la sujetes por el manillar de carbono si lleva cables integrados tensos."
+      ],
+      "bullets": [
+        "Cuelga la báscula de un caballete de taller, una barra de dominadas o un gancho de techo para eliminar el temblor de tu propio brazo.",
+        "Enciende la báscula en vertical con la correa colgando libremente hasta que marque 0.00 kg.",
+        "Levanta la bicicleta hasta que ambas cubiertas queden completamente separadas del suelo y sin tocar la pared.",
+        "Decide previamente si pesas la bicicleta 'en orden de marcha' (con pedales, portabidones y soporte de ciclocomputador) o 'de catálogo' (sin pedales ni accesorios)."
+      ]
+    },
+    {
+      "id": "pesar-componentes-sueltos-al-gramo",
+      "heading": "Cómo pesar cubiertas, cámaras, sillines y transmisión al gramo",
+      "level": 2,
+      "paragraphs": [
+        "Los pesos anunciados por los fabricantes de componentes suelen tener desviaciones reales de entre un 5 % y un 10 %, especialmente en cubiertas de goma vulcanizada donde el grosor de la carcasa varía por lote. Para verificar piezas sueltas antes de montarlas, una báscula colgante de 50 g de división no sirve: necesitas una balanza de cocina plana con división de 1 gramo (y capacidad de 3 a 5 kg).",
+        "Si pesas piezas largas o redondas que tapan la pantalla —como una rueda completa con disco y casete o una cubierta desplegada—, coloca primero una caja estrecha o un vaso alto en el centro del plato, pulsa 'TARE' a 0 g y apoya la rueda encima. Así el peso se concentra en el centro y el visor queda totalmente visible."
+      ]
+    },
+    {
+      "id": "tabla-peso-componentes-donde-ahorrar-gramos",
+      "heading": "Dónde se ahorra peso real en una bicicleta sin comprometer la seguridad",
+      "level": 2,
+      "paragraphs": [
+        "No todos los gramos pesan igual en términos de rendimiento percibido. Reducir masa rotacional en el perímetro exterior de las ruedas (cubiertas, cámaras y llantas) mejora la aceleración mucho más que aligerar un portabidón o tornillería."
+      ],
+      "table": {
+        "caption": "Componentes clave, margen real de peso y herramienta recomendada para pesarlos",
+        "headers": [
+          "Componente",
+          "Rango de peso habitual",
+          "Ahorro realista al mejorar",
+          "Báscula recomendada"
+        ],
+        "rows": [
+          [
+            "Bicicleta completa (carretera / MTB)",
+            "6,8 kg – 14,5 kg (e-bikes 18–25 kg)",
+            "500 g – 2.000 g",
+            "Colgante 50 kg (división 10–50 g)"
+          ],
+          [
+            "Par de ruedas (sin cubiertas)",
+            "1.250 g – 2.100 g",
+            "300 g – 600 g",
+            "Balanza plana 5 kg × 1 g (con vaso tarado)"
+          ],
+          [
+            "Cámaras TPU vs Butilo (par)",
+            "70 g (TPU) vs 240 g (Butilo)",
+            "150 g – 170 g (rotacionales)",
+            "Balanza 1 g o precisión 0,1 g"
+          ],
+          [
+            "Sillín (raíles carbono vs acero)",
+            "120 g – 320 g",
+            "100 g – 180 g",
+            "Balanza plana 5 kg × 1 g"
+          ],
+          [
+            "Casete 12v",
+            "200 g – 480 g",
+            "100 g – 250 g",
+            "Balanza plana 5 kg × 1 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-no-fiarse-de-bascula-de-bano-para-la-bici",
+      "heading": "Por qué falla el método de subirse con la bici a la báscula de baño",
+      "level": 2,
+      "paragraphs": [
+        "Pesarte tú solo en la báscula de baño y luego volver a subirte sujetando la bicicleta en brazos puede darte una idea aproximada (±300 o 400 gramos), pero es insuficiente si estás comparando un montaje de 7,4 kg frente a 7,8 kg o comprobando si unas mejoras en ruedas realmente bajaron 350 gramos.",
+        "La combinación de redondeos de 100 gramos en cada pesada más la inestabilidad de sostener una bici larga mientras miras hacia abajo introduce errores que superan el propio ahorro de peso de un casete o sillín nuevo."
+      ],
+      "callout": {
+        "label": "Nota sobre Líquido Tubeless y Pedales",
+        "text": "Cuando compares el peso real de tu bici con el peso oficial de catálogo, recuerda que las marcas suelen declarar el peso en talla M sin pedales, sin portabidones y, en MTB/Gravel, sin los 120–180 g de líquido sellante tubeless dentro de las cubiertas."
+      }
+    },
+    {
+      "id": "tornilleria-titanio-y-balanzas-0-1g",
+      "heading": "Tornillería de titanio, roldanas y piezas pequeñas: cuándo usar 0,1 g",
+      "level": 2,
+      "paragraphs": [
+        "Si eres aficionado al montaje ligero ('weight weenie') y pesas tornillos de titanio M5, tapas de dirección, pastillas de freno o eslabones rápidos, una balanza de 1 g redondeará cada pieza pequeña con demasiado margen relativo.",
+        "En ese rango de 1 a 50 gramos utiliza una balanza de precisión de 0,1 g o 0,01 g, que además resulta muy útil en taller para dosificar con exactitud gramos de grasa de montaje o medir la cantidad justa de líquido sellante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué equipo de pesaje necesita un taller ciclista doméstico",
+    "paragraphs": [
+      "Con dos herramientas económicas cubres el 100 % del taller: una báscula colgante de 50 kg con correa de nailon (para pesar la bici completa colgada del caballete o del techo) y una balanza de plataforma plana de 5 kg × 1 g de acero inoxidable para ruedas, cubiertas, cadenas y sillines.",
+      "Si eliges una colgante con función Hold y retroiluminación, podrás leer el resultado cómodamente incluso en garajes con poca luz."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pesar una bicicleta eléctrica de 24 kg con una báscula de equipaje?",
+      "answer": "Sí, siempre que la báscula tenga una capacidad máxima de 40 o 50 kg y la cuelgues de un soporte fijo (como un caballete robusto o una barra de techo), ya que sostener 24 kg con una mano mientras estabilizas la bici es difícil."
+    },
+    {
+      "question": "¿Por qué mi bici pesa 600 gramos más que lo que anuncia la marca?",
+      "answer": "Casi todas las marcas pesan sus bicicletas en talla S o M sin pedales (250–380 g), sin portabidones ni soportes, y con tolerancias de pintura y cubiertas. Es completamente normal esa diferencia en orden de marcha."
+    },
+    {
+      "question": "¿Dónde es mejor enganchar la báscula para pesar la bicicleta?",
+      "answer": "El punto más seguro y equilibrado es pasar una correa textil blanda por debajo de la parte central del sillín (abrazando los raíles), dejando que la bicicleta cuelgue ligeramente inclinada hacia delante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

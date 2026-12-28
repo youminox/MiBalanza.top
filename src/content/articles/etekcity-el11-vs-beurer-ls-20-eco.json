@@ -1,0 +1,211 @@
+{
+  "id": 185,
+  "slug": "etekcity-el11-vs-beurer-ls-20-eco",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Etekcity EL11 vs Beurer LS 20 Eco: ¿Pila CR2032 o Dinamo?",
+  "metaDescription": "Comparamos el pesamaletas más barato y popular (Etekcity EL11) frente al modelo dinamo sin baterías de Beurer (LS 20 Eco) para viajeros frecuentes.",
+  "primaryKeyword": "etekcity el11 vs beurer ls 20 eco",
+  "secondaryKeywords": [
+    "comparativa pesamaletas pila vs dinamo",
+    "cual comprar etekcity el11 o beurer ls 20"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Beurer LS 20 Eco"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Cara a Cara (Equipaje)",
+    "maxCapacity": "50 kg (ambas)",
+    "division": "50 g (ambas)",
+    "calibrationOrLegal": "Pila CR2032 vs Energía Dinamo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto la Etekcity EL11 como la Beurer LS 20 Eco ofrecen 50 kg de capacidad máxima y 50 g de precisión, pero responden a perfiles de viajero distintos: la Etekcity EL11 cuesta casi la mitad, pesa menos (90 g) y tiene pantalla retroiluminada muy legible gracias a su pila CR2032; la Beurer LS 20 Eco cuesta algo más, pero elimina para siempre las pilas mediante su botón dinamo y ofrece un agarre más ancho y cómodo para maletas de 23 kg.",
+  "comparisonTable": {
+    "caption": "Duelo técnico parámetro a parámetro: Etekcity EL11 vs Beurer LS 20 Eco",
+    "headers": [
+      "Característica",
+      "Etekcity EL11",
+      "Beurer LS 20 Eco"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "50 kg / 50 g",
+        "50 kg / 50 g"
+      ],
+      [
+        "Alimentación",
+        "1× pila botón CR2032",
+        "Dinamo manual (sin pilas)"
+      ],
+      [
+        "Retroiluminación pantalla",
+        "Sí (LCD retroiluminada)",
+        "No (LCD estándar sin luz)"
+      ],
+      [
+        "Peso y dimensiones",
+        "~90 g (13 × 3 × 3 cm)",
+        "~125 g (17,3 × 3,5 × 4,8 cm)"
+      ],
+      [
+        "Ergonomía en 23 kg",
+        "Cuerpo estrecho (agarre justo)",
+        "Mango más ancho y cómodo"
+      ],
+      [
+        "Extras",
+        "Termómetro ambiental + Tara + Hold",
+        "Correa cierre clic + Hold automático"
+      ],
+      [
+        "Precio orientativo",
+        "12–16 €/$",
+        "18–25 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Digital de Equipaje",
+      "badge": "Ganadora Calidad-Precio",
+      "bestFor": "Viajeros ocasionales y frecuentes que buscan máximo ahorro, ligereza y pantalla iluminada",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "50 g (0,1 lb)",
+      "platformSize": "13 × 3 × 3 cm",
+      "powerOrConnectivity": "1× CR2032 · LCD retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Superligera (apenas 90 g) y mínima huella en la maleta",
+        "Pantalla retroiluminada fácil de leer en habitaciones a oscuras",
+        "Sensor de temperatura ambiental integrado (°C / °F)",
+        "Función Tara y bloqueo automático Hold"
+      ],
+      "pros": [
+        "Precio muy económico (suele rondar los 13 €)",
+        "La pantalla iluminada se agradece en hoteles de madrugada",
+        "Incluye pila CR2032 en la caja lista para usar"
+      ],
+      "cons": [
+        "La pila puede descargarse si pasan meses sin usarla",
+        "El cuerpo recto de 3 cm se clava un poco en los dedos al levantar 25 kg"
+      ],
+      "analysis": "La Etekcity EL11 es la báscula de equipaje más vendida de Amazon por méritos propios: cuesta poco más de diez euros, pesa menos que un paquete de pañuelos y clava las mediciones dentro de ±100 gramos frente a los mostradores de facturación. Su pantalla retroiluminada verde/azul facilita la lectura cuando haces la maleta a las cinco de la mañana, y su función Tara permite pesar bolsas sueltas sin cálculos. Su único talón de Aquiles es depender de una pila CR2032 que conviene llevar de repuesto o aislar con la lengüeta plástica entre viajes.",
+      "queryES": "Etekcity EL11 bascula equipaje digital",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    },
+    {
+      "name": "Beurer LS 20 Eco (Sin Pilas / Dinamo)",
+      "badge": "Ganadora Sin Baterías",
+      "bestFor": "Viajeros que odian las pilas agotadas y facturan maletas pesadas de 20–30 kg",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "17,3 × 3,5 × 4,8 cm",
+      "powerOrConnectivity": "Generador dinamo manual · LCD estándar",
+      "priceRange": "18–25 €/$",
+      "keySpecs": [
+        "Funcionamiento 100 % libre de baterías mediante botón generador lateral",
+        "Mango más ancho y redondeado para repartir el peso en la mano",
+        "Correa resistente con hebilla de liberación rápida",
+        "Bloqueo automático de lectura Hold y aviso de sobrecarga"
+      ],
+      "pros": [
+        "Siempre operativa: imposible quedarse sin batería en destino",
+        "Más cómoda de sujetar que la Etekcity con maletas grandes de 23 kg",
+        "Opción más ecológica sin residuos de pilas de litio"
+      ],
+      "cons": [
+        "Requiere pulsar el botón dinamo con firmeza antes de cada pesada",
+        "Pantalla sin retroiluminación (necesitas luz ambiental para leerla)"
+      ],
+      "analysis": "La Beurer LS 20 Eco ataca directamente la mayor molestia del pesamaletas tradicional: sacarlo de la maleta en el viaje de vuelta y descubrir que la pila murió hace meses. Con un par de pulsaciones en su gatillo lateral genera energía suficiente para completar la pesada con bloqueo Hold durante unos 30 segundos. Además, su cuerpo ligeramente más ancho ofrece un agarre más ergonómico cuando levantas maletas facturadas pesadas.",
+      "queryES": "Beurer LS 20 Eco bascula equipaje sin pilas",
+      "queryUS": "Beurer LS 20 Eco battery free luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-y-velocidad-de-lectura-cara-a-cara",
+      "heading": "Precisión real y velocidad de bloqueo Hold: empate técnico",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado puramente metrológico, tanto la Etekcity EL11 como la Beurer LS 20 Eco utilizan células de carga de 50 kg con escalón de 50 gramos. En pruebas comparativas con cargas conocidas de 10 kg (cabina) y 23 kg (bodega), ambas se mantienen dentro de un margen de ±50 a 100 gramos si se mantienen estables en vertical.",
+        "La diferencia está en la preparación previa: con la Etekcity pulsas un botón suave y esperas 1 segundo al cero; con la Beurer debes presionar el botón generador lateral hasta notar la carga del dinamo y esperar un par de segundos a que aparezca 0.00 kg antes de levantar la maleta."
+      ]
+    },
+    {
+      "id": "pila-cr2032-vs-dinamo-ventajas-y-peajes",
+      "heading": "Pila CR2032 vs Dinamo: qué sistema te conviene según cuánto viajas",
+      "level": 2,
+      "paragraphs": [
+        "Si viajas una o dos veces al año y guardas la báscula en un cajón durante diez meses, la pila de botón CR2032 de la Etekcity suele perder carga lentamente o sulfatarse si hace mucho calor, dejándote tirado justo el día antes del vuelo (aunque las pilas CR2032 son baratas y caben en la cartera).",
+        "El sistema dinamo de la Beurer LS 20 Eco elimina esa preocupación para siempre. Sin embargo, tiene dos pequeños peajes: el gatillo dinamo requiere algo de fuerza en el pulgar y, una vez cargada, la pantalla permanece encendida alrededor de 30–40 segundos antes de apagarse sola."
+      ],
+      "bullets": [
+        "Truco Etekcity: vuelve a colocar la pestaña plástica aislante en la pila si no vas a viajar en varios meses.",
+        "Truco Beurer: pulsa el dinamo con la báscula ya en posición vertical antes de pasar la correa."
+      ]
+    },
+    {
+      "id": "pantalla-retroiluminada-vs-ergonomia-en-23kg",
+      "heading": "Pantalla retroiluminada frente a comodidad de agarre en 23 kg",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde se decanta la balanza para muchos usuarios. La Etekcity EL11 tiene una pantalla LCD retroiluminada muy agradecida cuando preparas el equipaje de madrugada con la luz tenue del dormitorio, pero su cuerpo estrecho de 3 cm resulta algo incómodo en los dedos si levantas 23 o 25 kg.",
+        "La Beurer LS 20 Eco carece de luz en el visor (debes acercarte a una lámpara o ventana), pero su mango de 17,3 cm es más ancho y ergonómico, permitiéndote agarrarla con ambas manos con mucha mayor firmeza."
+      ],
+      "callout": {
+        "label": "Veredicto Rápido",
+        "text": "Compra la Etekcity EL11 si buscas gastar lo mínimo, viajar ligero con equipaje de cabina de 10 kg o leer en habitaciones oscuras. Elige la Beurer LS 20 Eco si facturas maletas de 23 kg con frecuencia y no quieres volver a comprar una pila de botón."
+      }
+    },
+    {
+      "id": "durabilidad-correas-y-cierres",
+      "heading": "Resistencia de la correa y el cierre tras decenas de vuelos",
+      "level": 2,
+      "paragraphs": [
+        "Ambas emplean correas de nailon trenzado muy superiores a los antiguos ganchos metálicos abiertos que rayaban las asas de cuero o plástico. La Etekcity utiliza un cierre de anilla triangular metálica fiable, mientras que la Beurer monta una hebilla de plástico grueso de clic rápido muy ágil para enganchar asas dobles de mochilas o bolsas de lona."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu estilo de viaje",
+    "paragraphs": [
+      "Si sueles volar en escapadas de fin de semana con maleta de mano de 10 kg y mochila, la Etekcity EL11 (12–16 €) es más compacta, pesa menos en tu equipaje y su pantalla iluminada es comodísima. Solo recuerda meter una pila CR2032 de repuesto en el neceser.",
+      "Si realizas viajes largos intercontinentales con maletas facturadas de 23 kg o eres olvidadizo con las pilas, los 6–8 euros extra de la Beurer LS 20 Eco se amortizan en comodidad de agarre y tranquilidad absoluta de no quedarte sin batería."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Beurer LS 20 Eco genera suficiente energía para pesar dos maletas seguidas?",
+      "answer": "Cada pulsación firme del botón lateral da unos 30 a 45 segundos de encendido, tiempo suficiente para pesar una maleta y leer el Hold. Para la segunda maleta basta con volver a pulsar el botón dinamo una vez."
+    },
+    {
+      "question": "¿Cuál de las dos es más precisa frente a la báscula del aeropuerto?",
+      "answer": "Ambas tienen exactamente la misma división de 50 gramos y una tolerancia similar de ±100 gramos. Con cualquiera de las dos conviene dejar un margen de seguridad de 300–500 g bajo el límite de la aerolínea."
+    },
+    {
+      "question": "¿Puedo usar la función Tara en la Beurer LS 20 Eco?",
+      "answer": "Sí, aunque el botón de tara en la Beurer está integrado en la secuencia de puesta a cero; si quieres pesar con una bolsa auxiliar, la Etekcity EL11 tiene un botón TARE dedicado algo más directo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

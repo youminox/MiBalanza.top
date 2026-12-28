@@ -1,0 +1,189 @@
+{
+  "id": 234,
+  "slug": "unidades-peso-joyeria-gramo-quilate-onza-troy-dwt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Unidades de Peso en Joyería: Gramo, Quilate, Onza Troy y dwt",
+  "metaDescription": "Guía de conversión exacta entre gramo (g), quilate métrico (0.2 g), onza troy (31.1035 g), pennyweight (dwt) y grano (gn) para oro, plata y gemas.",
+  "primaryKeyword": "unidades de peso en joyeria quilate onza troy dwt",
+  "secondaryKeywords": [
+    "unidades de peso en joyeria quilate onza troy dwt",
+    "unidades de peso en joyeria quilate onza troy dwt guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Metrológica de Joyería",
+    "maxCapacity": "20 g – 200 g",
+    "division": "0,001 g – 0,01 g",
+    "calibrationOrLegal": "Factores de conversión internacionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En joyería y compraventa de metales preciosos se utilizan cinco unidades principales según el material: el gramo (g) y el pennyweight (dwt = 1,555 g) para joyas de oro y plata, el quilate métrico (ct = 0,200 g) exclusivamente para gemas y diamantes, la onza troy (ozt = 31,1035 g) para lingotes y cotización bursátil, y el grano (gn = 0,0648 g) para perlas o pólvora.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "American Weigh Scales AWS Gemini-20",
+      "badge": "Recomendada para Joyería",
+      "bestFor": "Pesar gemas en quilates (ct) y oro/plata con resolución de 0,001 g",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (0,005 ct)",
+      "platformSize": "Platillo ~3,5 cm",
+      "powerOrConnectivity": "2× AAA · 6 unidades (g, ct, ozt, dwt, oz, gn)",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Incluye las seis unidades estándar de joyería (g, ct, ozt, dwt, oz, gn)",
+        "Resolución de 0,005 quilates (1 miligramo) hasta 20 g (100 ct)",
+        "Dos pesas de calibración de 10 g y pinzas incluidas",
+        "Tapa abatible cortavientos"
+      ],
+      "pros": [
+        "Permite alternar al instante entre gramos y quilates o dwt sin calculadora",
+        "Kit completo con estuche rígido para tasaciones fuera del taller",
+        "Buena repetibilidad en gemas sueltas"
+      ],
+      "cons": [
+        "Capacidad limitada a 20 g (insuficiente para lingotes de 1 oz troy con envase)",
+        "Sensible a corrientes de aire si no se cierra la tapa"
+      ],
+      "analysis": "Para trabajar con gemas o anillos pequeños sin cometer errores de redondeo, una balanza miligramera como la AWS Gemini-20 ofrece todas las unidades tradicionales de joyería en un solo botón y permite calibrar en segundos con sus pesas de 10 g.",
+      "queryES": "AWS Gemini-20 balanza joyeria quilates",
+      "queryUS": "AWS Gemini-20 milligram jewelry scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-equivalencias-joyeria",
+      "heading": "Tabla maestra de conversión: g, ct, ozt, dwt y gn",
+      "level": 2,
+      "paragraphs": [
+        "Confundir la onza común de cocina (avoirdupois, 28,3495 g) con la onza troy (31,1035 g) es uno de los errores más costosos al comprar monedas de inversión o lingotes: supone casi un 10 % de diferencia en oro o plata. Del mismo modo, conviene distinguir el quilate de peso para diamantes (ct = 0,2 g) del quilate de pureza del oro (kt, donde 24 kt equivalen al 99,9 %).",
+        "La siguiente tabla recoge los factores exactos internacionales que aplican las balanzas digitales de precisión."
+      ],
+      "table": {
+        "caption": "Equivalencias metrológicas exactas en joyería y metales preciosos",
+        "headers": [
+          "Unidad (Símbolo)",
+          "Equivalencia en gramos",
+          "Uso principal",
+          "División típica en balanza"
+        ],
+        "rows": [
+          [
+            "Gramo (g)",
+            "1,0000 g",
+            "Joyería comercial en Europa/Latam, aleaciones",
+            "0,01 g o 0,001 g"
+          ],
+          [
+            "Quilate métrico (ct)",
+            "0,2000 g (200 mg)",
+            "Diamantes, esmeraldas, rubíes y gemas",
+            "0,005 ct (equivale a 1 mg)"
+          ],
+          [
+            "Onza Troy (ozt)",
+            "31,1035 g",
+            "Cotización internacional de oro, plata y platino",
+            "0,001 ozt"
+          ],
+          [
+            "Pennyweight (dwt)",
+            "1,5552 g (1/20 ozt)",
+            "Tasación de chatarra de oro y joyería en EE. UU.",
+            "0,001 dwt"
+          ],
+          [
+            "Grano (gn)",
+            "0,0648 g",
+            "Perlas históricas, flechas y recarga deportiva",
+            "0,02 gn"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Antes de pesar una moneda de plata o un anillo de oro, comprueba en la esquina de la pantalla LCD si la unidad activa dice 'oz' (28,35 g) u 'ozt' (31,10 g). Confundir ambas siglas provoca un error cercano al 9,7 %."
+      }
+    },
+    {
+      "id": "quilate-peso-vs-quilate-pureza",
+      "heading": "Quilate de peso (ct) frente a quilate de pureza en oro (kt)",
+      "level": 2,
+      "paragraphs": [
+        "En español comparten nombre, pero miden cosas completamente distintas. El quilate métrico (abreviado 'ct') es una unidad de masa adoptada internacionalmente en 1907 que equivale exactamente a 200 miligramos (0,2 g), es decir, 5 quilates forman 1 gramo. Se utiliza para pesar piedras preciosas y se divide habitualmente en 100 puntos (un diamante de 0,25 ct pesa 50 mg o 25 puntos).",
+        "Por su parte, el quilate del oro (abreviado 'k' o 'kt') expresa la proporción de oro puro en una aleación sobre una base de 24 partes: el oro de 18 kt contiene un 75 % de oro puro (750 milésimas) y un 25 % de otros metales como cobre o plata. Una balanza digital mide masa (ct o g), nunca pureza química directamente (para eso se usan pruebas de densidad o ácidos)."
+      ],
+      "bullets": [
+        "1 quilate (ct) = 0,200 g = 200 mg.",
+        "1 gramo (g) = 5,000 quilates (ct).",
+        "18 kt = 75 % de pureza en masa (no confundir con peso)."
+      ]
+    },
+    {
+      "id": "onza-troy-y-pennyweight",
+      "heading": "Por qué se siguen usando la Onza Troy (ozt) y el Pennyweight (dwt)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Sistema Internacional impone el gramo, el mercado financiero de metales preciosos (LBMA en Londres, COMEX en Nueva York) cotiza el oro y la plata en dólares por onza troy (31,1034768 g). Por eso las monedas de inversión más famosas del mundo —como el Krugerrand, la Maple Leaf o la Filarmónica— se fabrican con exactamente 1 ozt de metal fino.",
+        "El pennyweight (dwt) es un submúltiplo directo del sistema troy: 20 dwt equivalen exactamente a 1 onza troy (por lo que 1 dwt = 1,55517 g). Sigue muy vivo entre joyeros y casas de empeño anglosajonas porque facilita calcular rápidamente el precio de fundición cuando la cotización del día viene expresada en onzas troy."
+      ]
+    },
+    {
+      "id": "que-resolucion-necesitas-segun-unidad",
+      "heading": "Qué resolución de balanza exige cada unidad de joyería",
+      "level": 2,
+      "paragraphs": [
+        "Si pesas joyas de oro o cadenas de plata en gramos o dwt, una balanza centesimal (0,01 g) suele ser suficiente para el día a día. Sin embargo, para pesar diamantes y gemas en quilates (ct), una balanza de 0,01 g tiene saltos de 0,05 ct, lo que resulta demasiado impreciso en piedras pequeñas de menos de medio quilate.",
+        "En gemología es obligatorio trabajar como mínimo con 0,001 g (1 mg), lo que equivale a 0,005 quilates de resolución, o idealmente con una balanza de quilates profesional de 0,001 ct (0,2 mg) con cabina cortavientos cerrada."
+      ]
+    },
+    {
+      "id": "errores-comunes-al-cambiar-de-unidad",
+      "heading": "Errores frecuentes al alternar unidades en balanzas digitales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cambias de unidad en una balanza portátil con el objeto ya sobre el platillo, el microprocesador multiplica el valor interno por el factor de conversión y redondea a la división de esa unidad. En algunos modelos económicos, cambiar repetidamente entre gramos, quilates y dwt con cargas muy bajas puede introducir un redondeo de ±1 dígito.",
+        "Para máxima limpieza metrológica, selecciona primero la unidad deseada con el platillo vacío, pulsa tara/cero si es necesario y entonces coloca la gema o joya."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para elegir balanza de joyería",
+    "paragraphs": [
+      "Memoriza las tres cifras esenciales: 1 quilate = 0,2 g; 1 onza troy = 31,1035 g; y 1 pennyweight = 1,555 g. Comprueba siempre que tu báscula muestre 'ozt' y no 'oz' al pesar lingotes o monedas de inversión.",
+      "Para tasación de gemas sueltas en quilates necesitas una miligramera de 0,001 g como la AWS Gemini-20; para piezas de oro y plata de mayor tamaño bastará una centesimal de 0,01 g con capacidad de 200 a 500 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos son 10 quilates (ct) de una piedra preciosa?",
+      "answer": "Exactamente 2,000 gramos, ya que cada quilate métrico equivale a 0,2 gramos (200 miligramos)."
+    },
+    {
+      "question": "¿Por qué una onza de cocina pesa distinto que una onza de oro?",
+      "answer": "Porque la cocina y la paquetería usan la onza avoirdupois (28,3495 g), mientras que los metales preciosos mantienen el sistema histórico Troy, donde la onza troy pesa 31,1035 g (casi un 10 % más)."
+    },
+    {
+      "question": "¿Qué significa 'gn' en mi balanza digital de precisión?",
+      "answer": "Significa 'grain' (grano), una unidad tradicional equivalente a 0,0648 gramos (aproximadamente 15,432 granos por gramo). Se emplea en recarga de pólvora deportiva, arquería y ocasionalmente en comercio tradicional de perlas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

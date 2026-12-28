@@ -1,0 +1,226 @@
+{
+  "id": 258,
+  "slug": "solucionar-fallos-bluetooth-wifi-bascula-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Tu Báscula No Conecta por Bluetooth o Wi-Fi: Soluciones Reales",
+  "metaDescription": "Por qué fallan las redes Wi-Fi de 5 GHz (exigen 2.4 GHz), permisos de ubicación en Android y pasos para desemparejar y reconectar sin perder el historial.",
+  "primaryKeyword": "mi bascula inteligente no conecta bluetooth ni wifi solucion",
+  "secondaryKeywords": [
+    "mi bascula inteligente no conecta bluetooth ni wifi solucion",
+    "mi bascula inteligente no conecta bluetooth ni wifi solucion guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Eufy Smart Scale P3",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Soporte Técnico · Conectividad IoT",
+    "maxCapacity": "Aplicable a Renpho, Xiaomi, Eufy, Withings y Garmin",
+    "division": "Bluetooth BLE 4.0–5.0 · Wi-Fi 2,4 GHz",
+    "calibrationOrLegal": "Diagnóstico sin pérdida de datos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1285,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 90 % de los fallos de conexión en básculas inteligentes se debe a tres causas concretas: intentar emparejar desde los ajustes Bluetooth del teléfono en lugar de hacerlo dentro de la app del fabricante; tener denegado el permiso de Ubicación (obligatorio en Android para escanear Bluetooth Low Energy); o intentar conectar una báscula Wi-Fi a una red de 5 GHz cuando casi todas exigen banda de 2,4 GHz.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido según síntoma de conexión",
+    "headers": [
+      "Síntoma / Error",
+      "Causa más probable",
+      "Solución rápida"
+    ],
+    "rows": [
+      [
+        "No aparece en Ajustes > Bluetooth del móvil",
+        "Usa Bluetooth BLE gestionado por la app",
+        "Emparejar exclusivamente desde dentro de la app"
+      ],
+      [
+        "La app busca sin fin y no encuentra la báscula",
+        "Permiso de Ubicación o Dispositivos cercanos desactivado",
+        "Activar GPS/Ubicación y permisos de la app"
+      ],
+      [
+        "Falla al configurar el Wi-Fi de casa",
+        "Router unificado en 5 GHz o contraseña con caracteres raros",
+        "Conectar a red 2,4 GHz (sin ocultar SSID)"
+      ],
+      [
+        "Conecta pero no guarda el peso en tu perfil",
+        "Diferencia de peso muy pequeña con otro usuario o pilas bajas",
+        "Cambiar pilas y pesarse con la app abierta una vez"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Eufy Smart Scale P3",
+      "badge": "Wi-Fi + Bluetooth Estable",
+      "bestFor": "Evitar fallos diarios de Bluetooth al subir sin el teléfono",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm",
+      "powerOrConnectivity": "Wi-Fi 2,4 GHz + Bluetooth · EufyLife",
+      "priceRange": "75–90 €/$",
+      "keySpecs": [
+        "Doble radio Wi-Fi y Bluetooth para respaldo automático",
+        "Memoria interna si el router se reinicia",
+        "App EufyLife sin suscripciones"
+      ],
+      "pros": [
+        "Una vez configurada en 2,4 GHz no depende de tener el móvil cerca"
+      ],
+      "cons": [
+        "Exige red Wi-Fi de 2,4 GHz durante la configuración inicial"
+      ],
+      "analysis": "Si estás harto de que tu báscula Bluetooth pierda el enlace cuando tienes prisa por la mañana, dar el salto a una báscula Wi-Fi como la Eufy P3 elimina el paso manual de abrir el teléfono cada día.",
+      "queryES": "Eufy Smart Scale P3 bascula wifi",
+      "queryUS": "Eufy Smart Scale P3 WiFi"
+    },
+    {
+      "name": "Renpho Elis 1",
+      "badge": "Bluetooth BLE Muy Rápido",
+      "bestFor": "Conexión directa fiable en Android e iOS sin configurar router",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth Low Energy · Renpho Health",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Emparejamiento rápido en 2 segundos al abrir Renpho Health",
+        "Compatible con iOS y Android modernos"
+      ],
+      "pros": [
+        "No sufre cortes por cambios de contraseña de router"
+      ],
+      "cons": [
+        "Necesitas tener la app abierta cerca al pesarte"
+      ],
+      "analysis": "En básculas puramente Bluetooth, la Renpho Elis 1 destaca por la estabilidad de su app Renpho Health frente a clones genéricos que pierden el emparejamiento tras cada actualización de Android o iOS.",
+      "queryES": "Renpho Elis 1 bascula inteligente",
+      "queryUS": "Renpho Elis 1 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-emparejar-desde-ajustes-bluetooth",
+      "heading": "1. El error clásico: no emparejes desde Ajustes > Bluetooth del móvil",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de unos auriculares o un altavoz, el 99 % de las básculas inteligentes (Renpho, Xiaomi Mi Fitness/Zepp Life, Eufy, Withings, Cecotec) utilizan Bluetooth Low Energy (BLE). Este protocolo no requiere —y a menudo falla— si intentas vincular la báscula desde el menú Bluetooth general del sistema operativo.",
+        "Si ves la báscula en la lista de dispositivos vinculados del Bluetooth de tu teléfono, pulsa 'Olvidar este dispositivo'. Después, abre la aplicación oficial de la báscula, enciende el Bluetooth, pisa suavemente la plataforma para despertar la pantalla y pulsa 'Añadir dispositivo' dentro de la propia app."
+      ]
+    },
+    {
+      "id": "error-2-permisos-ubicacion-android-y-ios",
+      "heading": "2. Permisos de Ubicación en Android y Bluetooth en iOS",
+      "level": 2,
+      "paragraphs": [
+        "En Android (desde Android 6 hasta Android 15), Google considera que el escaneo de balizas Bluetooth BLE puede revelar dónde te encuentras, por lo que bloquea silenciosamente la detección de básculas si la app no tiene permiso de Ubicación exacta (o 'Dispositivos cercanos' en Android 12+).",
+        "Entra en Ajustes del teléfono > Aplicaciones > [Nombre de tu app] > Permisos y activa tanto 'Ubicación' (Permitir siempre o mientras se usa la app) como 'Dispositivos cercanos'. En iPhone, ve a Ajustes > Privacidad y seguridad > Bluetooth y verifica que el interruptor de la app esté en verde."
+      ],
+      "bullets": [
+        "Asegúrate también de que el botón de Ubicación/GPS de la cortina rápida de Android esté encendido durante la búsqueda."
+      ]
+    },
+    {
+      "id": "error-3-redes-wifi-5ghz-vs-24ghz",
+      "heading": "3. Por qué fallan las básculas Wi-Fi en routers de 5 GHz",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una báscula Wi-Fi (Withings, Eufy P3, Garmin Index S2) y el emparejamiento falla justo al introducir la contraseña del router, el culpable casi siempre es la banda de frecuencia. Los microcontroladores de bajo consumo de las básculas solo tienen antena Wi-Fi de 2,4 GHz (802.11 b/g/n), ya que atraviesa mejor las paredes del baño y gasta mucha menos pila.",
+        "Muchos routers modernos de fibra óptica combinan las bandas de 2,4 GHz y 5 GHz bajo un mismo nombre (Band Steering). Si tu móvil está conectado a 5 GHz durante la configuración, puede pasar credenciales incompatibles. Separa temporalmente la red de 2,4 GHz en tu router (o aléjate un poco para que el móvil salte a 2,4 GHz) y evita símbolos especiales muy raros en la contraseña."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu báscula funcionaba bien y de repente dejó de conectar, cambia las pilas por unas alcalinas nuevas antes de resetear nada: cuando las pilas bajan de cierto voltaje, la pantalla sigue encendiéndose pero el chip Bluetooth/Wi-Fi ya no tiene fuerza para transmitir."
+      }
+    },
+    {
+      "id": "error-4-reset-y-reconexion-sin-perder-datos",
+      "heading": "4. Cómo hacer un reset físico sin perder tu historial de peso",
+      "level": 2,
+      "paragraphs": [
+        "Tu historial de meses o años no vive en la memoria de la báscula, sino en tu cuenta en la nube dentro de la aplicación (o en Apple Salud / Health Connect). Por tanto, hacer un reinicio de fábrica de la báscula es seguro.",
+        "Para resetear la mayoría de modelos, quita una pila durante 30 segundos y vuelve a ponerla (o mantén pulsado el botón trasero de 'RESET' / 'UNIT' durante 5 a 8 segundos hasta que aparezca 'CLR' o 'RST' en pantalla). Después vuelve a vincularla desde la app usando la misma cuenta de usuario de siempre."
+      ],
+      "table": {
+        "caption": "Checklist de solución en 4 pasos antes de tramitar garantía",
+        "headers": [
+          "Paso",
+          "Acción a realizar",
+          "Qué descarta"
+        ],
+        "rows": [
+          [
+            "1",
+            "Instalar pilas alcalinas nuevas (no recargables NiMH de 1,2V)",
+            "Caída de tensión en radio Bluetooth/Wi-Fi"
+          ],
+          [
+            "2",
+            "Reiniciar Bluetooth del móvil y activar Ubicación/GPS",
+            "Bloqueo de escaneo BLE en Android/iOS"
+          ],
+          [
+            "3",
+            "Desvincular de otra cuenta o móvil antiguo de la casa",
+            "Secuestro de conexión por otro teléfono cercano"
+          ],
+          [
+            "4",
+            "Reset de fábrica (botón trasero 5 s) y reconexión en 2,4 GHz",
+            "Cuelgue de firmware o cambio de router"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-pilas-recargables-12v",
+      "heading": "El truco de las pilas recargables de 1,2 V vs. alcalinas de 1,5 V",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle poco conocido: muchas básculas pensadas para 3 o 4 pilas AAA de 1,5 V (4,5 V o 6,0 V nominales) sufren desconexiones aleatorias si les pones pilas recargables NiMH de 1,2 V (3,6 V o 4,8 V). Si tu báscula no trae batería USB-C integrada, utiliza siempre pilas alcalinas estándar de 1,5 V o recargables de litio de 1,5 V constantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar problemas de conectividad al elegir tu próxima báscula",
+    "paragraphs": [
+      "Si quieres la máxima sencillez diaria sin pelear con el Bluetooth cada mañana, apuesta por una báscula con doble conectividad Wi-Fi 2,4 GHz + Bluetooth como la Eufy Smart Scale P3 o la Withings Body Smart: una vez enlazadas al router, funcionan solas.",
+      "Si prefieres una báscula Bluetooth económica, quédate con marcas que mantengan activamente sus apps en las últimas versiones de iOS y Android (como Renpho o Xiaomi), evitando aplicaciones genéricas desconocidas que dejan de actualizarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Pierdo mis gráficas de peso anteriores si desvinculo y vuelvo a vincular la báscula?",
+      "answer": "No. Mientras no borres tu cuenta de usuario en la aplicación, todo tu historial pasado permanece guardado en tu perfil y en Apple Salud / Health Connect."
+    },
+    {
+      "question": "¿Por qué mi báscula solo conecta cuando abro la app y nunca en segundo plano?",
+      "answer": "Las básculas que solo tienen Bluetooth (sin Wi-Fi) no pueden enviar datos a internet por sí mismas; necesitan que la app esté abierta (o activa en segundo plano cerca de la báscula) en el momento del pesaje, o bien almacenan algunas mediciones en memoria interna hasta la próxima vez que abras la app."
+    },
+    {
+      "question": "¿Puede interferir el Bluetooth de otro teléfono en casa?",
+      "answer": "Sí. Si tu pareja tiene la app de la báscula abierta en su móvil en el dormitorio contiguo, la báscula puede conectarse primero a su teléfono y parecer 'ocupada' para el tuyo. Cerrad la app en el otro teléfono al configurar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

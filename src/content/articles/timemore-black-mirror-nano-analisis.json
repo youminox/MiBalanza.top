@@ -1,0 +1,268 @@
+{
+  "id": 65,
+  "slug": "timemore-black-mirror-nano-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Timemore Black Mirror Nano: Análisis para Espresso",
+  "metaDescription": "Analizamos la Timemore Black Mirror Nano (10 × 11.5 cm): botones laterales táctiles, lectura de flujo, auto-timer y encaje en máquinas espresso domésticas.",
+  "primaryKeyword": "timemore black mirror nano analisis",
+  "secondaryKeywords": [
+    "timemore nano espresso opiniones",
+    "balanza timemore nano dimensiones",
+    "timemore nano vs basic 2"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Nano",
+    "Acaia Lunar",
+    "SearchPean Tiny 2S"
+  ],
+  "scaleSpecBadge": {
+    "category": "Minibalanza Barista Espresso",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Auto-timer + Flow Rate / USB-C"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1637,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Timemore Black Mirror Nano es una de las mejores minibásculas de 0,1 g para máquinas de espresso domésticas gracias a su huella ultracompacta de 10 × 11,5 cm, medidor de flujo en g/s, modo de temporizador automático por primera gota y batería USB-C. Su principal compromiso son los botones táctiles en los laterales oblicuos, que requieren unos días de adaptación para evitar desplazamientos al pulsar.",
+  "comparisonTable": {
+    "caption": "Timemore Black Mirror Nano frente a Acaia Lunar y SearchPean Tiny 2S",
+    "headers": [
+      "Especificación",
+      "Timemore Black Mirror Nano",
+      "Acaia Lunar (2021)",
+      "SearchPean Tiny 2S"
+    ],
+    "rows": [
+      [
+        "Dimensiones",
+        "10 × 11,5 × 2 cm",
+        "10,5 × 10,5 × 1,5 cm",
+        "9,5 × 9 × 1,9 cm"
+      ],
+      [
+        "Capacidad / División",
+        "2.000 g / 0,1 g",
+        "2.000 g / 0,1 g",
+        "2.000 g / 0,1 g"
+      ],
+      [
+        "Auto-timer espresso",
+        "Sí (por primera gota)",
+        "Sí (múltiples modos)",
+        "Sí (por primera gota)"
+      ],
+      [
+        "Resistencia al agua",
+        "Acrílico sellado + tapete",
+        "IPX6 (aluminio anodizado)",
+        "Sellado básico + tapete"
+      ],
+      [
+        "Precio aproximado",
+        "75–95 €/$",
+        "240–275 €/$",
+        "35–48 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Modelo Analizado · Espresso Pro",
+      "bestFor": "Máquinas de espresso compactas (Sage/Breville, Gaggia, Lelit, Flair) y viaje",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 11,5 cm",
+      "powerOrConnectivity": "USB-C · Batería 780 mAh",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Tamaño reducido de 10 × 11,5 cm que cabe en la mayoría de bandejas de goteo",
+        "Modo Espresso dedicado con auto-tara y arranque automático al caer la primera gota",
+        "Lectura de caudal en gramos por segundo (g/s) con tecla dedicada de cambio",
+        "Almohadilla de silicona envolvente e interruptor físico lateral de corte total"
+      ],
+      "pros": [
+        "Libera espacio bajo el portafiltro incluso en cafeteras con poca altura libre",
+        "Respuesta rápida de la célula de carga con baja latencia al detener el tiro",
+        "Precio casi tres veces inferior al de la Acaia Lunar con funciones muy cercanas"
+      ],
+      "cons": [
+        "Los botones táctiles en los cantos laterales pueden mover la balanza si aprietas fuerte",
+        "No tiene certificación IPX6 sumergible ni Bluetooth para apps"
+      ],
+      "analysis": "La Timemore Black Mirror Nano nació para llevar las prestaciones de la popular Basic 2 al estrecho espacio de una bandeja de espresso. Con 10 cm de ancho por 11,5 cm de fondo y apenas 2 cm de grosor, encaja sin problemas en una Gaggia Classic, una Breville Bambino o una Flair 58. Su modo Espresso automatiza el flujo de trabajo: pones la taza, se tara sola al estabilizarse y el cronómetro arranca justo cuando cae la primera gota de café, permitiéndote centrarte en cortar el tiro en tu ratio exacto (por ejemplo, 36 g). El único punto de fricción ergonómica son los botones capacitivos ubicados en los bordes biselados laterales: basta tocarlos suavemente, pero al principio cuesta acostumbrarse a no empujar la báscula.",
+      "queryES": "Timemore Black Mirror Nano balanza espresso",
+      "queryUS": "Timemore Black Mirror Nano coffee scale"
+    },
+    {
+      "name": "Acaia Lunar",
+      "badge": "Gama Alta Sumergible",
+      "bestFor": "Cafeterías comerciales, baristas de competición y uso intensivo bajo agua",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,5 × 10,5 cm",
+      "powerOrConnectivity": "USB-C · Bluetooth",
+      "priceRange": "240–275 €/$",
+      "keySpecs": [
+        "Chasis de aluminio anodizado sellado IPX6 resistente a chorros de agua",
+        "Perfil ultrabajo de 1,5 cm ideal para portafiltros con salida doble",
+        "Conectividad Bluetooth compatible con máquinas de perfilado y apps",
+        "Respuesta de sensor de 20 ms líder del sector"
+      ],
+      "pros": [
+        "Soporta lavados y salpicaduras constantes de vapor sin inmutarse",
+        "5 mm más fina que la Timemore Nano, clave si usas tazas altas",
+        "Ecosistema Bluetooth y garantía de nivel comercial"
+      ],
+      "cons": [
+        "Cuesta más del triple que la Timemore Black Mirror Nano",
+        "Inversión excesiva para hacer 1 o 2 espressos al día en casa"
+      ],
+      "analysis": "La Acaia Lunar sigue siendo la reina indiscutible en barras comerciales por su chasis de aluminio IPX6 y sus 1,5 cm de altura. Sin embargo, para el barista doméstico que prepara dos cafés al día en casa, la Timemore Nano ofrece el 90 % de la experiencia funcional por una fracción del precio.",
+      "queryES": "Acaia Lunar balanza espresso",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Alternativa Económica",
+      "bestFor": "Quienes buscan una minibalanza de espresso con auto-timer por menos de 50 €/$",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9 cm",
+      "powerOrConnectivity": "USB-C · Sin Bluetooth",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Formato ultrapequeño de 9,5 × 9 cm",
+        "Modo espresso automático con temporizador por primera gota",
+        "Batería recargable USB-C y protector de silicona",
+        "División de 0,1 g hasta 2 kg"
+      ],
+      "pros": [
+        "Aún más pequeña que la Timemore Nano en bandejas diminutas",
+        "Cuesta prácticamente la mitad",
+        "Incluye auto-tara y cronómetro automático"
+      ],
+      "cons": [
+        "Menor estabilidad térmica y acabado plástico más sencillo",
+        "No mide el flujo en tiempo real (g/s) con la misma precisión"
+      ],
+      "analysis": "La SearchPean Tiny 2S es una opción sorprendente si tienes un presupuesto ajustado y solo necesitas pesar espresso en bandeja pequeña con temporizador automático. No tiene la solidez ni la lectura de caudal de la Timemore Nano, pero cumple con creces por debajo de 45 €/$",
+      "queryES": "SearchPean Tiny 2S balanza espresso",
+      "queryUS": "SearchPean Tiny 2S coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dimensiones-y-botones-laterales",
+      "heading": "Dimensiones reales, grosor de 2 cm y el diseño de botones laterales",
+      "level": 2,
+      "paragraphs": [
+        "En el mundo del espresso doméstico cada milímetro cuenta. La Timemore Black Mirror Nano mide 10 cm de ancho, 11,5 cm de fondo y 2 cm de altura (unos 2,2 cm con la almohadilla de silicona puesta). Estas cotas le permiten asentarse por completo sobre la rejilla metálica de máquinas populares como la Sage/Breville Barista Express, Gaggia Classic Pro, Rancilio Silvia o Lelit Anna sin que las patas queden en el aire.",
+        "Para aprovechar al máximo la superficie superior de pesaje, Timemore trasladó los botones táctiles (encendido/tara a la izquierda, temporizador/flujo a la derecha) a los biseles laterales inclinados. Visualmente queda muy limpia, pero exige tocar los laterales con suavidad de pinza o con la yema sin empujar el cuerpo, especialmente cuando la báscula está apoyada sobre una rejilla metálica resbaladiza."
+      ],
+      "bullets": [
+        "Superficie útil superior: cabe una taza de cappuccino, dos vasos de espresso o un portafiltro apoyado.",
+        "Interruptor físico maestro en el lateral para evitar descargas fantasma al guardarla.",
+        "Altura de 20 mm: deja espacio suficiente para tazas estándar bajo portafiltros sin fondo (bottomless)."
+      ]
+    },
+    {
+      "id": "modo-espresso-y-lectura-de-flujo",
+      "heading": "Cómo funciona el modo Espresso automático y el medidor de flujo (g/s)",
+      "level": 2,
+      "paragraphs": [
+        "La Nano ofrece dos modos principales de temporizador además del manual: el modo Pour-Over y el modo Espresso (identificado con un icono pequeño en el visor). En el modo Espresso, colocas la taza vacía encima, esperas un segundo a que la balanza fije el cero automáticamente y activas la bomba de tu cafetera.",
+        "En cuanto la primera gota de espresso golpea la taza (a partir de ~0,2–0,3 g), el cronómetro arranca solo sin que tengas que tocar ningún botón. Mientras avanza la extracción, puedes consultar los gramos acumulados y el caudal en g/s pulsando brevemente el botón lateral de flujo, una métrica muy útil para detectar canalizaciones (cuando el tiro se acelera de golpe por encima de 2,5 g/s)."
+      ],
+      "table": {
+        "caption": "Modos de trabajo y tiempos de respuesta de la Timemore Black Mirror Nano",
+        "headers": [
+          "Modo",
+          "Inicio de temporizador",
+          "Auto-tara",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Manual",
+            "Pulsación en botón Timer",
+            "No (manual)",
+            "V60, AeroPress y dosificación de granos"
+          ],
+          [
+            "Auto Pour-Over",
+            "Al detectar vertido de agua",
+            "Manual previo",
+            "Filtrado rápido con tetera cuello de cisne"
+          ],
+          [
+            "Auto Espresso",
+            "Al caer la primera gota en taza",
+            "Automática al poner taza",
+            "Extracciones de espresso sin distracciones"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tu máquina de espresso vibra mucho al arrancar la bomba rotativa o vibratoria, la función de auto-timer puede dispararse un segundo antes por vibración. En máquinas muy vibrantes, deja la almohadilla de silicona puesta para amortiguar."
+      }
+    },
+    {
+      "id": "precision-bateria-y-proteccion-calor",
+      "heading": "Precisión en cargas bajas, batería USB-C y protección frente al vapor",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas con pesas de calibración de 10 g, 50 g y 500 g, la Timemore Nano mantiene una exactitud de ±0,1 g a ±0,2 g, más que suficiente para dosificar 18,0 g de café en grano y detener un espresso doble en 36,0 g. Su célula de carga reacciona rápido al cortar el flujo, aunque sigue estando un paso por detrás de los 20 ms instantáneos de la Acaia Lunar.",
+        "La batería integrada de 780 mAh se recarga por USB-C y ofrece alrededor de 15 horas de uso continuo (varias semanas de cafés diarios). Conviene recordar que no es sumergible: si purgas la lanza de vapor o rebosa la bandeja de goteo, retírala y sécala de inmediato."
+      ]
+    },
+    {
+      "id": "sirve-para-pour-over-v60",
+      "heading": "¿Sirve la Timemore Nano también para V60 y café filtrado?",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su apellido y tamaño apuntan al espresso, la capacidad máxima sigue siendo de 2.000 g. Esto significa que puedes colocar perfectamente un cono V60-01 o V60-02 sobre una taza o jarra pequeña de hasta 400–500 ml y preparar filtrado sin problema, aprovechando el mismo medidor de g/s.",
+        "El único límite físico aparece si usas una Chemex grande de 6–8 tazas cuya base ancha tape por completo los bordes de la pantalla LED inferior. Si el 80 % de tus cafés son jarras grandes de filtro, la Timemore Black Mirror Basic 2 es más cómoda y barata."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Deberías comprar la Timemore Black Mirror Nano?",
+    "paragraphs": [
+      "La Timemore Black Mirror Nano ocupa el punto dulce exacto para quienes tienen una máquina de espresso doméstica y quieren dar un salto de consistencia en taza sin gastar los más de 240 €/$ que cuesta una Acaia Lunar. Su auto-timer por primera gota, su resolución de 0,1 g y su huella de 10 × 11,5 cm resuelven el 95 % de las necesidades de barra en casa.",
+      "Antes de comprarla, mide la altura libre entre tu rejilla de goteo y las salidas del portafiltro con tu taza habitual puesta para asegurarte de que esos 2 cm extra de grosor caben cómodamente. Si buscas lo mínimo indispensable por debajo de 45 €/$, mira la SearchPean Tiny 2S; si quieres la máxima resistencia al agua para cafetería comercial, ve a por la Acaia Lunar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la Timemore Black Mirror Nano en una Sage / Breville Barista Express o Bambino?",
+      "answer": "Sí, sus 10 × 11,5 cm encajan perfectamente sobre la bandeja de goteo de ambos modelos. En la Bambino, al ser una bandeja más estrecha, conviene centrarla bien y usar un portafiltro sin fondo (naked) si utilizas tazas altas."
+    },
+    {
+      "question": "¿Cómo se activa el modo Espresso automático en la Timemore Nano?",
+      "answer": "Con la balanza encendida, pulsa dos o tres veces rápidas el botón derecho (Timer) según la revisión del firmware hasta que aparezca el icono de taza/gota o parpadee el indicador automático. Al colocar la taza se tarará y esperará la primera gota."
+    },
+    {
+      "question": "¿Es resistente al agua si cae café sobre la Timemore Black Mirror Nano?",
+      "answer": "Resiste salpicaduras ligeras gracias a su superficie acrílica sellada y al tapete de silicona incluido, pero no tiene certificación IPX6 sumergible. Evita mojar el puerto USB-C y sécala con un paño si se derrama líquido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

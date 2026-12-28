@@ -1,0 +1,240 @@
+{
+  "id": 254,
+  "slug": "diferencia-balanza-analitica-semimicro-precision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Balanza Analítica vs Semi-Micro vs de Precisión: Diferencias",
+  "metaDescription": "Tabla comparativa de legibilidad, capacidad, protección frente a corrientes de aire y coste para saber qué tipo de balanza de laboratorio necesitas realmente.",
+  "primaryKeyword": "diferencia entre balanza analitica y balanza de precision",
+  "secondaryKeywords": [
+    "diferencia entre balanza analitica y balanza de precision",
+    "diferencia entre balanza analitica y balanza de precision guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "U.S. Solid Analytical 0.0001g",
+    "Ohaus Scout SPX"
+  ],
+  "scaleSpecBadge": {
+    "category": "Metrología de Laboratorio · Clasificación OIML",
+    "maxCapacity": "50 g – 10 kg según categoría",
+    "division": "0,01 mg (semi-micro) · 0,1 mg (analítica) · 1 mg–1 g (precisión)",
+    "calibrationOrLegal": "Clase I (Analítica/Semi-Micro) vs Clase II (Precisión)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia fundamental radica en la legibilidad (d) y en la tecnología del sensor: una balanza de precisión (Clase II) ofrece lecturas de 0,001 g a 1 g para muestras de hasta varios kilos sin necesidad de cabina cerrada obligatoria a partir de 0,01 g. Una balanza analítica (Clase I) alcanza 0,0001 g (0,1 mg) e incluye obligatoriamente cortavientos de cristal; mientras que una semi-micro baja hasta 0,00001 g (0,01 mg) exigiendo mesas antivibratorias.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Balanza de Precisión vs Analítica vs Semi-Micro",
+    "headers": [
+      "Parámetro",
+      "Balanza de Precisión",
+      "Balanza Analítica",
+      "Balanza Semi-Micro"
+    ],
+    "rows": [
+      [
+        "Legibilidad (d)",
+        "0,001 g (1 mg) a 1 g",
+        "0,0001 g (0,1 mg)",
+        "0,00001 g (0,01 mg)"
+      ],
+      [
+        "Capacidad habitual",
+        "200 g – 10.000 g",
+        "120 g – 320 g",
+        "60 g – 220 g"
+      ],
+      [
+        "Cabina cortavientos",
+        "Solo en modelos de 0,001 g",
+        "Obligatoria (vitrina 3 puertas)",
+        "Obligatoria (vitrina doble/motorizada)"
+      ],
+      [
+        "Sensor habitual",
+        "Galga extensométrica o bloque monolítico",
+        "Restauración de fuerza electromagnética",
+        "Restauración electromagnética de alta gama"
+      ],
+      [
+        "Rango de precios",
+        "40 – 900 €/$",
+        "350 – 3.500 €/$",
+        "2.500 – 8.000+ €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "U.S. Solid Analytical 0.0001g",
+      "badge": "Entrada Analítica Real (0,1 mg)",
+      "bestFor": "Laboratorios escolares, control de calidad, formulación y farmacia",
+      "capacityMax": "120 g / 220 g",
+      "precisionDivision": "0,0001 g (0,1 mg)",
+      "platformSize": "80–90 mm diámetro (con vitrina de cristal)",
+      "powerOrConnectivity": "Corriente AC · RS-232",
+      "priceRange": "360–520 €/$",
+      "keySpecs": [
+        "Resolución real de 0,1 miligramos (4 decimales)",
+        "Vitrina cortavientos de vidrio con tres puertas correderas",
+        "Plato de acero inoxidable y nivel de burbuja integrado"
+      ],
+      "pros": [
+        "Precio muy inferior al de marcas europeas de laboratorio (Mettler/Sartorius)",
+        "Puerto RS-232 para registrar pesadas en ordenador"
+      ],
+      "cons": [
+        "Requiere precalentamiento de 30 minutos y mesa firme sin vibraciones"
+      ],
+      "analysis": "Para pequeños laboratorios, formulación cosmética o universidades que necesitan 0,1 mg reales (4 decimales) sin pagar 2.000 €, la serie analítica de U.S. Solid ofrece cabina cortavientos de vidrio completa y buena estabilidad.",
+      "queryES": "U.S. Solid balanza analitica 0.0001g",
+      "queryUS": "U.S. Solid analytical balance 0.1mg"
+    },
+    {
+      "name": "Ohaus Scout SPX",
+      "badge": "Referencia en Precisión (0,01 g / 0,1 g)",
+      "bestFor": "Control de inventario, joyería, talleres, docencia y muestras medianas",
+      "capacityMax": "220 g a 6.200 g",
+      "precisionDivision": "0,01 g / 0,1 g",
+      "platformSize": "12–17 cm (acero inoxidable)",
+      "powerOrConnectivity": "Adaptador AC + 4× pilas AA · USB/RS-232 opcional",
+      "priceRange": "240–450 €/$",
+      "keySpecs": [
+        "Estabilización rápida en 1 segundo",
+        "Protección integrada contra sobrecargas hasta 10 veces su capacidad",
+        "Apilable y portátil"
+      ],
+      "pros": [
+        "Mucho más rápida y resistente a golpes que una balanza analítica",
+        "Funciona con pilas o corriente"
+      ],
+      "cons": [
+        "No alcanza los 0,1 mg de una analítica"
+      ],
+      "analysis": "Cuando tu trabajo exige centésimas de gramo (0,01 g) o gramos con rapidez y aguante mecánico diario, una balanza de precisión como la Ohaus Scout SPX resulta mucho más productiva y robusta que una analítica.",
+      "queryES": "Ohaus Scout SPX balanza precision",
+      "queryUS": "Ohaus Scout SPX precision balance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "balanza-de-precision-clase-ii",
+      "heading": "1. Balanza de precisión (0,001 g a 1 g): velocidad y capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas de precisión están diseñadas para pesar muestras desde unos pocos gramos hasta varios kilogramos con divisiones de 1 g, 0,1 g, 0,01 g o 0,001 g (1 mg). Son el caballo de batalla en preparación de reactivos generales, joyería, control de mermas industriales, formulación de cosméticos y docencia.",
+        "Los modelos de 0,1 g y 0,01 g tienen plato abierto, estabilizan en 1 segundo y toleran un uso ágil sin cabina cerrada. Únicamente las balanzas de precisión de 1 mg (0,001 g) incorporan un pequeño aro o cúpula cortavientos porque el aliento o el aire acondicionado ya mueven el último dígito."
+      ],
+      "bullets": [
+        "Ideales cuando necesitas pesar más de 300 gramos con rapidez.",
+        "Menor coste de mantenimiento y calibración que una analítica."
+      ]
+    },
+    {
+      "id": "balanza-analitica-01mg-clase-i",
+      "heading": "2. Balanza analítica (0,0001 g / 0,1 mg): el mundo de los cuatro decimales",
+      "level": 2,
+      "paragraphs": [
+        "Una balanza analítica baja un orden de magnitud completo hasta los 0,1 miligramos (0,0001 g). A esa escala, la propia flotabilidad del aire y la convección térmica provocada por el calor de tu mano alteran la lectura. Por eso todas las balanzas analíticas montan una cabina de cristal cerrada con puertas correderas.",
+        "Además, en lugar de una galga extensométrica sencilla, utilizan células de restauración de fuerza electromagnética (EMFR), donde un electroimán compensa exactamente la fuerza del objeto manteniendo el plato inmóvil. Esto exige dejar la balanza encendida en espera (precalentamiento de 30 a 60 minutos) para que alcance equilibrio térmico antes de pesar."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Una sola huella dactilar sobre un matraz pesa entre 0,1 y 0,3 mg: en una balanza analítica de 0,0001 g debes manipular siempre los recipientes con pinzas o guantes sin polvo."
+      }
+    },
+    {
+      "id": "balanza-semi-micro-001mg",
+      "heading": "3. Balanza semi-micro (0,00001 g / 0,01 mg): exigencias extremas",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas semi-micro añaden un quinto decimal (0,01 mg = 10 microgramos). Se emplean casi exclusivamente en investigación farmacéutica, dosificación de principios activos muy potentes, análisis gravimétrico de filtros ambientales y laboratorios de calibración.",
+        "A 0,01 mg, las vibraciones de un ascensor cercano, los pasos por el pasillo o la electricidad estática de un recipiente de plástico vuelven imposible estabilizar la lectura. Requieren mesas antivibratorias de granito aisladas del edificio, ionizadores antiestáticos y salas con humedad controlada (45–60 %)."
+      ]
+    },
+    {
+      "id": "como-saber-cual-necesitas-por-peso-minimo",
+      "heading": "Regla práctica del peso mínimo (USP / ISO) para no comprar de más",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy costoso consiste en comprar una balanza de 0,1 mg cuando la muestra mínima que pesas es de 5 gramos, o viceversa, intentar pesar 10 mg en una balanza de 0,001 g. En metrología de laboratorio (norma USP <41>), para mantener una incertidumbre inferior al 0,1 %, el peso mínimo fiable suele situarse entre 200 y 2.000 veces la legibilidad de la balanza."
+      ],
+      "table": {
+        "caption": "Guía orientativa para elegir categoría según tu masa mínima de muestra",
+        "headers": [
+          "Si tu muestra más pequeña pesa...",
+          "Legibilidad necesaria",
+          "Tipo de balanza recomendada"
+        ],
+        "rows": [
+          [
+            "Menos de 20 mg (ej. 5–15 mg)",
+            "0,01 mg (0,00001 g)",
+            "Balanza Semi-Micro"
+          ],
+          [
+            "Entre 20 mg y 200 mg",
+            "0,1 mg (0,0001 g)",
+            "Balanza Analítica"
+          ],
+          [
+            "Entre 200 mg y 2 g",
+            "1 mg (0,001 g)",
+            "Balanza de Precisión con cortavientos"
+          ],
+          [
+            "Más de 2 g (hasta varios kg)",
+            "0,01 g – 0,1 g",
+            "Balanza de Precisión estándar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-interna-vs-externa",
+      "heading": "Calibración interna motorizada vs. pesas patrón externas",
+      "level": 2,
+      "paragraphs": [
+        "Las balanzas analíticas y semi-micro de gama alta incorporan una pesa patrón interna motorizada que recalibra la balanza automáticamente cada vez que cambia la temperatura ambiente. Los modelos más económicos requieren calibración externa manual con pesas OIML Clase F1 o E2."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir sin gastar miles de euros de más",
+    "paragraphs": [
+      "Antes de comprar una balanza analítica de 0,0001 g, pregúntate si realmente pesas cantidades por debajo de 200 miligramos o si tu normativa farmacéutica/ISO exige cuatro decimales. Si preparas fórmulas cosméticas, resinas, pigmentos o muestras de más de 1 gramo, una balanza de precisión de 0,01 g o 0,001 g (como la Ohaus Scout SPX o una miligramera de calidad) será mucho más rápida, tolerante a las condiciones del taller y económica.",
+      "Si efectivamente necesitas cuatro decimales reales para análisis químico o control de calidad, asegúrate de incluir en tu presupuesto una mesa firme alejada de ventanas y una pesa patrón Clase F1 o E2 para verificarla periódicamente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué las balanzas analíticas tienen una vitrina de cristal con puertas?",
+      "answer": "A una resolución de 0,0001 g (0,1 mg), cualquier corriente de aire invisible, la respiración del operador o el flujo del aire acondicionado empujan el platillo y hacen fluctuar los dígitos sin parar. La cabina cierra el espacio de pesaje."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre exactitud y legibilidad (resolución) en laboratorio?",
+      "answer": "La legibilidad es el incremento mínimo que muestra la pantalla (por ejemplo, 0,0001 g), mientras que la exactitud indica cuánto se acerca esa lectura al valor real verdadero según la repetibilidad, linealidad y calibración del sensor."
+    },
+    {
+      "question": "¿Se puede usar una balanza analítica de 0,0001 g en una cocina o taller con polvo?",
+      "answer": "No es recomendable. El polvo, las vibraciones de electrodomésticos y los cambios bruscos de temperatura impiden estabilizar una balanza analítica y pueden dañar su delicado mecanismo electromagnético."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

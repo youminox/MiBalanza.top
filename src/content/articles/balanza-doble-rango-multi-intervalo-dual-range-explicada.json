@@ -1,0 +1,171 @@
+{
+  "id": 168,
+  "slug": "balanza-doble-rango-multi-intervalo-dual-range-explicada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Balanza de Doble Rango (Multi-Intervalo): Cómo Funciona",
+  "metaDescription": "Cómo consigue una misma balanza comercial medir de 2 g en 2 g hasta 6 kg y cambiar automáticamente a 5 g hasta 15 kg sin perder precisión.",
+  "primaryKeyword": "que es una balanza de doble rango o multi-intervalo",
+  "secondaryKeywords": [
+    "que es una balanza de doble rango o multi-intervalo",
+    "que es una balanza de doble rango o multi-intervalo guia",
+    "calibracion y uso balanzas comerciales negocios"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Doble Rango 6/15 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Ingeniería Metrológica",
+    "maxCapacity": "6/15 kg · 15/30 kg",
+    "division": "2/5 g · 5/10 g (Dual Range)",
+    "calibrationOrLegal": "Multi-intervalo vs Multirrango (OIML R76)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1096,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una balanza de doble rango (multi-intervalo o multirrango) divide su capacidad total en dos tramos con distinta resolución: por ejemplo, mide de 2 g en 2 g desde 0 hasta 6 kg, y cambia automáticamente a incrementos de 5 g desde 6 kg hasta 15 kg. Esto permite cobrar productos ligeros y caros con alta precisión sin renunciar a pesar cajas o bolsas pesadas en el mismo plato.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Balanza Comercial Doble Rango 6/15 kg (2/5 g) Homologada CE + M",
+      "badge": "Estándar Comercio Moderno",
+      "bestFor": "Charcuterías, tiendas gourmet, tés, especias y fruterías mixtas",
+      "capacityMax": "15 kg (tramo 1: 6 kg)",
+      "precisionDivision": "2 g (0–6 kg) / 5 g (6–15 kg)",
+      "platformSize": "30 × 23 cm",
+      "powerOrConnectivity": "Red + Batería interna",
+      "priceRange": "120–165 €/$",
+      "keySpecs": [
+        "Resolución fina de 2 g en todas las ventas menores de 6 kg",
+        "Capacidad ampliada hasta 15 kg para sandías, melones o lotes grandes",
+        "Certificación metrológica Clase III multi-intervalo",
+        "Doble display vendedor/comprador"
+      ],
+      "pros": [
+        "Evita tener dos balanzas distintas en el mostrador",
+        "Cumple con los errores máximos permitidos de OIML R76 en ambos tramos"
+      ],
+      "cons": [
+        "En modo multi-intervalo el escalón cambia al superar 6 kg aunque hayas tarado un recipiente",
+        "Ligero sobrecoste respecto a un modelo monorrango antiguo de 5 g fijos"
+      ],
+      "analysis": "En una tienda que vende desde 100 g de jamón ibérico (a 90 €/kg) hasta una pieza entera o un melón de 8 kg, una balanza monorrango de 15 kg × 5 g pierde precisión en las lonchas, mientras que una de 6 kg × 2 g se bloquea en cuanto pones un melón grande. El doble rango 6/15 kg (2/5 g) resuelve ambos mundos en un solo aparato homologado.",
+      "queryES": "balanza comercial doble rango 6 15 kg 2 5g homologada",
+      "queryUS": "dual range NTEP commercial scale 15lb 30lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-existen-las-balanzas-de-doble-rango",
+      "heading": "Por qué las balanzas legales no pueden tener 1 g hasta 30 kg en comercio",
+      "level": 2,
+      "paragraphs": [
+        "La norma OIML R76 limita normalmente las balanzas comerciales Clase III estándar a un máximo de 3.000 divisiones (por ejemplo, 15 kg / 5 g = 3.000 escalones, o 30 kg / 10 g = 3.000 escalones) para garantizar que el equipo sea estable frente a corrientes de aire y vibraciones de tienda.",
+        "Si necesitas una división de 2 gramos para cobrar productos de alto valor al peso, una balanza monorrango quedaría limitada a 6 kg de capacidad máxima (3.000 × 2 g). La solución de ingeniería aprobada por metrología legal es el doble rango: aprovechar la alta resolución interna del convertidor analógico-digital en la parte baja de la curva y duplicar o escalar el paso en la parte alta."
+      ]
+    },
+    {
+      "id": "multi-intervalo-vs-multirrango-diferencia-clave",
+      "heading": "Diferencia técnica entre multi-intervalo y multirrango (con tara)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a menudo se usan indistintamente, en metrología legal existe una diferencia práctica importante al trabajar con recipientes pesados (tara):",
+        "En una balanza multi-intervalo (la más común en mostradores de 6/15 kg × 2/5 g), el cambio de 2 g a 5 g depende del peso bruto total sobre el plato. Si colocas un bol de 2 kg y pulsas TARE, te quedan solo 4 kg en el tramo fino de 2 g. En una balanza multirrango (multiple range), en cambio, el cambio se fija tras la tara y al pulsar TARE vuelves a disponer de 6 kg completos de peso neto con resolución de 2 g (salvo al bajar de cero, donde cambia el rango)."
+      ],
+      "table": {
+        "caption": "Comparativa de configuraciones habituales en balanzas comerciales",
+        "headers": [
+          "Configuración",
+          "Tramo 1 (Fino)",
+          "Tramo 2 (Alto)",
+          "Ideal para..."
+        ],
+        "rows": [
+          [
+            "Monorrango 15 kg × 5 g",
+            "0 – 15 kg (5 g)",
+            "—",
+            "Frutería general y productos de precio medio"
+          ],
+          [
+            "Doble rango 6/15 kg",
+            "0 – 6 kg (2 g)",
+            "6 – 15 kg (5 g)",
+            "Charcutería, quesería, gourmet y carnicería"
+          ],
+          [
+            "Doble rango 15/30 kg",
+            "0 – 15 kg (5 g)",
+            "15 – 30 kg (10 g)",
+            "Cajas de fruta, panadería grande y almacén"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-se-ve-en-la-placa-y-en-el-display",
+      "heading": "Cómo identificar una balanza doble rango en su placa de características",
+      "level": 2,
+      "paragraphs": [
+        "En la placa oficial junto al marcado CE + M verás escritos ambos rangos separados por una barra oblicua, por ejemplo: 'Max 6/15 kg | Min 40 g | e = 2/5 g'.",
+        "Al usarla en mostrador, el cambio es completamente automático y transparente: mientras pesas 450 g de queso verás el último dígito moverse de 2 en 2 gramos (0,450 → 0,452 → 0,454); en el instante en que superas los 6,000 kg, el visor pasa a saltar de 5 en 5 gramos (6,005 → 6,010) sin necesidad de pulsar ningún botón."
+      ],
+      "callout": {
+        "label": "Consejo de Mostrador",
+        "text": "Si vendes jamón ibérico, té, café en grano o especias a más de 30 €/kg en tarrinas pequeñas, elige siempre 6/15 kg (2/5 g) en lugar de 15/30 kg (5/10 g): el salto de 2 g evita redondeos injustos tanto para ti como para el cliente."
+      }
+    },
+    {
+      "id": "impacto-economico-del-escalon-en-tienda",
+      "heading": "Cuánto dinero ahorras al evitar redondeos de 5 g o 10 g",
+      "level": 2,
+      "paragraphs": [
+        "Un escalón de 10 g en una balanza de 30 kg puede parecer pequeño, pero en 100 ventas diarias de productos caros (40–80 €/kg), el error de redondeo hacia abajo o hacia arriba suma varios cientos de euros al año.",
+        "El doble rango te permite trabajar con la finura de una balanza de 6 kg durante el 90 % de tus ventas diarias y conservar la reserva de 15 kg para los encargos grandes de fin de semana."
+      ],
+      "bullets": [
+        "En 6/15 kg × 2/5 g la carga mínima legal (Min) baja a 40 g (20 × 2 g).",
+        "En 15/30 kg × 5/10 g la carga mínima legal sube a 100 g (20 × 5 g).",
+        "Comprueba siempre la carga mínima 'Min' antes de comprar si vendes bolsitas de 20–30 g."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-verificacion-periodica",
+      "heading": "Verificación periódica de balanzas multi-intervalo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el organismo de verificación metrológica acude a revisar una balanza de doble rango cada dos años, realiza pruebas con pesas patrón en ambos tramos (por ejemplo, 2 kg y 6 kg para el tramo de 2 g, y 10 kg y 15 kg para el tramo de 5 g). No requiere ningún cuidado especial por tu parte, más allá de mantener el plato libre de roces y la burbuja centrada."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Pierde precisión la balanza al cambiar de 2 g a 5 g por encima de 6 kg?",
+      "answer": "No pierde fiabilidad, simplemente amplía el escalón de lectura de 2 g a 5 g para cumplir los límites de estabilidad exigidos por la normativa OIML R76. Al retirar el peso y volver por debajo de 6 kg, recupera automáticamente la división de 2 g."
+    },
+    {
+      "question": "¿Puedo elegir manualmente quedarme en el tramo de 2 g aunque pese 8 kg?",
+      "answer": "No. En las balanzas homologadas de doble rango el cambio de intervalo está bloqueado por firmware y es automático al cruzar el umbral de 6 kg."
+    },
+    {
+      "question": "¿Qué significa 'Min 40 g' en una balanza de 6/15 kg × 2/5 g?",
+      "answer": "Indica la carga mínima recomendada por debajo de la cual el error relativo supera la tolerancia comercial legal. Equivale siempre a 20 veces el escalón fino (20 × 2 g = 40 g)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

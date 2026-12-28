@@ -1,0 +1,266 @@
+{
+  "id": 199,
+  "slug": "dinamometros-digitales-basculas-gancho-grua-industrial",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Dinamómetros Digitales y Básculas de Gancho Grúa (300 a 3000 kg)",
+  "metaDescription": "Guía de compra de ganchos pesadores industriales con mando a distancia, chasis de aluminio y factor de seguridad certificado en Amazon.",
+  "primaryKeyword": "dinamometros digitales y basculas de gancho grua",
+  "secondaryKeywords": [
+    "bascula colgante 500 kg 1000 kg 3000 kg",
+    "gancho pesador industrial mando distancia",
+    "dinamometro digital carga"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-KW-300",
+    "Steinberg Systems SBS-KW-1000",
+    "Vevor Gancho Grúa 1000 kg",
+    "Kern HCB"
+  ],
+  "scaleSpecBadge": {
+    "category": "Dinamómetros y Ganchos Grúa",
+    "maxCapacity": "50 kg – 3,000 kg",
+    "division": "50 g – 1 kg",
+    "calibrationOrLegal": "Factor de seguridad mecánico ≥ 4:1 recomendado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1528,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los dinamómetros digitales y básculas de gancho grúa permiten pesar cargas suspendidas desde 300 kg hasta 3,000 kg sin ocupar espacio en el suelo. Para talleres y campo hasta 300 kg, la Steinberg Systems SBS-KW-300 ofrece gran precisión (100 g) y cuerpo compacto; para naves industriales con puente grúa hasta 1,000 kg, la SBS-KW-1000 y la Vevor 1000 kg añaden pantalla LED gigante y mando a distancia; y para uso ligero de alta fiabilidad destaca la portátil Kern HCB.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores dinamómetros y ganchos pesadores en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Chasis",
+      "Mando a Distancia",
+      "Uso Ideal"
+    ],
+    "rows": [
+      [
+        "Steinberg SBS-KW-300",
+        "300 kg / 100 g",
+        "Aluminio fundido",
+        "No",
+        "Talleres, caza, agricultura y ferretería"
+      ],
+      [
+        "Steinberg SBS-KW-1000",
+        "1,000 kg / 500 g",
+        "Aluminio reforzado",
+        "Sí (infrarrojos)",
+        "Puente grúa, big-bags y palés"
+      ],
+      [
+        "Vevor Gancho Grúa 1000 kg",
+        "1,000 kg / 500 g",
+        "Aleación aluminio",
+        "Sí (incluido)",
+        "Naves logísticas con presupuesto ajustado"
+      ],
+      [
+        "Kern HCB",
+        "20 – 200 kg / 10–100 g",
+        "Plástico técnico + acero",
+        "No",
+        "Inspecciones portátiles y control de tracción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-KW-300",
+      "badge": "Mejor Hasta 300 kg",
+      "bestFor": "Talleres mecánicos, caza mayor, ganado pequeño, colmenas y sacos de hasta 300 kg",
+      "capacityMax": "300 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "28 × 8.5 × 4.7 cm (cuerpo)",
+      "powerOrConnectivity": "3× pilas AA",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Carcasa de aluminio fundido resistente a impactos",
+        "Grillete superior y gancho inferior con pestillo de seguridad en acero",
+        "Pantalla LCD retroiluminada de 20 mm de altura",
+        "Funciones Tara, Hold y cambio kg / lb / N (Newtons)"
+      ],
+      "pros": [
+        "Excelente equilibrio entre portabilidad (0.65 kg) y resistencia mecánica",
+        "División de 100 g muy precisa para cargas medianas"
+      ],
+      "cons": [
+        "Sin mando a distancia (pensada para leerla a altura de los ojos)",
+        "No incluye maletín rígido de serie"
+      ],
+      "analysis": "La Steinberg SBS-KW-300 es la herramienta perfecta cuando una báscula de equipaje se queda corta y un gancho grúa de tonelada resulta demasiado pesado. Su chasis de aluminio y su gancho de acero con pestillo de seguridad soportan 300 kg reales con una lectura clara de 100 gramos.",
+      "queryES": "Steinberg Systems SBS-KW-300 bascula colgante",
+      "queryUS": "Steinberg Systems SBS-KW-300 digital crane scale"
+    },
+    {
+      "name": "Steinberg Systems SBS-KW-1000",
+      "badge": "Mejor Puente Grúa 1 Tonelada",
+      "bestFor": "Almacenes industriales, big-bags de áridos/grano y elevación con polipasto",
+      "capacityMax": "1,000 kg",
+      "precisionDivision": "500 g",
+      "platformSize": "36 × 15 × 7 cm",
+      "powerOrConnectivity": "Batería recargable 6V + Cargador · Mando IR",
+      "priceRange": "135–175 €/$",
+      "keySpecs": [
+        "Dígitos LED rojos de gran tamaño visibles desde más de 10 metros",
+        "Mando a distancia para hacer Tara, Hold y Cero desde el suelo",
+        "Gancho giratorio 360° con cierre de seguridad",
+        "Alarma de sobrecarga al 120 % de capacidad"
+      ],
+      "pros": [
+        "Permite operar la báscula a distancia sin acercarse bajo cargas suspendidas",
+        "Pantalla LED roja muy legible en naves industriales con poca luz"
+      ],
+      "cons": [
+        "El LED rojo pierde contraste bajo sol directo de mediodía",
+        "Pesa más de 4 kg por su estructura metálica reforzada"
+      ],
+      "analysis": "En cuanto superas los 300 kg y trabajas con un puente grúa o toro elevador, la seguridad exige no estar pegado a la carga. La Steinberg SBS-KW-1000 incorpora mando a distancia para tarar eslingas o congelar el peso desde varios metros y una pantalla LED gigante legible desde la cabina o el pasillo.",
+      "queryES": "Steinberg Systems SBS-KW-1000 bascula grua",
+      "queryUS": "Steinberg Systems SBS-KW-1000 crane scale 1000kg"
+    },
+    {
+      "name": "Vevor Gancho Grúa 1000 kg",
+      "badge": "Mejor Calidad-Precio 1,000 kg",
+      "bestFor": "Granjas, talleres de chatarra y obras que buscan 1 tonelada al menor coste",
+      "capacityMax": "1,000 kg (versiones hasta 3,000 kg)",
+      "precisionDivision": "500 g (1 kg en 3,000 kg)",
+      "platformSize": "35 × 15 × 6.5 cm",
+      "powerOrConnectivity": "Pilas AA o batería interna según versión · Mando IR",
+      "priceRange": "85–120 €/$",
+      "keySpecs": [
+        "Carcasa de aleación de aluminio naranja de alta visibilidad",
+        "Anillo superior grueso y gancho de acero templado con seguro",
+        "Mando a distancia incluido para Tara y Hold",
+        "Disponible en variantes de 1,000 kg, 1,500 kg y 3,000 kg"
+      ],
+      "pros": [
+        "Precio muy competitivo frente a marcas europeas",
+        "Color naranja llamativo fácil de localizar en obra o taller"
+      ],
+      "cons": [
+        "Acabado de pintura y manual más básicos que Steinberg",
+        "Algunas versiones usan pilas AA en lugar de batería recargable de 6V"
+      ],
+      "analysis": "Si necesitas pesar sacas big-bag, motores o chatarra de forma periódica sin hacer una gran inversión, el gancho grúa Vevor de 1,000 kg cumple con la misma arquitectura mecánica de célula tipo S y mando a distancia por bastante menos dinero.",
+      "queryES": "Vevor bascula grua 1000 kg digital",
+      "queryUS": "Vevor digital crane scale 2200 lb"
+    },
+    {
+      "name": "Kern HCB",
+      "badge": "Mejor Portátil de Precisión",
+      "bestFor": "Pruebas de tracción, control de calidad en campo y pesaje de hasta 200 kg",
+      "capacityMax": "20 / 50 / 100 / 200 kg (según modelo)",
+      "precisionDivision": "10 g / 20 g / 50 g / 100 g",
+      "platformSize": "9.5 × 5 × 17 cm",
+      "powerOrConnectivity": "2× pilas AA",
+      "priceRange": "95–150 €/$",
+      "keySpecs": [
+        "Función Peak-Hold (captura el pico máximo de fuerza o tracción)",
+        "Cinta métrica extensible de 100 cm integrada (en versiones seleccionadas)",
+        "Certificación TÜV según norma EN 13155 (equipos de elevación)",
+        "Peso ligero de solo 300–400 gramos"
+      ],
+      "pros": [
+        "Certificación de seguridad TÜV verificada para elevación no fija",
+        "Modo Peak-Hold ideal para medir fuerza de rotura o tensión en Newtons"
+      ],
+      "cons": [
+        "Carcasa de plástico técnico en lugar de aluminio fundido",
+        "Capacidad máxima limitada a 200 kg en su variante mayor"
+      ],
+      "analysis": "La Kern HCB es única en esta lista por su enfoque metrológico y de ensayo: además de pesar sacos o equipaje técnico con certificación TÜV de seguridad, su modo Peak-Hold registra el pico máximo de carga aplicado, muy útil en ensayos de tracción mecánica.",
+      "queryES": "Kern HCB dinamometro digital",
+      "queryUS": "Kern HCB hanging scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "seguridad-mecanica-en-ganchos-grua",
+      "heading": "Factor de seguridad y norma EN 13155: lo que nunca debes ignorar",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una báscula de suelo donde un fallo electrónico solo detiene la lectura, en una báscula colgante toda la carga pende de un grillete, una célula de carga tipo S y un gancho inferior. Si la pieza cede a dos metros del suelo, el riesgo de accidente grave es real.",
+        "Por eso los equipos serios especifican un factor de seguridad mecánico (habitualmente 4:1 o 5:1 de carga de rotura frente a la capacidad nominal) y cumplen ensayos de elevación como la norma europea EN 13155. Revisa siempre antes de cada uso que el pestillo de seguridad del gancho cierre bien y nunca superes el 100 % de la carga nominal con tirones bruscos del polipasto."
+      ],
+      "bullets": [
+        "Nunca permanezcas debajo de una carga suspendida aunque la báscula tenga pantalla grande.",
+        "Usa el mando a distancia para pulsar Tara o Hold desde una distancia prudente."
+      ]
+    },
+    {
+      "id": "led-rojo-vs-lcd-retroiluminado-exterior",
+      "heading": "Pantalla LED roja frente a LCD: visibilidad en nave oscura o bajo el sol",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir entre un dinamómetro de 1,000 kg y uno de 300 kg, fíjate en el tipo de pantalla. Los ganchos pesados de 1,000 a 3,000 kg suelen montar dígitos LED rojos muy brillantes: se leen perfectamente a 15 metros de distancia dentro de una nave industrial o almacén cubierto, pero pierden contraste si les da el sol directo del mediodía.",
+        "En cambio, los modelos con pantalla LCD retroiluminada (como el SBS-KW-300 o el Kern HCB) se ven nítidos a plena luz solar en el campo o en obras al aire libre, aunque están pensados para distancias de lectura más cortas (1 a 3 metros)."
+      ],
+      "callout": {
+        "label": "Consejo Operativo",
+        "text": "Si vas a pesar eslingas, cadenas o jaulas junto con la carga, cuelga primero los accesorios vacíos y pulsa TARA con el mando a distancia para leer directamente el peso neto de la mercancía."
+      }
+    },
+    {
+      "id": "precision-y-unidades-kg-vs-newtons",
+      "heading": "División real y cuándo necesitas lectura en Newtons (N)",
+      "level": 2,
+      "paragraphs": [
+        "En básculas de gancho industrial la precisión estándar sigue la regla de 2,000 a 3,000 divisiones: un equipo de 300 kg divide de 100 en 100 gramos; uno de 1,000 kg divide de 500 en 500 gramos; y uno de 3,000 kg salta de 1 en 1 kg.",
+        "Si necesitas realizar ensayos de tensión en cables, muelles o puertas cortafuegos en lugar de pesar masa, busca un modelo con selector de unidad en Newtons (N) y función Peak-Hold como el Kern HCB o el Steinberg SBS-KW-300."
+      ]
+    },
+    {
+      "id": "calibracion-carga-dinamica-y-mantenimiento-ganchos",
+      "heading": "Cargas dinámicas, tirones del polipasto y mantenimiento del grillete",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en almacenes es elevar una saca o motor de 900 kg con un tirón brusco del polipasto usando un dinamómetro de 1,000 kg. Durante la aceleración inicial hacia arriba, la fuerza dinámica puede superar momentáneamente los 1,250 kg, fatigando la célula de carga tipo S o deformando el pasador del grillete.",
+        "Eleva siempre la carga de forma progresiva hasta despegarla unos centímetros del suelo, espera dos segundos a que cese el péndulo y pulsa Hold con el mando a distancia. Inspecciona periódicamente la rosca del grillete superior y lubrica suavemente el eje giratorio del gancho inferior si trabaja en ambientes con polvo o humedad."
+      ],
+      "bullets": [
+        "No dejes cargas pesadas colgadas durante horas para evitar fluencia (creep) en la galga.",
+        "Guarda el dinamómetro en lugar seco y retira las pilas si no lo usas en temporada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el dinamómetro o gancho grúa adecuado para tu carga",
+    "paragraphs": [
+      "Calcula siempre tu carga máxima habitual y añade un margen del 25 % para picos dinámicos al elevar con grúa: si levantas motores o big-bags de 600–700 kg, elige un modelo de 1,000 kg (como el Steinberg SBS-KW-1000 o el Vevor 1000 kg) con mando a distancia, nunca uno de 500 kg al límite.",
+      "Si trabajas en campo, agricultura o taller ligero por debajo de 250 kg, el Steinberg SBS-KW-300 te dará mayor precisión (100 g) y mejor lectura bajo luz solar. Y si necesitas portabilidad extrema o pruebas de tracción certificadas, apuesta por el Kern HCB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las básculas de gancho grúa están homologadas para vender mercancía al peso?",
+      "answer": "Los modelos económicos vendidos en Amazon (como Steinberg o Vevor) son para control interno de almacén, logística y taller, no cuentan con verificación metrológica CE-M para transacciones comerciales directas al público."
+    },
+    {
+      "question": "¿Cuánto dura la batería de un gancho pesador con pantalla LED?",
+      "answer": "En modelos con pantalla LED roja de 1,000 kg, la batería interna recargable de 6V suele ofrecer entre 30 y 50 horas de uso continuo. Los modelos con pantalla LCD y pilas AA (como el SBS-KW-300) superan fácilmente las 80–100 horas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un dinamómetro digital y una báscula colgante?",
+      "answer": "En la práctica comercial se usan como sinónimos. Técnicamente, un dinamómetro mide fuerza en Newtons (N) y suele incluir modo Peak-Hold para ensayos de tracción, mientras que una báscula colgante está calibrada en kilogramos (kg) para pesar masa suspendida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

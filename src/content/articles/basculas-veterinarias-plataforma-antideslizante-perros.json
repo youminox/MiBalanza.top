@@ -1,0 +1,263 @@
+{
+  "id": 171,
+  "slug": "basculas-veterinarias-plataforma-antideslizante-perros",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Básculas Veterinarias de Plataforma Antideslizante para Perros",
+  "metaDescription": "Guía de plataformas bajas con alfombrilla de goma antideslizante y función Hold para pesar perros medianos y gigantes sin estrés en casa o clínica.",
+  "primaryKeyword": "basculas veterinarias plataforma antideslizante perros grandes",
+  "secondaryKeywords": [
+    "bascula perros 50 kg 100 kg",
+    "plataforma baja veterinaria perros",
+    "bascula mascotas sin miedo"
+  ],
+  "amazonBrandsModels": [
+    "Vevor Veterinaria Inox 200 kg",
+    "Steinberg Veterinaria 150 kg",
+    "Kern EOS Veterinaria",
+    "Momcozy Baby & Pet Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Plataformas Veterinarias",
+    "maxCapacity": "20 kg – 200 kg",
+    "division": "10 g – 100 g",
+    "calibrationOrLegal": "Alfombrilla goma + Función Hold"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pesar perros medianos y grandes sin estrés necesitas una plataforma baja (< 5 cm de altura), amplia (mínimo 90 × 55 cm) y con alfombrilla de goma antideslizante para que sus uñas no resbalen sobre el metal frío. En casa y clínicas pequeñas destaca la Vevor Veterinaria Inox 200 kg por precio; en durabilidad profesional, Steinberg Veterinaria 150 kg y Kern EOS; y para cachorros o gatos, la Momcozy Baby & Pet Scale.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas veterinarias y de mascotas por tamaño y uso",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Tamaño plataforma",
+      "Alfombrilla antideslizante",
+      "Precio aproximado"
+    ],
+    "rows": [
+      [
+        "Vevor Veterinaria Inox 200 kg",
+        "200 kg / 50–100 g",
+        "103 × 53 cm",
+        "Goma incluida (según pack)",
+        "105–145 €/$"
+      ],
+      [
+        "Steinberg Veterinaria 150 kg",
+        "150 kg / 50 g",
+        "90 × 55 cm",
+        "Sí (superficie rugosa/goma)",
+        "150–210 €/$"
+      ],
+      [
+        "Kern EOS Veterinaria",
+        "150 kg / 50 g",
+        "95 × 50 cm",
+        "Sí (alfombrilla de goma)",
+        "260–340 €/$"
+      ],
+      [
+        "Momcozy Baby & Pet Scale",
+        "20 kg / 5 g",
+        "60 × 32 cm (bandeja)",
+        "No (plástico ABS suave)",
+        "45–60 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vevor Báscula Veterinaria Acero Inoxidable 200 kg",
+      "badge": "Mejor Calidad-Precio Perros Grandes",
+      "bestFor": "Dueños de razas medianas/grandes, criadores y peluquerías caninas",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "103 × 53 cm",
+      "powerOrConnectivity": "Red + Pilas/Batería · Visor con cable",
+      "priceRange": "105–145 €/$",
+      "keySpecs": [
+        "Plataforma extralarga de 103 × 53 cm para razas gigantes (Mastín, Gran Danés)",
+        "Perfil muy bajo (~4 cm) para que perros mayores suban sin escalón",
+        "Visor LCD separado montable en pared con cable largo",
+        "Función Hold básica para congelar el peso"
+      ],
+      "pros": [
+        "Superficie amplísima a un precio muy inferior al de marcas clínicas",
+        "Acero inoxidable fácil de desinfectar tras perros mojados o con barro"
+      ],
+      "cons": [
+        "El acero desnudo resbala y asusta al perro si no usas una alfombrilla de goma fina encima",
+        "Algoritmo Hold menos sofisticado que el de Kern para perros muy nerviosos"
+      ],
+      "analysis": "Un pastor alemán o un labrador no cabe en una báscula de baño de 30 × 30 cm, y cogerlo en brazos para restar tu peso es inviable a partir de los 30 kg (y peligroso para tu espalda). La plataforma Vevor de 103 × 53 cm ofrece espacio de sobra para que el perro apoye las cuatro patas cómodamente. Un consejo clave: si tu versión llega solo con el acero liso, añade una esterilla fina de goma antideslizante y pulsa TARE antes de subir al perro.",
+      "queryES": "Vevor bascula veterinaria perros 200 kg",
+      "queryUS": "Vevor digital pet scale 440lb stainless"
+    },
+    {
+      "name": "Steinberg Systems Báscula Veterinaria 150 kg",
+      "badge": "Mejor Equilibrio Clínica / Hogar",
+      "bestFor": "Clínicas veterinarias, residencias caninas y cuidadores profesionales",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "90 × 55 cm",
+      "powerOrConnectivity": "Red + Batería recargable · Visor separado",
+      "priceRange": "150–210 €/$",
+      "keySpecs": [
+        "Capacidad de 150 kg con división constante de 50 g",
+        "Plataforma de acero inoxidable con alfombrilla de goma antideslizante",
+        "Indicador con cable extensible y soporte de pared",
+        "Funciones TARE, HOLD y patas de goma regulables"
+      ],
+      "pros": [
+        "Mayor control de calidad y estabilidad en bordes frente a clones económicos",
+        "Incluye alfombrilla de goma diseñada para dar seguridad a las patas"
+      ],
+      "cons": [
+        "Algo más corta (90 cm) que la Vevor de 103 cm, aunque suficiente para casi todas las razas",
+        "Precio intermedio superior"
+      ],
+      "analysis": "La Steinberg Systems de 150 kg aporta un chasis más rígido y un mejor acabado en las juntas del indicador y las células de carga de las esquinas. Su división fija de 50 g resulta muy útil para ajustar dosis exactas de antiparasitarios y medicación veterinaria por kilogramo de peso.",
+      "queryES": "Steinberg Systems bascula veterinaria 150 kg",
+      "queryUS": "Steinberg Systems veterinary scale 150kg"
+    },
+    {
+      "name": "Kern EOS (Báscula Veterinaria con Programa Dinámico)",
+      "badge": "Referencia Clínica Alemana",
+      "bestFor": "Consultas veterinarias con flujo diario de perros nerviosos o inquietos",
+      "capacityMax": "150 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "95 × 50 cm",
+      "powerOrConnectivity": "Red + Pilas · Asa de transporte integrada",
+      "priceRange": "260–340 €/$",
+      "keySpecs": [
+        "Programa específico de pesaje de animales sin vibraciones (promedio dinámico)",
+        "Alfombrilla de goma antideslizante de alta durabilidad incluida",
+        "Asa lateral y ruedas integradas para moverla por la clínica",
+        "Calidad industrial alemana Kern & Sohn"
+      ],
+      "pros": [
+        "El mejor algoritmo antimovimiento de su clase para perros que no paran quietos",
+        "Construcción preparada para años de uso clínico intensivo"
+      ],
+      "cons": [
+        "Precio más del doble que la Vevor",
+        "No incluye interfaz Bluetooth/PC de serie en la versión básica"
+      ],
+      "analysis": "En una clínica veterinaria donde cada perro entra nervioso y apenas permanece quieto un segundo, el algoritmo de promedio dinámico de la Kern EOS ahorra minutos en cada consulta. Además, su asa y ruedas facilitan guardarla verticalmente cuando no se usa.",
+      "queryES": "Kern EOS bascula veterinaria perros",
+      "queryUS": "Kern EOS veterinary scale 150kg"
+    },
+    {
+      "name": "Momcozy Baby & Pet Scale (Para Cachorros y Gatos)",
+      "badge": "Ideal Cachorros y Gatos",
+      "bestFor": "Camadas de cachorros, gatos, conejos y perros toy menores de 20 kg",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "60 × 32 cm",
+      "powerOrConnectivity": "Pilas AAA / Pantalla LED giratoria",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Resolución fina de 5 g para controlar ganancia diaria en cachorros",
+        "Bandeja desmontable fácil de limpiar y desinfectar",
+        "Modo Hold para mascotas pequeñas inquietas",
+        "Compacta y ligera para guardar en armario"
+      ],
+      "pros": [
+        "Precisión de 5 g imposible de lograr en plataformas de 150 kg",
+        "Precio accesible y doble uso infantil/mascotas"
+      ],
+      "cons": [
+        "Límite máximo de 20 kg (no sirve para perros medianos/grandes)",
+        "Bandeja de plástico que requiere cuidado con uñas largas"
+      ],
+      "analysis": "Pesar un cachorro recién nacido o un gato de 3,5 kg en una plataforma de 200 kg × 100 g no tiene sentido porque el error relativo es enorme. La Momcozy ofrece saltos de 5 gramos con función Hold en un formato cómodo hasta 20 kg.",
+      "queryES": "Momcozy bascula bebes y mascotas 20 kg",
+      "queryUS": "Momcozy baby and pet scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-los-perros-odian-las-basculas-de-acero",
+      "heading": "Por qué los perros rechazan el acero desnudo y cómo lo evita la goma",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un perro pisa por primera vez una plataforma metálica desnuda de acero inoxidable, ocurren tres cosas que disparan su alerta: el metal está frío al tacto, sus almohadillas y uñas resbalan al menor movimiento y la chapa fina produce un leve sonido metálico hueco.",
+        "Añadir una alfombrilla de goma estriada antideslizante (y dejar que la plataforma apoye firme en sus cuatro patas niveladoras sin tambalearse) elimina el 90 % del miedo. El perro siente tracción segura bajo las patas y acepta subir por un premio sin forcejeos."
+      ]
+    },
+    {
+      "id": "altura-de-plataforma-y-perros-seniors",
+      "heading": "Altura del escalón y tamaño mínimo según la raza",
+      "level": 2,
+      "paragraphs": [
+        "Para perros mayores con artrosis, displasia de cadera o postoperatorios, una diferencia de altura entre 4 cm y 10 cm es crítica. Busca plataformas extraplanas de entre 3,5 y 5 cm de perfil total.",
+        "En cuanto a superficie, un perro pequeño cabe en 60 × 40 cm, pero un Labrador, Golden Retriever o Pastor Alemán necesita al menos 90 × 50 cm para apoyar las cuatro patas sin que las traseras queden fuera."
+      ],
+      "bullets": [
+        "Razas toy y gatos (< 15 kg): bandeja o mini plataforma de 5 g de división.",
+        "Razas medianas (15–35 kg): plataforma de al menos 80 × 50 cm.",
+        "Razas grandes y gigantes (35–90 kg): plataforma de 95–105 × 53 cm con perfil < 5 cm."
+      ]
+    },
+    {
+      "id": "funcion-hold-y-visor-separado-en-pared",
+      "heading": "Importancia del visor separado con cable y la función Hold",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas veterinarias profesionales siempre separan el visor de la plataforma mediante un cable extensible o conexión inalámbrica. Así puedes atornillar la pantalla a la pared a la altura de tus ojos mientras te agachas a sujetar al perro o darle una chuche, sin que su cuerpo tape los números.",
+        "Junto al visor separado, la función Hold (promedio dinámico) resulta fundamental para capturar una cifra estable en dos segundos mientras el perro mueve la cola."
+      ],
+      "callout": {
+        "label": "Consejo de Adiestramiento",
+        "text": "Antes de pesar a un perro miedoso por primera vez, coloca la báscula apagada en el pasillo con una manta o su alfombrilla de goma y premia que cruce por encima durante dos días. En cuanto la asocie con comida, subirá solo."
+      }
+    },
+    {
+      "id": "higiene-y-mantenimiento-en-casa-o-peluqueria",
+      "heading": "Limpieza e higiene tras perros mojados o con barro",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a usar la báscula en una peluquería canina o después de paseos bajo la lluvia, asegúrate de que la alfombrilla de goma sea desmontable para poder fregarla por separado y secar el acero inoxidable inferior.",
+        "Nunca sumerjas la plataforma si no tiene certificación IP65/IP67 completa: límpiala con un paño húmedo y desinfectante veterinario suave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la báscula veterinaria adecuada para tu perro o clínica",
+    "paragraphs": [
+      "Si pesas a tu perro grande en casa una vez al mes para controlar su dieta o calcular dosis de medicación, la Vevor Veterinaria Inox de 200 kg ofrece una plataforma enorme a un precio difícil de batir (recuerda únicamente ponerle una esterilla de goma encima y tararla si no la incluye).",
+      "Si diriges una peluquería canina, residencia o consulta veterinaria, la inversión en la Steinberg 150 kg o en la Kern EOS se amortiza rápido por la calidad de su alfombrilla incluida, su mejor algoritmo antimovimiento y su durabilidad mecánica. Para cachorros y gatos menores de 20 kg, opta por la Momcozy de 5 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no pesar a un perro grande cogiéndolo en brazos en una báscula de baño?",
+      "answer": "En perros de más de 20–25 kg, levantarlos en brazos aumenta el riesgo de lesión lumbar para el dueño, estresa al animal si se retuerce y suma tu propio peso corporal, lo que reduce la estabilidad sobre una báscula de baño pequeña de 30 × 30 cm."
+    },
+    {
+      "question": "¿Afecta a la medición poner una alfombrilla de goma extra encima de la báscula?",
+      "answer": "No, siempre que la alfombrilla repose íntegramente dentro de la plataforma sin tocar el suelo alrededor y pulses TARE (o enciendas la báscula con la alfombrilla ya colocada para que la considere cero)."
+    },
+    {
+      "question": "¿Qué resolución necesito para ajustar la dosis de medicación de mi perro?",
+      "answer": "Para perros de más de 10 kg, una división de 50 g (0,05 kg) es más que suficiente para cualquier cálculo veterinario. Para cachorros recién nacidos menores de 2 kg conviene usar 5 g."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

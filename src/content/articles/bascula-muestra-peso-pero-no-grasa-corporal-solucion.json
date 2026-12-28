@@ -1,0 +1,203 @@
+{
+  "id": 260,
+  "slug": "bascula-muestra-peso-pero-no-grasa-corporal-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Mi Báscula Marca el Peso Pero No la Grasa Corporal: Solución",
+  "metaDescription": "Pies excesivamente secos, callosidades plantares, postura con muslos pegados o perfil incompleto: cómo resolver el clásico mensaje '----' en segundos.",
+  "primaryKeyword": "bascula bioimpedancia no mide grasa corporal solucion",
+  "secondaryKeywords": [
+    "bascula bioimpedancia no mide grasa corporal solucion",
+    "bascula bioimpedancia no mide grasa corporal solucion guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Diagnóstico Bioimpedancia BIA",
+    "maxCapacity": "180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Circuito de impedancia (50 kHz)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1282,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una báscula inteligente muestra tu peso pero arroja guiones ('----') o 'Err' en la grasa corporal, el circuito de bioimpedancia eléctrica no logra cerrarse entre ambos pies. Las causas habituales son plantas de los pies demasiado secas o con durezas, llevar calcetines, apoyar mal los talones sobre los electrodos, tocar un muslo con el otro o tener un perfil de usuario sin altura, edad y sexo configurados.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Electrodos Amplios y Estables",
+      "bestFor": "Quienes buscan una lectura BIA rápida sin pelear con electrodos diminutos",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "22–29 €/$",
+      "keySpecs": [
+        "4 electrodos metálicos de amplia superficie",
+        "Indicador visual en app cuando la medición BIA finaliza",
+        "Modo solo peso automático si subes con calcetines"
+      ],
+      "pros": [
+        "Electrodos fáciles de cubrir incluso con pies grandes o estrechos",
+        "Sincronización inmediata con el móvil abierta"
+      ],
+      "cons": [
+        "Sigue requiriendo pies limpios y ligeramente hidratados para cerrar el circuito"
+      ],
+      "analysis": "Muchos fallos de lectura BIA ocurren en básculas con electrodos metálicos muy pequeños. La Renpho Elis 1 ofrece franjas amplias que facilitan el contacto del talón y el metatarso, reduciendo drásticamente los errores de impedancia.",
+      "queryES": "Renpho Elis 1 bascula bioimpedancia",
+      "queryUS": "Renpho Elis 1 smart body fat scale"
+    },
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Doble Frecuencia 50 kHz / 250 kHz",
+      "bestFor": "Usuarios que quieren mayor estabilidad en la señal eléctrica de composición corporal",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "28–39 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (intracelular y extracelular)",
+        "Superficie de 30 × 30 cm con electrodos integrados",
+        "App Mi Home / Xiaomi Home"
+      ],
+      "pros": [
+        "Plataforma generosa de 30 cm para separar bien los pies",
+        "Medición de impedancia más robusta frente a variaciones leves"
+      ],
+      "cons": [
+        "No compatible con la app antigua Zepp Life (usa Mi Home)"
+      ],
+      "analysis": "La Xiaomi S400 mejora la estabilidad de la señal eléctrica gracias a su plataforma más ancha y a la medición en doble frecuencia, evitando muchos de los cortes de señal que sufrían modelos antiguos con botones metálicos pequeños.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-aparecen-guiones-despues-del-peso",
+      "heading": "Por qué la báscula pesa bien pero falla al medir la grasa",
+      "level": 2,
+      "paragraphs": [
+        "Una báscula de bioimpedancia realiza dos tareas independientes en cuestión de segundos. Primero, las cuatro celdas de carga situadas en las patas miden la fuerza vertical (tu peso en kilos). Esa parte funciona aunque subas con zapatos, en pijama o con una alfombra encima.",
+        "Justo después, cuando el peso se estabiliza, la báscula intenta enviar una microcorriente alterna imperceptible desde los electrodos de un pie hasta los del otro para medir la resistencia eléctrica (impedancia) de tus tejidos. Si esa corriente encuentra una barrera aislante o un circuito abierto, la pantalla parpadea unos segundos y muestra '----' o 'Err', enviando solo el peso a la aplicación."
+      ],
+      "bullets": [
+        "Las celdas de carga miden masa mecánica; los electrodos miden conductividad eléctrica.",
+        "Un solo milímetro de aire, calcetín fino o piel hiperqueratósica bloquea por completo la microcorriente de 50 kHz."
+      ]
+    },
+    {
+      "id": "tabla-causas-y-soluciones-rapidas",
+      "heading": "Tabla de diagnóstico rápido: causas del fallo y solución exacta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar que tu báscula está estropeada, repasa esta tabla de verificación. En más del 90 % de los casos el problema se corrige en menos de un minuto:"
+      ],
+      "table": {
+        "caption": "Causas frecuentes por las que no mide la grasa corporal y cómo resolverlas",
+        "headers": [
+          "Síntoma / Causa probable",
+          "Qué ocurre físicamente",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Pies muy secos o con callosidades",
+            "La queratina seca actúa como aislante eléctrico",
+            "Humedece ligeramente las plantas con una toalla húmeda (sin encharcar)"
+          ],
+          [
+            "Calcetines o medias puestas",
+            "El tejido corta el contacto directo con el metal o ITO",
+            "Sube siempre completamente descalzo"
+          ],
+          [
+            "Muslos o tobillos tocándose",
+            "La corriente hace cortocircuito en la pierna sin subir al tronco",
+            "Separa ligeramente los pies y evita que las rodillas se rocen"
+          ],
+          [
+            "Perfil incompleto en la app",
+            "Sin altura, edad o sexo el algoritmo no puede calcular el %",
+            "Revisa tu perfil en la app y activa el modo BIA (desactiva modo invitado/bebé)"
+          ],
+          [
+            "Batería baja (pilas gastadas)",
+            "Hay energía para la pantalla pero no voltaje estable para el chip BIA",
+            "Cambia las pilas por alcalinas nuevas de 1,5V"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-de-la-toalla-humeda-y-postura",
+      "heading": "El truco de la humedad plantar y la postura correcta",
+      "level": 2,
+      "paragraphs": [
+        "El motivo número uno de fallos en invierno —y en personas que se pesan nada más levantarse— es la sequedad de la piel plantar. Si tienes talones agrietados o piel muy seca, la resistencia superficial de la epidermis supera el umbral que el circuito de la báscula admite como válido.",
+        "La solución no es echarte crema hidratante (las cremas oleosas pueden engrasar y aislar aún más los electrodos ITO), sino pasar un paño ligeramente humedecido con agua por las plantas de los pies, secar el exceso de gotas para no resbalar y subir de inmediato. También es crucial apoyar tanto la parte delantera del pie como el talón sobre los cuatro electrodos, manteniendo los brazos separados del torso y sin flexionar las rodillas."
+      ],
+      "callout": {
+        "label": "Cuidado con el modo Solo Peso",
+        "text": "Algunas marcas (como Withings, Garmin o Renpho) permiten activar en los ajustes de la app un 'Modo Embarazo' o 'Modo Marcapasos / Solo Peso' que apaga deliberadamente la bioimpedancia por seguridad. Comprueba que no esté activado por error."
+      }
+    },
+    {
+      "id": "cuando-el-fallo-es-de-la-app-o-electrodos",
+      "heading": "Limpieza de electrodos ITO y errores de vinculación Bluetooth",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas modernas con superficie de vidrio continuo sin chapas metálicas visibles utilizan un recubrimiento conductor transparente de óxido de indio y estaño (ITO). Si limpias ese cristal con productos abrasivos, lejía o ceras, puedes dañar la película conductora o dejar residuos aislantes.",
+        "Limpia la plataforma únicamente con un paño suave humedecido en agua o un poco de limpiacristales neutro. Además, en modelos como Xiaomi o Tanita sin conexión Wi-Fi, recuerda abrir la aplicación en el móvil antes de subirte si el perfil de usuario está almacenado en el teléfono y no en la memoria interna de la báscula."
+      ]
+    },
+    {
+      "id": "cuando-tramitar-garantia-por-fallo-hardware",
+      "heading": "Cómo saber si el módulo BIA está averiado de fábrica",
+      "level": 2,
+      "paragraphs": [
+        "Si tras probar con pies ligeramente húmedos, pilas alcalinas nuevas de 1,5V, perfil completo y la app abierta en primer plano sigue mostrando '----', pide a otra persona de casa que se pese descalza con su propio perfil creado.",
+        "Si tampoco le mide la grasa corporal a una segunda persona con piel hidratada, es muy probable que se haya soltado uno de los cables internos que conectan los electrodos del cristal con la placa base (algo que ocurre tras un golpe o humedad excesiva en el baño). En ese caso, tramita la garantía o reemplazo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo evitar problemas de lectura al elegir tu próxima báscula",
+    "paragraphs": [
+      "Si en casa tenéis pies grandes o muy estrechos, evita las básculas diminutas de 26 × 26 cm con cuatro botones metálicos pequeños en las esquinas: es muy fácil dejar un talón fuera del sensor. Elige plataformas de al menos 28 × 28 cm o 30 × 30 cm con electrodos alargados o superficie ITO completa.",
+      "Asimismo, desconfía de básculas con más de 2 años usando pilas recargables viejas de 1,2V: aunque el peso siga apareciendo, la caída de voltaje suele ser la culpable silenciosa de que la bioimpedancia aborte la lectura a mitad del proceso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula me mide la grasa corporal después de ducharme pero no al levantarme?",
+      "answer": "Porque tras la ducha la piel de las plantas de los pies está hidratada y conduce perfectamente la microcorriente eléctrica, mientras que al levantarte en seco la capa córnea de la piel ofrece demasiada resistencia. Humedecer ligeramente los pies antes de pesarte en ayunas soluciona esta diferencia."
+    },
+    {
+      "question": "¿Es peligroso que los muslos se toquen al pesarme en una báscula de bioimpedancia?",
+      "answer": "No es peligroso en absoluto, pero arruina la medición: la corriente eléctrica toma siempre el camino más corto y pasará directamente de un muslo al otro sin recorrer el resto de la pierna, arrojando un error de lectura o un porcentaje de grasa falso."
+    },
+    {
+      "question": "¿Por qué en la app aparece el peso pero el porcentaje de grasa sale en gris o vacío?",
+      "answer": "Eso indica que la báscula trabajó en modo 'solo peso' (por ejemplo, si subiste con calcetines, si la batería está baja o si no esperaste quieto los 5 segundos adicionales que tarda el parpadeo de análisis tras fijar los kilos)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

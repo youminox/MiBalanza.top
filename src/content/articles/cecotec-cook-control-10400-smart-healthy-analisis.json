@@ -1,0 +1,264 @@
+{
+  "id": 175,
+  "slug": "cecotec-cook-control-10400-smart-healthy-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Cecotec Cook Control 10400 Smart Healthy: Análisis Completo",
+  "metaDescription": "Evaluamos la Cecotec Cook Control 10400 con conectividad Bluetooth nutricional, acero inoxidable y hasta 10 kg de capacidad frente a Etekcity ESN00.",
+  "primaryKeyword": "cecotec cook control 10400 smart healthy analisis",
+  "secondaryKeywords": [
+    "bascula cocina bluetooth cecotec 10400",
+    "cook control 10400 opiniones",
+    "bascula alimentos calorias"
+  ],
+  "amazonBrandsModels": [
+    "Cecotec Cook Control 10400",
+    "Etekcity Smart Nutrition ESN00",
+    "Zwilling Enfinigy"
+  ],
+  "scaleSpecBadge": {
+    "category": "Cocina Nutricional Bluetooth",
+    "maxCapacity": "10 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "App nutricional · Acero inoxidable"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Cecotec Cook Control 10400 Smart Healthy destaca en gama económica por combinar una plataforma de acero inoxidable de hasta 10 kg (división 1 g) con conectividad Bluetooth para calcular calorías y macronutrientes desde el móvil. Es práctica para quienes siguen dietas estrictas en España, aunque su aplicación nutricional es más básica que la de la Etekcity Smart Nutrition ESN00 (que además admite escáner de códigos de barras).",
+  "comparisonTable": {
+    "caption": "Cecotec Cook Control 10400 frente a Etekcity ESN00 y Zwilling Enfinigy",
+    "headers": [
+      "Especificación",
+      "Cecotec Cook Control 10400",
+      "Etekcity Smart Nutrition ESN00",
+      "Zwilling Enfinigy"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "10 kg / 1 g",
+        "5 kg / 1 g",
+        "10 kg / 1 g"
+      ],
+      [
+        "Conectividad Bluetooth / App",
+        "Sí (macros y calorías)",
+        "Sí (VeSync + escáner código barras)",
+        "No"
+      ],
+      [
+        "Material plataforma",
+        "Acero inoxidable",
+        "Acero inoxidable",
+        "Vidrio templado"
+      ],
+      [
+        "Alimentación",
+        "Pilas AAA",
+        "3× pilas AAA",
+        "Batería USB recargable"
+      ],
+      [
+        "Precio aproximado",
+        "18–26 €",
+        "26–35 €/$",
+        "40–55 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec Cook Control 10400 Smart Healthy",
+      "badge": "Modelo Analizado · 10 kg Bluetooth",
+      "bestFor": "Control diario de macros y calorías con plato amplio de 10 kg a precio ajustado",
+      "capacityMax": "10 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "21 × 16 cm (Acero inox)",
+      "powerOrConnectivity": "Bluetooth · Pilas AAA",
+      "priceRange": "18–26 €",
+      "keySpecs": [
+        "Capacidad ampliada de 10 kg con división de 1 g",
+        "Sincronización Bluetooth con app móvil de registro nutricional",
+        "Superficie de acero inoxidable antihuellas con pantalla LCD retroiluminada",
+        "Función TARE y conversión entre gramos, onzas, mililitros y libras"
+      ],
+      "pros": [
+        "Doble de capacidad (10 kg) que la mayoría de básculas nutricionales Bluetooth",
+        "Precio muy económico para ofrecer acero inoxidable y conectividad móvil"
+      ],
+      "cons": [
+        "La base de datos de alimentos de la app es más limitada que MyFitnessPal o VeSync",
+        "Como cualquier báscula de 10 kg × 1 g, tiene zona muerta en cargas menores de 3 g"
+      ],
+      "analysis": "La Cecotec Cook Control 10400 Smart Healthy busca llevar el pesaje conectado nutricional al gran público por alrededor de 20 euros. Su punto más sólido en hardware es el plato de acero inoxidable con capacidad de 10 kg, que permite apoyar ollas y fuentes pesadas sin miedo a sobrecargar el sensor. En el apartado inteligente, la conexión Bluetooth envía el peso en tiempo real al teléfono para sumar calorías, proteínas, grasas e hidratos, aunque su base de datos resulta más sencilla que la de rivales internacionales como Etekcity.",
+      "queryES": "Cecotec Cook Control 10400 Smart Healthy bascula",
+      "queryUS": "Cecotec Cook Control 10400 kitchen scale"
+    },
+    {
+      "name": "Etekcity Smart Nutrition Scale ESN00",
+      "badge": "Mejor App Nutricional",
+      "bestFor": "Quienes escanean códigos de barras y sincronizan con Apple Salud / Fitbit",
+      "capacityMax": "5 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "19 × 16 cm (Acero inox)",
+      "powerOrConnectivity": "Bluetooth (VeSync) · 3× AAA",
+      "priceRange": "26–35 €/$",
+      "keySpecs": [
+        "App VeSync con base de datos USDA y escáner de códigos de barras",
+        "Sincronización directa con Apple Salud y Fitbit",
+        "Superficie de acero inoxidable grado alimentario",
+        "Cálculo instantáneo de 19 nutrientes en pantalla del móvil"
+      ],
+      "pros": [
+        "Base de datos mucho más completa y estable que la de marcas económicas",
+        "Escáner de códigos de barras integrado para productos envasados"
+      ],
+      "cons": [
+        "Capacidad máxima de 5 kg (la mitad que la Cecotec 10400)",
+        "Ligeramente más cara"
+      ],
+      "analysis": "Si tu motivación principal es la aplicación nutricional y no quieres buscar alimentos a mano en listas cortas, la Etekcity ESN00 ofrece una experiencia de software muy superior gracias a VeSync y su lector de códigos de barras.",
+      "queryES": "Etekcity Smart Nutrition ESN00 bascula",
+      "queryUS": "Etekcity Smart Nutrition Scale ESN00"
+    },
+    {
+      "name": "Zwilling Enfinigy Báscula Digital",
+      "badge": "Alternativa Sin App USB",
+      "bestFor": "Cocineros que pasan de apps nutricionales y priorizan diseño y carga USB",
+      "capacityMax": "10 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "24,5 × 18,8 cm",
+      "powerOrConnectivity": "Batería Li-Ion recargable USB",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Capacidad de 10 kg × 1 g en vidrio templado",
+        "Batería recargable por USB integrada",
+        "Diseño ultraplano sin botones salientes",
+        "Sin dependencia de aplicaciones móviles"
+      ],
+      "pros": [
+        "Acabados premium y cero pilas desechables",
+        "Superficie de vidrio continua muy fácil de limpiar"
+      ],
+      "cons": [
+        "No tiene Bluetooth ni cálculo nutricional",
+        "Cuesta casi el doble que la Cecotec 10400"
+      ],
+      "analysis": "Si ya usas MyFitnessPal o FatSecret en el móvil y prefieres una báscula elegante recargable por USB de 10 kg sin apps propietarias, la Zwilling Enfinigy es una gran alternativa.",
+      "queryES": "Zwilling Enfinigy bascula cocina",
+      "queryUS": "Zwilling Enfinigy digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-acero-y-capacidad-10kg",
+      "heading": "Construcción en acero inoxidable y ventaja de los 10 kg de capacidad",
+      "level": 2,
+      "paragraphs": [
+        "Frente a muchas básculas de dieta económicas limitadas a 3 kg o 5 kg, la Cecotec Cook Control 10400 eleva el listón hasta los 10 kg manteniendo la división de 1 g. En el uso real de cocina esto permite pesar directamente en la fuente del horno o en una olla mediana sin tener que dividir ingredientes en varios boles pequeños.",
+        "La plataforma de acero inoxidable cepillado con tratamiento antihuellas resiste bien el contacto con recipientes calientes (siempre con precaución de no apoyar sartenes recién salidas del fuego) y se limpia rápido."
+      ],
+      "bullets": [
+        "Pantalla LCD retroiluminada de lectura clara en cocinas con poca luz.",
+        "Cuatro sensores de alta precisión repartidos en las esquinas.",
+        "Conversión rápida entre g, lb:oz, ml (agua/leche) y fl.oz."
+      ]
+    },
+    {
+      "id": "app-nutricional-bluetooth-lo-bueno-y-lo-mejorable",
+      "heading": "Conectividad Bluetooth y app nutricional: qué esperar en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "La propuesta 'Smart Healthy' de Cecotec conecta la báscula por Bluetooth con tu smartphone para convertir los gramos pesados en calorías, proteínas, grasas, carbohidratos y fibra en tiempo real mientras sirves el plato.",
+        "En la práctica, el emparejamiento es rápido y resulta útil para registrar platos base (arroz, pollo, avena, fruta). Sin embargo, conviene tener expectativas realistas: su base de datos es más modesta que gigantes dedicados como MyFitnessPal o la app VeSync de Etekcity, por lo que para alimentos muy específicos de supermercado acabarás introduciendo valores manualmente o usando la báscula como una excelente balanza de 10 kg independiente."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Puedes usar la Cecotec Cook Control 10400 perfectamente sin abrir ninguna aplicación: funciona como una báscula digital tradicional de 10 kg × 1 g en cuanto pulsas el botón de encendido."
+      }
+    },
+    {
+      "id": "precision-en-pesajes-diarios-y-reposteria",
+      "heading": "Precisión real en 1 g y comportamiento con especias o aceite",
+      "level": 2,
+      "paragraphs": [
+        "En cargas habituales de comida (de 20 g a 5 kg), la Cook Control 10400 mantiene una repetibilidad consistente dentro de ±1–2 g. Como todas las básculas de 10 kg × 1 g, presenta una pequeña zona muerta por debajo de 3 gramos: si quieres medir 2 g de aceite o 1 g de levadura, apóyate en el método de precarga (o tarando la botella y restando el peso negativo al retirar)."
+      ]
+    },
+    {
+      "id": "consumo-pilas-y-mantenimiento",
+      "heading": "Pilas AAA, limpieza y cuidados básicos",
+      "level": 2,
+      "paragraphs": [
+        "Funciona con pilas AAA estándar (fáciles de reemplazar sin depender de baterías internas soldadas cuando envejecen). Cuenta con indicador de batería baja, aviso de sobrecarga ('Err') y apagado automático tras unos minutos de reposo para no gastar pilas si te olvidas de apagarla."
+      ],
+      "table": {
+        "caption": "Resumen de valoración de la Cecotec Cook Control 10400 Smart Healthy",
+        "headers": [
+          "Apartado",
+          "Puntuación práctica",
+          "Comentario"
+        ],
+        "rows": [
+          [
+            "Capacidad (10 kg × 1 g)",
+            "Sobresaliente",
+            "Muy superior a rivales Bluetooth de 5 kg"
+          ],
+          [
+            "Materiales",
+            "Notable",
+            "Acero inoxidable limpio y resistente"
+          ],
+          [
+            "App nutricional",
+            "Correcta / Básica",
+            "Cumple para macros básicos, mejorable frente a VeSync"
+          ],
+          [
+            "Relación calidad-precio",
+            "Muy buena",
+            "Difícil pedir más por ~20 €"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: ¿vale la pena la Cecotec Cook Control 10400?",
+    "paragraphs": [
+      "La Cecotec Cook Control 10400 Smart Healthy es una compra muy recomendable si buscas una báscula de cocina económica en acero inoxidable que aguante hasta 10 kg y te permita, como extra opcional, registrar calorías y macros básicos por Bluetooth por unos 20 euros.",
+      "Si en cambio tu prioridad absoluta es tener la mejor aplicación nutricional posible con escáner de códigos de barras y sincronización directa con Apple Salud, te compensará pagar un poco más por la Etekcity Smart Nutrition ESN00 aunque su límite baje a 5 kg."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es obligatorio usar la app del móvil para que funcione la Cecotec Cook Control 10400?",
+      "answer": "No. La báscula funciona de forma completamente autónoma con su pantalla LCD integrada; la conexión Bluetooth con el móvil es opcional para quienes desean registrar calorías y macronutrientes."
+    },
+    {
+      "question": "¿Se puede lavar el plato de acero inoxidable bajo el grifo?",
+      "answer": "No la sumerjas ni la metas en el lavavajillas, ya que no es estanca IP67. Límpiala con un paño húmedo y unas gotas de jabón neutro y sécala enseguida."
+    },
+    {
+      "question": "¿Cómo medir el aceite de oliva con precisión en esta báscula?",
+      "answer": "Un truco muy limpio es colocar la botella de aceite encima de la báscula, pulsar TARE hasta ver '0 g', echar el aceite en la sartén y volver a posar la botella encima: el número negativo exacto (-12 g) indica los gramos reales que has servido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": 153,
+  "slug": "basculas-digitales-pesca-deportiva-caza-bicicletas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Básculas Digitales Colgantes para Pesca Deportiva y Bicicletas",
+  "metaDescription": "Selección de básculas de mano impermeables con cinta métrica integrada, gancho de acero inoxidable y empuñadura plegable para pesca, caza y ciclismo.",
+  "primaryKeyword": "basculas digitales colgantes para pesca y bicicletas",
+  "secondaryKeywords": [
+    "bascula pesca impermeable cinta metrica",
+    "balanza colgante 50 kg exterior",
+    "pesar capturas pesca"
+  ],
+  "amazonBrandsModels": [
+    "Rapala High Contrast 25 kg",
+    "Dr.meter Pesca 50 kg",
+    "KastKing WideView",
+    "Park Tool DS-1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Colgante Exterior",
+    "maxCapacity": "25 – 50 kg",
+    "division": "5 g – 20 g",
+    "calibrationOrLegal": "Uso deportivo (pesca, caza y taller bici)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1734,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas colgantes de uso exterior sustituyen la cinta de nylon de las maletas por ganchos de acero inoxidable, pinzas para labios de pez o soportes acolchados de taller. Para pesca deportiva con lluvia o salpicaduras, la Rapala High Contrast (25 kg) y la KastKing WideView destacan por su sellado y memoria de capturas; si necesitas 50 kg con cinta métrica incluida a bajo precio, la Dr.meter es la más versátil, mientras que en ciclismo la Park Tool DS-1 es el estándar para medir cuadros y ruedas al gramo.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas colgantes para pesca, caza y ciclismo en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad máx.",
+      "División (d)",
+      "Resistencia al agua",
+      "Extra principal"
+    ],
+    "rows": [
+      [
+        "Rapala High Contrast 25 kg",
+        "25 kg (50 lb)",
+        "10 g",
+        "Resistente a salpicaduras",
+        "Memoria 8 capturas + suma total"
+      ],
+      [
+        "Dr.meter Pesca 50 kg",
+        "50 kg (110 lb)",
+        "5 g (< 10 kg) / 10 g",
+        "Sellado básico exterior",
+        "Cinta métrica 1 m integrada"
+      ],
+      [
+        "KastKing WideView",
+        "25 kg – 50 kg",
+        "10 g",
+        "Cuerpo resistente al agua + flota",
+        "Pinza labial antidaño + cinta métrica"
+      ],
+      [
+        "Park Tool DS-1",
+        "25 kg (55 lb)",
+        "20 g",
+        "Uso en taller interior",
+        "Gancho recubierto de vinilo + fijación caballete"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rapala High Contrast 25 kg",
+      "badge": "Mejor para Pesca Deportiva",
+      "bestFor": "Pescadores de spinning, carpfishing o embarcación que necesitan registrar varias capturas",
+      "capacityMax": "25 kg (50 lb)",
+      "precisionDivision": "10 g",
+      "platformSize": "Cuerpo compacto con gancho inox",
+      "powerOrConnectivity": "2× AAA · Pantalla inversa alto contraste",
+      "priceRange": "32–45 €/$",
+      "keySpecs": [
+        "Pantalla LCD inversa de alto contraste legible bajo sol directo",
+        "8 ranuras de memoria para guardar y sumar el peso de capturas",
+        "Gancho de acero inoxidable resistente a corrosión",
+        "Operación con una mano mediante pad direccional"
+      ],
+      "pros": [
+        "Visibilidad excelente a plena luz del día en el río o barco",
+        "Permite llevar el acumulado del día en torneos de pesca",
+        "Botones grandes manejables con manos húmedas o frías"
+      ],
+      "cons": [
+        "No incluye cinta métrica ni pinza labial en la versión estándar",
+        "Límite de 25 kg (insuficiente para grandes siluros o caza mayor)"
+      ],
+      "analysis": "La Rapala High Contrast está diseñada desde cero para el entorno náutico y fluvial, donde una pantalla LCD gris convencional se vuelve ilegible bajo el reflejo del sol sobre el agua. Su display invertido muestra dígitos claros y permite almacenar hasta ocho capturas en memoria para conocer el peso total de la jornada al instante. Con 10 gramos de división y gancho de acero inoxidable, ofrece buena repetibilidad incluso cuando el pez se mueve ligeramente, fijando el valor estable en pantalla.",
+      "queryES": "Rapala High Contrast bascula pesca 25 kg",
+      "queryUS": "Rapala High Contrast digital scale 50 lb"
+    },
+    {
+      "name": "Dr.meter Pesca 50 kg",
+      "badge": "Mejor Calidad-Precio Todo Terreno",
+      "bestFor": "Pesca ocasional, caza menor, pesaje de mochilas de trekking y uso mixto",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "5 g (0–10 kg) · 10 g (10–50 kg)",
+      "platformSize": "Mango plegable + gancho posterior",
+      "powerOrConnectivity": "2× AAA · LCD retroiluminado",
+      "priceRange": "13–19 €/$",
+      "keySpecs": [
+        "Doble rango: 5 g de precisión por debajo de 10 kg y 10 g hasta 50 kg",
+        "Cinta métrica retráctil de 1 metro integrada en el lateral",
+        "Empuñadura metálica oculta que se pliega detrás del cuerpo",
+        "Gancho grande de acero inoxidable alojado en ranura trasera"
+      ],
+      "pros": [
+        "Muy económica e incluye 2 pilas AAA en la mayoría de paquetes",
+        "La cinta métrica integrada evita llevar otro accesorio para tallas mínimas",
+        "Sensibilidad de 5 gramos muy útil en piezas pequeñas"
+      ],
+      "cons": [
+        "No es sumergible; si cae al agua salada hay que secarla y revisar compartimento de pilas",
+        "El botón de encendido puede pulsarse si va suelta en una mochila muy apretada"
+      ],
+      "analysis": "La báscula colgante Dr.meter de 50 kg es la navaja suiza de las balanzas portátiles de exterior. Por menos de 20 euros ofrece un rango de 5 gramos en los primeros 10 kilos —algo clave para pesar truchas, lubinas o componentes ligeros— y alcanza hasta 50 kilos para piezas mayores o equipaje pesado. Su asa metálica se pliega en el cuerpo y la cinta métrica de 1 metro permite comprobar de inmediato si una captura cumple la talla legal.",
+      "queryES": "Dr.meter bascula pesca 50 kg",
+      "queryUS": "Dr.meter fishing scale 110 lb"
+    },
+    {
+      "name": "KastKing WideView",
+      "badge": "Mejor con Pinza Labial y Flotante",
+      "bestFor": "Pescadores de captura y suelta (catch & release) en kayak o embarcación",
+      "capacityMax": "25 kg / 50 kg (según versión)",
+      "precisionDivision": "10 g",
+      "platformSize": "Mango antideslizante TPR",
+      "powerOrConnectivity": "2× AAA · Pantalla retroiluminada",
+      "priceRange": "24–35 €/$",
+      "keySpecs": [
+        "Diseño resistente al agua que flota si cae accidentalmente al río",
+        "Incluye pinza labial sin perforación (non-puncture lip grip)",
+        "Cinta métrica integrada de 1 metro",
+        "Memoria de hasta 9 registros con promedio y peso máximo"
+      ],
+      "pros": [
+        "Flotabilidad real: evita perder la báscula desde un kayak o pato",
+        "La pinza plástica protege la boca del pez frente a ganchos metálicos"
+      ],
+      "cons": [
+        "Algo más voluminosa que la Rapala para llevar en el bolsillo del chaleco",
+        "La pinza labial no sirve para bolsas o bicicletas"
+      ],
+      "analysis": "KastKing ha pensado en el pescador moderno de kayak y orilla: la WideView añade empuñadura de goma TPR de gran agarre, flotabilidad en caso de caída al agua y una pinza labial de plástico técnico que sujeta al pez sin perforar la mandíbula.",
+      "queryES": "KastKing WideView bascula pesca",
+      "queryUS": "KastKing WideView digital fishing scale"
+    },
+    {
+      "name": "Park Tool DS-1",
+      "badge": "Referencia en Ciclismo y Taller",
+      "bestFor": "Mecánicos de bicicletas, tiendas de ciclismo y ciclistas obsesionados con el peso",
+      "capacityMax": "25 kg (55 lb)",
+      "precisionDivision": "20 g",
+      "platformSize": "Cuerpo robusto + doble gancho vinilo",
+      "powerOrConnectivity": "2× CR2032 (o AAA según revisión)",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "Doble gancho de acero recubierto en vinilo para no rayar carbono ni aluminio",
+        "Diseñada para sujetarse directamente en el cabezal de un caballete de taller",
+        "Lectura precisa en gramos, kilos y libras",
+        "Construcción industrial duradera"
+      ],
+      "pros": [
+        "No daña cuadros de fibra de carbono, sillines ni llantas",
+        "Se integra perfectamente en potros de reparación Park Tool"
+      ],
+      "cons": [
+        "Resolución de 20 g: para pesar tornillos de titanio o cubiertas sueltas es mejor una balanza de cocina de 1 g",
+        "Precio elevado si solo vas a pesar la bici una vez al año"
+      ],
+      "analysis": "Pesar una bicicleta completa de carretera o MTB en una báscula de baño da errores enormes porque las ruedas apoyan fuera del eje. La Park Tool DS-1 resuelve esto colgando la bici por el sillín desde un caballete de taller con ganchos recubiertos en vinilo blando que protegen la pintura y el carbono.",
+      "queryES": "Park Tool DS-1 bascula bicicletas",
+      "queryUS": "Park Tool DS-1 digital bike scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-pesca-caza-ciclismo",
+      "heading": "Por qué no sirve cualquier báscula de maletas para pesca, caza o bicicletas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por dentro todas comparten celdas de carga de tracción, el entorno de uso cambia por completo los requisitos mecánicos. En pesca deportiva necesitas sellado contra salpicaduras, gancho inoxidable frente al salitre y lectura rápida bajo sol directo; en bicicletas requieres ganchos recubiertos de goma o vinilo para no marcar cuadros de carbono; y en caza menor necesitas margen de 40–50 kg con asa firme.",
+        "Una báscula de equipaje urbana con correa de tela acaba empapada, oxidada y con olor permanente tras dos jornadas de pesca, mientras que su pantalla gris sin contraste se vuelve ilegible a mediodía en el campo."
+      ],
+      "bullets": [
+        "Pesca: prioriza pantalla de alto contraste, pinza labial o gancho inox y resistencia al agua.",
+        "Ciclismo: busca gancho ancho recubierto en vinilo (Park Tool DS-1) o usa una eslinga textil acolchada.",
+        "Caza y campo: exige capacidad de 50 kg y empuñadura metálica plegable para repartir carga con dos manos."
+      ]
+    },
+    {
+      "id": "como-pesar-peces-sin-danarlos-ni-errar",
+      "heading": "Cómo pesar capturas con precisión reduciendo el estrés del pez",
+      "level": 2,
+      "paragraphs": [
+        "Si practicas captura y suelta, colgar un lucio o un black bass grande directamente de la agalla con un gancho metálico fino puede lesionar gravemente al animal y distorsionar el pesaje si colea. La técnica correcta consiste en mojar primero una bolsa de pesaje (weigh sling) o red, colgarla del gancho de la báscula y pulsar TARE para dejar la pantalla en 0,00 kg.",
+        "Después introduces la captura dentro de la bolsa húmeda, levantas en vertical durante dos segundos hasta que salte el bloqueo Hold y devuelves el pez al agua de inmediato."
+      ]
+    },
+    {
+      "id": "como-pesar-bicicleta-completa-y-componentes",
+      "heading": "Método correcto para pesar tu bicicleta sin rayar el cuadro",
+      "level": 2,
+      "paragraphs": [
+        "Colgar una bicicleta de 9 o 14 kg requiere un punto de apoyo estable. En talleres se utiliza un caballete de reparación sujeto por la tija, se fija la Park Tool DS-1 a la mordaza del potro y se cuelga la bici por la punta del sillín o mediante una cinta ancha alrededor del tubo superior.",
+        "Si vas a pesar piezas sueltas como pedales, casetes o cubiertas (de 100 g a 900 g), una báscula colgante de 20 g de división tiene demasiada tolerancia; para componentes individuales es mucho más exacto usar una balanza digital de cocina de 1 g."
+      ],
+      "table": {
+        "caption": "Guía de selección de báscula según actividad exterior",
+        "headers": [
+          "Actividad",
+          "Capacidad ideal",
+          "División recomendada",
+          "Accesorio clave"
+        ],
+        "rows": [
+          [
+            "Pesca ligera / río",
+            "15 – 25 kg",
+            "5 g – 10 g",
+            "Pinza labial o bolsa húmeda + tara"
+          ],
+          [
+            "Pesca gran porte / caza",
+            "50 kg",
+            "10 g",
+            "Empuñadura doble en T de acero"
+          ],
+          [
+            "Ciclismo (bici completa)",
+            "25 kg",
+            "10 g – 20 g",
+            "Gancho recubierto en vinilo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-frente-al-salitre-y-baterias",
+      "heading": "Mantenimiento tras jornadas en agua salada y elección de pilas",
+      "level": 2,
+      "paragraphs": [
+        "El agua de mar es implacable con los resortes internos y las placas de circuitos. Incluso en modelos resistentes a salpicaduras como la Rapala o la KastKing, conviene aclarar el gancho metálico con agua dulce al volver a casa y secar las juntas antes de guardar la báscula en la caja de señuelos.",
+        "Asimismo, en invierno o alta montaña las pilas alcalinas AAA pierden voltaje más rápido que las pilas de litio AAA; si pescas o cazas con temperaturas cercanas a 0 °C, usar pilas AAA de litio evita lecturas erráticas o apagados repentinos."
+      ],
+      "callout": {
+        "label": "Consejo de Campo",
+        "text": "Comprueba la calibración de tu báscula colgante una vez por temporada colgando una garrafa de agua de 5 litros (5,00 kg + peso del plástico) en casa; así sabes de antemano si presenta desviación."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula colgante comprar según tu deporte",
+    "paragraphs": [
+      "Si tu actividad principal es la pesca deportiva, la Rapala High Contrast 25 kg ofrece la mejor legibilidad bajo el sol y memoria de capturas para torneos, mientras que la KastKing WideView es la apuesta más segura si pescas desde kayak por su flotabilidad y pinza labial. Para quienes buscan una herramienta económica y polivalente que sirva tanto para pesca de hasta 50 kg como para caza menor o mochilas de montaña, la Dr.meter con cinta métrica integrada ofrece la mejor relación calidad-precio.",
+      "En el mundo del ciclismo, aunque cualquier báscula de 25 kg puede colgar una bicicleta si proteges el gancho con un trapo o cinta, la Park Tool DS-1 justifica su precio en talleres y clubes por su doble gancho de vinilo y la posibilidad de fijarla directamente al caballete de mecánica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar una báscula de equipaje normal para pesar peces?",
+      "answer": "Funciona para salir del paso, pero no está sellada contra la humedad ni el salitre, su correa de tela absorbe olores y suele carecer de memoria de capturas o pantalla legible bajo luz solar intensa."
+    },
+    {
+      "question": "¿Por qué no es preciso pesar una bicicleta subiéndote con ella a una báscula de baño?",
+      "answer": "Las básculas de baño tienen divisiones de 50 g o 100 g y un error combinado de ±200–300 g al sumar tu peso corporal y restarlo después. Una báscula colgante mide directamente la bicicleta en un rango más bajo y con menor desviación."
+    },
+    {
+      "question": "¿Las básculas de pesca resisten sumergirse por completo en el agua?",
+      "answer": "La mayoría son resistentes a salpicaduras y lluvia (IPX4/IPX5), no sumergibles de forma prolongada. Algunos modelos como la KastKing WideView flotan si caen al agua, pero debes sacarlas y secarlas de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

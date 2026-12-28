@@ -1,0 +1,274 @@
+{
+  "id": 67,
+  "slug": "aws-gemini-20-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "American Weigh Scales AWS Gemini-20: Análisis Completo",
+  "metaDescription": "Analizamos la legendaria AWS Gemini-20 (20 g × 0.001 g): repetibilidad en gramos, quilates y granos, garantía oficial y cuándo conviene frente a alternativas más baratas.",
+  "primaryKeyword": "aws gemini-20 analisis",
+  "secondaryKeywords": [
+    "american weigh scales gemini 20 opiniones",
+    "balanza 0.001g recarga joyeria",
+    "calibracion aws gemini 20"
+  ],
+  "amazonBrandsModels": [
+    "American Weigh Scales AWS Gemini-20",
+    "Smart Weigh GEM20",
+    "MyWeigh Triton T3"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza Miligramera (0,001 g)",
+    "maxCapacity": "20 g",
+    "division": "0,001 g (1 mg)",
+    "calibrationOrLegal": "2 pesas patrón 10 g incluidas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La American Weigh Scales AWS Gemini-20 es el estándar portátil más veterano y fiable en miligrameras económicas de 20 g × 0,001 g. Incluye dos pesas de calibración de 10 g, pinzas metálicas, platillo de pesaje y tapa abatible cortavientos. Aunque su linealidad real ronda ±2–3 mg en el rango bajo, ofrece mejor control de calidad y garantía que los clones genéricos de 15 €/$",
+  "comparisonTable": {
+    "caption": "AWS Gemini-20 frente a Smart Weigh GEM20 y MyWeigh Triton T3",
+    "headers": [
+      "Especificación",
+      "AWS Gemini-20",
+      "Smart Weigh GEM20",
+      "MyWeigh Triton T3"
+    ],
+    "rows": [
+      [
+        "Capacidad / División",
+        "20 g / 0,001 g (1 mg)",
+        "20 g / 0,001 g (1 mg)",
+        "400 g / 0,01 g"
+      ],
+      [
+        "Unidades disponibles",
+        "g, oz, ozt, dwt, ct, gn",
+        "g, oz, ozt, dwt, ct, gn",
+        "g, oz, ozt, dwt, ct, gn"
+      ],
+      [
+        "Pesas de calibración",
+        "2× 10 g incluidas",
+        "2× 10 g incluidas",
+        "No incluidas (req. 200 g)"
+      ],
+      [
+        "Cortavientos",
+        "Tapa abatible integrada",
+        "Tapa abatible integrada",
+        "Tapa rígida protectora"
+      ],
+      [
+        "Precio aproximado",
+        "28–38 €/$",
+        "22–30 €/$",
+        "32–42 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "American Weigh Scales AWS Gemini-20",
+      "badge": "Modelo Analizado · Referencia 1 mg",
+      "bestFor": "Joyería (quilates), recarga deportiva (granos), suplementación, pigmentos y laboratorio casero",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Platillo circular ~3,5 cm",
+      "powerOrConnectivity": "2× AAA · Apagado automático 60 s",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Resolución de 1 miligramo (0,001 g) hasta un máximo de 20 g",
+        "Incluye estuche rígido, pinzas, platillo metálico y dos pesas patrón de 10 g",
+        "Seis unidades metrológicas: gramos, onzas, onzas troy, pennyweight, quilates y granos",
+        "Tapa transparente abatible que actúa como cabina cortavientos básica"
+      ],
+      "pros": [
+        "Control de calidad de fábrica y garantía más consistente que los clones sin marca",
+        "Viene lista para calibrar desde el primer día con dos pesas de 10 g",
+        "Excelente relación exactitud-precio para pesajes entre 20 mg y 20 g"
+      ],
+      "cons": [
+        "Por debajo de 10 mg tiende a perder sensibilidad si no se pesa sobre el platillo tarado",
+        "El apagado automático a los 60 segundos resulta algo rápido al dosificar polvo poco a poco"
+      ],
+      "analysis": "La AWS Gemini-20 lleva más de una década siendo la primera recomendación en foros de joyería, recarga de munición deportiva y formulación artesanal cuando se necesita bajar a 0,001 g sin gastar cientos de euros en una balanza analítica de laboratorio. Su éxito se apoya en un kit completo y honesto: dentro del estuche con cremallera llegan la balanza, dos pesas de 10 g, unas pinzas y un platillo pequeño de acero. En uso real, cerrando la tapa abatible para evitar corrientes de aire, repite lecturas con una desviación típica de ±2 mg, más que suficiente para quilates, granos (gn) o dosis pequeñas.",
+      "queryES": "AWS Gemini-20 balanza precision 0.001g",
+      "queryUS": "American Weigh Scales Gemini-20 milligram scale"
+    },
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados que buscan el mismo formato miligramero",
+      "capacityMax": "20 g",
+      "precisionDivision": "0,001 g (1 mg)",
+      "platformSize": "Platillo circular ~3,5 cm",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Diseño y prestaciones casi idénticas a la AWS Gemini-20",
+        "Incluye dos pesas de 10 g y pinzas en estuche",
+        "Pantalla LCD retroiluminada en naranja/azul según lote",
+        "Tapa abatible cortavientos"
+      ],
+      "pros": [
+        "Suele costar entre 5 y 8 €/$ menos en ofertas de Amazon",
+        "Misma variedad de unidades (ct, gn, g, dwt)",
+        "Accesorios completos incluidos"
+      ],
+      "cons": [
+        "Mayor variabilidad entre unidades de fábrica",
+        "Botones ligeramente más duros de pulsar"
+      ],
+      "analysis": "La Smart Weigh GEM20 comparte arquitectura casi gemela con la AWS Gemini-20 y es una alternativa válida si la encuentras bastante más barata. No obstante, AWS suele ofrecer mejor consistencia de calibración inicial y soporte de marca.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    },
+    {
+      "name": "MyWeigh Triton T3",
+      "badge": "Alternativa Todoterreno 0,01 g",
+      "bestFor": "Quienes no necesitan 1 mg pero sí resistencia a golpes y hasta 400 g de capacidad",
+      "capacityMax": "400 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "8 × 6 cm",
+      "powerOrConnectivity": "2× AAA",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Carcasa reforzada con goma antigolpes y tapa rígida desmontable",
+        "Capacidad de 400 g con resolución centesimal de 0,01 g",
+        "Plataforma de acero inoxidable amplia",
+        "Protección interna contra sobrecargas"
+      ],
+      "pros": [
+        "Soporta caídas y transporte en mochila mucho mejor que una miligramera",
+        "Multiplica por 20 la capacidad máxima (400 g frente a 20 g)",
+        "Estabilización muy rápida sin sensibilidad extrema al aire"
+      ],
+      "cons": [
+        "No resuelve miligramos (salta de 0,01 g en 0,01 g)",
+        "No incluye pesas patrón en la caja"
+      ],
+      "analysis": "Si no necesitas realmente la tercera cifra decimal (0,001 g) y trabajas con piedras más grandes, monedas o ingredientes de 1 a 400 g, la MyWeigh Triton T3 es mucho más robusta y práctica en el día a día.",
+      "queryES": "MyWeigh Triton T3 balanza 0.01g",
+      "queryUS": "MyWeigh Triton T3 digital pocket scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-real-de-una-miligramera-economica",
+      "heading": "Qué esperar realmente de una balanza de 0,001 g de treinta euros",
+      "level": 2,
+      "paragraphs": [
+        "Conviene ser metrológicamente honesto desde el principio: una balanza analítica de laboratorio certificada a 0,1 mg o 1 mg cuesta a partir de 400–900 euros porque utiliza compensación electromagnética de fuerza y cabinas de vidrio cerradas. La AWS Gemini-20 emplea una célula extensométrica miniaturizada de alta ganancia, lo que le permite ofrecer 0,001 g de división por una décima parte del coste, pero con límites físicos claros.",
+        "En la práctica, su zona de máxima fiabilidad se sitúa entre 20 mg (0,020 g) y 20.000 mg (20,000 g), donde su tolerancia habitual es de ±0,002 g a ±0,003 g. Por debajo de 10 mg, la fricción mínima y el filtro de estabilidad pueden hacer que la lectura flote o tarde en registrar granos sueltos de polvo si no trabajas con el platillo puesto."
+      ],
+      "bullets": [
+        "Usa siempre el platillo de pesaje incluido SIN pulsar tara si vas a medir dosis muy pequeñas (< 20 mg): suma el peso objetivo al peso base del platillo.",
+        "Cierra la tapa abatible antes de leer el valor final: incluso tu respiración o el aire acondicionado mueven la lectura en 3–5 mg.",
+        "Apóyala sobre una mesa pesada y sólida, lejos de altavoces, ventiladores o electrodomésticos que vibren."
+      ]
+    },
+    {
+      "id": "como-calibrar-aws-gemini-20",
+      "heading": "Cómo calibrar la AWS Gemini-20 paso a paso con las dos pesas de 10 g",
+      "level": 2,
+      "paragraphs": [
+        "La AWS Gemini-20 incluye dos pesas patrón cilíndricas de 10 g (20 g en total) dentro de su estuche. Calibrarla antes de una sesión crítica de recarga o tasación de gemas lleva menos de un minuto y corrige cualquier deriva provocada por cambios bruscos de temperatura ambiente o transporte.",
+        "Deja primero la balanza encendida unos 5 minutos en la habitación para que la electrónica alcance equilibrio térmico. Con la plataforma vacía y nivelada, mantén pulsado el botón MODE hasta que aparezca 'CAL'; vuelve a pulsarlo y la pantalla pedirá '10.000' (coloca una pesa de 10 g con las pinzas, nunca con los dedos grasos). Cuando parpadee '20.000', añade la segunda pesa de 10 g y espera a que muestre 'PASS'."
+      ],
+      "table": {
+        "caption": "Guía rápida de unidades y tolerancia esperada en la AWS Gemini-20",
+        "headers": [
+          "Unidad",
+          "Equivalencia",
+          "Uso principal",
+          "Tolerancia práctica"
+        ],
+        "rows": [
+          [
+            "g (Gramos)",
+            "0,001 g (1 mg)",
+            "Pigmentos, aditivos, cosmética, suplementos",
+            "±0,002 – 0,003 g"
+          ],
+          [
+            "ct (Quilates)",
+            "0,005 ct (1 ct = 0,2 g)",
+            "Diamantes y piedras preciosas",
+            "±0,01 – 0,015 ct"
+          ],
+          [
+            "gn (Granos)",
+            "0,02 gn (1 g ≈ 15,432 gn)",
+            "Recarga de pólvora y puntas deportivas",
+            "±0,04 – 0,05 gn"
+          ],
+          [
+            "dwt / ozt",
+            "Pennyweight / Onza troy",
+            "Metales preciosos (oro, plata)",
+            "±0,002 dwt"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Manipula siempre las pesas patrón de 10 g con las pinzas incluidas, nunca con los dedos desnudos: la grasa natural de la piel añade microgramos y con el tiempo oxida el acero, alterando la masa de referencia."
+      }
+    },
+    {
+      "id": "ergonomia-estuche-y-apagado-automatico",
+      "heading": "Estuche de transporte, pantalla y el detalle del autoapagado a los 60 s",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los grandes aciertos de American Weigh Scales es el estuche rígido con cremallera y espuma troquelada que protege la célula de carga de presiones accidentales en un cajón o mochila. El plato de pesaje tiene un reborde metálico útil y la pantalla retroiluminada en azul ofrece buen contraste.",
+        "Su punto más mejorable es el temporizador de apagado automático de 60 segundos: si estás añadiendo polvo grano a grano con una espátula y tardas más de un minuto entre incrementos pequeños que la báscula no detecta como cambio brusco, puede apagarse justo antes de terminar. Conviene tocar suavemente el lateral o trabajar a buen ritmo."
+      ]
+    },
+    {
+      "id": "cuando-no-basta-una-miligramera-portatil",
+      "heading": "Cuándo basta la Gemini-20 y cuándo dar el salto a una balanza analítica",
+      "level": 2,
+      "paragraphs": [
+        "Para pesar gemas sueltas, comprobar cargas de pólvora en recarga deportiva, formular cosmética natural con activos potentes o dosificar suplementos en polvo entre 30 mg y 15 g, la AWS Gemini-20 cumple con sobresaliente relación calidad-precio.",
+        "Sin embargo, si realizas análisis químicos cuantitativos donde 1 mg de error invalida la muestra, o necesitas pesar regularmente dosis inferiores a 5 mg, ninguna báscula portátil a pilas te servirá: necesitarás una balanza analítica de sobremesa con cabina cerrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Vale la pena comprar la AWS Gemini-20?",
+    "paragraphs": [
+      "La American Weigh Scales AWS Gemini-20 sigue siendo la apuesta más segura en miligrameras portátiles por debajo de 40 €/$. Frente a clones genéricos casi idénticos, ofrece mejor consistencia en el control de calidad inicial, un kit completo con estuche, pinzas y dos pesas de 10 g, y respaldo de marca.",
+      "Si necesitas medir en miligramos, quilates o granos con un presupuesto contenido, es la referencia obligada. Solo si tus pesajes nunca bajan de 0,01 g y priorizas resistencia a golpes y capacidad hasta 400 g, te compensará más la MyWeigh Triton T3."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La AWS Gemini-20 sirve para pesar cargas de pólvora en granos (gn)?",
+      "answer": "Sí, incluye la unidad 'gn' (grains) con resolución de 0,02 gn y funciona muy bien para verificar cargas o clasificar puntas, siempre que trabajes sobre mesa estable, lejos de corrientes de aire y calibrando previamente con las pesas de 10 g."
+    },
+    {
+      "question": "¿Por qué la AWS Gemini-20 no marca 0,001 g si dejo caer un granito suelto?",
+      "answer": "Como toda báscula digital económica, aplica un umbral mínimo de arranque cerca del cero para evitar oscilaciones por ruido eléctrico. Para pesar cantidades diminutas por debajo de 10–15 mg, coloca el platillo sin pulsar tara (ej. 2,540 g) y añade el material encima."
+    },
+    {
+      "question": "¿Qué pilas usa la AWS Gemini-20 y cuánto duran?",
+      "answer": "Funciona con 2 pilas AAA (habitualmente incluidas). Gracias al apagado automático de 60 segundos, un juego de pilas alcalinas dura muchos meses de uso habitual; recuerda cambiarlas en cuanto notes lecturas inestables o luz tenue."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

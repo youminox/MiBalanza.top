@@ -1,0 +1,171 @@
+{
+  "id": 130,
+  "slug": "como-usar-funcion-tara-vs-puesta-cero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Función TARA vs ZERO en una Balanza: Cómo Usarlas Bien",
+  "metaDescription": "Cuándo pulsar TARE y cuándo ZERO, cómo resta la tara de la capacidad máxima útil y trucos prácticos para pesar varios ingredientes en un solo bol.",
+  "primaryKeyword": "diferencia entre tara y cero en una balanza",
+  "secondaryKeywords": [
+    "diferencia entre tara y cero en una balanza",
+    "diferencia entre tara y cero en una balanza guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Fundamentos de Metrología",
+    "maxCapacity": "20 g – 50 kg (según equipo)",
+    "division": "0.001 g – 1 g",
+    "calibrationOrLegal": "Normativa OIML R76 / Uso técnico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1153,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La función ZERO (puesta a cero) corrige pequeñas desviaciones de la pantalla cuando el plato está completamente vacío (por ejemplo, ±0.2 g por corrientes de aire o deriva térmica). En cambio, TARE (tara) sirve para descontar el peso de un recipiente, bol o papel colocado sobre el plato y medir únicamente el peso neto del producto añadido. Importante: la tara no amplía el límite del sensor, sino que resta capacidad máxima disponible.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 Balanza Miligramera 0.001 g",
+      "badge": "Ideal para Practicar Tara de Precisión",
+      "bestFor": "Joyería, suplementos, laboratorio casero y dosificación en miligramos",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g (1 mg)",
+      "platformSize": "5.5 cm diámetro (con paravientos)",
+      "powerOrConnectivity": "2× AAA · Incluye platillo y pesas de calibración",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Resolución de 0.001 g (1 miligramo) hasta 20 g",
+        "Botones independientes o dedicados para TARE y calibración",
+        "Incluye platillo metálico para tarar polvos sin manchar",
+        "Escudo paravientos abatible para evitar derivas del cero"
+      ],
+      "pros": [
+        "Demuestra al instante la importancia de tarar con el paravientos cerrado",
+        "Incluye dos pesas patrón de 10 g para comprobar la linealidad"
+      ],
+      "cons": [
+        "Capacidad máxima de solo 20 g: si el recipiente pesa 15 g, solo te quedan 5 g útiles"
+      ],
+      "analysis": "En una balanza miligramera como la Smart Weigh GEM20 es donde mejor se entiende la diferencia física entre TARE y ZERO. Como su límite total es de apenas 20 gramos, usar un frasco de vidrio pesado para tarar consumiría casi toda la capacidad de la célula de carga; por eso incluye una cazoleta ultraligera de apenas 2 gramos que deja margen amplio para pesar con precisión de 1 mg.",
+      "queryES": "Smart Weigh GEM20",
+      "queryUS": "Smart Weigh GEM20 digital milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-fisica-zero-y-tare",
+      "heading": "Qué hace exactamente ZERO y qué hace TARE dentro de la balanza",
+      "level": 2,
+      "paragraphs": [
+        "En muchas balanzas domésticas baratas aparece un único botón rotulado como «ZERO/TARE», lo que lleva a pensar que ambos términos son sinónimos. Sin embargo, en balanzas de laboratorio, joyería, comercio homologado e industria, ZERO y TARE son funciones distintas gobernadas por normas metrológicas como la OIML R76.",
+        "La tecla ZERO restablece el punto cero de referencia cuando no hay ninguna carga sobre el plato. Sirve para compensar pequeñas acumulaciones de polvo, corrientes de aire o deriva electrónica que hacen que la pantalla marque +0.02 g o -0.1 g estando vacía. Por normativa, el rango de actuación de ZERO suele estar limitado al ±2 % o ±4 % de la capacidad máxima. La tecla TARE, en cambio, memoriza el peso de un objeto útil (un vaso, un sobre, una cápsula) y muestra 0.00 g en pantalla para que puedas medir solo el contenido neto que viertas dentro."
+      ],
+      "bullets": [
+        "Si pulsas ZERO con el plato vacío, la balanza reajusta el cero absoluto del equipo.",
+        "Si pulsas TARE con un bol encima, la balanza guarda el peso del bol (peso tara) y resta esa cifra de las lecturas siguientes.",
+        "Si retiras el bol tras tarar, la pantalla mostrará el peso del recipiente en negativo (por ejemplo, -240 g)."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tare-vs-zero",
+      "heading": "Cuadro resumen: cuándo usar TARE y cuándo usar ZERO",
+      "level": 2,
+      "paragraphs": [
+        "La tabla siguiente resume el comportamiento técnico y el uso correcto de ambas teclas tanto en balanzas de laboratorio con botones separados como en básculas de cocina con botón unificado."
+      ],
+      "table": {
+        "caption": "Diferencias operativas y límites técnicos entre ZERO y TARE",
+        "headers": [
+          "Característica",
+          "Función ZERO (Cero)",
+          "Función TARE (Tara)"
+        ],
+        "rows": [
+          [
+            "Estado del plato al pulsar",
+            "Completamente vacío",
+            "Con recipiente, papel o envase encima"
+          ],
+          [
+            "Objetivo principal",
+            "Corregir deriva electrónica o suciedad mínima",
+            "Descontar el envase para leer el peso neto"
+          ],
+          [
+            "Rango típico permitido",
+            "Muy reducido (±2 % a ±4 % de capacidad)",
+            "Amplio (hasta el 100 % sustractivo de capacidad)"
+          ],
+          [
+            "¿Aparece signo negativo al quitar la carga?",
+            "No, el plato ya estaba vacío",
+            "Sí, muestra el peso del envase en negativo"
+          ],
+          [
+            "Indicador típico en pantalla",
+            "Símbolo «0» o «>0<»",
+            "Icono «T», «TARE» o «NET»"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-oro-capacidad-maxima-util",
+      "heading": "La trampa de la tara: cómo resta de la capacidad máxima disponible",
+      "level": 2,
+      "paragraphs": [
+        "Un malentendido frecuente consiste en creer que al pulsar TARE la balanza «olvida» el peso del recipiente y recupera toda su capacidad original. Físicamente, la célula de carga sigue soportando la fuerza gravitatoria del bol aunque el display marque cero.",
+        "Por ejemplo, si utilizas una balanza de 500 g de capacidad máxima y colocas encima una jarra de cerámica que pesa 380 g, al pulsar TARE verás 0.0 g en pantalla, pero solo te quedan 120 g de margen útil antes de alcanzar la sobrecarga (OVERLOAD / Err). Superar ese límite físico no solo impide leer la cifra, sino que puede deformar permanentemente la galga extensiométrica en balanzas de precisión."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Elige siempre recipientes ligeros (plástico fino, aluminio o papel de pesaje) cuando trabajes con balanzas de 20 g a 500 g, reservando los boles pesados de cerámica o vidrio grueso para básculas de cocina de 5 kg o más."
+      }
+    },
+    {
+      "id": "trucos-practicos-tara-secuencial-y-negativa",
+      "heading": "Trucos avanzados: tara secuencial en un solo bol y tara negativa",
+      "level": 2,
+      "paragraphs": [
+        "La tara secuencial (o aditiva) es la técnica más limpia para cocinar, preparar resinas epoxi de dos componentes o formular cosmética casera. Colocas el bol, pulsas TARE, añades el Ingrediente A hasta su peso exacto, vuelves a pulsar TARE para regresar a cero y añades el Ingrediente B sin ensuciar ni un solo recipiente adicional. Recuerda que la suma acumulada de todos los ingredientes más el bol nunca debe exceder el máximo de la balanza.",
+        "La tara negativa resulta igual de práctica cuando ya tienes un tarro lleno (como miel, mantequilla o aceite) y no quieres manchar otro plato. Apoya el bote entero sobre la balanza, pulsa TARE para fijar el cero, coge con una cuchara la porción que necesitas y vuelve a apoyar el bote: la pantalla mostrará un número negativo exacto (por ejemplo, -18.5 g), indicándote con total precisión cuántos gramos has extraído."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué detalles revisar en la función tara antes de comprar una balanza",
+    "paragraphs": [
+      "En uso cotidiano, la velocidad de respuesta del botón TARE marca la comodidad del equipo. Algunas balanzas económicas tardan más de un segundo en procesar el tarado o exigen pulsar con fuerza en el centro del plato, desplazando ligeramente la lectura.",
+      "Si trabajas en laboratorio, joyería o formulación, busca equipos con botones físicos independientes para ZERO y TARE (como la gama Ohaus Scout o Kern) y pantalla con indicador claro de peso neto («NET») para evitar confusiones al registrar lotes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi balanza muestra un número negativo cuando quito el bol?",
+      "answer": "Es completamente normal. Significa que pulsaste TARE con el bol encima y la balanza sigue descontando ese peso de referencia; al retirarlo, muestra en negativo el peso exacto del bol. Basta con pulsar TARE o ZERO de nuevo con el plato vacío para volver a 0."
+    },
+    {
+      "question": "¿Puedo usar TARE en una balanza que no tiene botón ZERO?",
+      "answer": "Sí. En la mayoría de balanzas de cocina y bolsillo de consumo, el botón TARE cumple ambas funciones: si lo pulsas con el plato vacío actúa como puesta a cero, y si lo pulsas con un recipiente encima actúa como tara."
+    },
+    {
+      "question": "¿Afecta a la precisión pesar varios ingredientes tarando sucesivamente en el mismo bol?",
+      "answer": "La precisión se mantiene dentro de la tolerancia del equipo siempre que no superes la capacidad máxima acumulada y que no apagues la balanza ni dejes que salte el auto-apagado entre un ingrediente y otro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

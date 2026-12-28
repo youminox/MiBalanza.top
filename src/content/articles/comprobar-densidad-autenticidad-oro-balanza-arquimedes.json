@@ -1,0 +1,179 @@
+{
+  "id": 244,
+  "slug": "comprobar-densidad-autenticidad-oro-balanza-arquimedes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Comprobar Oro y Plata con una Balanza (Densidad Arquímedes)",
+  "metaDescription": "Método hidrostático paso a paso usando tu balanza de 0.01 g y un vaso de agua para calcular la densidad real de joyas, lingotes y monedas de oro o plata.",
+  "primaryKeyword": "como comprobar oro con balanza de precision densidad arquimedes",
+  "secondaryKeywords": [
+    "como comprobar oro con balanza de precision densidad arquimedes",
+    "como comprobar oro con balanza de precision densidad arquimedes guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Hidrostática Arquímedes",
+    "maxCapacity": "200 g – 500 g",
+    "division": "0,01 g o 0,001 g",
+    "calibrationOrLegal": "Prueba no destructiva de densidad (g/cm³)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1184,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para comprobar la densidad de una joya o moneda de oro mediante el principio de Arquímedes, pésala primero en seco (Peso A), luego coloca un vaso con agua sobre la balanza, pulsa TARE (0,00 g) y sumerge la pieza colgada de un hilo fino sin que toque el fondo ni las paredes (Peso B). Divide el Peso A entre el Peso B: el oro de 24k arroja ~19,3 g/cm³, el de 18k ~15,2–15,9 g/cm³ y la plata 999 ~10,49 g/cm³.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "MyWeigh Triton T3",
+      "badge": "Recomendada para Prueba Arquímedes",
+      "bestFor": "Soportar el peso de un vaso de agua + pieza sumergida manteniendo 0,01 g",
+      "capacityMax": "400 g",
+      "precisionDivision": "0,01 g",
+      "platformSize": "8 × 6 cm",
+      "powerOrConnectivity": "2× AAA · Protección antigolpes",
+      "priceRange": "32–42 €/$",
+      "keySpecs": [
+        "Capacidad amplia de 400 g para apoyar un vaso ligero con agua sin saturarse",
+        "Resolución de 0,01 g ideal para monedas, lingotes y anillos medianos",
+        "Carcasa reforzada resistente a salpicaduras ligeras",
+        "Plataforma de acero inoxidable estable"
+      ],
+      "pros": [
+        "Las miligrameras de 20 g se sobrecargan con un vaso de agua; la Triton T3 de 400 g lo soporta holgada",
+        "División de 0,01 g suficiente para detectar falsificaciones de latón o cobre",
+        "Muy duradera"
+      ],
+      "cons": [
+        "No baja a 0,001 g para pendientes diminutos de menos de 1 gramo",
+        "Requiere usar un vaso plástico ligero para dejar margen cómodo"
+      ],
+      "analysis": "Un error habitual al intentar la prueba de Arquímedes es usar una balanza de 20 g o 50 g, que colapsa en cuanto apoyas el vaso de agua. Una balanza centesimal de 400 g × 0,01 g como la MyWeigh Triton T3 ofrece la capacidad exacta necesaria para tarar el recipiente con agua y medir el empuje hidrostático.",
+      "queryES": "MyWeigh Triton T3 balanza 400g 0.01g",
+      "queryUS": "MyWeigh Triton T3 400g x 0.01g scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamento-fisico-empuje-arquimedes",
+      "heading": "El fundamento físico: por qué el agua revela falsificaciones chapadas",
+      "level": 2,
+      "paragraphs": [
+        "Los baños de oro o chapados gruesos sobre latón, cobre o acero engañan fácilmente a las pruebas visuales y a menudo superan pruebas superficiales de ácido si no se lima profundamente la pieza. Sin embargo, ningún chapado puede ocultar la densidad total del núcleo, porque la densidad (masa dividida entre volumen) es una propiedad física constante de cada metal.",
+        "Según el principio de Arquímedes, un objeto sumergido en agua a temperatura ambiente (densidad ~1,00 g/cm³) desplaza un volumen de líquido igual al suyo propio, ejerciendo un empuje vertical equivalente en gramos al volumen en centímetros cúbicos de la pieza. Por tanto, dividir el peso en seco entre el peso leído al suspender la pieza sumergida nos da directamente su densidad real sin rayar ni dañar la joya."
+      ],
+      "bullets": [
+        "Ventaja clave: es un ensayo 100 % no destructivo, ideal para monedas numismáticas y lingotes.",
+        "Material necesario: balanza de 0,01 g (capacidad ≥ 200 g), vaso con agua destilada o del grifo y un hilo muy fino (o clip abierto muy delgado).",
+        "Fórmula directa: Densidad (g/cm³) = Peso en seco (A) ÷ Peso sumergido suspendido (B)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-metodo-hidrostatico",
+      "heading": "Paso a paso para realizar la prueba hidrostática sin errores de lectura",
+      "level": 2,
+      "paragraphs": [
+        "Primero, pesa la moneda o joya completamente seca y limpia sobre la balanza; anota ese valor exacto (por ejemplo, 31,10 g para una moneda de 1 onza troy). Retira la pieza. Segundo, coloca un vaso de plástico ligero lleno hasta dos tercios de agua sobre el plato de la balanza y pulsa TARE hasta que marque 0,00 g.",
+        "Tercero, ata la pieza con un hilo de coser muy fino (cuyo volumen sumergido es despreciable) y sumérgela suavemente dentro del agua hasta que quede totalmente cubierta, asegurándote de que NO toque el fondo ni las paredes del vaso y eliminando cualquier burbuja de aire adherida al metal. El peso que marca la báscula mientras sostienes el hilo en el aire (Peso B) corresponde al empuje del agua. Divide A entre B."
+      ],
+      "table": {
+        "caption": "Densidades de referencia (g/cm³) para interpretar el resultado de tu balanza",
+        "headers": [
+          "Metal / Aleación",
+          "Densidad teórica (g/cm³)",
+          "Peso B esperado para pieza de 10,00 g"
+        ],
+        "rows": [
+          [
+            "Oro puro 24k (999) / Tungsteno*",
+            "19,32 g/cm³",
+            "~0,52 g"
+          ],
+          [
+            "Oro 22k (916, ej. Krugerrand)",
+            "17,45 – 17,80 g/cm³",
+            "~0,56 g"
+          ],
+          [
+            "Oro 18k (750 amarillo)",
+            "15,20 – 15,90 g/cm³",
+            "~0,64 g"
+          ],
+          [
+            "Oro 14k (585)",
+            "12,90 – 13,60 g/cm³",
+            "~0,75 g"
+          ],
+          [
+            "Plata pura (999) / Plata 925",
+            "10,49 g/cm³ / 10,36 g/cm³",
+            "~0,95 g"
+          ],
+          [
+            "Cobre / Latón (falsificación típica)",
+            "8,40 – 8,96 g/cm³",
+            "~1,12 – 1,19 g"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si sostener el hilo con el pulso te hace variar la lectura ±0,03 g, apoya un lápiz horizontalmente sobre la boca de un soporte externo (nunca tocando el vaso ni la balanza) y ata el hilo al lápiz para que la pieza quede inmóvil."
+      }
+    },
+    {
+      "id": "limites-de-la-prueba-piedras-y-tungsteno",
+      "heading": "Limitaciones del método: joyas huecas, gemas engastadas y el truco del tungsteno",
+      "level": 2,
+      "paragraphs": [
+        "La prueba de Arquímedes solo es concluyente en piezas macizas de un único metal (monedas, lingotes, alianzas lisas, cadenas macizas). Si la joya es hueca por dentro (como muchas pulseras de caña vacía) o tiene diamantes/circonitas engastadas (cuya densidad ronda 3,5 g/cm³), la densidad media resultante bajará artificialmente y no reflejará la pureza del oro.",
+        "Igualmente, conviene conocer la única falsificación sofisticada que imita la densidad del oro de 24 quilates: el tungsteno (19,25 g/cm³ frente a 19,32 g/cm³ del oro puro). En lingotes grandes sospechosos, la densidad debe combinarse con prueba de conductividad electromagnética o ultrasonidos."
+      ]
+    },
+    {
+      "id": "precision-necesaria-para-piezas-pequenas",
+      "heading": "Por qué una balanza de 0,1 g no sirve para piezas pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Observa el Peso B en la tabla anterior: para una pieza de 10 gramos de oro, el empuje del agua es de apenas 0,52 g. Si intentas medirlo con una balanza de 0,1 g de división, un error de redondeo de ±0,1 g cambia la densidad calculada de 19,3 g/cm³ a 16,1 g/cm³ o 23,8 g/cm³, invalidando por completo la prueba.",
+        "Para monedas o anillos de entre 5 g y 35 g es imprescindible usar como mínimo una balanza de 0,01 g con capacidad suficiente (200–500 g) para soportar el vaso con agua, eliminando burbujas de aire que falsearían el volumen desplazado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para verificar metales en casa",
+    "paragraphs": [
+      "El método hidrostático de Arquímedes es la prueba casera más fiable y económica para descartar falsificaciones de latón, cobre o acero bañadas en oro sin rayar la pieza.",
+      "Utiliza una balanza de 0,01 g con al menos 300–400 g de capacidad como la MyWeigh Triton T3, usa un vaso ligero de plástico, elimina todas las burbujas de aire sobre la joya y verifica que el hilo no toque el vaso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua del grifo o tiene que ser agua destilada?",
+      "answer": "Para comprobar joyas o monedas en casa, el agua del grifo a temperatura ambiente (~20 °C) sirve perfectamente, ya que su diferencia de densidad respecto al agua destilada es inferior al 0,1 %."
+    },
+    {
+      "question": "¿Por qué me sale una densidad de 12 g/cm³ en un anillo sellado como 18k?",
+      "answer": "Antes de darlo por falso, comprueba dos cosas: si el anillo tiene piedras engastadas (que bajan la densidad media), si es hueco por dentro o si quedaron burbujas de aire pegadas al metal al sumergirlo. Si es macizo y sin piedras, una densidad de 12 g/cm³ descarta que sea oro macizo de 18k."
+    },
+    {
+      "question": "¿Sirve este método para comprobar lingotes grandes de 100 g o más?",
+      "answer": "Sí, siempre que tu balanza soporte el peso total del vaso con agua más el lingote sin superar su capacidad máxima. De hecho, cuanto más pesada es la pieza, menor es el error porcentual de lectura en el Peso B."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

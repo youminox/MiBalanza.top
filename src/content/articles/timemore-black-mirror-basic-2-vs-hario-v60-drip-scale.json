@@ -1,0 +1,213 @@
+{
+  "id": 235,
+  "slug": "timemore-black-mirror-basic-2-vs-hario-v60-drip-scale",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Timemore Black Mirror Basic 2 vs Hario V60 Drip Scale",
+  "metaDescription": "Comparativa cara a cara entre la reina actual del café filtrado (Timemore Basic 2) y la clásica Hario V60 VST-2000B: latencia, USB-C vs pilas y caudal.",
+  "primaryKeyword": "timemore black mirror basic 2 vs hario v60",
+  "secondaryKeywords": [
+    "comparativa timemore vs hario balanza cafe",
+    "cual es mejor hario v60 o timemore"
+  ],
+  "amazonBrandsModels": [
+    "Timemore Black Mirror Basic 2",
+    "Hario V60 Drip Scale (VST-2000B)"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Barista 0,1 g",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g",
+    "calibrationOrLegal": "Pour-Over V60 / Chemex / AeroPress"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1358,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Timemore Black Mirror Basic 2 supera claramente a la clásica Hario V60 Drip Scale para la mayoría de baristas: mantiene 0,1 g de resolución constante hasta los 2.000 g (frente a los saltos a 0,5 g y 1 g de la Hario tras superar 200 g), responde con mucha menor latencia al verter agua, integra medidor de caudal en g/s, auto-timer y batería recargable USB-C.",
+  "comparisonTable": {
+    "caption": "Cara a cara: Timemore Black Mirror Basic 2 vs Hario V60 Drip Scale (VST-2000B)",
+    "headers": [
+      "Parámetro",
+      "Timemore Black Mirror Basic 2",
+      "Hario V60 Drip Scale (VST-2000B)"
+    ],
+    "rows": [
+      [
+        "Capacidad máxima",
+        "2.000 g",
+        "2.000 g"
+      ],
+      [
+        "Resolución (división)",
+        "0,1 g constante (0,5–2.000 g)",
+        "0,1 g (2–200 g) / 0,5 g (200–500 g) / 1 g (>500 g)"
+      ],
+      [
+        "Temporizador automático",
+        "Sí (arranca al detectar vertido)",
+        "No (solo manual)"
+      ],
+      [
+        "Medidor de caudal (g/s)",
+        "Sí, en tiempo real en pantalla",
+        "No"
+      ],
+      [
+        "Alimentación",
+        "Batería Li-ion 1.600 mAh USB-C",
+        "2× pilas AAA"
+      ],
+      [
+        "Retroiluminación",
+        "Sí (LED oculto de alto contraste)",
+        "No"
+      ],
+      [
+        "Tapete térmico incluido",
+        "Sí (silicona impermeable)",
+        "No (opcional en versiones Metal)"
+      ],
+      [
+        "Precio aproximado",
+        "55–70 €/$",
+        "45–60 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Timemore Black Mirror Basic 2",
+      "badge": "Ganadora Global",
+      "bestFor": "Baristas que buscan baja latencia, auto-timer, caudal g/s y carga USB-C",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "15,2 × 13 cm",
+      "powerOrConnectivity": "USB-C · Batería 1.600 mAh",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución fija de 0,1 g desde medio gramo hasta 2 kg",
+        "Indicador integrado de velocidad de vertido en gramos por segundo (g/s)",
+        "Temporizador automático al iniciar el vertido",
+        "Tapete de silicona térmica e interruptor físico lateral"
+      ],
+      "pros": [
+        "Lectura fluida casi sin retardo al verter con tetera de cuello de cisne",
+        "Pantalla LED muy legible incluso en cocinas con poca luz",
+        "Incluye protector térmico de silicona en la caja"
+      ],
+      "cons": [
+        "La batería interna acabará perdiendo capacidad tras varios años de uso",
+        "Superficie negra mate sensible a manchas de cal o agua"
+      ],
+      "analysis": "La Timemore Black Mirror Basic 2 representa el estándar moderno en balanzas de pour-over por debajo de 75 €/$. Frente a la veterana Hario, ofrece tres ventajas que se notan desde el primer café: respuesta rápida del sensor al detener el chorro (evita pasarte 4 o 5 gramos del objetivo), resolución de 0,1 g sin saltos durante todo el vertido y lectura en tiempo real de g/s. El tapete de silicona incluido protege además la superficie acrílica del calor de la jarra y evita deslizamientos.",
+      "queryES": "Timemore Black Mirror Basic 2 balanza cafe",
+      "queryUS": "Timemore Black Mirror Basic 2 coffee scale"
+    },
+    {
+      "name": "Hario V60 Drip Scale (VST-2000B)",
+      "badge": "Clásica a Pilas AAA",
+      "bestFor": "Quienes prefieren pilas AAA reemplazables y sencillez absoluta sin LEDs",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g / 0,5 g / 1 g",
+      "platformSize": "12 × 12 cm (cuerpo 19 × 12 cm)",
+      "powerOrConnectivity": "2× pilas AAA · Cronómetro manual",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g hasta 200 g para pesar café en grano con exactitud",
+        "Temporizador manual independiente hasta 99 min 59 s",
+        "Funciona con dos pilas AAA estándar",
+        "Construcción japonesa sobria y muy duradera"
+      ],
+      "pros": [
+        "No depende de cables USB ni baterías internas selladas",
+        "Muy fiable mecánicamente tras años de uso cotidiano",
+        "Fácil de operar con botones táctiles bien separados de la zona caliente"
+      ],
+      "cons": [
+        "Cambia a saltos de 0,5 g y 1 g en cuanto el peso total supera 200 g o 500 g",
+        "Latencia notable del sensor y ausencia de retroiluminación"
+      ],
+      "analysis": "La Hario V60 Drip Scale VST-2000B fue la pionera que popularizó el pesaje con cronómetro en cafeterías de especialidad, pero el paso del tiempo se nota frente a la Timemore Basic 2. Al colocar una jarra de vidrio y un cono cerámico encima (que ya suman 450–550 g), la Hario abandona la décima de gramo antes siquiera de empezar a verter el agua. Su mayor baza hoy es la simplicidad de las pilas AAA y una durabilidad contrastada.",
+      "queryES": "Hario V60 Drip Scale VST-2000B",
+      "queryUS": "Hario V60 Drip Scale VST-2000B"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resolucion-constante-vs-rango-multiple",
+      "heading": "Resolución en el mundo real: 0,1 g constantes frente a saltos de 0,5 g y 1 g",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambas balanzas anuncian '0,1 g de precisión y 2.000 g de capacidad', pero esconden una diferencia técnica enorme. La Timemore Black Mirror Basic 2 mantiene 0,1 g de división real en todo su rango hasta los 2 kg. La Hario V60 Drip Scale, en cambio, utiliza una escala multirango: mide de 0,1 en 0,1 g entre 2 y 200 g, salta a 0,5 g entre 200 y 500 g, y pasa a 1 g entre 500 y 2.000 g.",
+        "¿Qué implica esto en tu receta? Una jarra servidora de vidrio más un V60 cerámico pesan unos 500 g antes de echar agua. Aunque pulses TARE, el sensor interno de la Hario sigue soportando esos 500 g de carga bruta, por lo que al verter agua o extraer espresso la pantalla pasará a mostrar saltos de 0,5 g o 1 g."
+      ]
+    },
+    {
+      "id": "latencia-del-sensor-y-flow-rate",
+      "heading": "Velocidad de respuesta al verter agua y medidor de caudal (g/s)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando viertes agua desde una tetera de cuello de cisne buscando detenerte exactamente en 250 g, necesitas que la pantalla refleje el peso en tiempo real. La Hario VST-2000B tiene un filtrado lento que tarda alrededor de un segundo en alcanzar el valor final; si paras al ver 250 g, el número suele seguir subiendo hasta 254 o 255 g.",
+        "La Timemore Basic 2 reduce drásticamente esa latencia y añade además un indicador lateral de flow rate en gramos por segundo (g/s). Poder vigilar si estás vertiendo a 4,5 g/s o a 8 g/s te permite repetir tus mejores extracciones con una consistencia imposible de lograr en la Hario."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si ya tienes una Hario V60 Drip Scale y quieres conservar la resolución de 0,1 g al preparar una taza pequeña, pesa el café en un vaso ligero y usa un cono plástico V60-01 directamente sobre una taza liviana para mantener el peso bruto por debajo de 200 g durante el máximo tiempo posible."
+      }
+    },
+    {
+      "id": "temporizador-y-visibilidad-pantalla",
+      "heading": "Temporizador automático vs manual y visibilidad en barra",
+      "level": 2,
+      "paragraphs": [
+        "En la Hario debes pulsar START manualmente en el momento en que empiezas a verter (o justo antes), lo que obliga a coordinar dos manos con una tetera hirviendo. La Timemore ofrece tanto modo manual como modo automático: al activarlo, el reloj arranca por sí solo en el instante en que detecta la primera gota de agua cayendo en la jarra.",
+        "En visibilidad también hay un salto generacional: la Hario usa LCD gris sin retroiluminación, difícil de leer en barras con luz cálida tenue, mientras que la Timemore proyecta dígitos LED blancos de alto contraste visibles desde cualquier ángulo."
+      ]
+    },
+    {
+      "id": "bateria-usb-c-vs-pilas-aaa-y-veredicto",
+      "heading": "Batería USB-C frente a pilas AAA y veredicto por perfil",
+      "level": 2,
+      "paragraphs": [
+        "El único punto donde algunos puristas siguen defendiendo a la Hario V60 es la alimentación por 2 pilas AAA: si una batería interna de litio muere dentro de cinco años, una báscula USB-C puede volverse inservible si no se sustituye la celda, mientras que la Hario seguirá funcionando cambiando dos pilas en diez segundos. Además, la Hario carece de tapete de silicona térmico en su versión estándar, por lo que conviene protegerla si apoyas jarras muy calientes.",
+        "Veredicto claro: por una diferencia habitual de apenas 10–15 €/$ en Amazon, la Timemore Black Mirror Basic 2 es objetivamente superior en precisión constante, velocidad de sensor, iluminación, auto-timer y accesorios. Solo elegiría la Hario V60 Drip Scale si odias recargar dispositivos por USB-C o consigues una oferta muy por debajo de 40 €/$."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu rutina de café",
+    "paragraphs": [
+      "Elige la Timemore Black Mirror Basic 2 si preparas V60, Chemex, Kalita o AeroPress a diario y quieres la mejor herramienta calidad-precio para controlar dosis, tiempo automático y caudal de vertido en g/s.",
+      "Elige la Hario V60 Drip Scale únicamente si priorizas pilas AAA intercambiables frente a baterías recargables, te gusta su estética clásica de cafetería japonesa y la encuentras a un precio claramente inferior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe mejor la Timemore Basic 2 o la Hario V60 en una máquina de espresso?",
+      "answer": "Ninguna de las dos es una minibalanza específica de espresso: la Hario mide 19 × 12 cm y la Timemore 15,2 × 13 cm. La Timemore resulta algo más compacta y encaja en bandejas de espresso amplias, pero para máquinas domésticas pequeñas conviene la Timemore Nano o la Wacaco Exagram."
+    },
+    {
+      "question": "¿Puedo usar cargadores rápidos de móvil para cargar la Timemore Basic 2?",
+      "answer": "Es recomendable usar un cargador estándar de 5V/1A o 5V/2A (o el puerto USB de un ordenador) con el cable USB-A a USB-C incluido, evitando cargadores rápidos Power Delivery de portátil de alto voltaje."
+    },
+    {
+      "question": "¿La Hario V60 Drip Scale incluye protector de silicona contra el calor?",
+      "answer": "La versión clásica negra VST-2000B no incluye tapete de silicona de serie (solo la versión Hario V60 Metal Drip Scale suele incorporar base metálica). En la Timemore Black Mirror Basic 2 sí viene incluido en la caja."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

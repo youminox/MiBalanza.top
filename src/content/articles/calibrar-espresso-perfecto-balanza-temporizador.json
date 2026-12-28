@@ -1,0 +1,179 @@
+{
+  "id": 47,
+  "slug": "calibrar-espresso-perfecto-balanza-temporizador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Cómo Calibrar un Espresso Perfecto con Balanza y Temporizador",
+  "metaDescription": "Dosis en seco (18 g), rendimiento en taza (36 g) y ventana de 25–30 segundos: guía para corregir subextracción ácida y sobreextracción amarga.",
+  "primaryKeyword": "como calibrar un espresso perfecto con balanza y cronometro",
+  "secondaryKeywords": [
+    "como calibrar un espresso perfecto con balanza y cronometro",
+    "como calibrar un espresso perfecto con balanza y cronometro guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Calibración de Espresso (Dial-In)",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g + Auto-Timer",
+    "calibrationOrLegal": "Control de Dosis, Rendimiento y Tiempo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar un espresso perfecto fija primero la dosis en seco en tu balanza (por ejemplo, 18,0 g en un filtro doble), coloca una mini balanza con cronómetro bajo la taza y corta la extracción al alcanzar un rendimiento de 36,0 g (ratio 1:2). Si esos 36 g salen en menos de 22 segundos, muele más fino; si tardan más de 34 segundos, muele más grueso hasta situarte en la ventana base de 25–30 segundos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Herramienta de Calibración Espresso",
+      "bestFor": "Medir dosis en seco, rendimiento en taza y tiempo de extracción en bandeja compacta",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 11,5 × 2,0 cm",
+      "powerOrConnectivity": "Batería USB-C · Modo Espresso Auto-Timer",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Resolución de 0,1 g con respuesta rápida sin retardo",
+        "Modo automático que inicia el cronómetro al caer la primera gota",
+        "Lectura de caudal en tiempo real (g/s)",
+        "Pantalla inclinada legible bajo el portafiltro"
+      ],
+      "pros": [
+        "Permite parar la bomba en el gramo exacto (36,0 g) gracias a su baja latencia",
+        "Compacta para caber en la mayoría de bandejas domésticas"
+      ],
+      "cons": [
+        "Con 20 mm de altura puede ir justa bajo tazas altas en máquinas muy bajas"
+      ],
+      "analysis": "Calibrar un molino a ojo basándose solo en el volumen de crema es imposible porque los granos frescos producen mucha más espuma que los viejos. La Timemore Black Mirror Nano elimina la incertidumbre midiendo dosis, peso líquido y tiempo exacto en una sola pantalla biselada bajo el grupo.",
+      "queryES": "Timemore Black Mirror Nano bascula",
+      "queryUS": "TIMEMORE Black Mirror Nano espresso scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "las-tres-variables-de-control",
+      "heading": "Las tres variables que debes fijar con tu balanza (Dosis, Rendimiento y Tiempo)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres una bolsa nueva de café en grano, calibrar el molino ('dial-in') consiste en encontrar el punto exacto de molienda para extraer los azúcares y aceites aromáticos sin arrastrar amargor astringente. Intentar hacerlo mirando solo el reloj de la máquina o el volumen en mililitros falla porque la crema ocupa mucho volumen pero pesa casi nada.",
+        "La única forma reproducible de calibrar es controlar tres cifras en peso y tiempo: la dosis de café molido seco (ej. 18,0 g), el rendimiento de bebida líquida en taza (ej. 36,0 g para un ratio 1:2) y los segundos que tarda en salir ese rendimiento."
+      ],
+      "bullets": [
+        "Dosis (Input): fija un peso acorde al tamaño de tu cesta (14–16 g o 18–20 g) y no lo cambies durante la calibración.",
+        "Rendimiento (Output): pesa siempre el café líquido en la taza y corta la bomba 1–2 g antes del objetivo para compensar el goteo residual.",
+        "Tiempo (Time): cronometra desde que activas la bomba (incluyendo preinfusión) hasta que detienes el flujo en 25–30 segundos."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-calibracion",
+      "heading": "Protocolo paso a paso para tu primera extracción calibrada",
+      "level": 2,
+      "paragraphs": [
+        "Empieza tarando el portafiltro limpio y seco sobre la balanza (o usando un vaso dosificador). Muele exactamente 18,0 gramos de café, distribúyelo de forma uniforme para evitar canalizaciones y realiza un prensado firme y nivelado con el tamper.",
+        "Coloca la mini balanza sobre la bandeja de goteo, pon la taza precalentada encima y pulsa Tara para ver 0.0 g. Encaja el portafiltro, inicia el cronómetro a la vez que activas la extracción y observa la pantalla: cuando el peso marque unos 34,5 g, apaga la bomba para que las últimas gotas aterricen justo en 36,0 g."
+      ]
+    },
+    {
+      "id": "diagnostico-subextraccion-vs-sobreextraccion",
+      "heading": "Diagnóstico en taza: corregir subextracción ácida y sobreextracción amarga",
+      "level": 2,
+      "paragraphs": [
+        "La ventana de 25 a 30 segundos es solo un punto de partida estadístico, no una ley rígida. Tu paladar tiene siempre la última palabra: utiliza el tiempo y el peso como brújula para saber qué dirección girar el anillo del molino."
+      ],
+      "table": {
+        "caption": "Guía rápida de diagnóstico por tiempo, flujo y sabor en taza",
+        "headers": [
+          "Síntoma en balanza y flujo",
+          "Sabor dominante",
+          "Diagnóstico",
+          "Ajuste en el molino / receta"
+        ],
+        "rows": [
+          [
+            "36 g en < 20 segundos (chorro rápido y claro)",
+            "Ácido intenso, salado, cuerpo aguado",
+            "Subextracción",
+            "Moler más FINO para frenar el paso del agua"
+          ],
+          [
+            "36 g en 25–30 segundos (hilo continuo tipo miel)",
+            "Dulce, equilibrado, acidez agradable",
+            "Extracción óptima",
+            "Mantener molienda; microajustar ratio si hace falta"
+          ],
+          [
+            "36 g en > 36 segundos (goteo lento y oscuro)",
+            "Amargo, seco, astringente en garganta",
+            "Sobreextracción",
+            "Moler más GRUESO para acelerar el flujo"
+          ],
+          [
+            "Flujo irregular con chorros rápidos y sabor ácido-amargo a la vez",
+            "Mezcla desagradable y vacía",
+            "Canalización (channeling)",
+            "Mejorar distribución (WDT) y nivelar el prensado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-ajustar-ratio-en-lugar-de-molienda",
+      "heading": "Cuándo cambiar el ratio en lugar de seguir tocando el molino",
+      "level": 2,
+      "paragraphs": [
+        "Si consigues que tus 18,0 g entreguen 36,0 g en 27 segundos clavados pero el espresso todavía resulta un punto ácido (muy habitual en tuestes claros modernos de Etiopía o Kenia), no sigas moliendo más fino hasta atascar la máquina. En su lugar, mantén la molienda y alarga el rendimiento en la balanza a 40 o 42 gramos (ratio 1:2,2 o 1:2,3).",
+        "Al contrario, si un café de tueste oscuro o con mezcla de robusta sale en 26 segundos pero te resulta demasiado amargo, acorta el rendimiento en la balanza a 30 o 32 gramos (ratio 1:1,7) para cortar las últimas notas amargas de la extracción."
+      ],
+      "callout": {
+        "label": "Nota Técnica",
+        "text": "Recuerda que cada molino retiene algo de café molido de la molienda anterior. Cuando cambies el punto de molienda, purga 2 o 3 gramos de café antes de pesar tu nueva dosis de 18,0 g para no evaluar el ajuste antiguo."
+      }
+    },
+    {
+      "id": "el-truco-de-la-temperatura-y-frescura",
+      "heading": "Por qué el mismo ajuste cambia a los diez días de abrir la bolsa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso pesando cada dosis al miligramo, notarás que un café recién tostado va acelerando su extracción conforme pasan las semanas. Esto ocurre porque el grano pierde dióxido de carbono (CO2) con el paso de los días, reduciendo la resistencia interna dentro de la pastilla.",
+        "Cuando veas en tu balanza con temporizador que los 36 gramos empiezan a caer en 22 segundos en lugar de 28, basta con cerrar un clic o medio punto el molino hacia más fino para devolver el tiro a su punto dulce."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Requisitos mínimos de una balanza para calibrar espresso",
+    "paragraphs": [
+      "Para calibrar espresso con comodidad necesitas tres características irrenunciables: división de 0,1 g, respuesta rápida sin retardo al caer el chorro (baja latencia) y un tamaño que apoye por completo dentro de la bandeja de goteo de tu cafetera. Si la balanza sobresale o toca la chapa trasera, la vibración de la bomba alterará la lectura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El tiempo del cronómetro incluye la preinfusión o empieza con la primera gota?",
+      "answer": "Ambos métodos son válidos siempre que uses siempre el mismo. La referencia clásica de 25–30 segundos suele contarse desde que pulsas el botón de la bomba (incluyendo 5–8 s de preinfusión); si tu balanza usa auto-timer por primera gota, la ventana equivalente suele ser de 20–25 segundos."
+    },
+    {
+      "question": "¿Por qué pesa 38 g si apagué la bomba justo al ver 36 g en pantalla?",
+      "answer": "Por el goteo residual del portafiltro y la pequeña latencia electrónica de la balanza. Aprende cuánto gotea tu máquina tras cortar la bomba (normalmente entre 1,5 y 2,5 g) y detén la extracción justo antes (por ejemplo, en 34,0 g) para clavar los 36 g finales."
+    },
+    {
+      "question": "¿Puedo calibrar espresso si mi máquina usa filtro presurizado?",
+      "answer": "Con cestas presurizadas (de un solo agujero en la base), el propio mecanismo artificial genera la presión independientemente de la molienda, por lo que el ajuste fino tiene menos margen. Aun así, pesar 14–16 g de dosis y cortar a ratio 1:2 mejora enormemente la consistencia frente a hacerlo a ojo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

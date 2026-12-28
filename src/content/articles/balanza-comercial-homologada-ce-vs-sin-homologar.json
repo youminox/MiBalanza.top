@@ -1,0 +1,203 @@
+{
+  "id": 279,
+  "slug": "balanza-comercial-homologada-ce-vs-sin-homologar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "balanzas-comerciales-negocios",
+  "title": "Balanza Comercial Homologada CE vs Sin Homologar: Comparativa",
+  "metaDescription": "Comparamos especificaciones, precio, precintos legales y riesgos reales entre una balanza verificada Baxtran/Epelsa y una económica sin homologación de Amazon.",
+  "primaryKeyword": "balanza comercial homologada ce vs sin homologar",
+  "secondaryKeywords": [
+    "diferencia bascula homologada y no homologada",
+    "vale la pena pagar homologacion ce"
+  ],
+  "amazonBrandsModels": [
+    "Baxtran BFN Homologada CE",
+    "Steinberg Systems SBS-PW-301C"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Legal Comercial",
+    "maxCapacity": "15 kg – 30 kg",
+    "division": "1 g (no homologada) vs 5–10 g (CE-M)",
+    "calibrationOrLegal": "Directiva NAWI CE-M Clase III"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1232,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre una balanza comercial homologada CE-M (como la Baxtran BFN) y una sin homologar (como la Steinberg SBS-PW-301C) no es solo un sello: la homologada incluye verificación metrológica oficial, precinto anti-manipulación y software bloqueado para cumplir la ley en ventas al público en España y la UE. Si vendes al peso frente a clientes, pagar el extra de la homologada es obligatorio para evitar multas; si solo pesas para control interno o almacén, la no homologada cumple por la mitad de precio.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Balanza Homologada CE-M frente a Balanza Económica Sin Homologar",
+    "headers": [
+      "Criterio",
+      "Baxtran BFN Homologada CE-M",
+      "Steinberg SBS-PW-301C (Sin Homologar)"
+    ],
+    "rows": [
+      [
+        "Validez legal venta al público (UE)",
+        "Sí (Directiva NAWI Clase III)",
+        "No (prohibida en mostrador comercial)"
+      ],
+      [
+        "Capacidad / División típica",
+        "15–30 kg / 5 g–10 g (normativa)",
+        "30 kg / 1 g (sin restricción legal)"
+      ],
+      [
+        "Precinto de calibración",
+        "Sí (precinto físico + pegatina verde M)",
+        "No (calibración abierta por usuario)"
+      ],
+      [
+        "Declaración de Conformidad",
+        "Incluida en documentación",
+        "No incluye certificado metrológico"
+      ],
+      [
+        "Precio orientativo",
+        "115–155 € / $",
+        "55–75 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Baxtran BFN Homologada CE-M",
+      "badge": "Legal para Tienda Física (España / UE)",
+      "bestFor": "Fruterías, carnicerías, charcuterías, panaderías y mercadillos que cobran al cliente según el peso",
+      "capacityMax": "15 kg / 30 kg",
+      "precisionDivision": "5 g / 10 g",
+      "platformSize": "30 × 23 cm (acero inox)",
+      "powerOrConnectivity": "Red eléctrica + Batería interna 6V",
+      "priceRange": "115–155 €/$",
+      "keySpecs": [
+        "Verificación metrológica CE-M Clase III válida en toda la Unión Europea",
+        "Precinto oficial anti-fraude que impide alterar la calibración sin autorización",
+        "Doble pantalla vendedor/cliente y memorias PLU",
+        "Plato de acero inoxidable desmontable"
+      ],
+      "pros": [
+        "Evita multas administrativas de Consumo e inmovilización en inspecciones",
+        "Estabilidad y durabilidad diseñadas para jornadas comerciales reales",
+        "Incluye declaración de conformidad metrológica oficial"
+      ],
+      "cons": [
+        "Cuesta aproximadamente el doble que una báscula genérica sin homologar",
+        "División escalonada a 5 g o 10 g (no 1 g) por exigencia normativa"
+      ],
+      "analysis": "La Baxtran BFN representa el estándar mínimo legal para abrir un comercio minorista de alimentación en España o Europa. Mucha gente se sorprende al ver que cuesta entre 115 y 155 euros frente a los 55 euros de una báscula similar en apariencia, pero ese sobrecoste cubre las tasas de verificación metrológica europea en laboratorio, el precinto de seguridad que bloquea el menú de calibración interna y la placa de características obligatoria (con número de serie, marcado CE, letra 'M' en cuadro verde y año de verificación). Comprarla te garantiza tranquilidad absoluta ante cualquier inspección.",
+      "queryES": "Baxtran BFN balanza comercial homologada CE",
+      "queryUS": "Baxtran commercial scale CE approved"
+    },
+    {
+      "name": "Steinberg Systems SBS-PW-301C (Sin Homologar)",
+      "badge": "Solo Uso Interno / Almacén",
+      "bestFor": "Control de inventario, porcionado en cocinas de restaurante, almacenes agrícolas o venta en eventos no regulados",
+      "capacityMax": "30 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "34 × 23 cm",
+      "powerOrConnectivity": "Red eléctrica + Batería recargable",
+      "priceRange": "55–75 €/$",
+      "keySpecs": [
+        "División de 1 gramo hasta 30 kg",
+        "Doble pantalla LED roja/verde",
+        "Funda protectora transparente para teclado",
+        "7 memorias de precio directo"
+      ],
+      "pros": [
+        "Mitad de precio que una balanza verificada",
+        "Resolución más fina de 1 g útil para controlar mermas en cocina o taller",
+        "Fácil de transportar y con buena autonomía"
+      ],
+      "cons": [
+        "Ilegal para vender productos al peso al público en España y la UE",
+        "Carece de precinto metrológico y declaración de conformidad NAWI"
+      ],
+      "analysis": "La Steinberg Systems SBS-PW-301C es un excelente equipo técnico para uso interno: su división de 1 gramo permite porcionar ingredientes en una cocina central o verificar recepción de mercancía en un almacén con gran exactitud. El problema únicamente aparece si un comerciante la coloca en un mostrador frente al público en Europa para cobrar por kilos: aunque pese bien, legalmente es un instrumento no conforme y expone al negocio a sanciones.",
+      "queryES": "Steinberg Systems SBS-PW-301C balanza",
+      "queryUS": "Steinberg Systems SBS-PW-301C scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-realmente-la-homologacion-ce-m",
+      "heading": "Qué significa exactamente la homologación CE-M (y por qué cuesta más)",
+      "level": 2,
+      "paragraphs": [
+        "Existe una confusión muy extendida en Amazon al ver productos anunciados con el sello 'CE'. El marcado CE estándar solo certifica seguridad eléctrica básica (compatibilidad electromagnética y baja tensión), pero NO autoriza a vender productos al peso.",
+        "Para uso comercial legal en la Unión Europea se exige la verificación metrológica bajo la Directiva 2014/31/UE (NAWI): la balanza debe mostrar en su placa el logotipo 'CE', la letra 'M' seguida de los dos últimos dígitos del año en un rectángulo y el número del organismo notificado, además de contar con un precinto físico que impida al vendedor recalibrarla fraudulentamente."
+      ],
+      "bullets": [
+        "Marcado CE genérico = seguridad eléctrica (no válida para cobrar al peso).",
+        "Marcado CE-M + precinto = instrumento legal verificado para transacciones comerciales.",
+        "Las balanzas homologadas bloquean el menú de calibración interna con un sello físico o software."
+      ]
+    },
+    {
+      "id": "riesgos-y-multas-de-usar-no-homologada",
+      "heading": "Riesgos reales de instalar una báscula sin homologar en tu tienda",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar 60 o 70 euros comprando una balanza sin verificar para una frutería o carnicería es una de las decisiones más arriesgadas al emprender. Durante una inspección rutinaria de Consumo o Metrología, el inspector revisa en diez segundos la placa lateral de la báscula.",
+        "Si falta el marcado CE-M o el precinto, se levanta acta de infracción que suele derivar en el precinto e inmovilización inmediata de la balanza (dejándote sin poder despachar hasta comprar otra) y en multas administrativas que parten de varios cientos de euros."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Si el cliente paga en función de lo que marca la pantalla (por kilos o gramos), la balanza DEBE estar homologada. Si vendes por unidades fijas o usas la báscula dentro de la trastienda para recetas o inventario propio, puedes usar cualquier modelo sin homologar."
+      }
+    },
+    {
+      "id": "por-que-homologada-marca-5g-y-barata-1g",
+      "heading": "Por qué una homologada mide de 5 en 5 gramos y una barata de 1 en 1 gramo",
+      "level": 2,
+      "paragraphs": [
+        "A muchos compradores les extraña que una balanza económica de 50 euros prometa '1 gramo' hasta 30 kg, mientras que una Baxtran homologada de 140 euros marque saltos de '5 g' o '10 g'. Esto se debe a la normativa metrológica Clase III.",
+        "La ley limita el número de escalones de verificación (habitualmente máximo 3,000 divisiones en Clase III estándar) para garantizar que el último dígito mostrado sea 100 % real y estable frente a cambios de temperatura durante años. Muchas básculas baratas muestran 1 g en pantalla aunque su error real a 20 kg sea de ±15 gramos."
+      ]
+    },
+    {
+      "id": "veredicto-cuando-elegir-cada-una",
+      "heading": "Veredicto final: cuándo pagar la homologación CE y cuándo ahorrar",
+      "level": 2,
+      "paragraphs": [
+        "La decisión es binaria y no depende de gustos personales, sino de dónde vas a colocar la balanza. Para cualquier mostrador de venta al público, puesto de mercadillo o tienda a granel en España y la UE, elige sin dudar la Baxtran BFN (o una Epelsa si necesitas ticket impreso).",
+        "Para uso interno —pesar sacos de harina en un obrador, controlar raciones en un restaurante, pesar cosechas propias o paquetería— la Steinberg Systems SBS-PW-301C te da mayor resolución (1 g) por la mitad de precio sin ningún riesgo legal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprobar en Amazon si una balanza está realmente homologada",
+    "paragraphs": [
+      "No te fíes solo de títulos genéricos que dicen 'balanza comercial para tienda'. Revisa la descripción técnica buscando las palabras exactas 'Homologada CE-M', 'Verificación CE incluida' o 'Uso legal para transacciones comerciales'.",
+      "En caso de duda en Europa, marcas especializadas como Baxtran o Epelsa especifican claramente el número de certificado de examen UE de tipo y entregan la documentación metrológica dentro de la caja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto hay que revisar una balanza comercial homologada en España?",
+      "answer": "Tras la verificación inicial de fábrica (que viene incluida al comprarla nueva), las balanzas de uso comercial están sujetas a verificación periódica cada 2 años por un organismo autorizado de control metrológico de tu comunidad autónoma."
+    },
+    {
+      "question": "¿Puedo homologar después una balanza económica que compré sin certificado?",
+      "answer": "No. La verificación metrológica solo puede realizarse sobre modelos que cuenten con aprobación de modelo UE de fábrica, placa de características preparada y puntos físicos de precintado."
+    },
+    {
+      "question": "¿Si vendo paquetes cerrados por peso fijo necesito balanza homologada en el mostrador?",
+      "answer": "Si envasas tú mismo productos por peso para venderlos al público (preenvasados), también debes controlar el peso neto con instrumentos legales verificados según la normativa de control metrológico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-comerciales-peso-precio-importe",
+    "mejores-balanzas-comerciales-impresora-tickets-etiquetas",
+    "baxtran-bfn-comercial-homologada-analisis",
+    "homologacion-metrologica-ce-m-nom-inacal-cuando-obligatoria"
+  ]
+}

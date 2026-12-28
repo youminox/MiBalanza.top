@@ -1,0 +1,263 @@
+{
+  "id": 223,
+  "slug": "balanzas-joyeria-oro-diamantes-quilates",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Mejores Balanzas para Joyería, Oro y Diamantes (ct / ozt / dwt)",
+  "metaDescription": "Selección de balanzas de precisión con unidades de gemología y metales preciosos (ct, ozt, dwt, gn) y estabilidad certificada para joyeros y compraventa.",
+  "primaryKeyword": "balanzas para joyeria oro y diamantes",
+  "secondaryKeywords": [
+    "bascula quilates onza troy dwt",
+    "balanza comprar oro precisa",
+    "mejor balanza joyero amazon"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "American Weigh Scales AWS Gemini-20",
+    "Kern TGD",
+    "Ohaus Scout STX"
+  ],
+  "scaleSpecBadge": {
+    "category": "Balanza de Joyería y Gemología",
+    "maxCapacity": "20 g – 420 g",
+    "division": "0.001 g (1 mg) / 0.005 ct",
+    "calibrationOrLegal": "Unidades g, ct, ozt, dwt, gn"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1458,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una buena balanza para joyería, oro y diamantes debe ofrecer resolución de 0.001 g (1 mg = 0.005 ct) para gemas pequeñas o 0.01 g para lingotes y cadenas, incluir unidades específicas (g, ct, ozt, dwt, gn) y contar con paravientos o calibración externa con pesas patrón. Para uso portátil o tasación básica destacan la Smart Weigh GEM20 y la AWS Gemini-20; para taller o compraventa profesional, la Kern TGD y la Ohaus Scout STX.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores balanzas de joyería para oro y gemas en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Unidades incluidas",
+      "Paravientos / Uso",
+      "Nivel de gama"
+    ],
+    "rows": [
+      [
+        "Smart Weigh GEM20",
+        "20 g / 0.001 g",
+        "g, oz, ozt, dwt, ct, gn",
+        "Tapa paravientos abatible + 2× 10 g",
+        "Bolsillo / Tasación gemas"
+      ],
+      [
+        "AWS Gemini-20",
+        "20 g / 0.001 g",
+        "g, oz, ozt, dwt, ct, gn",
+        "Cubierta protectora + pinzas + pesas",
+        "Bolsillo / Estándar EE. UU."
+      ],
+      [
+        "Kern TGD",
+        "50 g – 500 g / 0.001–0.01 g",
+        "g, ct, ozt, dwt",
+        "Paravientos anillo/cabina según modelo",
+        "Profesional taller alemán"
+      ],
+      [
+        "Ohaus Scout STX",
+        "120 g – 420 g / 0.001–0.01 g",
+        "g, ct, ozt, dwt, gn, kg",
+        "Paravientos en STX123 + sobrecarga 10×",
+        "Profesional laboratorio/joyería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 Balanza Digital de Miligramos",
+      "badge": "Mejor Calidad-Precio para Gemas",
+      "bestFor": "Tasadores independientes, gemólogos y pesaje de diamantes hasta 100 ct",
+      "capacityMax": "20 g (100 ct)",
+      "precisionDivision": "0.001 g (0.005 ct)",
+      "platformSize": "5.5 cm diámetro",
+      "powerOrConnectivity": "2× AAA · Incluye 2 pesas de 10 g, pinzas y platillo",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Resolución de 1 miligramo (0.005 quilates) hasta 20 gramos",
+        "6 unidades completas: g, ct, ozt, dwt, oz, gn",
+        "Paravientos abatible transparente integrado",
+        "Estuche rígido con pinzas y dos pesas de calibración de 10 g"
+      ],
+      "pros": [
+        "Permite calibrar a 20 g en segundos usando las pesas incluidas",
+        "Repetibilidad muy digna de ±0.002 g en ambiente sin corrientes",
+        "Precio imbatible para empezar a trabajar con quilates reales"
+      ],
+      "cons": [
+        "Capacidad máxima de 20 g insuficiente para cadenas gruesas o relojes de oro",
+        "No cuenta con homologación CE-M para compraventa legal al público en UE"
+      ],
+      "analysis": "La Smart Weigh GEM20 es el estándar de entrada más fiable en Amazon para pesar piedras preciosas sueltas y pequeñas piezas de oro. Su plato circular de 5.5 cm queda protegido por una cúpula transparente abatible que frena las corrientes de aire del aire acondicionado o la respiración del usuario, indispensables al trabajar a 0.001 g. Incluye en el maletín pinzas metálicas para manipular brillantes sin dejar grasa dactilar y dos pesas de 10 g para comprobar la linealidad antes de cada tasación.",
+      "queryES": "Smart Weigh GEM20",
+      "queryUS": "Smart Weigh GEM20"
+    },
+    {
+      "name": "American Weigh Scales AWS Gemini-20",
+      "badge": "Clásica de Referencia en Amazon US",
+      "bestFor": "Joyería portátil, monedas de oro y quilates en mercado americano",
+      "capacityMax": "20 g",
+      "precisionDivision": "0.001 g",
+      "platformSize": "5 cm diámetro",
+      "powerOrConnectivity": "2× AAA · Incluye pesas 10 g",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Sensor miligramero probado en miles de reseñas técnicas",
+        "Conversión rápida entre g, ct, ozt, dwt y gn",
+        "Pantalla retroiluminada naranja/azul de lectura nítida",
+        "Tapa protectora abatible"
+      ],
+      "pros": [
+        "Muy consistente tras estabilizar 10 minutos encendida",
+        "Compacta y fácil de llevar en maletín de tasación"
+      ],
+      "cons": [
+        "El botón TARE exige pulsar suave para no desnivelar la base",
+        "Límite de 20 g"
+      ],
+      "analysis": "Hermana conceptual de la GEM20 y referente histórico en Estados Unidos, la AWS Gemini-20 destaca por la estabilidad de su sensor tras un breve calentamiento inicial. Cambia con un toque entre quilates (ct) y pennyweight (dwt), siendo una compañera habitual de coleccionistas numismáticos y joyeros itinerantes.",
+      "queryES": "American Weigh Gemini 20",
+      "queryUS": "American Weigh Scales Gemini-20"
+    },
+    {
+      "name": "Kern TGD Balanza de Precisión y Joyería",
+      "badge": "Fiabilidad Alemana de Taller",
+      "bestFor": "Talleres de joyería y fundición que pesan piezas de 50 g a 500 g",
+      "capacityMax": "50 g – 500 g",
+      "precisionDivision": "0.001 g – 0.01 g",
+      "platformSize": "6.5 cm – 10.5 cm",
+      "powerOrConnectivity": "Adaptador AC + Batería recargable",
+      "priceRange": "180–320 €/$",
+      "keySpecs": [
+        "Chasis de sobremesa estable con patas niveladoras y burbuja",
+        "Unidades de joyería (ct, ozt, dwt) integradas",
+        "Paravientos incluido en las versiones de 0.001 g",
+        "Disponible en versiones verificables según catálogo Kern"
+      ],
+      "pros": [
+        "Estabilidad térmica y repetibilidad muy superiores a modelos de bolsillo",
+        "Mayor capacidad para pesar pulseras, lingotes y relojes de oro"
+      ],
+      "cons": [
+        "Precio notablemente superior a una miligramera portátil",
+        "Requiere superficie fija de mostrador"
+      ],
+      "analysis": "Cuando pasas de tasaciones ocasionales a un taller de joyería diario, las balanzas de bolsillo de 20 g se quedan cortas en capacidad y estabilidad. La serie Kern TGD ofrece nivel de burbuja, patas ajustables y células de carga alemanas capaces de trabajar horas seguidas sin deriva térmica.",
+      "queryES": "Kern TGD balanza joyeria",
+      "queryUS": "Kern TGD jewelry balance"
+    },
+    {
+      "name": "Ohaus Scout STX (STX123 / STX422)",
+      "badge": "Tope de Gama para Joyería y Control",
+      "bestFor": "Compraventas exigentes, laboratorios gemológicos y fundición",
+      "capacityMax": "120 g (STX123) / 420 g (STX422)",
+      "precisionDivision": "0.001 g / 0.01 g",
+      "platformSize": "9.3 cm / 12 cm",
+      "powerOrConnectivity": "AC + 4× AA · USB/Bluetooth opcional",
+      "priceRange": "360–520 €/$",
+      "keySpecs": [
+        "Estabilización ultrarrápida en 1 segundo",
+        "Protección contra sobrecargas de hasta 10× capacidad",
+        "Pantalla táctil a color con cambio inmediato a ct, ozt y dwt",
+        "Posibilidad de gancho inferior para pesaje hidrostático de densidad del oro"
+      ],
+      "pros": [
+        "El pesaje por debajo (underhook) permite comprobar la densidad real de lingotes de oro",
+        "Soporta golpes accidentales en mostrador sin descalibrarse"
+      ],
+      "cons": [
+        "Inversión alta orientada a uso profesional continuo"
+      ],
+      "analysis": "La Ohaus Scout STX brilla en joyería profesional por un detalle poco conocido: su gancho inferior para determinación de densidad por principio de Arquímedes (cálculo integrado en la pantalla táctil), ideal para detectar lingotes falsos rellenos de tungsteno.",
+      "queryES": "Ohaus Scout STX",
+      "queryUS": "Ohaus Scout STX"
+    }
+  ],
+  "sections": [
+    {
+      "id": "unidades-joyeria-ct-ozt-dwt",
+      "heading": "Qué significan ct, ozt, dwt y gn en una balanza de joyería",
+      "level": 2,
+      "paragraphs": [
+        "En metales preciosos y gemología el gramo no siempre es la unidad principal. Un diamante se tasa en quilates métricos (ct), donde 1 ct equivale exactamente a 0.2 gramos (200 mg); por eso, para distinguir variaciones de 0.01 ct en una piedra de alto valor necesitas una balanza de 0.001 g (que equivale a 0.005 ct).",
+        "En compraventa internacional de oro y plata física se emplea la onza troy (ozt = 31.1035 gramos, distinta de la onza culinaria común de 28.35 g) y en talleres anglosajones el pennyweight (dwt = 1.555 gramos, equivalente a 1/20 de onza troy). Contar con estas conversiones nativas en la balanza evita errores de redondeo con la calculadora."
+      ],
+      "bullets": [
+        "1 quilate (ct) = 0.200 g (200 mg).",
+        "1 onza troy (ozt) = 31.1035 g.",
+        "1 pennyweight (dwt) = 1.55517 g."
+      ]
+    },
+    {
+      "id": "resolucion-0001g-vs-001g-segun-pieza",
+      "heading": "Cuándo necesitas 0.001 g y cuándo basta 0.01 g",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a pesar diamantes sueltos, esmeraldas, zafiros o piezas ligeras de oro de 18k por debajo de 10 gramos, la resolución de 0.001 g es obligatoria. En cambio, para cadenas gruesas, pulseras, relojes macizos o lingotes de 50 a 250 gramos, una balanza de 0.01 g con mayor capacidad máxima resulta más estable y rápida en mostrador.",
+        "Recuerda que ninguna balanza de bolsillo de 25 euros está homologada legalmente para transacciones comerciales directas cara al público en España o Latinoamérica; si abres tienda física de compro oro, la normativa exige una balanza verificada Clase I o Clase II con marcado metrológico CE-M o equivalente nacional."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Antes de pesar gemas o oro en una balanza de 0.001 g, enciéndela 5 minutos antes para estabilizar el circuito térmico, nivela sobre superficie rígida lejos de ventiladores y verifica el valor con una pesa patrón M1 o F1."
+      }
+    },
+    {
+      "id": "cortavientos-y-mesa-sin-vibraciones-en-joyeria",
+      "heading": "Por qué el cortavientos y la nivelación son críticos en gemología",
+      "level": 2,
+      "paragraphs": [
+        "Un simple suspiro, la corriente del aire acondicionado o el roce de una manga sobre la mesa bastan para desviar entre 3 y 10 miligramos en una balanza de quilates (0,001 g = 0,005 ct). En diamantes y piedras preciosas de alto valor, ese margen equivale a varias decenas de euros por pesada.",
+        "Por eso las balanzas de joyería profesionales incluyen una cúpula cortavientos de vidrio o acrílico antiestático, burbuja de nivel frontal y pies roscados para nivelar el platillo sobre mostradores de tienda."
+      ]
+    },
+    {
+      "id": "homologacion-clase-ii-compraventa-oro",
+      "heading": "Homologación Clase II obligatoria para compraventa de oro al público",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas la balanza en una joyería, casa de empeño o tienda de compro oro para pagar al cliente según el peso mostrado, la ley exige una balanza verificada metrológicamente de Clase II (con marcado CE + M en Europa, NOM en México o NTEP en EE. UU.) y revisión periódica vigente.",
+        "Las balanzas de bolsillo económicas de 15–35 euros son excelentes para tasación previa, taller de engaste o inventario interno, pero no sustituyen a un equipo Clase II homologado en mostrador comercial."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu balanza de joyería según el tipo de pieza",
+    "paragraphs": [
+      "Para tasación portátil de diamantes y piedras sueltas hasta 20 g, la Smart Weigh GEM20 (o AWS Gemini-20 en EE. UU.) ofrece el conjunto más completo con paravientos, pinzas y pesas de calibración.",
+      "Si trabajas diariamente en taller o necesitas pesar piezas de mayor peso (50 g a 400 g) y comprobar densidades reales de metales, invierte en una sobremesa profesional como la Kern TGD o la Ohaus Scout STX."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una balanza de 0.01 g para pesar diamantes?",
+      "answer": "Es demasiado imprecisa para piedras pequeñas: 0.01 g equivale a 0.05 quilates (5 puntos), un margen enorme en el precio de un diamante. Para gemología se requiere al menos 0.001 g (0.005 ct)."
+    },
+    {
+      "question": "¿Por qué la onza troy (ozt) pesa más que la onza normal (oz)?",
+      "answer": "La onza avoirdupois común usada en cocina pesa 28.3495 g, mientras que la onza troy histórica usada en oro, plata y platino pesa 31.1035 g. Nunca uses el modo «oz» para tasar metales preciosos."
+    },
+    {
+      "question": "¿Qué peso de calibración necesito para una balanza de joyería?",
+      "answer": "Depende de la capacidad de tu modelo: las de 20 g suelen calibrarse con dos pesas de 10 g (20 g total), mientras que las de 100–500 g requieren pesas patrón de 100 g o 200 g de clase F1 o M1."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

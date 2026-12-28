@@ -1,0 +1,188 @@
+{
+  "id": 186,
+  "slug": "limpiar-desinfectar-bascula-bebes-veterinaria-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Cómo Desinfectar Básculas Pediátricas y Veterinarias Sin Dañarlas",
+  "metaDescription": "Productos seguros para la piel del bebé y patas de mascotas, limpieza de alfombrillas de goma y cuidados para que el líquido no entre en el visor.",
+  "primaryKeyword": "como desinfectar bascula de bebes y veterinaria sin danarla",
+  "secondaryKeywords": [
+    "como desinfectar bascula de bebes y veterinaria sin danarla",
+    "como desinfectar bascula de bebes y veterinaria sin danarla guia",
+    "calibracion y uso basculas bebes mascotas medico"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80",
+    "Salter 914"
+  ],
+  "scaleSpecBadge": {
+    "category": "Higiene Pediátrica y Veterinaria",
+    "maxCapacity": "20 kg – 100 kg",
+    "division": "5 g – 50 g",
+    "calibrationOrLegal": "Desinfección sin inmersión (ABS/Inox)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1077,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para desinfectar una báscula de bebés o veterinaria sin dañar sus sensores ni irritar la piel o las almohadillas de las patas, nunca pulverices líquido directamente sobre la pantalla o las juntas de la bandeja: aplica un paño de microfibra ligeramente humedecido con agua y jabón neutro, alcohol isopropílico al 70 % (solo en acero o plástico ABS) o un desinfectante veterinario libre de fenoles y lejía concentrada, y seca inmediatamente con papel.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Beurer BY 80 Báscula Digital para Bebés (ABS liso)",
+      "badge": "Fácil Limpieza",
+      "bestFor": "Hogares y consultas que buscan una bandeja lisa sin recovecos difíciles de desinfectar",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm (plástico ABS liso)",
+      "powerOrConnectivity": "2× AA · Pantalla LCD",
+      "priceRange": "40–55 €/$",
+      "keySpecs": [
+        "Superficie continua fácil de limpiar con paño húmedo",
+        "Función TARE para usar empapadores o muselinas desechables",
+        "División de 5 g y bloqueo Hold",
+        "Topes antideslizantes en la base"
+      ],
+      "pros": [
+        "Sin alfombrillas pegadas que acumulen humedad por debajo",
+        "La tecla TARE permite trabajar con protectores higiénicos de un solo uso"
+      ],
+      "cons": [
+        "El plástico ABS puede amarillear o micro-rayarse si se usa lejía pura o estropajos",
+        "No es sumergible"
+      ],
+      "analysis": "La forma más segura de mantener impecable una báscula pediátrica o de mascotas pequeñas como la Beurer BY 80 es combinar dos hábitos: colocar siempre un protector desechable o muselina limpia tarada a cero antes de cada pesada, y repasar el plástico ABS con un paño humedecido en jabón neutro o toallita sin alcohol agresivo ni perfumes irritantes.",
+      "queryES": "Beurer BY 80 bascula digital bebes",
+      "queryUS": "Beurer BY 80 digital baby scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "productos-seguros-vs-quimicos-que-danan-plastico-y-piel",
+      "heading": "Qué productos usar (y cuáles evitar) según el material de la báscula",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de bebés y las plataformas veterinarias suelen combinar plástico ABS, alfombrillas de goma antideslizante o acero inoxidable. Usar lejía sin diluir, amoníaco o acetona sobre plástico ABS o policarbonato de pantalla provoca grietas superficiales, opacidad en el visor y resecamiento de la goma.",
+        "Además, en bebés recién nacidos y gatos (que se lamen las patas tras caminar sobre la plataforma), los residuos de fenoles, amonios cuaternarios concentrados o aceites esenciales pueden causar dermatitis de contacto o intoxicación."
+      ],
+      "table": {
+        "caption": "Compatibilidad de desinfectantes en básculas pediátricas y veterinarias",
+        "headers": [
+          "Producto de limpieza",
+          "Seguridad para el equipo",
+          "Seguridad bebé / mascota",
+          "Recomendación"
+        ],
+        "rows": [
+          [
+            "Agua tibia + jabón neutro",
+            "Excelente (no daña ABS ni inox)",
+            "Máxima (aclarar con paño húmedo)",
+            "Uso diario en hogar"
+          ],
+          [
+            "Alcohol isopropílico / etílico 70 %",
+            "Buena en inox/ABS (evitar pantalla)",
+            "Seguro tras evaporar por completo",
+            "Desinfección rápida clínica"
+          ],
+          [
+            "Clorhexidina diluida / amonio vet seguro",
+            "Buena (aplicar en paño, no rociar)",
+            "Apto si se deja secar antes de pesar",
+            "Clínicas veterinarias"
+          ],
+          [
+            "Lejía pura o desengrasantes fuertes",
+            "Mala (corroe acero y opaca visor)",
+            "Peligroso por vapores y residuos",
+            "Evitar siempre"
+          ],
+          [
+            "Toallitas de bebé sin alcohol",
+            "Excelente",
+            "Máxima (solo limpieza mecánica)",
+            "Limpieza ligera entre tomas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-oro-nunca-pulverizar-ni-sumergir",
+      "heading": "Nunca pulverices spray directo sobre el visor ni los botones",
+      "level": 2,
+      "paragraphs": [
+        "La causa número uno de avería electrónica en básculas de consulta y hogar no es el peso excesivo, sino la filtración de líquidos por capilaridad. Cuando rocías spray desinfectante directamente sobre la bandeja o el panel frontal, las gotas se cuelan por el borde de la pantalla LCD, la junta de los botones o la ranura entre el plato superior y el chasis inferior.",
+        "Una vez que la humedad alcanza la placa PCB o las galgas extensométricas de la célula de carga, aparecen lecturas locas ('Err', números que suben solos) o corrosión irreversible. Pulveriza siempre el producto sobre un paño de microfibra primero, nunca sobre la báscula."
+      ],
+      "callout": {
+        "label": "Si se Derrama Orina o Líquido",
+        "text": "Apaga la báscula inmediatamente, retira las pilas, seca el exterior con papel absorbente y déjala en posición horizontal en una habitación seca y ventilada durante 24 horas antes de volver a encenderla."
+      }
+    },
+    {
+      "id": "limpieza-de-alfombrillas-goma-veterinarias",
+      "heading": "Cómo limpiar las alfombrillas de goma en básculas para perros",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas veterinarias de suelo de 50 a 100 kg suelen incluir una alfombrilla de goma negra texturizada para que los perros no resbalen ni se asusten con el acero frío. Si esa goma es desmontable, retírala por completo de la plataforma metálica para lavarla con agua y jabón en el fregadero o con manguera, y asegúrate de que esté 100 % seca antes de volver a colocarla.",
+        "Si la alfombrilla viene pegada, pasa un cepillo de cerdas suaves humedecido en solución jabonosa para sacar pelos y tierra de las estrías, y retira la espuma con un paño húmedo bien escurrido."
+      ],
+      "bullets": [
+        "Nunca metas la bandeja ni la alfombrilla en el lavavajillas a alta temperatura: el calor puede deformar el plástico o despegar el adhesivo."
+      ]
+    },
+    {
+      "id": "barreras-fisicas-para-reducir-limpieza",
+      "heading": "El truco de la barrera tarada: empapadores y muselinas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en pediatría como en clínica veterinaria, la mejor desinfección es evitar la contaminación directa. Coloca un empapador desechable, una hoja de papel de camilla o una muselina limpia sobre el plato, pulsa 'TARE' a 0.000 kg y pesa encima.",
+        "Además de proteger la superficie frente a orina, saliva o bacterias entre distintos pacientes o mascotas, mantiene una temperatura agradable al tacto."
+      ]
+    },
+    {
+      "id": "cuidado-de-patas-y-almacenaje",
+      "heading": "Mantenimiento de las patas de goma y almacenamiento vertical",
+      "level": 2,
+      "paragraphs": [
+        "Al limpiar la báscula, no olvides repasar también la cara inferior de las cuatro patas de goma: si acumulan polvo o arena, la báscula patina sobre el suelo de baldosa y pierde estabilidad. Guárdala siempre en posición horizontal si es posible, o en vertical sin apoyar objetos pesados encima del plato que puedan fatigar las células de carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles de higiene al elegir una báscula pediátrica o veterinaria",
+    "paragraphs": [
+      "Si vas a pesar varios animales al día o buscas máxima higiene para un recién nacido, prioriza superficies lisas de acero inoxidable o plástico ABS sin rendijas profundas alrededor de los botones.",
+      "Las bandejas desmontables (como la de la Salter 914) son especialmente cómodas porque te permiten lavar la cuna superior aparte bajo el grifo sin acercar agua a la base electrónica."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar alcohol 70° para limpiar una báscula de bebé entre usos?",
+      "answer": "Sí, aplicado en un paño sobre el plástico ABS o acero inoxidable y dejando que se evapore por completo (unos 30 segundos) antes de colocar la muselina y al bebé. Evita frotar con alcohol directamente la lámina transparente de la pantalla."
+    },
+    {
+      "question": "¿Cómo quito el olor a orina de perro de la alfombrilla de goma?",
+      "answer": "Retira la alfombrilla si es extraíble y lávala con un limpiador enzimático específico para mascotas o agua con jabón neutro y un poco de bicarbonato; evita la lejía, que además de dañar la goma suele incitar a otros perros a marcar encima."
+    },
+    {
+      "question": "¿Por qué la báscula da error después de limpiarla con un paño muy mojado?",
+      "answer": "Probablemente entró humedad en los contactos de las teclas o en el sensor. Retira las pilas y deja secar la báscula 24–48 horas en un lugar cálido y seco antes de volver a probarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

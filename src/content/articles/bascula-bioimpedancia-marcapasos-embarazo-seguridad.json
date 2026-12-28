@@ -1,0 +1,198 @@
+{
+  "id": 220,
+  "slug": "bascula-bioimpedancia-marcapasos-embarazo-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Básculas de Bioimpedancia con Marcapasos y Embarazo: Seguridad",
+  "metaDescription": "Por qué las personas con marcapasos o DAI deben evitar la corriente BIA y cómo activar el Modo Solo Peso o Modo Embarazo en modelos modernos.",
+  "primaryKeyword": "bascula bioimpedancia marcapasos y embarazo seguridad",
+  "secondaryKeywords": [
+    "bascula bioimpedancia marcapasos y embarazo seguridad",
+    "bascula bioimpedancia marcapasos y embarazo seguridad guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Seguridad Eléctrica y Médica BIA",
+    "maxCapacity": "150 kg – 200 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Protocolo de seguridad marcapasos y gestación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las personas con marcapasos, desfibriladores automáticos implantables (DAI) u otros implantes electrónicos médicos NO deben usar básculas de bioimpedancia (BIA) en modo de composición corporal, ya que la microcorriente alterna que atraviesa el cuerpo puede interferir con el dispositivo. Durante el embarazo, aunque la corriente es inocua para el feto, la retención de líquidos invalida el algoritmo de grasa, por lo que debe activarse el «Modo Embarazo / Solo Peso».",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Withings Body Smart Báscula Inteligente Wi-Fi",
+      "badge": "Con Modo Marcapasos y Modo Embarazo Dedicados",
+      "bestFor": "Hogares mixtos donde conviven usuarios con implantes o embarazadas",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32.5 × 32.5 cm",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "85–100 €/$",
+      "keySpecs": [
+        "Modo Marcapasos / Solo Peso configurable desde la app",
+        "Modo Embarazo específico para seguimiento semanal seguro",
+        "Desactiva físicamente la emisión de corriente BIA en el perfil seleccionado",
+        "Sincronización Wi-Fi automática"
+      ],
+      "pros": [
+        "Permite que el resto de la familia use la bioimpedancia mientras un perfil solo pesa",
+        "El Modo Embarazo adapta las gráficas de ganancia ponderal por trimestre"
+      ],
+      "cons": [
+        "Si otra persona se sube sin que la báscula la reconozca, debe confirmarse el perfil",
+        "Para máxima precaución absoluta con DAI, una báscula sin electrodos siempre es más segura"
+      ],
+      "analysis": "Withings es una de las pocas marcas que implementa de forma explícita y documentada un Modo Marcapasos y un Modo Embarazo en su aplicación. Al activar cualquiera de ellos en el perfil del usuario, la báscula corta el envío de la señal eléctrica de bioimpedancia y actúa únicamente como báscula digital de 50 g con registro Wi-Fi.",
+      "queryES": "Withings Body Smart bascula",
+      "queryUS": "Withings Body Smart scale"
+    },
+    {
+      "name": "Seca 803 Báscula Digital Clínica Sin Bioimpedancia",
+      "badge": "100 % Libre de Corriente Eléctrica",
+      "bestFor": "Portadores de marcapasos o DAI que buscan cero riesgo eléctrico",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "31.6 × 32.6 cm",
+      "powerOrConnectivity": "4× AAA · Sin BIA ni Bluetooth",
+      "priceRange": "75–98 €/$",
+      "keySpecs": [
+        "Solo células de carga mecánicas/electrónicas de peso puro",
+        "No emite ninguna corriente eléctrica por los pies",
+        "Plataforma de goma antideslizante segura en embarazo",
+        "Dígitos grandes de 28 mm"
+      ],
+      "pros": [
+        "Elimina por completo cualquier posibilidad de activación accidental de BIA",
+        "Superficie cálida y muy estable para embarazadas en tercer trimestre"
+      ],
+      "cons": [
+        "No sincroniza datos automáticamente con el móvil"
+      ],
+      "analysis": "Para pacientes con marcapasos o desfibrilador implantable, la solución más prudente y libre de errores humanos es utilizar una báscula que carezca físicamente de electrodos de bioimpedancia, como la Seca 803 o cualquier báscula digital/mecánica clásica de solo peso.",
+      "queryES": "Seca 803 bascula",
+      "queryUS": "Seca 803 scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-corriente-bia-riesgo-marcapasos",
+      "heading": "Por qué la bioimpedancia eléctrica (BIA) está contraindicada con marcapasos",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular el porcentaje de grasa, agua y masa muscular, las básculas inteligentes aplican una corriente eléctrica alterna de muy baja intensidad (generalmente entre 50 y 800 microamperios a frecuencias de 50 kHz o superiores) a través de los electrodos metálicos o recubrimientos ITO de la plataforma.",
+        "Aunque esa corriente es totalmente imperceptible y segura para una persona sana, recorre las piernas, la pelvis y, en modelos con manillar de 8 electrodos, también el tórax. En portadores de marcapasos, desfibriladores automáticos implantables (DAI), neuroestimuladores o bombas de insulina electrónicas, esa señal externa podría ser interpretada por los sensores del implante como una señal cardíaca errónea o generar interferencias electromagnéticas."
+      ],
+      "bullets": [
+        "La contraindicación es estrictamente mayor en básculas con manillar (como Withings Body Scan o Cecotec 10400) porque la corriente cruza directamente la cavidad torácica.",
+        "Todos los fabricantes médicos y de consumo incluyen la advertencia de no usar BIA con marcapasos en su manual.",
+        "Pisar la báscula con calcetines gruesos o zapatillas bloquea la corriente en la mayoría de modelos, pero no es un método infalible si hay humedad."
+      ]
+    },
+    {
+      "id": "embarazo-y-basculas-inteligentes",
+      "heading": "Uso de básculas de bioimpedancia durante el embarazo: mitos y realidad",
+      "level": 2,
+      "paragraphs": [
+        "Durante la gestación surge la duda lógica de si esa microcorriente puede dañar al bebé. Desde el punto de vista biofísico, la corriente de una báscula doméstica es minúscula y no existen evidencias de daño fetal directo; sin embargo, por principio de precaución médica y porque las lecturas de composición corporal dejan de tener validez clínica, los fabricantes desaconsejan activar el análisis BIA en embarazadas.",
+        "El motivo técnico es sencillo: el feto, el líquido amniótico, el aumento del volumen sanguíneo y la retención fisiológica de líquidos alteran drásticamente la conductividad eléctrica del tronco. La ecuación matemática de la báscula interpretará ese líquido extra de forma errónea, mostrando fluctuaciones absurdas de grasa y músculo."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si estás embarazada y usas una báscula inteligente en casa, activa el «Modo Embarazo» o «Modo Solo Peso» en tu app (disponible en Withings, Garmin o Renpho) o pésate simplemente con calcetines secos para registrar únicamente tu curva de peso total."
+      }
+    },
+    {
+      "id": "tabla-seguridad-por-perfil",
+      "heading": "Guía rápida de seguridad según dispositivo implantado o etapa",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume qué tipo de báscula y modo de uso es seguro en cada situación clínica o fisiológica."
+      ],
+      "table": {
+        "caption": "Matriz de seguridad en básculas de bioimpedancia (BIA) según perfil médico",
+        "headers": [
+          "Perfil / Dispositivo",
+          "BIA 4 electrodos (pies)",
+          "BIA 8 electrodos (manillar)",
+          "Solución segura recomendada"
+        ],
+        "rows": [
+          [
+            "Marcapasos o DAI",
+            "Contraindicada",
+            "Estrictamente prohibida",
+            "Báscula sin BIA (Seca 803) o Modo Solo Peso verificado"
+          ],
+          [
+            "Embarazo",
+            "No recomendada",
+            "No recomendada",
+            "Modo Embarazo / Solo Peso (cortando corriente BIA)"
+          ],
+          [
+            "Prótesis metálicas pasivas (cadera/rodilla)",
+            "Segura (dato sesgado)",
+            "Segura (dato sesgado)",
+            "Sin riesgo eléctrico; usar solo para tendencia relativa"
+          ],
+          [
+            "DIU de cobre",
+            "Segura",
+            "Segura",
+            "Uso normal sin riesgo eléctrico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-activar-modo-solo-peso",
+      "heading": "Cómo desactivar la bioimpedancia en básculas smart populares",
+      "level": 2,
+      "paragraphs": [
+        "En marcas como Withings (app Withings), Garmin (Garmin Connect) o Xiaomi/Renpho, puedes entrar en los ajustes del dispositivo o de tu perfil personal y marcar la opción «Solo peso», «Modo Marcapasos» o «Modo Embarazo». De este modo, al reconocerte por tu rango de peso, la báscula omite la fase de impedancia y sube únicamente los kilogramos a tu gráfica.",
+        "No obstante, si en casa hay un usuario con DAI o marcapasos y el reconocimiento automático de perfil pudiera confundirse con otro familiar de peso similar, la opción más responsable es usar una báscula dedicada exclusivamente a peso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula elegir si tienes marcapasos o estás embarazada",
+    "paragraphs": [
+      "Si convives con un marcapasos o desfibrilador, la recomendación más segura es optar por una báscula de peso puro sin electrodos metálicos ni corriente BIA, como la Seca 803 o una báscula digital básica de cristal.",
+      "Si estás embarazada y ya tienes una báscula conectada o quieres comprar una para seguir tu aumento de peso semanal junto a tu pareja, busca modelos con Modo Embarazo / Solo Peso real por software como la Withings Body Smart."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una báscula inteligente si tengo una prótesis de cadera o tornillos de titanio?",
+      "answer": "Sí, no existe riesgo eléctrico porque no son dispositivos electrónicos activos. Sin embargo, el metal altera la conductividad local de esa extremidad, por lo que el porcentaje de grasa mostrado puede desviarse; úsala fijándote solo en la tendencia."
+    },
+    {
+      "question": "¿Pisar la báscula con calcetines evita que pase la corriente de bioimpedancia?",
+      "answer": "Los calcetines secos actúan como aislante y hacen que la báscula muestre solo el peso y dé error en la medición de grasa. Aun así, en portadores de marcapasos es mucho más seguro desactivar la función por software o usar una báscula sin BIA."
+    },
+    {
+      "question": "¿El Bluetooth o el Wi-Fi de una báscula afectan al marcapasos?",
+      "answer": "No. Las emisiones Bluetooth de baja energía (BLE) y Wi-Fi situadas en el suelo a más de un metro del tórax no representan interferencia para marcapasos modernos; el riesgo específico proviene de la corriente eléctrica BIA conducida a través del cuerpo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

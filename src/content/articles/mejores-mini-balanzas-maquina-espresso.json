@@ -1,0 +1,338 @@
+{
+  "id": 27,
+  "slug": "mejores-mini-balanzas-maquina-espresso",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "balanzas-cafe-barista",
+  "title": "Mejores Mini Balanzas para Máquina de Espresso (Bandeja Compacta)",
+  "metaDescription": "Selección de balanzas ultracompactas que caben bajo cualquier portafiltro (Dedica, Gaggia, Bambino, Lelit): Acaia Lunar, Timemore Nano, Felicita Arc y SearchPean Tiny 2S.",
+  "primaryKeyword": "mejores mini balanzas para espresso",
+  "secondaryKeywords": [
+    "balanza pequeña bandeja goteo espresso",
+    "bascula espresso auto timer",
+    "balanza barista compacta"
+  ],
+  "amazonBrandsModels": [
+    "Acaia Lunar",
+    "Timemore Black Mirror Nano",
+    "Felicita Arc",
+    "SearchPean Tiny 2S",
+    "MHW-3BOMBER Cube Mini"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mini Balanzas Barista (0,1 g)",
+    "maxCapacity": "2.000 g",
+    "division": "0,1 g + Auto-Timer",
+    "calibrationOrLegal": "Resistentes a salpicaduras (USB-C)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "11 min de lectura",
+  "wordCount": 2273,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores mini balanzas para máquina de espresso combinan una huella inferior a 11 × 11 cm, grosor reducido (15–20 mm) y detección automática de la primera gota para activar el cronómetro. La Timemore Black Mirror Nano ofrece la mejor relación calidad-precio general; la SearchPean Tiny 2S y la MHW-3BOMBER Cube Mini lideran el rango económico, la Felicita Arc destaca por su cuerpo ultrafino de aluminio y la Acaia Lunar sigue siendo el estándar profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa de mini balanzas compactas para bandeja de espresso",
+    "headers": [
+      "Modelo",
+      "Dimensiones (L × A × H)",
+      "Precisión y Carga",
+      "Auto-Timer y Extras",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Acaia Lunar",
+        "10,5 × 10,5 × 1,5 cm",
+        "0,1 g / 2.000 g",
+        "Auto-tare + Auto-start + Flow rate + IP66",
+        "Cafeterías y baristas sin límite de presupuesto"
+      ],
+      [
+        "Timemore Black Mirror Nano",
+        "10 × 11,5 × 2,0 cm",
+        "0,1 g / 2.000 g",
+        "Modo Espresso auto-timer + Caudal (g/s)",
+        "Mejor equilibrio calidad-precio en casa"
+      ],
+      [
+        "Felicita Arc",
+        "10,5 × 13,5 × 1,55 cm",
+        "0,1 g / 2.000 g",
+        "Auto-tare + Auto-start + Bluetooth",
+        "Bandejas bajas (Gaggia, La Marzocco, Lelit)"
+      ],
+      [
+        "SearchPean Tiny 2S",
+        "9,5 × 9,0 × 1,9 cm",
+        "0,1 g / 2.000 g",
+        "Auto-timer por primera gota + USB-C",
+        "Máquinas muy estrechas (De'Longhi Dedica, Flair)"
+      ],
+      [
+        "MHW-3BOMBER Cube Mini",
+        "10,4 × 10,4 × 1,8 cm",
+        "0,1 g / 2.000 g",
+        "Auto-start + Silencio configurable",
+        "Estética moderna y respuesta rápida económica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acaia Lunar",
+      "badge": "Referencia Profesional",
+      "bestFor": "Baristas profesionales y entusiastas que buscan respuesta instantánea e impermeabilidad real",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,5 × 10,5 × 1,5 cm",
+      "powerOrConnectivity": "Batería USB-C · Bluetooth (App Brewmaster)",
+      "priceRange": "240–275 €/$",
+      "keySpecs": [
+        "Chasis de aluminio anodizado sellado (resistente al agua IP66)",
+        "Grosor ultrabajo de solo 15 mm",
+        "Indicador de caudal en tiempo real (g/s) en pantalla",
+        "Múltiples modos automáticos de tara y arranque por primera gota"
+      ],
+      "pros": [
+        "Velocidad de respuesta prácticamente nula: detiene el tiro en el gramo exacto",
+        "Sobrevive a derrames completos de espresso y purgas de vapor sobre la bandeja",
+        "Grosor mínimo que deja espacio para tazas de cappuccino bajo el portafiltro"
+      ],
+      "cons": [
+        "Precio muy elevado para uso doméstico ocasional",
+        "Curva de configuración inicial de sus múltiples modos mediante pulsaciones"
+      ],
+      "analysis": "La Acaia Lunar es la balanza omnipresente en las mejores cafeterías de especialidad del mundo, y hay motivos técnicos detrás de su fama. Su cuerpo mecanizado en aluminio anodizado mide apenas 15 mm de alto, lo que permite encajar una taza cerámica debajo de portafiltros con salidas dobles en máquinas como Lelit Bianca, Gaggia Classic o Rocket Appartamento. A diferencia de modelos baratos con retardo de lectura, su celda de carga responde al instante al incremento de peso, evitando que te pases 3 o 4 gramos del ratio objetivo cuando cortas la extracción. Además, cuenta con sellado interno resistente al agua (puede mojarse bajo la bandeja de goteo sin estropearse), indicador de flujo en gramos por segundo y carga por USB-C.",
+      "queryES": "Acaia Lunar bascula espresso",
+      "queryUS": "Acaia Lunar espresso scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "La mayoría de hogares con máquinas espresso domésticas o semiprofesionales",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10 × 11,5 × 2,0 cm",
+      "powerOrConnectivity": "Batería USB-C (780 mAh) · Interruptor físico lateral",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Modo Espresso dedicado con detección automática de primera gota",
+        "Pantalla inclinada en bisel frontal fácil de leer bajo el grupo",
+        "Medidor de caudal en tiempo real (g/s)",
+        "Almohadilla de silicona térmica incluida"
+      ],
+      "pros": [
+        "Excelente precisión y estabilidad por menos de un tercio del precio de Acaia",
+        "Pantalla LED oculta en ángulo biselado muy legible sin agacharse",
+        "Interruptor físico lateral para apagarla por completo y ahorrar batería"
+      ],
+      "cons": [
+        "Sus 20 mm de grosor pueden ir algo justos con tazas altas en máquinas compactas",
+        "Resiste salpicaduras ligeras, pero no es sumergible como la Lunar"
+      ],
+      "analysis": "La Timemore Black Mirror Nano concentra casi todas las funciones útiles de una balanza de gama alta en un formato compacto de 10 × 11,5 cm pensado específicamente para bandejas de goteo. Su detalle más inteligente es el bisel frontal inclinado donde se alojan los dígitos LED: incluso cuando el portafiltro sobresale por encima, puedes leer el peso y el tiempo sin tener que agachar la cabeza. Al activar el modo Espresso, tarará automáticamente la taza en cuanto la apoyes y pondrá en marcha el cronómetro al detectar la primera gota de café (o al pulsar inicio si prefieres medir desde la preinfusión). También muestra el flujo en gramos por segundo y silencia los pitidos si preparas café temprano.",
+      "queryES": "Timemore Black Mirror Nano bascula",
+      "queryUS": "TIMEMORE Black Mirror Nano espresso scale"
+    },
+    {
+      "name": "Felicita Arc",
+      "badge": "Alternativa Ultrafina",
+      "bestFor": "Máquinas con poca altura libre bajo el portafiltro (Gaggia Classic, Breville)",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,5 × 13,5 × 1,55 cm",
+      "powerOrConnectivity": "Batería USB · Bluetooth (App Felicita)",
+      "priceRange": "130–160 €/$",
+      "keySpecs": [
+        "Perfil ultradelgado de 15,5 mm en cuerpo de aluminio",
+        "Resistencia al agua en placa superior",
+        "Modos automáticos de tara y cronómetro",
+        "Conectividad Bluetooth para registrar curvas de extracción"
+      ],
+      "pros": [
+        "Prácticamente el mismo grosor mínimo que la Acaia Lunar a mitad de precio",
+        "Superficie algo más larga (13,5 cm) ideal para tazas dobles o vasos de latte",
+        "Construcción sólida en aluminio con acabado elegante"
+      ],
+      "cons": [
+        "Sus 13,5 cm de fondo pueden sobresalir en bandejas muy estrechas como la De'Longhi Dedica",
+        "La aplicación móvil tiene una interfaz algo básica frente a Acaia"
+      ],
+      "analysis": "La Felicita Arc nació como rival directa de la Acaia Lunar y mantiene un atractivo clarísimo: ofrece un cuerpo metálico resistente de solo 15,5 mm de altura, cinco milímetros menos que la Timemore Nano. Esos cinco milímetros son decisivos en máquinas como la Gaggia Classic Pro original (donde el espacio entre la bandeja de plástico y el portafiltro doble es muy reducido) si quieres usar tazas estándar sin cambiar la bandeja por una de perfil bajo. Su superficie rectangular de 10,5 × 13,5 cm permite apoyar incluso dos tazas pequeñas a la vez para repartir un espresso doble.",
+      "queryES": "Felicita Arc bascula espresso",
+      "queryUS": "Felicita Arc espresso scale"
+    },
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Mejor Económica / Mini",
+      "bestFor": "Bandejas ultracompactas (De'Longhi Dedica, Flair, Picopresso) y presupuesto ajustado",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "9,5 × 9,0 × 1,9 cm",
+      "powerOrConnectivity": "Batería USB-C · Pantalla LED oculta",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Huella diminuta de apenas 9,5 × 9,0 cm",
+        "Resolución de 0,1 g con modo auto-timer espresso",
+        "Almohadilla de silicona impermeable desmontable",
+        "Carga rápida mediante puerto USB-C"
+      ],
+      "pros": [
+        "Cabe sin sobresalir en las bandejas más estrechas del mercado (Dedica, Flair 58)",
+        "Precio muy accesible manteniendo carga USB-C y temporizador automático",
+        "Pantalla LED limpia con botones capacitivos reactivos"
+      ],
+      "cons": [
+        "Superficie tan pequeña que resulta incómoda para jarras de filtro V60 grandes",
+        "Menor protección interna frente a grandes derrames que modelos de aluminio"
+      ],
+      "analysis": "Si tienes una De'Longhi Dedica, una Sage/Breville Bambino o una cafetera manual Flair, muchas balanzas de 10,5 cm o más quedan volando sobre el borde de la bandeja de goteo, lo que falsea la lectura de peso. La SearchPean Tiny 2S resuelve ese problema con un tamaño diminuto de 9,5 × 9,0 cm que encaja dentro de prácticamente cualquier rejilla. Por debajo de los 50 euros incluye resolución de 0,1 g, carga por USB-C, alfombrilla térmica de silicona y un modo automático que inicia el cronómetro cuando cae la primera gota de café en la taza.",
+      "queryES": "SearchPean Tiny 2S mini bascula espresso",
+      "queryUS": "SearchPean Tiny 2S mini coffee scale"
+    },
+    {
+      "name": "MHW-3BOMBER Cube Mini",
+      "badge": "Diseño Compacto",
+      "bestFor": "Usuarios que buscan estética minimalista, respuesta ágil y modo silencio",
+      "capacityMax": "2.000 g",
+      "precisionDivision": "0,1 g",
+      "platformSize": "10,4 × 10,4 × 1,8 cm",
+      "powerOrConnectivity": "Batería USB-C (1.500 mAh) · Interruptor lateral",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Batería de larga duración de 1.500 mAh",
+        "Modo inteligente de detección de flujo sólido/líquido",
+        "Función de silencio para desactivar pitidos",
+        "Superficie cuadrada de 10,4 × 10,4 cm y 18 mm de alto"
+      ],
+      "pros": [
+        "Gran autonomía gracias a su batería de 1.500 mAh por USB-C",
+        "Grosor contenido de 18 mm y respuesta rápida de la celda",
+        "Incluye interruptor físico de apagado total"
+      ],
+      "cons": [
+        "Sin conectividad Bluetooth ni registro de curvas",
+        "Los botones táctiles pueden requerir un segundo toque si hay humedad"
+      ],
+      "analysis": "La MHW-3BOMBER Cube Mini se ha ganado un hueco sólido entre las mini balanzas de gama media-económica gracias a su equilibrio entre grosor (18 mm), tamaño cuadrado simétrico (10,4 cm) y una batería generosa de 1.500 mAh que aguanta semanas sin pasar por el cargador USB-C. Incorpora detección automática del flujo de espresso para lanzar el temporizador al caer la primera gota, modo silencio para las mañanas tempranas y una almohadilla de silicona que protege el chasis del calor de la bandeja.",
+      "queryES": "MHW-3BOMBER mini bascula espresso",
+      "queryUS": "MHW-3BOMBER mini coffee scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-una-mini-balanza-en-espresso",
+      "heading": "Por qué una balanza normal de cocina arruina tus extracciones de espresso",
+      "level": 2,
+      "paragraphs": [
+        "En café de especialidad, la diferencia entre un espresso ácido y subextraído o un tiro dulce y equilibrado suele estar en 2 gramos de bebida o 4 segundos de tiempo. Una báscula de cocina convencional de 1 gramo de resolución tiene dos defectos graves bajo el portafiltro: tarda demasiado en actualizar el peso mientras cae el líquido y no cabe sobre la bandeja de goteo sin quedar apoyada en el aire.",
+        "Si una parte de la base de la balanza toca el borde metálico del chasis o sobresale de la rejilla de goteo, las cuatro patas no reparten el peso por igual sobre la celda de carga y la lectura oscila o marca varios gramos de menos. Por eso las mini balanzas de 9 a 11 cm con división de 0,1 g y cronómetro integrado son imprescindibles."
+      ],
+      "bullets": [
+        "División de 0,1 g para clavar dosis de 18,0 g en seco y rendimientos de 36,0 g en taza.",
+        "Baja latencia para cortar la bomba justo a tiempo antes de que las últimas gotas aumenten el peso.",
+        "Almohadilla de silicona para aislar la celda de carga del calor de la bandeja de goteo."
+      ]
+    },
+    {
+      "id": "guia-medidas-bandejas-maquinas-populares",
+      "heading": "Compatibilidad real con máquinas populares (Dedica, Bambino, Gaggia, Lelit)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir modelo, mide dos cotas en tu máquina con un metro: la profundidad libre de la rejilla de goteo (desde el frontal de la máquina hasta el borde exterior) y la altura vertical entre la rejilla y las salidas del portafiltro.",
+        "En cafeteras muy estrechas como la De'Longhi Dedica o la Sage/Breville Bambino, una balanza de 13,5 cm de fondo como la Felicita Arc sobresaldrá por delante. En cambio, en una Gaggia Classic Pro con portafiltro de doble salida, el cuello de botella no es el fondo sino la altura libre: ahí los 15 mm de la Acaia Lunar o la Felicita Arc marcan la diferencia frente a los 20 mm de la Timemore Nano."
+      ],
+      "table": {
+        "caption": "Qué mini balanza encaja mejor según tu máquina de espresso",
+        "headers": [
+          "Máquina de Espresso",
+          "Limitación principal",
+          "Mini balanzas recomendadas"
+        ],
+        "rows": [
+          [
+            "De'Longhi Dedica (EC685 / EC885)",
+            "Bandeja muy estrecha de fondo",
+            "SearchPean Tiny 2S, MHW-3BOMBER Cube Mini"
+          ],
+          [
+            "Sage / Breville Bambino y Barista Express",
+            "Espacio compacto, vibración de bomba",
+            "Timemore Black Mirror Nano, SearchPean Tiny 2S"
+          ],
+          [
+            "Gaggia Classic Pro (bandeja de serie)",
+            "Poca altura libre bajo el portafiltro",
+            "Acaia Lunar (15 mm), Felicita Arc (15,5 mm)"
+          ],
+          [
+            "Lelit (Anna, MaraX, Bianca) / Profitec",
+            "Bandeja amplia, calor prolongado",
+            "Timemore Nano, Acaia Lunar, Felicita Arc"
+          ],
+          [
+            "Flair / Cafelat Robot (manuales)",
+            "Base de apoyo reducida entre patas",
+            "SearchPean Tiny 2S, Acaia Lunar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "auto-timer-y-latencia-de-lectura",
+      "heading": "Cronómetro automático (auto-timer) y velocidad de respuesta de la celda",
+      "level": 2,
+      "paragraphs": [
+        "El auto-timer es la función que más agiliza la rutina matutina: colocas la taza sobre la balanza, el equipo tara automáticamente tras estabilizarse, activas la bomba de la cafetera y el reloj empieza a contar justo cuando la primera gota golpea el fondo de la taza. De este modo, no necesitas coordinar dos botones a la vez.",
+        "Eso sí, ten en cuenta qué estás midiendo. El tiempo total de extracción desde que pulsas el botón de la cafetera incluye los segundos de preinfusión (normalmente 5 a 8 segundos), mientras que el auto-timer por primera gota mide exclusivamente desde que el café empieza a caer. Lo importante no es qué método uses, sino mantener siempre el mismo criterio para comparar tus ajustes de molienda."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si tu máquina vibra mucho durante la extracción (bombas vibratorias como Ulka), evita que la balanza toque la chapa trasera de la máquina; deja al menos 3 mm de separación para que la vibración no dispare el auto-timer antes de tiempo."
+      }
+    },
+    {
+      "id": "resistencia-al-agua-y-bateria",
+      "heading": "Protección frente a salpicaduras, silicona térmica y carga USB-C",
+      "level": 2,
+      "paragraphs": [
+        "La bandeja de goteo de una cafetera espresso es un entorno hostil para la electrónica: recibe agua caliente a 93 °C, vapor, purgas del grupo y derrames accidentales de café. Nunca dejes una balanza sin protección directamente sobre la rejilla metálica caliente, ya que la dilatación térmica altera la lectura de la galga extensiométrica.",
+        "Todas las mini balanzas aquí seleccionadas incorporan batería recargable por USB-C (olvidando las pilas botón o AAA) y alfombrilla de silicona térmica. Si además buscas tranquilidad total ante un descuido al purgar la lanza de vapor encima, la Acaia Lunar es la única con sellado IP66 completo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu mini balanza de espresso en 3 pasos",
+    "paragraphs": [
+      "Empieza midiendo tu bandeja de goteo con la taza que usas cada mañana encima. Si la distancia entre la parte superior de tu taza y el pico del portafiltro es inferior a 2,2 centímetros, descarta modelos de 20 mm de grosor y ve directo a la Felicita Arc (15,5 mm) o la Acaia Lunar (15 mm), o bien pásate a un portafiltro sin fondo (bottomless) que gana unos 1,5 cm extra de altura.",
+      "En segundo lugar, ajusta el presupuesto a tu nivel de exigencia: para el 90 % de los baristas caseros, la Timemore Black Mirror Nano ofrece un equilibrio inmejorable entre rapidez, pantalla inclinada y precio, mientras que la SearchPean Tiny 2S es la compra más inteligente si tienes una cafetera estrecha tipo Dedica o estás montando tu primer rincón de café."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una mini balanza de espresso también para café de filtro V60 o Chemex?",
+      "answer": "Sí, todas tienen una capacidad máxima de 2.000 gramos (2 kg), más que suficiente para una jarra de V60 o Chemex con 500–800 ml de agua. Sin embargo, al medir alrededor de 10 × 10 cm, una jarra muy ancha tapará la pantalla frontal; para filtro frecuente resulta más cómoda una base algo mayor como la Timemore Black Mirror Basic 2."
+    },
+    {
+      "question": "¿Por qué algunas balanzas económicas tardan en marcar el peso mientras cae el espresso?",
+      "answer": "Las balanzas genéricas de joyería de 10 € usan microprocesadores lentos con filtros de estabilización pensados para objetos estáticos (como un anillo). Al verter líquido de forma continua, ese algoritmo promedia la señal y muestra el peso con 1 o 2 segundos de retraso, haciendo que cortes el tiro tarde."
+    },
+    {
+      "question": "¿Es necesario calibrar estas mini balanzas con una pesa patrón?",
+      "answer": "Vienen calibradas de fábrica y suelen mantener una precisión excelente de ±0,2 g durante años. Solo conviene recalibrarlas con una pesa patrón de 100 g o 500 g (clase F1/M1) si sufren un golpe fuerte o notas desviaciones al pesar dosis conocidas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "hario-v60-drip-scale-analisis"
+  ]
+}

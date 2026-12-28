@@ -1,0 +1,209 @@
+{
+  "id": 55,
+  "slug": "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Límites de Peso de Equipaje por Aerolínea (Iberia, Ryanair, LATAM)",
+  "metaDescription": "Tabla actualizada de kilos permitidos en cabina y bodega en las principales aerolíneas de España, Europa y Latinoamérica para evitar tasas en el mostrador.",
+  "primaryKeyword": "limites de peso equipaje de mano y facturado aerolineas",
+  "secondaryKeywords": [
+    "limites de peso equipaje de mano y facturado aerolineas",
+    "limites de peso equipaje de mano y facturado aerolineas guia",
+    "calibracion y uso basculas equipaje portatiles"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EL11",
+    "Beurer LS 20 Eco"
+  ],
+  "scaleSpecBadge": {
+    "category": "Equipaje y Aviación Comercial",
+    "maxCapacity": "50 kg (báscula de mano)",
+    "division": "50 g (0,05 kg)",
+    "calibrationOrLegal": "Margen de seguridad ±0,3 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1382,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de aerolíneas tradicionales (Iberia, Air Europa, LATAM o Avianca) permiten 10 kg en equipaje de mano y 23 kg en maleta facturada en clase turista. En aerolíneas de bajo coste como Ryanair, Vueling o Volaris, el bulto gratuito bajo el asiento no tiene límite de peso estricto o ronda los 10 kg, pero la maleta en cabina de pago se limita a 10 kg y la bodega oscila entre 15, 20 y 25 kg.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EL11 Báscula Digital de Equipaje",
+      "badge": "Estándar de Viaje",
+      "bestFor": "Viajeros frecuentes que necesitan comprobar maletas de 10 kg a 23 kg antes de ir al aeropuerto",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "50 g (0,1 lb)",
+      "platformSize": "Correa de nailon con hebilla metálica (13 × 3 × 3 cm)",
+      "powerOrConnectivity": "1× pila de botón CR2032 · Pantalla LCD retroiluminada",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Sensor extensométrico de alta respuesta hasta 50 kg",
+        "Función tara para descontar bolsas o fundas protectoras",
+        "Bloqueo automático de lectura (Hold) tras estabilizar el peso",
+        "Termómetro ambiental integrado en °C y °F"
+      ],
+      "pros": [
+        "Pesa apenas 90 gramos y cabe en cualquier bolsillo exterior de la maleta",
+        "Pantalla retroiluminada legible en pasillos con poca luz",
+        "Repetibilidad de ±100 g suficiente para respetar límites de aerolíneas"
+      ],
+      "cons": [
+        "La pila CR2032 no es recargable por USB",
+        "El cuerpo estrecho resulta algo justo si levantas más de 25 kg con una sola mano"
+      ],
+      "analysis": "Conocer los límites exactos de tu aerolínea solo sirve si puedes verificar el peso real de la maleta antes de salir del hotel o de casa. La Etekcity EL11 destaca por ofrecer una división de 50 gramos y bloqueo rápido de lectura sin obligarte a mantener el brazo en alto demasiado tiempo. Conviene dejar siempre un colchón de 300 a 500 gramos respecto al máximo permitido para absorber pequeñas variaciones entre básculas.",
+      "queryES": "Etekcity EL11 bascula equipaje digital",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-comparativa-aerolineas-espana-europa-latam",
+      "heading": "Tabla de límites de peso en cabina y bodega por aerolínea",
+      "level": 2,
+      "paragraphs": [
+        "Las franquicias de equipaje cambian según la tarifa comprada (básica, estándar o flexible), pero las cifras máximas por pieza se mantienen estables en la industria. Ten en cuenta que ninguna aerolínea permite superar los 32 kg por bulto individual en bodega por normativa internacional de prevención de riesgos laborales para el personal de rampa.",
+        "En la siguiente tabla se recogen los límites habituales en clase turista para rutas domésticas e internacionales en España, Europa y Latinoamérica."
+      ],
+      "table": {
+        "caption": "Límites de peso orientativos en clase turista (equipaje de mano y facturado)",
+        "headers": [
+          "Aerolínea",
+          "Artículo personal (bajo asiento)",
+          "Maleta de cabina (superior)",
+          "Maleta facturada (bodega)"
+        ],
+        "rows": [
+          [
+            "Iberia",
+            "Incluido (sin límite estricto, máx. 40×30×15 cm)",
+            "Hasta 10 kg (56×40×25 cm)",
+            "23 kg (máx. 32 kg pagando sobrepeso)"
+          ],
+          [
+            "Ryanair",
+            "Incluido (40×20×25 cm, sin límite oficial de kg)",
+            "Hasta 10 kg (con Priority)",
+            "10 kg o 20 kg según modalidad contratada"
+          ],
+          [
+            "Vueling",
+            "Incluido (40×20×30 cm)",
+            "Hasta 10 kg (tarifas con cabina)",
+            "15 kg, 20 kg, 25 kg o 30 kg según tarifa"
+          ],
+          [
+            "Air Europa",
+            "Incluido (40×30×15 cm)",
+            "Hasta 10 kg (55×35×25 cm)",
+            "23 kg en clase turista estándar"
+          ],
+          [
+            "LATAM Airlines",
+            "Incluido (45×35×20 cm, hasta 10 kg)",
+            "Hasta 12 kg en Economy (16 kg Premium)",
+            "23 kg (tarifas Plus/Full)"
+          ],
+          [
+            "Avianca",
+            "Incluido (45×35×25 cm)",
+            "Hasta 10 kg (55×35×25 cm)",
+            "23 kg en Economy (32 kg Business)"
+          ],
+          [
+            "Aeroméxico",
+            "Incluido dentro de los 10–15 kg combinados",
+            "10 kg (tarifa Básica) o 15 kg combinados",
+            "25 kg en rutas nacionales / 23 kg internacionales"
+          ],
+          [
+            "Iberia Express / EasyJet",
+            "Incluido (EasyJet: 45×36×20 cm, máx. 15 kg)",
+            "10 kg (Iberia Express) / 15 kg (EasyJet Plus)",
+            "15 kg, 23 kg o 26 kg (EasyJet) / 23 kg (Iberia Exp.)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-articulo-personal-maleta-cabina",
+      "heading": "Diferencia real entre artículo personal y maleta de cabina",
+      "level": 2,
+      "paragraphs": [
+        "Muchas confusiones en la puerta de embarque ocurren porque el pasajero suma el peso de su mochila y su trolley, o asume que la tarifa más barata incluye compartimento superior. En compañías como Ryanair, Vueling o LATAM tarifa Basic, el billete base solo incluye un artículo personal que quepa debajo del asiento delantero.",
+        "Cuando pagas por añadir una maleta de mano en el compartimento superior, el límite de 10 kg (o 12 kg en LATAM) se aplica a ese bulto concreto. Aunque las aerolíneas tradicionales rara vez pesan las mochilas pequeñas, sí suelen comprobar con báscula las maletas rígidas de ruedas en vuelos con alta ocupación."
+      ],
+      "bullets": [
+        "Las balanzas de los mostradores de facturación suelen tener una división mínima de 100 g o 500 g, redondeando al alza en algunos aeropuertos.",
+        "En vuelos con escala operados por compañías asociadas (código compartido), prevalece normalmente la franquicia de la aerolínea comercializadora o del tramo más largo según ruta IATA."
+      ]
+    },
+    {
+      "id": "por-que-tu-bascula-marca-distinto-al-mostrador",
+      "heading": "Por qué tu báscula casera puede diferir del mostrador del aeropuerto",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual pesar una maleta en casa en 22,8 kg y ver 23,2 kg en la cinta de facturación. Esta diferencia de 400 gramos tiene explicaciones metrológicas concretas: las básculas comerciales de aeropuerto están verificadas periódicamente bajo normativa legal (como OIML R76 o directiva MID en Europa), mientras que una báscula portátil doméstica tiene una tolerancia de fábrica de entre ±1 % y ±2 %.",
+        "Además, el desgaste de la pila, una inclinación al sujetar la correa o pesar con la maleta apoyada ligeramente contra la pierna alteran la lectura. Por eso conviene aplicar siempre un margen de seguridad."
+      ],
+      "callout": {
+        "label": "Regla de Oro Antes de Volar",
+        "text": "Fija tu límite personal 500 gramos por debajo de la franquicia de la aerolínea (por ejemplo, 22,5 kg si el límite es 23 kg, o 9,5 kg para cabina de 10 kg). Así absorbes cualquier tolerancia entre tu balanza portátil y la báscula certificada del mostrador."
+      }
+    },
+    {
+      "id": "regla-32-kilos-y-equipaje-especial",
+      "heading": "El tope absoluto de 32 kg y el equipaje deportivo o especial",
+      "level": 2,
+      "paragraphs": [
+        "Aunque pagues un suplemento por exceso de peso, ninguna maleta convencional puede superar los 32 kg en la inmensa mayoría de aeropuertos europeos y americanos. Si llevas 34 kg en una sola maleta, el agente de facturación te obligará a abrirla allí mismo y traspasar objetos a otro bulto o a una bolsa de mano.",
+        "En equipos deportivos (bicicletas, tablas de surf, palos de golf) o instrumentos musicales, algunas compañías permiten hasta 32 kg pagando tarifa especial, pero otras mantienen el tope en 23 kg. Comprobar ambos extremos con una báscula de equipaje de 50 kg de capacidad te evita reorganizar tus pertenencias en el suelo de la terminal."
+      ]
+    },
+    {
+      "id": "trucos-redistribuir-peso-antes-de-facturar",
+      "heading": "Cómo redistribuir peso de forma inteligente si vas al límite",
+      "level": 2,
+      "paragraphs": [
+        "Si al pesar en el hotel ves que superas el límite por 800 gramos o 1 kilo, no saques ropa ligera: extrae los elementos de mayor densidad. Un par de botas de montaña, un neceser con botes de líquido, cargadores de portátil o libros pesan mucho ocupando poco volumen.",
+        "Pasar un abrigo grueso puesto al embarcar o mover dos baterías externas y el cargador del ordenador a tu mochila personal libera fácilmente 1,5 kg en la maleta principal sin necesidad de pagar tasas de sobrepeso que suelen oscilar entre 45 € y 90 € por trayecto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula llevar en la maleta para vuelos internacionales",
+    "paragraphs": [
+      "Para el equipaje de vuelta, donde las compras y recuerdos suelen disparar el peso, lleva siempre una báscula de gancho o correa compacta de menos de 120 gramos y capacidad de 50 kg. Busca modelos con función Hold (bloqueo automático tras 2 o 3 segundos de estabilidad) y pantalla retroiluminada.",
+      "Si viajas con frecuencias largas y no quieres depender de pilas de botón difíciles de encontrar en destino, existen modelos como la Beurer LS 20 Eco sin pilas (funcionamiento por dinamo) o modelos recargables por USB-C que evitan quedarte sin batería antes del vuelo de regreso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto margen de tolerancia tienen las aerolíneas en el mostrador?",
+      "answer": "No existe una regla escrita universal, pero muchos mostradores toleran hasta 200 o 300 gramos por encima de los 23 kg (23,2 kg) en vuelos regulares. Sin embargo, las básculas automáticas de autofacturación (Self Bag Drop) bloquean la cinta si detectan 23,1 kg, por lo que no conviene arriesgar."
+    },
+    {
+      "question": "¿El peso de la maleta vacía cuenta dentro de los 10 kg o 23 kg?",
+      "answer": "Sí, siempre se pesa el conjunto completo (tara de la maleta más contenido). Una maleta rígida grande de policarbonato suele pesar entre 3,8 y 5,2 kg vacía, mientras que una de cabina ronda los 2,2 a 3,2 kg, lo que reduce el peso útil disponible para tu ropa."
+    },
+    {
+      "question": "¿Se puede llevar una báscula de equipaje en el equipaje de mano?",
+      "answer": "Sí, las básculas digitales portátiles de correa están permitidas tanto en cabina como en bodega. Si funciona con pila de botón CR2032 o pilas AAA, puede pasar el control de seguridad sin problemas; solo los modelos con batería de litio integrada deben ir preferiblemente en el equipaje de mano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "como-pesar-maleta-grande-bascula-equipaje-portatil"
+  ]
+}

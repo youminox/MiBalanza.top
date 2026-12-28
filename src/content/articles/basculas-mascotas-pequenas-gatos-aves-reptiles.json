@@ -1,0 +1,267 @@
+{
+  "id": 201,
+  "slug": "basculas-mascotas-pequenas-gatos-aves-reptiles",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-bebes-mascotas-medico",
+  "title": "Básculas de Precisión para Gatos, Cachorros, Aves y Reptiles",
+  "metaDescription": "Selección de balanzas de 1 g a 5 g con bandeja estable y tara rápida para controlar la salud semanal de gatos, conejos, cobayas, loros y reptiles.",
+  "primaryKeyword": "basculas para gatos cachorros aves y reptiles 1 g",
+  "secondaryKeywords": [
+    "pesar gato casa 5 g",
+    "balanza mascotas exoticas conejos cobayas",
+    "bascula pajaros percha"
+  ],
+  "amazonBrandsModels": [
+    "Beurer BY 80",
+    "Greater Goods Pet Scale",
+    "MyWeigh KD-8000",
+    "Momcozy Baby Scale"
+  ],
+  "scaleSpecBadge": {
+    "category": "Básculas Veterinarias Pequeños Animales",
+    "maxCapacity": "8 kg – 20 kg",
+    "division": "1 g – 5 g",
+    "calibrationOrLegal": "Función Hold animal en movimiento + Tara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1580,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar la salud de gatos, cachorros, conejos, loros y reptiles en casa, una báscula de baño humana no sirve porque su margen de error (±200 g) oculta pérdidas de peso críticas. La Beurer BY 80 (5 g, hasta 20 kg) y la Momcozy Baby Scale son las mejores opciones con bandeja curva y función Hold para gatos y cachorros; la Greater Goods Pet Scale ofrece resolución de 1–2 g con bandeja extraíble; y la MyWeigh KD-8000 (1 g hasta 8 kg) es ideal para aves con percha tarada o reptiles en táper.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores básculas para gatos, exóticos y cachorros en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Bandeja / Formato",
+      "Hold Movimiento",
+      "Especies Ideales"
+    ],
+    "rows": [
+      [
+        "Beurer BY 80",
+        "20 kg / 5 g",
+        "Curva amplia (55 × 31 cm)",
+        "Sí (automático/manual)",
+        "Gatos adultos, cachorros y conejos grandes"
+      ],
+      [
+        "Greater Goods Pet Scale",
+        "20 kg / 1–2 g",
+        "Bandeja desmontable",
+        "Sí (algoritmo mascotas)",
+        "Gatitos lactantes, hurones, cobayas y loros"
+      ],
+      [
+        "MyWeigh KD-8000",
+        "8 kg / 1 g",
+        "Plato plano inoxidable",
+        "No (lectura rápida)",
+        "Aves con percha tarada, reptiles y erizos"
+      ],
+      [
+        "Momcozy Baby Scale",
+        "20 kg / 5 g",
+        "Curva desmontable + regla",
+        "Sí (estabilización rápida)",
+        "Camadas de cachorros, gatos y control crecimiento"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Beurer BY 80",
+      "badge": "Mejor Para Gatos y Cachorros",
+      "bestFor": "Dueños de gatos adultos, camadas de cachorros y conejos que necesitan bandeja ancha con modo Hold",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "55 × 31 cm (bandeja curva)",
+      "powerOrConnectivity": "2× pilas AA",
+      "priceRange": "48–65 €/$",
+      "keySpecs": [
+        "Superficie cóncava de 55 cm donde el gato o perro pequeño se siente recogido",
+        "Función Hold automática y manual para bloquear el peso si el animal se mueve",
+        "División de 5 gramos hasta 20 kg",
+        "Botón de Tara para colocar una manta cálida encima"
+      ],
+      "pros": [
+        "Tamaño generoso: un gato de 6 kg o un teckel cabe tumbado sin desbordar",
+        "Fácil de limpiar tras usar con cachorros recién nacidos"
+      ],
+      "cons": [
+        "Resolución de 5 g algo gruesa para pajarillos de 40 g o crías de gecko",
+        "La bandeja no se desmonta en dos piezas para guardar en cajones pequeños"
+      ],
+      "analysis": "La Beurer BY 80 es originalmente una báscula de bebés alemana, lo que la convierte en una herramienta fantástica para gatos y perros pequeños: su bandeja curva evita que el animal ruede o sienta vértigo, y su algoritmo Hold filtra el movimiento de las patas para congelar el peso real en pocos segundos. Al permitir tarar una toalla, el animal pisa una superficie cálida y conocida.",
+      "queryES": "Beurer BY 80 bascula bebes mascotas",
+      "queryUS": "Beurer BY 80 digital baby and pet scale"
+    },
+    {
+      "name": "Greater Goods Pet Scale",
+      "badge": "Mejor Precisión 1–2 g con Bandeja",
+      "bestFor": "Criadores, rescates felinos y dueños de exóticos (cobayas, hurones, guacamayos)",
+      "capacityMax": "20 kg",
+      "precisionDivision": "1 g – 2 g (según rango)",
+      "platformSize": "60 × 27 cm (bandeja acoplable)",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "45–60 €/$",
+      "keySpecs": [
+        "Bandeja curva desmontable mediante sistema de giro y bloqueo",
+        "Base inferior plana utilizable por separado para animales más tranquilos",
+        "Algoritmo específico para animales en movimiento",
+        "Lectura en g, oz, lb y kg"
+      ],
+      "pros": [
+        "Mayor resolución que las básculas de bebés estándar para gatitos de 100 g o cobayas",
+        "Al desmontar la bandeja ocupa mucho menos espacio al guardarla"
+      ],
+      "cons": [
+        "Disponibilidad más frecuente en Amazon US que en Amazon España",
+        "Pantalla sin retroiluminación en algunas versiones"
+      ],
+      "analysis": "Diseñada específicamente pensando en mascotas pequeñas, la Greater Goods Pet Scale combina la longitud necesaria para un gato o un conejo belier con una resolución fina de 1 a 2 gramos en pesos bajos. Poder retirar la bandeja curva para limpiar o guardar la báscula en plano es un acierto práctico.",
+      "queryES": "Greater Goods bascula mascotas",
+      "queryUS": "Greater Goods digital pet scale"
+    },
+    {
+      "name": "MyWeigh KD-8000",
+      "badge": "Mejor Para Aves y Reptiles (1 g)",
+      "bestFor": "Aves exóticas (con percha en T tarada), tortugas, pogonas, serpientes y erizos",
+      "capacityMax": "8,000 g (8 kg)",
+      "precisionDivision": "1 g",
+      "platformSize": "17 × 17 cm (plato inox)",
+      "powerOrConnectivity": "Adaptador AC · 3× pilas AA",
+      "priceRange": "55–70 €/$",
+      "keySpecs": [
+        "Resolución constante de 1 gramo desde 1 g hasta 8,000 g",
+        "Plato de acero inoxidable desmontable fácil de desinfectar",
+        "Visor inclinado con pantalla protectora abatible contra suciedad",
+        "Funciones Tara rápida y desactivación de apagado automático"
+      ],
+      "pros": [
+        "Precisión real de 1 g indispensable para detectar bajadas de 5–10 g en loros o reptiles",
+        "Robustez casi indestructible con garantía larga del fabricante"
+      ],
+      "cons": [
+        "No tiene función Hold específica para animales que no paran quietos",
+        "Requiere colocar un táper o percha en T encima y tarar para reptiles o aves"
+      ],
+      "analysis": "En medicina aviar y herpetología, una pérdida de 15 gramos en un agapornis o una pogona es una emergencia veterinaria. La MyWeigh KD-8000 ofrece lectura exacta de 1 gramo hasta 8 kilos, pantalla inclinada protegida por cubierta plástica y estabilidad total para apoyar encima una percha de madera en T o una caja plástica tarada.",
+      "queryES": "MyWeigh KD-8000 balanza 1g",
+      "queryUS": "MyWeigh KD-8000 digital scale 1g"
+    },
+    {
+      "name": "Momcozy Baby Scale",
+      "badge": "Alternativa Moderna Plegable",
+      "bestFor": "Hogares que buscan bandeja desmontable con medición de longitud para cachorros",
+      "capacityMax": "20 kg",
+      "precisionDivision": "5 g",
+      "platformSize": "58 × 30 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "42–55 €/$",
+      "keySpecs": [
+        "Bandeja curva de dos piezas fácil de desmontar y guardar",
+        "Pantalla LED giratoria en 180° para leer desde cualquier lado",
+        "Modo estabilización automática para movimiento",
+        "Cinta métrica integrada en la base"
+      ],
+      "pros": [
+        "Muy compacta una vez desmontada",
+        "Pantalla clara incluso en habitaciones con poca luz"
+      ],
+      "cons": [
+        "División de 5 g no recomendada para aves pequeñas o reptiles de menos de 200 g",
+        "Unión central de la bandeja requiere encaje firme para no vibrar"
+      ],
+      "analysis": "La Momcozy destaca por resolver el gran problema de la Beurer BY 80: el espacio que ocupa en el armario. Su bandeja desmontable se guarda en segundos y su lectura de 5 g cubre perfectamente gatos, hurones, conejos y cachorros.",
+      "queryES": "Momcozy bascula bebes mascotas 20 kg",
+      "queryUS": "Momcozy baby scale 20kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-division-1g-5g-en-animales-pequenos",
+      "heading": "Por qué los animales pequeños ocultan enfermedades y qué división necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto los gatos como las aves y los reptiles son presas potenciales en la naturaleza y están programados para ocultar síntomas de debilidad hasta que la enfermedad está muy avanzada. En un gato de 4 kg, perder 300 gramos en un mes (casi un 8 % de su masa corporal) suele ser el primer signo de enfermedad renal, hipertiroidismo o diabetes mucho antes de que deje de comer.",
+        "En aves psitácidas (ninfas, yacos, agapornis) o reptiles juveniles, una variación de apenas 5 o 10 gramos ya es significativa. Por eso conviene ajustar la división de la báscula al tamaño de la especie."
+      ],
+      "bullets": [
+        "Aves pequeñas, geckos y crías de reptil (< 500 g): balanza de 0.1 g o 1 g.",
+        "Loros grandes, hurones, cobayas y gatitos neonatos (500 g – 3 kg): balanza de 1 g a 2 g.",
+        "Gatos adultos, conejos grandes y cachorros de perro (3 – 20 kg): balanza de 5 g con bandeja."
+      ]
+    },
+    {
+      "id": "truco-percha-aves-y-taper-reptiles",
+      "heading": "Cómo pesar aves con percha en T y reptiles nerviosos sin estrés",
+      "level": 2,
+      "paragraphs": [
+        "Intentar que un loro o una cotorra se quede quieto sobre una placa fría de acero inoxidable rara vez funciona. La técnica estándar en clínica de exóticos consiste en fabricar o comprar una pequeña percha en forma de 'T' de madera natural, apoyarla sobre el plato plano de una balanza de 1 g (como la MyWeigh KD-8000), pulsar TARA para dejar el marcador en 0 g y subir el ave a la percha.",
+        "Para serpientes, tortugas o dragones barbudos, coloca un táper plástico ventilado o una caja de cartón baja sobre la balanza, pulsa TARA, introduce al reptil durante cinco segundos y anota el peso sin riesgo de fugas."
+      ],
+      "callout": {
+        "label": "Consejo Veterinario",
+        "text": "Para gatos desconfiados, deja la bandeja de la báscula (apagada) en el salón durante unos días con una manta suya y algún premio encima. Cuando la asocie a un lugar seguro, podrás pesarlo semanalmente sin persecuciones."
+      }
+    },
+    {
+      "id": "frecuencia-recomendada-control-peso",
+      "heading": "Cada cuánto conviene pesar según la especie y edad",
+      "level": 2,
+      "paragraphs": [
+        "En gatitos y cachorros lactantes durante sus primeras cuatro semanas de vida, el pesaje debe ser diario (a ser posible a la misma hora) para confirmar que ganan entre 10 y 15 gramos al día en gatos o el porcentaje adecuado en perros.",
+        "En gatos adultos sanos y exóticos estabilizados basta con un registro semanal o quincenal en una hoja de cálculo o app de notas."
+      ]
+    },
+    {
+      "id": "superficies-antideslizantes-y-luz-tenue-animales-nerviosos",
+      "heading": "Superficies antideslizantes y control del estrés al pesar animales exóticos",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos, conejos, hurones y reptiles sienten inseguridad cuando sus uñas resbalan sobre cristal frío o plástico brillante, lo que provoca movimientos bruscos que impiden estabilizar la lectura. Colocar un tapete fino de silicona o una toalla de mano tarada a cero mejora el agarre y reduce el estrés en segundos.",
+        "En aves nocturnas o reptiles sensibles a la luz, realiza la pesada con iluminación tenue y evita las básculas con pitidos agudos de confirmación que puedan asustar al animal."
+      ],
+      "callout": {
+        "label": "Higiene Cruzada",
+        "text": "Si tienes varios reptiles o aves en distintos terrarios o jaulas, utiliza un táper o caja individual para cada ejemplar (tarándolo cada vez) y desinfecta el plato entre animales para evitar transmisión de parásitos."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula comprar según tu mascota en casa",
+    "paragraphs": [
+      "Si tienes gatos adultos, conejos grandes o camadas de cachorros, elige la Beurer BY 80 (o la Momcozy si necesitas guardarla desmontada en un cajón): su bandeja curva de 55 cm y su modo Hold hacen que pesar a un gato de 5 kilos sea rápido y sin estrés.",
+      "Si convives con aves, reptiles, erizos o cobayas donde cada gramo cuenta, necesitas resolución de 1 g: elige la MyWeigh KD-8000 para usar con táper o percha tarada, o la Greater Goods Pet Scale si quieres bandeja desmontable y 1–2 g de precisión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pesar a mi gato cogiéndolo en brazos en mi báscula de baño?",
+      "answer": "Sirve para tener una idea aproximada de si pesa 4 o 5 kilos, pero las básculas de baño tienen divisiones de 100 g y errores acumulados de ±200 g al sumar dos pesadas. Para detectar a tiempo una pérdida de 150 g en un gato, necesitas una báscula de 5 g."
+    },
+    {
+      "question": "¿Qué hago si mi gato no cabe en la bandeja de la báscula?",
+      "answer": "En gatos grandes (Maine Coon o Ragdoll de 8–10 kg), puedes colocar una caja de cartón ancha o su propio transportín abierto sobre la báscula, pulsar TARA para descontar su peso y esperar a que el gato entre por curiosidad."
+    },
+    {
+      "question": "¿Es seguro usar la misma báscula de cocina para pesar reptiles?",
+      "answer": "Por higiene veterinaria (riesgo de Salmonella en reptiles y parásitos en aves), conviene dedicar una balanza exclusiva para mascotas o utilizar siempre un recipiente cerrado y desechable/dedicado encima del plato tarado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-bebes-recien-nacidos",
+    "mejores-basculas-veterinarias-perros-gatos-mascotas",
+    "beurer-by-80-analisis",
+    "como-pesar-bebe-recien-nacido-en-casa-paso-a-paso"
+  ]
+}

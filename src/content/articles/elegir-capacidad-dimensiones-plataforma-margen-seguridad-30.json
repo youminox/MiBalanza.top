@@ -1,0 +1,218 @@
+{
+  "id": 118,
+  "slug": "elegir-capacidad-dimensiones-plataforma-margen-seguridad-30",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Cómo Elegir Capacidad y Plataforma: La Regla del Margen del 30%",
+  "metaDescription": "Por qué trabajar siempre al 95% de la carga máxima destruye las celdas de carga y cómo dimensionar plataforma y capacidad según tus bultos reales.",
+  "primaryKeyword": "como elegir capacidad y tamaño de una bascula de plataforma",
+  "secondaryKeywords": [
+    "como elegir capacidad y tamaño de una bascula de plataforma",
+    "como elegir capacidad y tamaño de una bascula de plataforma guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Dimensionamiento Industrial",
+    "maxCapacity": "30 kg – 600 kg",
+    "division": "10 g – 100 g",
+    "calibrationOrLegal": "Margen de seguridad ≥ 30 %"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1412,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la capacidad de una báscula industrial o de paquetería, aplica la regla del margen del 30 %: multiplica el peso de tu bulto más pesado habitual por 1,30 o 1,40. Trabajar cerca del 95–100 % de la capacidad máxima fatiga la celda de carga ante impactos al soltar las cajas. En tamaño de plataforma, el plato debe igualar o superar la base de tu caja más ancha sin tapar el visor.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300/50",
+      "badge": "Equilibrio Carga-Plataforma en Almacén",
+      "bestFor": "Almacenes e-commerce y talleres con bultos habituales entre 20 kg y 200 kg",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "50 × 40 cm",
+      "powerOrConnectivity": "Batería recargable + adaptador AC",
+      "priceRange": "110–150 €/$",
+      "keySpecs": [
+        "Plataforma de acero inoxidable acanalado de 50 × 40 cm",
+        "Mástil plegable con visor LED de fácil lectura",
+        "Margen amplio para paquetes de hasta 210 kg sin saturar la celda",
+        "Patas niveladoras regulables"
+      ],
+      "pros": [
+        "Suficiente holgura estructural para cajas medianas y sacos pesados",
+        "Plataforma cómoda que no exige equilibrar bultos voluminosos"
+      ],
+      "cons": [
+        "División de 50 g poco precisa para sobres de menos de 500 g",
+        "No homologada para venta directa al público (uso interno/paquetería)"
+      ],
+      "analysis": "La Steinberg Systems SBS-PF-300/50 ejemplifica el punto dulce para almacenes que envían cajas de 30 a 180 kg: ofrece margen sobrado contra golpes de carga y una plataforma de 50 × 40 cm donde apoyar bultos sin que sobresalgan en exceso.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula plataforma",
+      "queryUS": "Steinberg Systems 300kg platform scale"
+    },
+    {
+      "name": "Accuteck ShipPro 110 lb (50 kg)",
+      "badge": "Compacta para Paquetería Ligera",
+      "bestFor": "Tiendas online domésticas con cajas de hasta 30–35 kg",
+      "capacityMax": "50 kg (110 lb)",
+      "precisionDivision": "2 g (hasta 10 kg) / 5 g (10–50 kg)",
+      "platformSize": "20 × 20 cm",
+      "powerOrConnectivity": "Cable USB + adaptador AC + pilas",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Visor externo unido por cable extensible",
+        "Doble rango de precisión para sobres y cajas",
+        "Base de acero al carbono"
+      ],
+      "pros": [
+        "El visor separado evita que una caja ancha tape la pantalla",
+        "Buena resolución en paquetes pequeños sin sacrificar tope de 50 kg"
+      ],
+      "cons": [
+        "Plataforma pequeña (20 × 20 cm) si pesas cajas de 50 × 50 cm",
+        "Requiere cuidado al apoyar bultos muy descentrados"
+      ],
+      "analysis": "Pensada para escritorios de envío, su capacidad de 50 kg permite pesar cajas habituales de 20–30 kg respetando el margen del 30 %, mientras que el visor con cable resuelve el problema de las cajas anchas que tapan la lectura.",
+      "queryES": "Accuteck ShipPro 110 lb bascula paqueteria",
+      "queryUS": "Accuteck ShipPro 110lb digital shipping scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-trabajar-al-95-por-ciento-destruye-celdas",
+      "heading": "Por qué trabajar al 95 % de carga máxima destruye la celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "Muchas personas compran una báscula de 50 kg porque sus cajas pesan como máximo 48 kg, pensando que aprovechan mejor la resolución. En la práctica, ese ajuste al límite acorta drásticamente la vida del equipo.",
+        "Cuando un operario deja caer una caja de 45 kg desde apenas 10 centímetros de altura, la energía cinética del impacto genera un pico de fuerza dinámica que duplica o triplica momentáneamente el peso estático (superando los 100 kg instantáneos). Aunque las celdas de carga industriales suelen incorporar topes mecánicos de sobrecarga del 120–150 %, los impactos repetidos cerca del límite nominal producen fatiga metálica en las galgas, deriva permanente del cero y, eventualmente, rotura del puente."
+      ],
+      "bullets": [
+        "Aplica siempre un margen de seguridad mínimo del 30 % sobre tu peso máximo habitual (Peso habitual × 1,30).",
+        "Si el entorno es de carga brusca (sacas postales, bidones o descarga con carretilla), amplía el margen al 40–50 %.",
+        "Ten en cuenta también el peso de la tara: si usas un palé europeo (~22–25 kg) o una caja plástica resistente, súmalo al peso bruto antes de calcular el margen."
+      ]
+    },
+    {
+      "id": "tabla-dimensionamiento-capacidad-y-plataforma",
+      "heading": "Tabla guía: capacidad y plataforma según tu carga real",
+      "level": 2,
+      "paragraphs": [
+        "Existe una relación directa entre capacidad máxima y división mínima (resolución): cuanto mayor es el rango de la báscula, menos fina es su lectura en gramos. Por eso no conviene comprar una báscula de 600 kg si el 90 % de tus paquetes pesan 4 kg, ni una de 30 kg si mueves bultos de 28 kg."
+      ],
+      "table": {
+        "caption": "Recomendación de capacidad, división y plataforma según bultos habituales",
+        "headers": [
+          "Peso habitual del bulto",
+          "Capacidad recomendada (+30 %)",
+          "División típica (d)",
+          "Tamaño mínimo de plataforma"
+        ],
+        "rows": [
+          [
+            "Hasta 10–12 kg (sobres / e-commerce pequeño)",
+            "15 – 30 kg",
+            "1 g – 5 g",
+            "22 × 22 cm (con visor separado)"
+          ],
+          [
+            "15 – 35 kg (paquetería estándar DHL/UPS)",
+            "50 – 60 kg",
+            "5 g – 10 g",
+            "30 × 30 cm o 40 × 30 cm"
+          ],
+          [
+            "40 – 110 kg (cajas grandes / sacos)",
+            "150 kg",
+            "20 g – 50 g",
+            "40 × 50 cm"
+          ],
+          [
+            "120 – 220 kg (bidones / maquinaria ligera)",
+            "300 kg",
+            "50 g – 100 g",
+            "50 × 60 cm o 60 × 60 cm"
+          ],
+          [
+            "Más de 300 kg (palés completos)",
+            "600 – 1.500 kg",
+            "200 g – 500 g",
+            "80 × 80 cm o 120 × 100 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dimensiones-plataforma-y-error-excentricidad",
+      "heading": "Tamaño de la plataforma y error de excentricidad (esquinas)",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño del plato no es solo una cuestión de comodidad física. En básculas de una sola celda central (single-point), como casi todas las plataformas de hasta 60 × 60 cm, el fabricante garantiza la precisión dentro de un área definida.",
+        "Si apoyas una caja de 60 × 60 cm sobre un plato diminuto de 20 × 20 cm, la caja no solo quedará inestable y tapará el visor, sino que cualquier desplazamiento del centro de gravedad creará un par de torsión excesivo sobre la celda de carga (error de excentricidad). Como norma práctica, la base del bulto nunca debería sobresalir más de un 20 % por cada lado respecto al plato."
+      ],
+      "callout": {
+        "label": "Truco del Visor Separado",
+        "text": "Si envías cajas voluminosas pero ligeras (como textiles o cartón amplio) en un escritorio pequeño, elige una báscula con visor unido por cable o inalámbrico. Si el visor está pegado al plato, la propia caja lo tapará al pesar."
+      }
+    },
+    {
+      "id": "bascua-monocelda-vs-cuatro-celdas",
+      "heading": "Plataforma monocelda vs. cuatro celdas: estabilidad en almacén",
+      "level": 2,
+      "paragraphs": [
+        "A la hora de comparar modelos de 150 kg o 300 kg, fíjate en la arquitectura interna:",
+        "Las básculas económicas de mesa y suelo hasta 50 × 60 cm suelen montar una única celda central bajo el plato. Son más baratas y fáciles de calibrar, pero más sensibles si dejas caer cargas pesadas en una esquina.",
+        "A partir de 60 × 80 cm o capacidades de 600 kg en adelante, las básculas industriales serias incorporan cuatro celdas de carga (una en cada pata o esquina) conectadas mediante una caja suma (junction box). Esto reparte el peso de manera uniforme, tolera mucho mejor las cargas descentradas y permite pesar palés con transpaleta sin flexionar la chapa."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-dimensionar",
+      "heading": "Tres errores costosos al comprar básculas de almacén",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cerrar tu compra, revisa que no estés cayendo en alguno de los fallos más habituales en logística y talleres:"
+      ],
+      "bullets": [
+        "Comprar una báscula de 300 kg para pesar paquetes de 2 kg: una división de 50 g o 100 g te hará pagar de más o perder precisión en tramos postales ajustados.",
+        "Ignorar la altura del plato: si levantas cajas de 40 kg a mano, una plataforma de perfil bajo (4–6 cm de altura) reduce drásticamente el esfuerzo lumbar frente a estructuras altas.",
+        "Usar plataformas de chapa pintada en zonas húmedas o con productos químicos: en entornos alimentarios o con líquidos, invierte en plato y estructura de acero inoxidable AISI 304."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir tu báscula en 30 segundos",
+    "paragraphs": [
+      "Mide las dimensiones de tu caja más grande y pesa (o estima con margen) tu bulto más pesado incluyendo palé o embalaje. Multiplica ese peso máximo por 1,30 y busca la capacidad comercial inmediatamente superior (30 kg, 60 kg, 150 kg o 300 kg).",
+      "Si tus envíos combinan sobres muy ligeros (< 500 g) y cajas pesadas (> 20 kg), te saldrá más rentable tener dos equipos —una balanza postal de 15–30 kg × 1 g en la mesa y una plataforma de 150 kg en el suelo— antes que forzar un solo equipo a cubrir extremos incompatibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué ocurre si pongo puntualmente 160 kg en una báscula de 150 kg?",
+      "answer": "La mayoría de básculas muestran el mensaje de error 'OL' (Overload) o 'Err' en pantalla y protegen el sensor mediante topes mecánicos hasta un 120–150 % de carga estática. Sin embargo, hacerlo de forma habitual o con golpes puede descalibrar la celda de carga."
+    },
+    {
+      "question": "¿Puedo poner una tabla de madera grande encima de una plataforma pequeña para pesar cajas anchas?",
+      "answer": "Sí, es un recurso válido de forma puntual si taras el tablero primero, siempre que el tablero sea rígido, quede centrado y no golpee el mástil del visor. Aun así, no excedas el límite de carga ni apoyes el peso solo en un borde."
+    },
+    {
+      "question": "¿Qué división necesito para pesar paquetes de Amazon FBA, DHL o Correos?",
+      "answer": "Para paquetería estándar basta una división de 5 g o 10 g en básculas de hasta 50–75 kg, y de 20 g o 50 g en plataformas de 150–300 kg. Los transportistas redondean normalmente a tramos de 100 g o 1 kg, por lo que una precisión de 10 g es más que suficiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

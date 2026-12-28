@@ -1,0 +1,174 @@
+{
+  "id": 282,
+  "slug": "como-pesar-suplementos-polvo-creatina-cafeina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-precision-joyeria-laboratorio",
+  "title": "Cómo Pesar Suplementos en Polvo: Cuchara Medidora vs Balanza",
+  "metaDescription": "Por qué el scoop de plástico puede errar hasta un 40% por compactación y qué resolución (0.1 g vs 0.01 g) necesitas para creatina, electrolitos y cafeína.",
+  "primaryKeyword": "como pesar suplementos en polvo creatina cafeina balanza",
+  "secondaryKeywords": [
+    "como pesar suplementos en polvo creatina cafeina balanza",
+    "como pesar suplementos en polvo creatina cafeina balanza guia",
+    "calibracion y uso balanzas precision joyeria laboratorio"
+  ],
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20",
+    "Fuzion 200g x 0.01g"
+  ],
+  "scaleSpecBadge": {
+    "category": "Nutrición y Suplementación",
+    "maxCapacity": "20 g – 200 g",
+    "division": "0.01 g y 0.001 g",
+    "calibrationOrLegal": "Dosificación segura de polvos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El cacito medidor (scoop) de plástico que incluyen los botes de suplementos mide volumen, no peso, y puede desviarse entre un 20 % y un 40 % según lo compactado o esponjoso que esté el polvo. Para dosificar creatina, citrulina o proteína basta una balanza de 0.1 g, pero para electrolitos finos (sal, potasio) necesitas 0.01 g, y para compuestos activos en miligramos como la cafeína anhidra es imprescindible una miligramera de 0.001 g.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Fuzion 200g x 0.01g (Suplementos y Electrolitos)",
+      "badge": "Ideal para Creatina y Sales",
+      "bestFor": "Pesar dosis de 3 a 10 g de creatina, beta-alanina, magnesio y electrolitos caseros con exactitud",
+      "capacityMax": "200 g",
+      "precisionDivision": "0.01 g",
+      "platformSize": "5.5 × 5.0 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Resolución de 0.01 g perfecta para gramos y décimas",
+        "Tamaño compacto fácil de guardar en la cocina junto al shaker",
+        "Tapa protectora abatible"
+      ],
+      "pros": [
+        "Económica y diez veces más precisa que una báscula de cocina normal",
+        "Soporta hasta 200 g (puedes tarar un vaso entero)"
+      ],
+      "cons": [
+        "No recomendada para dosis menores de 100 mg (0.1 g) como cafeína pura"
+      ],
+      "analysis": "Para la mayoría de suplementos deportivos habituales (creatina monohidrato, glutamina, citrulina, electrolitos), una balanza de bolsillo de 0.01 g como la Fuzion 200g es más que suficiente y evita el error clásico del scoop de plástico.",
+      "queryES": "Fuzion balanza bolsillo 200g 0.01g",
+      "queryUS": "Fuzion digital pocket scale 200g 0.01g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-el-scoop-de-plastico",
+      "heading": "Por qué el scoop de plástico miente hasta un 40 % del peso real",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes diseñan el cacito medidor asumiendo una densidad aparente teórica del polvo. Sin embargo, al transportar el bote o con la humedad ambiental, el polvo del fondo se compacta mucho más que el de la superficie.",
+        "Una cucharada rasa de creatina micronizada esponjosa puede pesar 3.6 gramos, mientras que la misma cucharada apretada contra la pared del bote alcanza los 6.2 gramos. En proteínas en polvo (whey) de 30 g teóricos, es habitual que un scoop colmado pese 38–42 gramos, sumando calorías no registradas."
+      ],
+      "table": {
+        "caption": "Resolución de balanza recomendada según el tipo de suplemento",
+        "headers": [
+          "Suplemento",
+          "Dosis Habitual",
+          "Resolución Necesaria",
+          "Riesgo si Falla el Scoop"
+        ],
+        "rows": [
+          [
+            "Proteína Whey / Caseína",
+            "25 – 40 g",
+            "1 g o 0.1 g",
+            "Desajuste calórico (±10 g)"
+          ],
+          [
+            "Creatina Monohidrato / Citrulina",
+            "3 – 8 g",
+            "0.1 g o 0.01 g",
+            "Malestar digestivo o infradosificación"
+          ],
+          [
+            "Electrolitos (Sodio, Potasio, Magnesio)",
+            "0.5 – 2.5 g",
+            "0.01 g",
+            "Exceso de potasio/sodio o sabor salado"
+          ],
+          [
+            "Cafeína Anhidra / Nootrópicos",
+            "50 – 200 mg (0.05–0.2 g)",
+            "0.001 g (1 mg) obligatorio",
+            "Toxicidad grave por sobredosis"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-cafeina-pura-y-dosis-en-miligramos",
+      "heading": "Precaución extrema con suplementos en miligramos (cafeína, teanina)",
+      "level": 2,
+      "paragraphs": [
+        "Mientras que pasarse por 1 gramo de creatina solo desperdicia producto, equivocarse en 1 gramo de cafeína anhidra pura equivale a tomar diez cafés de golpe, con riesgo serio de taquicardia o toxicidad.",
+        "Por seguridad, nunca intentes pesar dosis inferiores a 500 mg (0.5 g) en una báscula de cocina de 1 g ni en una de 0.1 g. Si utilizas polvos puros dosificados en miligramos, necesitas obligatoriamente una balanza miligramera de 0.001 g (como la Smart Weigh GEM20) con cortavientos cerrado y platillo metálico."
+      ],
+      "callout": {
+        "label": "Seguridad Crítica",
+        "text": "Para dosis muy pequeñas menores a 50 mg en una miligramera de 0.001 g, recuerda dejar el platillo metálico sobre la báscula SIN pulsar TARE (para salir de la zona muerta cercana al cero) y sumar los miligramos encima del peso del platillo."
+      }
+    },
+    {
+      "id": "como-pesar-suplementos-sin-desperdicio",
+      "heading": "Cómo pesar polvos rápido en tu rutina diaria sin ensuciar",
+      "level": 2,
+      "paragraphs": [
+        "Para suplementos de varios gramos como proteína o creatina, el método más limpio es la tara directa o la tara inversa. Con la tara directa, apoyas el vaso mezclador (shaker) vacío sobre una báscula de cocina de 0.1 g o 1 g, pulsas TARE y echas el polvo directamente hasta llegar a 5.0 g o 30 g.",
+        "Con la tara inversa, pones el bote entero de creatina sobre la balanza, pulsas TARE y sacas un scoop con la cuchara: la cifra negativa en pantalla te dirá exactamente cuántos gramos has cogido sin manchar ningún platillo."
+      ],
+      "bullets": [
+        "No apoyes polvos directamente sobre el acero de la balanza; usa siempre un papel doblado, platillo o vaso tarado.",
+        "Evita la humedad cerca de la balanza para que los polvos higroscópicos no se peguen a la plataforma.",
+        "Comprueba una vez al mes el peso real de tu scoop habitual: así sabrás si tu cacito raso equivale a 4 g o 5 g."
+      ]
+    },
+    {
+      "id": "limpieza-y-estatica-con-polvos-finos",
+      "heading": "Electricidad estática al pesar aminoácidos y polvos micronizados",
+      "level": 2,
+      "paragraphs": [
+        "Polvos muy finos como la beta-alanina o la L-teanina generan electricidad estática al rozar cucharas de plástico, haciendo que parte del polvo salte fuera del platillo o altere la lectura en balanzas de 0.001 g.",
+        "Utiliza cucharillas metálicas de acero inoxidable y platillos metálicos (como el que incluye la Smart Weigh GEM20) para descargar la estática y obtener pesadas limpias y repetibles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza elegir según tus suplementos",
+    "paragraphs": [
+      "Si solo tomas proteína en polvo y creatina diaria, una balanza de cocina precisa de 0.1 g (como una báscula de café de 2000 g × 0.1 g) te permite pesar el vaso mezclador entero y ajustar los 5.0 g de creatina en segundos.",
+      "Si preparas tus propios pre-entrenos, electrolitos o manejas compuestos en miligramos (50–300 mg), invierte en una balanza de 0.01 g (Fuzion 200g) o directamente en una miligramera de 0.001 g (Smart Weigh GEM20)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos gramos tiene realmente un scoop de creatina?",
+      "answer": "Aunque la etiqueta suele indicar que un cacito raso equivale a 5 gramos, en pruebas reales varía entre 3.5 g y 6.5 g dependiendo de la marca, lo micronizado que sea el polvo y cuánto se haya compactado en el bote."
+    },
+    {
+      "question": "¿Puedo pesar 5 gramos de creatina en una báscula de cocina normal de 1 gramo?",
+      "answer": "Las básculas de cocina de 1 g suelen tener un umbral mínimo de activación de 2 a 4 gramos y un error de ±1 g, lo que supone hasta un 20 % de variación en una toma de 5 g. Es mucho más fiable usar una de 0.1 g o 0.01 g."
+    },
+    {
+      "question": "¿Qué balanza necesito para pesar cafeína en polvo o electrolitos?",
+      "answer": "Para electrolitos (0.5 a 3 g) sirve una balanza de 0.01 g. Para cafeína anhidra o sustancias activas en miligramos (50 a 200 mg) es obligatorio usar una balanza miligramera de 0.001 g con cortavientos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-precision-001g-0001g-miligrameras",
+    "smart-weigh-gem20-analisis",
+    "mejores-balanzas-analiticas-laboratorio-profesionales",
+    "como-calibrar-balanza-digital-paso-a-paso"
+  ]
+}

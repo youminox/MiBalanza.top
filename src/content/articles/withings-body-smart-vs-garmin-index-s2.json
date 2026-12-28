@@ -1,0 +1,208 @@
+{
+  "id": 298,
+  "slug": "withings-body-smart-vs-garmin-index-s2",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Withings Body Smart vs Garmin Index S2: Duelo Wi-Fi",
+  "metaDescription": "Comparativa técnica parámetro por parámetro entre Withings Body Smart y Garmin Index S2: ecosistema de salud, precisión de 50 g vs 100 g y precio real.",
+  "primaryKeyword": "withings body smart vs garmin index s2",
+  "secondaryKeywords": [
+    "comparativa basculas wifi withings garmin",
+    "garmin index s2 o withings body smart",
+    "mejor bascula wifi deportistas"
+  ],
+  "amazonBrandsModels": [
+    "Withings Body Smart",
+    "Garmin Index S2"
+  ],
+  "scaleSpecBadge": {
+    "category": "Comparativa Báscula Wi-Fi",
+    "maxCapacity": "200 kg vs 181,4 kg",
+    "division": "50 g vs 100 g",
+    "calibrationOrLegal": "Salud clínica vs Garmin Connect"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En términos de hardware metrológico y precio, la Withings Body Smart gana claramente a la Garmin Index S2: cuesta unos 40 €/$ menos, ofrece división más fina de 50 gramos (frente a 100 g), soporta hasta 200 kg y añade bioimpedancia multifrecuencia con grasa visceral y pulso. La Garmin Index S2 solo merece el sobreprecio si entrenas con un reloj Garmin y quieres sincronización nativa directa en Garmin Connect sin puentes de software.",
+  "comparisonTable": {
+    "caption": "Withings Body Smart frente a Garmin Index S2 cara a cara",
+    "headers": [
+      "Parámetro técnico",
+      "Withings Body Smart",
+      "Garmin Index S2"
+    ],
+    "rows": [
+      [
+        "División (resolución)",
+        "50 g (0,1 lb)",
+        "100 g (0,2 lb)"
+      ],
+      [
+        "Capacidad máxima",
+        "200 kg (440 lb)",
+        "181,4 kg (400 lb)"
+      ],
+      [
+        "Conectividad",
+        "Wi-Fi 2,4 GHz + Bluetooth",
+        "Wi-Fi + Bluetooth + ANT+"
+      ],
+      [
+        "Ecosistema nativo",
+        "Withings / Apple Salud / Google Fit",
+        "Garmin Connect (directo)"
+      ],
+      [
+        "Tecnología BIA",
+        "Multifrecuencia (con grasa visceral y TMB)",
+        "Monofrecuencia estándar"
+      ],
+      [
+        "Modos especiales",
+        "Ojos Cerrados, Embarazo, Marcapasos, Bebé",
+        "Múltiples pesajes diarios (sudoración)"
+      ],
+      [
+        "Precio aproximado",
+        "89–105 €/$",
+        "130–150 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Withings Body Smart",
+      "badge": "Ganadora Calidad-Precio y Precisión",
+      "bestFor": "Usuarios de Apple Salud, Strava, Google Fit o familias que buscan máxima precisión Wi-Fi",
+      "capacityMax": "200 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "32,5 × 32,5 cm cristal ITO",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth · 4× AAA",
+      "priceRange": "89–105 €/$",
+      "keySpecs": [
+        "División de 50 gramos con sensor visual de postura en pantalla",
+        "BIA multifrecuencia con grasa visceral, TMB y pulso de pie",
+        "Modos Ojos Cerrados, Embarazo, Marcapasos y Bebé",
+        "Exportación clínica en PDF desde la app Withings"
+      ],
+      "pros": [
+        "Aprox. 40 €/$ más económica con mejor resolución (50 g vs 100 g)",
+        "Bioimpedancia multifrecuencia notablemente más estable que la Garmin",
+        "Modos inclusivos para embarazo, marcapasos y trastornos alimentarios"
+      ],
+      "cons": [
+        "No escribe directamente en Garmin Connect (requiere puente vía MyFitnessPal)",
+        "La app promociona la suscripción opcional Withings+ (aunque lo clave es gratis)"
+      ],
+      "analysis": "La Withings Body Smart es una báscula Wi-Fi redonda en casi cualquier parámetro técnico. Su superficie de cristal conductor ITO de 32,5 × 32,5 cm elimina las chapitas metálicas y, gracias a las flechas de Position Control en su pantalla a color, te guía para repartir el peso por igual sobre las cuatro celdas de carga antes de fijar la cifra en incrementos de 50 gramos. Al incorporar tecnología multifrecuencia (Precision Technology), ofrece estimaciones de grasa corporal, grasa visceral y tasa metabólica basal mucho más consistentes que las básculas tradicionales, además de medir el pulso en reposo cada mañana. Todo se sincroniza automáticamente por Wi-Fi con Apple Salud, Google Fit y decenas de plataformas deportivas.",
+      "queryES": "Withings Body Smart bascula wifi",
+      "queryUS": "Withings Body Smart wifi scale"
+    },
+    {
+      "name": "Garmin Index S2",
+      "badge": "Ganadora para Ecosistema Garmin",
+      "bestFor": "Runners, ciclistas y triatletas con relojes Forerunner, Fenix o ciclocomputadores Edge",
+      "capacityMax": "181,4 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 31 cm cristal ITO",
+      "powerOrConnectivity": "Wi-Fi + Bluetooth + ANT+ · 4× AAA",
+      "priceRange": "130–150 €/$",
+      "keySpecs": [
+        "Sincronización nativa directa con Garmin Connect vía Wi-Fi",
+        "Pantalla TFT a color con gráfica de tendencia de 30 días",
+        "Soporte para múltiples pesajes al día (control de hidratación pre/post entreno)",
+        "Hasta 16 perfiles de usuario"
+      ],
+      "pros": [
+        "Cero apps intermedias: actualiza automáticamente tu VO2 max y W/kg en Garmin",
+        "Gráfica de 30 días y previsión meteorológica en la propia pantalla",
+        "Admite hasta 16 usuarios frente a los 8 de Withings"
+      ],
+      "cons": [
+        "Resolución de 100 g (el doble de tosca que la Withings) siendo más cara",
+        "Su bioimpedancia tiende a sobreestimar grasa en deportistas muy definidos"
+      ],
+      "analysis": "La Garmin Index S2 juega una única carta, pero la juega muy fuerte: es la única báscula Wi-Fi que habla de forma nativa con los servidores de Garmin Connect. Si entrenas con un Garmin Fenix, Forerunner o Edge y quieres que tu peso diario actualice sin intervención manual métricas como tu relación potencia-peso en ciclismo o la edad fisiológica, la Index S2 te ahorra los quebraderos de cabeza de sincronizar cuentas puente a través de MyFitnessPal. Su pantalla TFT a color muestra de un vistazo la curva de los últimos 30 días y gestiona varios pesajes en un mismo día para calcular la pérdida de sudor tras una tirada larga. Sin embargo, cuesta más que la Withings Body Smart y se queda en 100 g de división.",
+      "queryES": "Garmin Index S2 bascula",
+      "queryUS": "Garmin Index S2 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "precision-50g-vs-100g-y-bioimpedancia",
+      "heading": "Precisión de pesaje (50 g vs 100 g) y fiabilidad de la bioimpedancia",
+      "level": 2,
+      "paragraphs": [
+        "En la báscula de baño, pasar de 100 gramos a 50 gramos de división permite observar variaciones más suaves en la tendencia semanal. La Withings Body Smart ofrece 50 g y hasta 200 kg de capacidad, mientras que la Garmin Index S2 se queda en 100 g y 181,4 kg.",
+        "Además, en composición corporal la diferencia es clara: Withings emplea BIA multifrecuencia y control visual de postura, logrando curvas de grasa corporal más estables que la Index S2, cuya bioimpedancia suele arrojar lecturas conservadoras (+2–4 %) en atletas con poca grasa subcutánea."
+      ]
+    },
+    {
+      "id": "ecosistema-garmin-connect-vs-apple-salud",
+      "heading": "El muro de Garmin Connect frente a la apertura de Withings",
+      "level": 2,
+      "paragraphs": [
+        "Garmin Connect es un ecosistema cerrado para datos de peso: no importa automáticamente pesajes desde Apple Salud ni desde Withings sin pasar por pasarelas de terceros como MyFitnessPal (que a veces fallan o duplican registros).",
+        "Por eso, si tu vida deportiva gira en torno a Garmin Connect, la comodidad nativa de la Index S2 tiene un valor real. En cambio, si usas Apple Watch, Strava, Google Fit o simplemente quieres el mejor historial médico en el móvil, Withings es mucho más abierta y completa."
+      ]
+    },
+    {
+      "id": "pantalla-tendencias-y-modos-familiares",
+      "heading": "Pantalla a color, modos especiales y usuarios en el hogar",
+      "level": 2,
+      "paragraphs": [
+        "Ambas lucen pantallas a color muy nítidas que muestran el tiempo meteorológico al terminar. Garmin destaca por permitir hasta 16 usuarios (útil en equipos o clubes) y por su gráfico de 30 días en pantalla; Withings admite 8 usuarios pero brilla en el entorno familiar gracias a sus modos Embarazo, Bebé, Marcapasos y Ojos Cerrados."
+      ],
+      "callout": {
+        "label": "Truco para Usuarios Garmin",
+        "text": "Si prefieres la precisión de 50 g de la Withings Body Smart pero usas reloj Garmin, puedes enlazar Withings → MyFitnessPal → Garmin Connect gratuitamente, aunque requiere configurar las cuentas una vez y puede sufrir retrasos puntuales de sincronización."
+      }
+    },
+    {
+      "id": "veredicto-final-compra",
+      "heading": "Veredicto directo: cuál comprar según tu muñeca y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Si no llevas un reloj Garmin, la Withings Body Smart gana en todo: es más barata, más precisa (50 g), más completa en métricas de salud y más versátil para toda la familia.",
+        "Si llevas un Garmin Fenix, Epix o Forerunner cada día y odias configurar aplicaciones puente, paga la diferencia por la Garmin Index S2 y disfruta de la integración nativa inmediata."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de decisión rápida entre Withings Body Smart y Garmin Index S2",
+    "paragraphs": [
+      "La elección entre estas dos básculas Wi-Fi se resume en una sola pregunta: ¿cuánto valoras la integración directa con Garmin Connect? Para el 100 % de usuarios de Apple Watch, Polar, Coros o público general, la Withings Body Smart es objetivamente superior en hardware (50 g, 200 kg, BIA multifrecuencia) y cuesta alrededor de 40 euros menos.",
+      "Solo cuando Garmin Connect es tu diario deportivo único y quieres que el peso y la grasa corporal alimenten automáticamente tus métricas de entrenamiento cada mañana sin intermediarios, la Garmin Index S2 justifica su precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Withings Body Smart con Garmin Connect?",
+      "answer": "No de forma directa nativa. Necesitas vincular tu cuenta de Withings con MyFitnessPal y esta última con Garmin Connect para transferir el peso automáticamente."
+    },
+    {
+      "question": "¿La Garmin Index S2 permite desactivar las métricas de grasa si solo quiero peso?",
+      "answer": "Sí. Desde la aplicación Garmin Connect puedes ocultar los widgets de composición corporal en la pantalla de la báscula para ver únicamente el peso y la gráfica de tendencia de 30 días."
+    },
+    {
+      "question": "¿Ambas funcionan con Wi-Fi de 5 GHz?",
+      "answer": "Tanto la Withings Body Smart como la Garmin Index S2 utilizan Wi-Fi en la banda de 2,4 GHz (estándar en domótica y básculas por su mayor alcance en baños). Asegúrate de que tu router tenga activa la red de 2,4 GHz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

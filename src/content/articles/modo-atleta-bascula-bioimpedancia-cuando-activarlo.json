@@ -1,0 +1,167 @@
+{
+  "id": 206,
+  "slug": "modo-atleta-bascula-bioimpedancia-cuando-activarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Modo Atleta en Básculas Inteligentes: Quién Debe Activarlo",
+  "metaDescription": "Qué cambia en el algoritmo de Tanita, Garmin, Renpho y Withings cuando activas el Modo Atleta (entrenamiento intenso >10 h/semana) y qué ocurre si lo activas sin serlo.",
+  "primaryKeyword": "que es el modo atleta en basculas de bioimpedancia",
+  "secondaryKeywords": [
+    "que es el modo atleta en basculas de bioimpedancia",
+    "que es el modo atleta en basculas de bioimpedancia guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Algoritmos BIA y Deporte",
+    "maxCapacity": "150 – 200 kg",
+    "division": "50 – 100 g",
+    "calibrationOrLegal": "Ajuste poblacional para atletas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 896,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Modo Atleta en las básculas de bioimpedancia (Tanita, Withings, Renpho, Garmin) cambia la ecuación estadística que traduce la resistencia eléctrica en porcentaje de grasa corporal. Solo debes activarlo si entrenas de forma intensa más de 10 horas semanales y tienes una frecuencia cardíaca en reposo por debajo de 60 ppm; si lo activas siendo deportista ocasional, la báscula subestimará tu grasa real entre un 3 % y un 6 %.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Tanita BC-545N",
+      "badge": "Referencia Modo Atleta",
+      "bestFor": "Deportistas de alto volumen que buscan ecuaciones validadas para atletas en 8 electrodos",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "32 × 34 cm",
+      "powerOrConnectivity": "4× AA · Visor integrado en manillar",
+      "priceRange": "175–220 €/$",
+      "keySpecs": [
+        "Modo Atleta validado clínicamente frente a densitometría",
+        "8 electrodos con manillar segmentado",
+        "Doble frecuencia BIA para separar hidratación muscular"
+      ],
+      "pros": [
+        "Evita subestimar la masa muscular del tren superior en atletas",
+        "Consistencia alta en el seguimiento de temporadas deportivas"
+      ],
+      "cons": [
+        "Sin sincronización Bluetooth automática"
+      ],
+      "analysis": "Tanita fue pionera en introducir el perfil 'Athlete' tras comprobar en estudios clínicos que los deportistas de resistencia y fuerza tienen una densidad muscular y un nivel de hidratación intracelular distintos a la población sedentaria. La BC-545N combina ese ajuste con 8 electrodos reales.",
+      "queryES": "Tanita BC-545N bascula atleta",
+      "queryUS": "Tanita BC-545N segmental scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-cambia-realmente-el-modo-atleta",
+      "heading": "Qué cambia por dentro cuando activas el Modo Atleta (no toca el peso)",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero que conviene aclarar es que el Modo Atleta no modifica jamás el peso en kilogramos ni la resistencia eléctrica medida por los electrodos. Lo que cambia es la fórmula matemática interna (ecuación de regresión) que convierte esos ohmios de impedancia en porcentaje de grasa corporal y masa muscular.",
+        "Las básculas de bioimpedancia estándar utilizan ecuaciones calibradas sobre población general adulta. Sin embargo, los atletas de alto rendimiento presentan fibras musculares más hidratadas, mayor volumen plasmático y un glucógeno muscular más elevado, factores que alteran la conductividad eléctrica del tejido magro."
+      ]
+    },
+    {
+      "id": "criterios-oficiales-para-activarlo",
+      "heading": "Criterios objetivos para saber si debes activar el Modo Atleta",
+      "level": 2,
+      "paragraphs": [
+        "Marcas como Tanita, Garmin y Withings coinciden en definir al usuario 'Atleta' con tres requisitos acumulativos bastante estrictos. Ir al gimnasio tres veces por semana durante una hora no cumple el criterio fisiológico:"
+      ],
+      "bullets": [
+        "Volumen de entrenamiento: al menos 10 a 12 horas semanales de ejercicio cardiovascular o fuerza intensa.",
+        "Antigüedad del hábito: mantener ese ritmo de forma constante durante al menos 6 meses seguidos.",
+        "Frecuencia cardíaca en reposo: igual o inferior a 60 pulsaciones por minuto (indicador de adaptación cardiovascular)."
+      ]
+    },
+    {
+      "id": "que-pasa-si-lo-activas-sin-ser-atleta",
+      "heading": "Qué ocurre si activas el Modo Atleta sin cumplir los requisitos",
+      "level": 2,
+      "paragraphs": [
+        "Es una tentación muy frecuente: un usuario activa el Modo Atleta en la app de Renpho o Garmin y, mágicamente, su porcentaje de grasa baja de un 21 % a un 15 % de un minuto a otro. Esa bajada instantánea no es progreso real, sino un sesgo matemático de la ecuación de atletas, que asume que un cuerpo con esa impedancia tiene mucha más masa muscular densa.",
+        "Si no entrenas más de 10 horas semanales a alta intensidad, el Modo Atleta te devolverá una lectura artificialmente halagadora que ocultará tu porcentaje de grasa real."
+      ],
+      "table": {
+        "caption": "Comparativa de criterios y efecto en la lectura entre Modo Estándar y Modo Atleta",
+        "headers": [
+          "Perfil de usuario",
+          "Modo recomendado",
+          "Efecto en % de grasa estimado"
+        ],
+        "rows": [
+          [
+            "Sedentario o paseo diario ligero",
+            "Estándar (Adulto)",
+            "Lectura acorde a ecuaciones generales"
+          ],
+          [
+            "Gimnasio / running 3–5 h semanales",
+            "Estándar (Adulto)",
+            "Si activas Atleta, subestima grasa en 3–6 %"
+          ],
+          [
+            "Triatleta, ciclista, crossfit o culturista (>10–12 h/sem)",
+            "Modo Atleta",
+            "Corrige la sobreestimación de grasa por alta masa magra"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-importa-elegir-uno-y-no-cambiarlo",
+      "heading": "El error de alternar entre ambos modos a mitad de una dieta",
+      "level": 2,
+      "paragraphs": [
+        "Una vez decidas si te corresponde el modo Estándar o el Modo Atleta, mantenlo fijo durante todo tu ciclo de entrenamiento o definición. Cambiar de modo a mitad de mes rompe la continuidad histórica de tus gráficas en la aplicación móvil, creando saltos artificiales de varios puntos porcentuales que no reflejan cambios físicos reales."
+      ],
+      "callout": {
+        "label": "Consejo de Seguimiento",
+        "text": "Si dudas entre ambos modos porque entrenas 7–8 horas semanales, quédate en el Modo Estándar: es preferible tener una referencia conservadora y constante a lo largo del tiempo."
+      }
+    },
+    {
+      "id": "alternativa-8-electrodos-doble-frecuencia",
+      "heading": "Por qué las básculas de 8 electrodos y doble frecuencia reducen este problema",
+      "level": 2,
+      "paragraphs": [
+        "La necesidad de un 'Modo Atleta' manual es en parte una limitación de las básculas antiguas de 4 electrodos y frecuencia única (50 kHz), que no distinguían bien el agua intracelular del músculo entrenado ni medían los brazos y el tronco.",
+        "Las básculas modernas de doble frecuencia y 8 electrodos (como la Tanita BC-545N o la Huawei Scale 3 Pro) miden directamente la impedancia segmentada de todo el cuerpo, reduciendo drásticamente las distorsiones en personas muy musculosas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo configurar tu perfil correctamente desde el primer día",
+    "paragraphs": [
+      "Introduce tu edad, sexo y altura exactos en centímetros (un error de 3 cm en la altura distorsiona el cálculo de grasa casi tanto como el Modo Atleta) y deja desactivado el Modo Atleta salvo que superes las 10 horas semanales de entrenamiento intenso sostenido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Modo Atleta cambia el cálculo del IMC o del peso?",
+      "answer": "No. El peso en kilogramos depende únicamente de las galgas extensiométricas y el IMC es una división fija (peso / altura²). Solo modifica la estimación de grasa corporal, agua y masa muscular."
+    },
+    {
+      "question": "¿Si hago pesas 4 días a la semana (4 horas en total) debo activarlo?",
+      "answer": "No. Cuatro horas semanales de gimnasio se consideran actividad física moderada y entran dentro del algoritmo estándar de adultos."
+    },
+    {
+      "question": "¿Todas las básculas inteligentes tienen Modo Atleta?",
+      "answer": "No todas, aunque sí está presente en las apps de Tanita, Garmin Index, Withings, Renpho y Etekcity. En otras marcas modernas como Xiaomi S400, el algoritmo de doble frecuencia intenta compensar automáticamente sin selector manual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

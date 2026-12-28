@@ -1,0 +1,287 @@
+{
+  "id": 295,
+  "slug": "basculas-bano-pantalla-grande-parlantes-mayores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Básculas de Baño con Pantalla Grande y Voz para Mayores",
+  "metaDescription": "Comparamos básculas de fácil lectura con dígitos extragrandes retroiluminados, función parlante en español y base antideslizante de perfil bajo.",
+  "primaryKeyword": "basculas de bano pantalla grande y parlantes",
+  "secondaryKeywords": [
+    "bascula bano personas mayores numeros grandes",
+    "bascula que habla en español",
+    "bascula baja antideslizante"
+  ],
+  "amazonBrandsModels": [
+    "MyWeigh XL-550 Talking",
+    "Beurer GS 300",
+    "Soehnle Style Sense Comfort 600",
+    "Etekcity EB9380H"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Accesible y Parlante",
+    "maxCapacity": "180 – 250 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Lectura fácil y voz en español"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1402,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para personas mayores o con baja visión, la MyWeigh XL-550 Talking es la opción más completa porque anuncia el peso en español con voz clara, ofrece una plataforma antideslizante de 38 × 30 cm sin cristal y soporta hasta 250 kg. Si no necesitas función parlante y prefieres dígitos visuales extragrandes con máxima seguridad al pisar, destacan la Soehnle Style Sense Comfort 600 (números de 4,5 cm) y la Beurer GS 300 con recubrimiento de silicona antideslizante.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de baño accesibles con pantalla grande o voz",
+    "headers": [
+      "Modelo",
+      "Función de voz",
+      "Tamaño dígitos / Pantalla",
+      "Seguridad superficie",
+      "Capacidad / División"
+    ],
+    "rows": [
+      [
+        "MyWeigh XL-550 Talking",
+        "Sí (Español / Inglés / Alemán / Francés)",
+        "LCD retroiluminada grande",
+        "Polímero texturizado sin cristal",
+        "250 kg / 100 g"
+      ],
+      [
+        "Beurer GS 300",
+        "No",
+        "30 mm dígitos claros",
+        "Silicona antideslizante integral",
+        "180 kg / 100 g"
+      ],
+      [
+        "Soehnle Style Sense Comfort 600",
+        "No",
+        "45 mm (4,5 cm) LED blanco",
+        "Cristal templado ancho",
+        "200 kg / 100 g"
+      ],
+      [
+        "Etekcity EB9380H",
+        "No",
+        "34 mm LCD retroiluminada",
+        "Cristal templado 6 mm",
+        "180 kg / 50–100 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "MyWeigh XL-550 Talking",
+      "badge": "Mejor Báscula Parlante en Español",
+      "bestFor": "Personas mayores con baja visión, discapacidad visual o dificultad para agacharse",
+      "capacityMax": "250 kg (550 lb)",
+      "precisionDivision": "100 g",
+      "platformSize": "38 × 30 cm",
+      "powerOrConnectivity": "Sin app · 4× AA (voz multilingüe)",
+      "priceRange": "60–80 €/$",
+      "keySpecs": [
+        "Síntesis de voz en español, inglés, francés y alemán (desconectable)",
+        "Plataforma extra ancha de 38 × 30 cm sin cristal templado",
+        "Perfil bajo estable con base antideslizante",
+        "Pantalla LCD retroiluminada de alto contraste"
+      ],
+      "pros": [
+        "Pronuncia el peso con claridad evitando inclinarse hacia delante",
+        "Muy estable y segura para pies grandes o postura abierta",
+        "Permite apagar la voz con un interruptor trasero si se usa de madrugada"
+      ],
+      "cons": [
+        "Diseño grande y funcional menos estético que modelos de vidrio",
+        "Precio superior al de una báscula estándar sin voz"
+      ],
+      "analysis": "La MyWeigh XL-550 Talking resuelve dos barreras reales de accesibilidad en el baño: ver los números desde 1,70 m de altura sin gafas y subir sin miedo a resbalar. Al pisar la plataforma, la báscula se enciende, mide en un par de segundos y anuncia en voz alta el peso exacto en español (además de mostrarlo en su pantalla retroiluminada). Su base ancha de 38 cm de polímero texturizado ofrece un tacto cálido y seguro que no da sensación de fragilidad.",
+      "queryES": "MyWeigh XL-550 Talking bascula parlante",
+      "queryUS": "MyWeigh XL-550 talking bathroom scale"
+    },
+    {
+      "name": "Soehnle Style Sense Comfort 600",
+      "badge": "Dígitos Más Grandes (4,5 cm)",
+      "bestFor": "Quienes prefieren lectura visual extragrande y nítida sin sonido de voz",
+      "capacityMax": "200 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "35 × 30 cm",
+      "powerOrConnectivity": "Sin app · 3× AAA",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Dígitos LED blancos gigantes de 4,5 cm de altura",
+        "Plataforma extra ancha de cristal de seguridad de 8 mm",
+        "Capacidad ampliada de 200 kg",
+        "Encendido automático inmediato al subir"
+      ],
+      "pros": [
+        "Visibilidad sobresaliente incluso sin gafas puestas o con poca luz",
+        "Base muy estable y ancha de 35 cm"
+      ],
+      "cons": [
+        "El cristal templado es más frío y resbaladizo si se pisa con pies mojados",
+        "No tiene función de voz"
+      ],
+      "analysis": "Cuando el problema es simplemente distinguir los números de pie sin agacharse, la Soehnle Style Sense Comfort 600 ofrece una de las pantallas LED más grandes y contrastadas del mercado (4,5 cm por dígito) junto con una plataforma ancha y 200 kg de capacidad.",
+      "queryES": "Soehnle Style Sense Comfort 600 bascula",
+      "queryUS": "Soehnle Style Sense Comfort 600 scale"
+    },
+    {
+      "name": "Beurer GS 300",
+      "badge": "Mejor Superficie Antideslizante",
+      "bestFor": "Baños húmedos donde la prioridad absoluta es no resbalar al salir de la ducha",
+      "capacityMax": "180 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Sin app · 1× CR2032",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Superficie recubierta de silicona suave antideslizante",
+        "Perfil ultraplano de apenas 1,8 cm (muy fácil de subir)",
+        "Dígitos claros de 30 mm",
+        "Encendido Quick Start"
+      ],
+      "pros": [
+        "Excelente agarre bajo los pies incluso con humedad",
+        "Altura mínima de 1,8 cm que reduce el riesgo de tropiezo"
+      ],
+      "cons": [
+        "Pila botón CR2032 y pantalla sin retroiluminación en algunas variantes",
+        "Dígitos algo más pequeños que la Soehnle Comfort 600"
+      ],
+      "analysis": "La Beurer GS 300 destaca por su perfil bajísimo (18 mm) y su revestimiento completo de silicona antideslizante, evitando la sensación fría y resbaladiza del cristal desnudo en personas mayores.",
+      "queryES": "Beurer GS 300 bascula antideslizante",
+      "queryUS": "Beurer GS 300 anti-slip scale"
+    },
+    {
+      "name": "Etekcity EB9380H",
+      "badge": "Mejor Económica Retroiluminada",
+      "bestFor": "Presupuestos ajustados que buscan buena pantalla iluminada con pilas AAA",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Sin app · 2× AAA",
+      "priceRange": "20–28 €/$",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Encendido Step-On automático sin tocar botones",
+        "Funciona con 2 pilas AAA comunes",
+        "Lectura en pasos de 50 g o 100 g"
+      ],
+      "pros": [
+        "Muy económica, fiable y con luz de fondo para leer en penumbra",
+        "Pilas AAA fáciles de cambiar"
+      ],
+      "cons": [
+        "Plataforma de 30 × 30 cm algo más justa y cristal liso",
+        "Sin voz ni recubrimiento antideslizante"
+      ],
+      "analysis": "Si buscas una opción económica de unos 25 euros con buena visibilidad gracias a su retroiluminación LED y cero apps, la Etekcity EB9380H cumple con nota.",
+      "queryES": "Etekcity EB9380H bascula digital",
+      "queryUS": "Etekcity EB9380H digital bathroom scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-y-seguridad-personas-mayores",
+      "heading": "Altura del escalón, agarre antideslizante y prevención de caídas",
+      "level": 2,
+      "paragraphs": [
+        "Al elegir una báscula para personas mayores o con movilidad reducida, la seguridad física pesa más que cualquier función conectada. Una plataforma demasiado alta o estrecha obliga a levantar mucho el pie y juntar los tobillos, aumentando el riesgo de perder el equilibrio.",
+        "Busca siempre básculas de perfil bajo (entre 1,8 y 2,5 cm de altura) con anchura superior a 30–35 cm y topes de goma firmes en la base para que el aparato no se deslice sobre las baldosas al apoyar primero un pie."
+      ],
+      "bullets": [
+        "Evita colocar la báscula sobre alfombrillas: además de falsear el peso, hacen que la base bascule.",
+        "Si el usuario suele pesarse tras la ducha, prioriza superficies de silicona o polímero texturizado frente al cristal liso.",
+        "Coloca la báscula cerca de una pared o mueble firme donde poder apoyar suavemente una mano antes de centrarse."
+      ]
+    },
+    {
+      "id": "tamano-de-digitos-y-contraste-real",
+      "heading": "Tamaño real de los dígitos (30–45 mm) y por qué importa la retroiluminación",
+      "level": 2,
+      "paragraphs": [
+        "Un display gris clásico de 25 mm sin luz de fondo es casi imposible de leer desde 1,65 metros de distancia sin gafas de cerca. Cuando el usuario se inclina hacia delante para intentar verlo, desplaza su centro de gravedad y altera la lectura de las galgas extensiométricas.",
+        "Para garantizar una lectura erguida, exige dígitos de al menos 35 a 45 mm con retroiluminación activa (preferiblemente números blancos brillantes sobre fondo oscuro, como en la Soehnle Style Sense Comfort 600)."
+      ],
+      "table": {
+        "caption": "Guía de accesibilidad según limitación visual o física",
+        "headers": [
+          "Necesidad principal",
+          "Característica clave a exigir",
+          "Modelo recomendado"
+        ],
+        "rows": [
+          [
+            "Baja visión severa / sin gafas",
+            "Voz en español + plataforma sin cristal",
+            "MyWeigh XL-550 Talking"
+          ],
+          [
+            "Presbicia leve / vista cansada",
+            "Dígitos LED blancos ≥ 45 mm",
+            "Soehnle Style Sense Comfort 600"
+          ],
+          [
+            "Inestabilidad o miedo a resbalar",
+            "Silicona antideslizante + perfil 18 mm",
+            "Beurer GS 300"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ventajas-basculas-parlantes-en-espanol",
+      "heading": "Cómo funcionan las básculas parlantes y qué revisar antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas con síntesis de voz integran un pequeño altavoz inferior que pronuncia el peso estable unos dos segundos después de subir. Es importante comprobar en las especificaciones que incluya idioma español (muchos modelos importados baratos solo hablan inglés o alemán) y que cuente con interruptor físico para silenciarla o regular el volumen si alguien se pesa temprano."
+      ],
+      "callout": {
+        "label": "Consejo para Cuidadores",
+        "text": "Si compras una báscula para una persona mayor con insuficiencia cardíaca o renal que debe vigilar la retención de líquidos, elige un modelo 100 % sin app de encendido Step-On automático y deja una libreta con bolígrafo justo al lado."
+      }
+    },
+    {
+      "id": "cero-apps-y-pilas-faciles-de-cambiar",
+      "heading": "Por qué evitar apps Bluetooth y pilas de botón en usuarios mayores",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas inteligentes con Bluetooth suelen confundir a usuarios mayores si cambian de unidad por error o muestran iconos de emparejamiento parpadeando. Un modelo 'solo peso' con encendido automático al subir y pilas AA/AAA estándar (mucho más fáciles de cambiar que las diminutas pilas botón CR2032) garantiza años de uso sin frustraciones."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué báscula comprar para una persona mayor según su autonomía",
+    "paragraphs": [
+      "Si la persona tiene baja visión importante o problemas de espalda que le impiden mirar hacia abajo, la MyWeigh XL-550 Talking es la inversión más segura: habla en español claro, prescinde del cristal resbaladizo y ofrece 38 cm de anchura para apoyar los pies con total estabilidad.",
+      "Si su vista es aceptable pero necesita números gigantes y nítidos en la oscuridad del baño, la Soehnle Style Sense Comfort 600 con dígitos de 4,5 cm es la mejor alternativa visual. Y si el baño suele estar húmedo y la prioridad es evitar resbalones, la Beurer GS 300 de silicona antideslizante aporta una tranquilidad inmejorable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede apagar la voz de la MyWeigh XL-550 Talking?",
+      "answer": "Sí. Dispone de un interruptor en la parte inferior o trasera para seleccionar el idioma (español, inglés, alemán, francés) o silenciar por completo el altavoz y usarla solo con la pantalla retroiluminada."
+    },
+    {
+      "question": "¿Es seguro usar básculas parlantes o de pantalla grande con marcapasos?",
+      "answer": "Sí, siempre que sean básculas de 'solo peso' sin medición de bioimpedancia (grasa corporal). Ninguno de los cuatro modelos recomendados en esta comparativa emite corriente bioeléctrica a través de los pies."
+    },
+    {
+      "question": "¿Por qué conviene evitar las pilas CR2032 en básculas para mayores?",
+      "answer": "Las pilas botón CR2032 tienen tapas pequeñas con pestañas duras difíciles de abrir con artrosis y duran menos que las pilas AA o AAA convencionales, que además son mucho más fáciles de encontrar en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

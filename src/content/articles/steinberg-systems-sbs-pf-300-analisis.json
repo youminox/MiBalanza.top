@@ -1,0 +1,254 @@
+{
+  "id": 32,
+  "slug": "steinberg-systems-sbs-pf-300-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Steinberg Systems SBS-PF-300 (300 kg): Análisis Industrial",
+  "metaDescription": "Análisis de la báscula de plataforma plegable Steinberg SBS-PF-300: división de 50 g, mástil abatible, batería de larga autonomía y comparativa contra Vevor.",
+  "primaryKeyword": "steinberg systems sbs-pf-300 analisis",
+  "secondaryKeywords": [
+    "bascula plataforma plegable steinberg 300kg",
+    "sbs-pf-300 opiniones",
+    "bascula almacen plegable"
+  ],
+  "amazonBrandsModels": [
+    "Steinberg Systems SBS-PF-300",
+    "Vevor Plataforma 300 kg",
+    "Rhino BAP-300"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Industrial Plataforma Plegable",
+    "maxCapacity": "300 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "Uso interno de almacén (no CE+M)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Steinberg Systems SBS-PF-300 es una báscula de plataforma plegable de 300 kg muy práctica para almacenes, talleres agrícolas y zonas de recepción de mercancía gracias a su división de 50 gramos, su mástil abatible y su batería recargable interna. Ofrece mejor acabado de soldadura y estabilidad electrónica que las plataformas genéricas económicas como Vevor, aunque carece de homologación CE+M para venta directa al público.",
+  "comparisonTable": {
+    "caption": "Steinberg Systems SBS-PF-300 frente a sus alternativas de 300 kg en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad / División",
+      "Plataforma",
+      "Mástil plegable",
+      "Alimentación"
+    ],
+    "rows": [
+      [
+        "Steinberg Systems SBS-PF-300",
+        "300 kg / 50 g",
+        "50 × 40 cm acero antideslizante",
+        "Sí (bisagra reforzada)",
+        "Red 230V + Batería interna"
+      ],
+      [
+        "Vevor Plataforma 300 kg",
+        "300 kg / 50 g – 100 g",
+        "50 × 40 cm acero / inox según versión",
+        "Sí",
+        "Red + Batería interna"
+      ],
+      [
+        "Rhino BAP-300",
+        "300 kg / 50 g (100 g)",
+        "50 × 40 cm acero",
+        "Sí (mástil abatible)",
+        "Red + Batería recargable 100h"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Steinberg Systems SBS-PF-300",
+      "badge": "Modelo Analizado",
+      "bestFor": "Almacenes, cooperativas agrícolas, logística interna y talleres que necesitan mover o guardar la báscula",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "50 × 40 cm",
+      "powerOrConnectivity": "Red 230V + Batería recargable (hasta 40–60 h)",
+      "priceRange": "95–130 €/$",
+      "keySpecs": [
+        "Resolución fina de 50 g en todo el rango hasta 300 kg",
+        "Columna plegable de acero para transporte en furgoneta o almacenaje",
+        "Tres pantallas LED verdes de alto brillo (peso, precio unitario, total)",
+        "4 pies regulables con nivelación para suelos irregulares de nave"
+      ],
+      "pros": [
+        "Excelente relación entre capacidad de 300 kg y sensibilidad de 50 gramos",
+        "Chasis robusto con superficie estriada antideslizante para sacos y bidones",
+        "Batería interna fiable para trabajar en muelles de carga sin enchufe cercano"
+      ],
+      "cons": [
+        "No homologada CE + M: solo válida para control interno y logística, no venta directa",
+        "El cabezal superior es de plástico ABS y conviene protegerlo de golpes frontales"
+      ],
+      "analysis": "La Steinberg Systems SBS-PF-300 se ha ganado un hueco sólido en pequeñas naves industriales, almacenes e-commerce y explotaciones agrícolas por resolver dos necesidades a la vez: soportar bultos pesados de hasta 300 kilos con buena sensibilidad (50 gramos) y plegarse en diez segundos para caber en el maletero de una furgoneta o debajo de una estantería. Su plataforma de 50 × 40 cm incorpora chapa estriada que evita que sacos de pienso, cajas plastificadas o bidones resbalen al apoyarlos. Bajo el plato trabaja una celda de carga central tipo viga de cortadura (single point) protegida contra sobrecargas moderadas. El visor LED verde situado en lo alto del mástil se lee sin problemas incluso en naves con iluminación pobre.",
+      "queryES": "Steinberg Systems SBS-PF-300 bascula 300 kg",
+      "queryUS": "Steinberg Systems 300 kg folding platform scale"
+    },
+    {
+      "name": "Vevor Plataforma 300 kg",
+      "badge": "Alternativa Económica",
+      "bestFor": "Uso esporádico en garaje o almacén con presupuesto muy ajustado",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "50 × 40 cm",
+      "powerOrConnectivity": "Red + Batería interna",
+      "priceRange": "55–85 €/$",
+      "keySpecs": [
+        "Mismo concepto plegable con columna abatible",
+        "Pantalla LED frontal de dígitos rojos o verdes",
+        "Teclado numérico básico con memorias de cálculo",
+        "Patas niveladoras roscadas"
+      ],
+      "pros": [
+        "Precio notablemente inferior (a menudo 30–40 €/$ menos)",
+        "Cumple para comprobaciones ocasionales de peso bruto"
+      ],
+      "cons": [
+        "Control de calidad irregular en soldaduras y ajuste de fábrica",
+        "Batería interna y cargador de calidad más básica a largo plazo"
+      ],
+      "analysis": "Las básculas plegables de 300 kg comercializadas por Vevor comparten una arquitectura externa casi calcada a la Steinberg, pero suelen recortar en el grosor de la chapa, la calidad de las soldaduras de la bisagra del mástil y el filtrado electrónico de la celda. Si la usas dos veces al mes puede bastarte; para uso diario en almacén, la Steinberg ofrece mayor durabilidad.",
+      "queryES": "Vevor bascula plataforma 300 kg plegable",
+      "queryUS": "Vevor 300 kg folding platform scale"
+    },
+    {
+      "name": "Rhino BAP-300",
+      "badge": "Alternativa Popular en Latam / México",
+      "bestFor": "Bodegas, ferreterías y comercios en Latinoamérica que buscan recambios locales fáciles",
+      "capacityMax": "300 kg",
+      "precisionDivision": "50 g / 100 g",
+      "platformSize": "50 × 40 cm",
+      "powerOrConnectivity": "Red 110/220V + Batería recargable",
+      "priceRange": "90–135 USD",
+      "keySpecs": [
+        "Batería recargable de hasta 100 horas de duración",
+        "Acabado de acero al carbono pintado de alta resistencia",
+        "Mástil plegable con seguro metálico",
+        "Funciones de tara, suma de artículos y cálculo de cambio"
+      ],
+      "pros": [
+        "Muy extendida en México y Latam con amplia disponibilidad de refacciones",
+        "Autonomía sobresaliente de batería para jornadas largas"
+      ],
+      "cons": [
+        "Disponibilidad limitada en Amazon España frente a Steinberg",
+        "Sin puerto RS-232 para conectar a PC"
+      ],
+      "analysis": "Si nos lees desde México o Latinoamérica, la Rhino BAP-300 es el equivalente directo y más fácil de conseguir frente a la Steinberg Systems europea. Comparte capacidad de 300 kg, plataforma de 50 × 40 cm y mástil abatible, destacando por su autonomía de batería.",
+      "queryES": "Rhino BAP-300 bascula plataforma",
+      "queryUS": "Rhino BAP-300 platform scale 300 kg"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-plegable-y-celda-de-carga",
+      "heading": "Estructura de 50 × 40 cm, bisagra del mástil y celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula industrial portátil, el punto mecánico más crítico es siempre la bisagra que une la columna del visor con la base. En modelos muy baratos, esa articulación acaba cogiendo holgura y pellizcando el cable interno de señal. La Steinberg SBS-PF-300 utiliza un pasador metálico firme con pestillo de bloqueo que mantiene el mástil rígido en vertical y guía el cable por el interior de forma protegida.",
+        "Bajo la plataforma de acero lacado estriado de 50 × 40 cm se aloja una celda de carga central de aluminio-aleación preparada para soportar hasta 300 kg con una división de 50 gramos. Este diseño de celda única exige apoyar el bulto razonablemente centrado; aunque compensa cargas excéntricas moderadas, evitar apoyar 250 kg justo en una esquina alarga la vida útil del sensor."
+      ],
+      "bullets": [
+        "Pies roscados de goma ajustables en las cuatro esquinas para nivelar sobre hormigón irregular.",
+        "Altura total desplegada cómoda para leer el visor sin agacharse.",
+        "Peso propio manejable (~11–12 kg) para cargarla entre dos estanterías o en furgoneta."
+      ]
+    },
+    {
+      "id": "precision-50g-en-300kg-y-repetibilidad",
+      "heading": "Precisión de 50 gramos hasta 300 kg: qué esperar en uso real",
+      "level": 2,
+      "paragraphs": [
+        "Contar con una división de 50 g en una báscula de 300 kg equivale a una relación de 6,000 divisiones (300,000 g / 50 g). En pruebas de control interno de almacén, esto permite detectar si a una caja maestra de 25 kg le falta un solo componente de 100 g, algo imposible en básculas industriales de 100 g o 200 g de división.",
+        "Para mantener esa repetibilidad de ±50–100 g en el día a día, es imprescindible nivelar las cuatro patas antes de empezar la jornada y evitar dejar cargas pesadas reposando sobre la plataforma durante la noche, ya que la fatiga continua del metal puede generar ligera histéresis en el retorno a cero."
+      ],
+      "table": {
+        "caption": "Comportamiento técnico esperado de la Steinberg SBS-PF-300 según carga",
+        "headers": [
+          "Rango de carga",
+          "División en pantalla",
+          "Aplicación típica en almacén"
+        ],
+        "rows": [
+          [
+            "0,5 kg – 30 kg",
+            "50 g",
+            "Cajas de paquetería, paquetes Amazon FBA, garrafas"
+          ],
+          [
+            "30 kg – 150 kg",
+            "50 g",
+            "Sacos agrícolas, bobinas, pedidos paletizados ligeros"
+          ],
+          [
+            "150 kg – 300 kg",
+            "50 g",
+            "Bidones, maquinaria pequeña, control de recepción"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cabezal-led-funciones-y-bateria",
+      "heading": "Cabezal con triple pantalla LED, funciones de cálculo y autonomía",
+      "level": 2,
+      "paragraphs": [
+        "El terminal superior de la SBS-PF-300 incorpora tres displays LED verdes de alto contraste (Peso, Precio unitario y Total), además de un teclado numérico protegido contra el polvo con botones TARE, ZERO y 7 memorias rápidas. Aunque incluye cálculo de importe, conviene recordar que es una herramienta para presupuestos internos o control de costes, nunca para venta directa al público.",
+        "La batería recargable integrada proporciona entre 40 y 60 horas de trabajo continuo dependiendo de la intensidad de los LED, y puede seguir operando conectada a la toma de 230V mientras se recarga sin interrumpir la jornada de expedición."
+      ],
+      "callout": {
+        "label": "Advertencia de Uso Legal",
+        "text": "La Steinberg Systems SBS-PF-300 NO está verificada ni homologada CE + M. Puedes usarla para comprobar albaranes de proveedores, calcular portes de envío o pesar cosecha propia para control interno, pero nunca para fijar el precio de venta directa al público."
+      }
+    },
+    {
+      "id": "mantenimiento-y-cuando-elegir-acero-inox",
+      "heading": "Mantenimiento en almacén y cuándo conviene dar el salto a acero inoxidable",
+      "level": 2,
+      "paragraphs": [
+        "El plato de acero pintado de la SBS-PF-300 resiste bien golpes secos y cajas de cartón, pero si trabajas en entornos húmedos, cámaras frigoríficas, pescaderías o salas de lavado con manguera a presión, la pintura acabará saltando y aparecerá corrosión.",
+        "En esos escenarios húmedos es preferible buscar una plataforma íntegramente fabricada en acero inoxidable AISI 304 con indicador sellado IP65 o IP67, aunque implique renunciar al mecanismo plegable económico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si la Steinberg Systems SBS-PF-300 es para tu negocio",
+    "paragraphs": [
+      "La Steinberg SBS-PF-300 es la compra más equilibrada si necesitas pesar bultos entre 5 y 300 kilos de forma habitual en un almacén seco, taller o nave agrícola, valoras una resolución de 50 gramos y necesitas plegar la columna para ahorrar espacio o subirla a una furgoneta. Frente a opciones genéricas más baratas como Vevor, pagas un pequeño extra por mejor acabado mecánico, garantía europea y mayor fiabilidad de la electrónica.",
+      "Descártala únicamente en tres casos: si necesitas homologación legal CE + M para cobrar al peso frente al cliente, si vas a limpiarla con agua abundante o trabajar en ambientes salinos/húmedos (donde hace falta acero inoxidable IP65+), o si necesitas conectar la báscula por USB/RS-232 a un programa de gestión logística."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Está homologada la Steinberg Systems SBS-PF-300 para vender al público?",
+      "answer": "No. La SBS-PF-300 es una báscula industrial de control interno sin verificación metrológica CE + M. Es legal para logística, inventario, control de recepción y cálculo de envíos, pero no para transacciones comerciales reguladas al peso."
+    },
+    {
+      "question": "¿Cuánto dura la batería interna y se puede usar enchufada?",
+      "answer": "Con una carga completa ofrece entre 40 y 60 horas de uso continuo. Además, incluye adaptador de corriente para trabajar conectada a la red eléctrica mientras se carga la batería sin detener la actividad del almacén."
+    },
+    {
+      "question": "¿Cabe un palé europeo encima de la plataforma de 50 × 40 cm?",
+      "answer": "Un palé europeo estándar mide 120 × 80 cm, por lo que sobresaldría demasiado y perdería estabilidad sobre una plataforma de 50 × 40 cm. Esta báscula está pensada para cajas grandes, sacos, bidones o bultos individuales de hasta 300 kg; para palés completos necesitas una báscula transpaleta o plataforma de suelo de 120 × 120 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos",
+    "como-funciona-balanza-cuentapiezas-peso-unitario-apw"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": 142,
+  "slug": "organizar-meal-prep-semanal-balanza-cocina-macros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Meal Prep Semanal con Balanza de Cocina: Porciones Exactas",
+  "metaDescription": "Método rápido para dividir lotes de guisos, arroces y proteínas en tápers iguales usando el peso total cocinado y la función tara.",
+  "primaryKeyword": "como hacer meal prep pesando porciones con balanza",
+  "secondaryKeywords": [
+    "como hacer meal prep pesando porciones con balanza",
+    "como hacer meal prep pesando porciones con balanza guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [
+    "Etekcity EK6015",
+    "MyWeigh KD-8000"
+  ],
+  "scaleSpecBadge": {
+    "category": "Cocina y Nutrición",
+    "maxCapacity": "5000 g – 8000 g",
+    "division": "1 g",
+    "calibrationOrLegal": "Uso doméstico · Función Tara"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1177,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para organizar un meal prep semanal con macros exactos sin perder tiempo, pesa los ingredientes en crudo antes de cocinar, calcula el total de la olla cocinada descontando el peso del recipiente vacío (previamente anotado) y divide esa cifra entre el número de tápers. Usando la función TARE directamente sobre cada táper, repartes raciones idénticas en menos de dos minutos.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Etekcity EK6015 (5 kg × 1 g)",
+      "badge": "Ideal para Meal Prep Diario",
+      "bestFor": "Preparar lotes de comida semanales y pesar directamente sobre tápers o platos",
+      "capacityMax": "5000 g",
+      "precisionDivision": "1 g",
+      "platformSize": "18 × 14 cm",
+      "powerOrConnectivity": "2× pilas AAA o USB-C según versión",
+      "priceRange": "13–18 €/$",
+      "keySpecs": [
+        "Superficie de acero inoxidable lavable",
+        "Botón TARE rápido para encadenar ingredientes",
+        "Lectura en gramos y mililitros"
+      ],
+      "pros": [
+        "No se apaga de golpe mientras preparas ingredientes",
+        "Muy fácil de limpiar tras manipular carnes o salsas"
+      ],
+      "cons": [
+        "Si apoyas una olla muy caliente, usa siempre salvamanteles tarado"
+      ],
+      "analysis": "Para el meal prep semanal no necesitas precisión de 0.1 g, sino una plataforma de acero inoxidable amplia donde quepa un táper de vidrio de 1 litro y un botón TARE que responda al instante. La Etekcity EK6015 cumple con creces por menos de 20 euros.",
+      "queryES": "Etekcity EK6015 bascula cocina",
+      "queryUS": "Etekcity EK6015 digital kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-crudo-vs-cocinado-macros",
+      "heading": "Crudo frente a cocinado: por qué el peso cambia y cómo no equivocarse",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al contar calorías y macronutrientes en el meal prep es mezclar tablas en crudo con pesos en cocinado. Al cocinar, la pechuga de pollo o el salmón pierden entre un 20 % y un 30 % de agua, concentrando sus proteínas en menos gramos; por el contrario, el arroz, la pasta y las legumbres absorben agua y multiplican su peso por 2.5 o 3 veces.",
+        "La forma más limpia y exacta de trabajar es pesar siempre los ingredientes en crudo antes de meterlos en la sartén u olla, registrar el total de la receta en tu aplicación de macros y, una vez cocinado todo el lote, dividir el peso final resultante en partes iguales."
+      ],
+      "table": {
+        "caption": "Variación orientativa de peso entre alimento crudo y cocinado",
+        "headers": [
+          "Alimento",
+          "Peso en Crudo",
+          "Peso Cocinado Aprox.",
+          "Factor de Cambio"
+        ],
+        "rows": [
+          [
+            "Pechuga de pollo a la plancha",
+            "1000 g",
+            "720 – 780 g",
+            "Pierde ~25 % agua"
+          ],
+          [
+            "Arroz blanco o basmati hervido",
+            "400 g",
+            "1100 – 1200 g",
+            "Multiplica ×2.8"
+          ],
+          [
+            "Pasta seca de trigo",
+            "400 g",
+            "950 – 1050 g",
+            "Multiplica ×2.5"
+          ],
+          [
+            "Lentejas secas cocidas",
+            "300 g",
+            "750 – 850 g",
+            "Multiplica ×2.7"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "metodo-peso-olla-vacia-tara",
+      "heading": "El truco de anotar el peso de tus ollas vacías para dividir lotes",
+      "level": 2,
+      "paragraphs": [
+        "Si cocinas un guiso grande de chili con carne, estofado o arroz caldoso para cinco días, no vas a volcar la olla entera sobre un plato para saber cuánto pesa el lote. El método profesional en cocina consiste en pesar tus dos o tres ollas y sartenes principales vacías (sin tapa) y anotar su peso en una nota del móvil o con rotulador en una etiqueta.",
+        "Cuando termines de cocinar, coloca un salvamanteles de corcho o silicona sobre la balanza (para no transmitir calor directo al sensor), pulsa TARE para ponerlo a cero, apoya la olla caliente encima y resta el peso de la olla vacía. Divide esa cifra neta entre 5 tápers y tendrás la ración exacta en gramos para cada día."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca pongas una olla a 100 °C directamente sobre el plato de acero de una balanza digital sin aislante térmico. El calor dilata la galga extensiométrica de aluminio y provoca lecturas erráticas o daños en la electrónica."
+      }
+    },
+    {
+      "id": "reparto-en-cadena-con-tara",
+      "heading": "Cómo llenar 5 tápers seguidos sin lavar platos intermedios",
+      "level": 2,
+      "paragraphs": [
+        "La función TARE (tara) convierte el reparto semanal en una cadena de montaje rápida. Coloca el primer táper abierto sobre la balanza, pulsa TARE hasta ver 0 g y sirve el arroz hasta alcanzar la ración calculada (por ejemplo, 220 g). Sin retirar el recipiente, vuelve a pulsar TARE y añade la proteína (150 g de pollo). Pulsa TARE una vez más y agrega las verduras salteadas o la salsa.",
+        "Repite la secuencia con los demás recipientes. Al pesar directamente dentro del táper definitivo, ahorras tiempo de fregado y evitas que queden restos pegados en cuencos intermedios."
+      ],
+      "bullets": [
+        "Si la báscula tiene apagado automático muy corto (60 s), busca un modelo con 120–180 s o desactivable como la MyWeigh KD-8000.",
+        "En aceites y aderezos calóricos, es más preciso pesar la botella antes y después en la balanza (tara negativa) que manchar cucharas.",
+        "Etiqueta la tapa con los gramos de proteína y carbohidrato si compartes nevera."
+      ]
+    },
+    {
+      "id": "errores-comunes-en-aceites-y-salsas",
+      "heading": "Cómo pesar aceites, cremas de frutos secos y salsas sin manchar",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en dietas de definición es echar 'un chorrito' de aceite de oliva a ojo: una cucharada sopera mal medida aporta 90 a 135 kcal extra. Para medir con exactitud de 1 gramo sin ensuciar medidores, aplica la técnica de la tara inversa.",
+        "Coloca la botella de aceite o el bote de crema de cacahuete sobre la balanza, pulsa TARE para marcar 0 g, levanta el bote, vierte la cantidad deseada en la sartén o bol y vuelve a apoyar el bote en la balanza. La pantalla mostrará en negativo (por ejemplo, -12 g) la cantidad exacta que has servido."
+      ]
+    },
+    {
+      "id": "organizacion-semanal-por-bloques",
+      "heading": "Planificación práctica en 90 minutos: orden de pesaje recomendado",
+      "level": 2,
+      "paragraphs": [
+        "Para optimizar los tiempos en la cocina, empieza pesando en crudo los alimentos de cocción larga (arroz, patatas, legumbres o carnes al horno) mientras se precalienta el horno o hierve el agua. Mientras se cocinan, pesa y corta las verduras frescas.",
+        "Al finalizar las cocciones, alinea todos los tápers abiertos sobre la encimera y reparte componente por componente usando el botón TARE. Con un poco de práctica, en menos de hora y media tendrás resueltas las comidas y cenas laborales de toda la semana con precisión nutricional real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué buscar en una balanza de cocina si haces meal prep semanal",
+    "paragraphs": [
+      "Si cocinas lotes para toda la semana, evita las minibásculas de 500 g o 1 kg: al apoyar una olla de hierro o vidrio con guiso dentro superarás fácilmente los 3 o 4 kg. Busca una báscula de cocina con capacidad mínima de 5 kg (o incluso 8 kg como la MyWeigh KD-8000) y plataforma amplia para que el táper no tape la pantalla.",
+      "Valora también que tenga un tiempo de autoapagado generoso (mínimo 2 minutos) para que no se resetee a cero mientras estás buscando una cuchara o abriendo un bote."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor pesar la comida cruda o cocinada para contar macros?",
+      "answer": "Lo más exacto es pesar los ingredientes en crudo antes de cocinar, porque el contenido nutricional de las etiquetas y bases de datos se refiere al alimento crudo y el grado de evaporación de agua al cocinar varía mucho según el tiempo y el fuego."
+    },
+    {
+      "question": "¿Qué capacidad mínima debe tener una balanza para hacer meal prep?",
+      "answer": "Se recomienda una capacidad mínima de 5 kg (5000 gramos) con división de 1 gramo. Así podrás apoyar tápers de vidrio pesados o cacerolas medianas completas sin activar el aviso de sobrecarga."
+    },
+    {
+      "question": "¿Cómo peso el aceite de oliva sin ensuciar cucharas medidoras?",
+      "answer": "Coloca la botella de aceite encima de la balanza, pulsa TARE para ponerla a 0 g, sirve el aceite en la sartén y vuelve a poner la botella en la balanza: el número negativo en pantalla (ej. -10 g) indica los gramos exactos servidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

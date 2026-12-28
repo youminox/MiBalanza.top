@@ -1,0 +1,183 @@
+{
+  "id": 144,
+  "slug": "masa-muscular-esqueletica-vs-masa-libre-grasa-ffm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Masa Muscular Esquelética vs Masa Libre de Grasa en Apps BIA",
+  "metaDescription": "Por qué una app marca 58 kg de músculo y otra 32 kg en la misma persona: entiende la diferencia entre FFM (agua + órganos + hueso + músculo) y músculo esquelético.",
+  "primaryKeyword": "diferencia masa muscular esqueletica y masa libre de grasa",
+  "secondaryKeywords": [
+    "diferencia masa muscular esqueletica y masa libre de grasa",
+    "diferencia masa muscular esqueletica y masa libre de grasa guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Interpretación de Métricas BIA",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Terminología científica BIA y DEXA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1172,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia es sencilla: la Masa Libre de Grasa (FFM o Fat-Free Mass) engloba absolutamente todo tu cuerpo excepto la grasa (músculo, agua, huesos, órganos y piel), por lo que suele rondar el 70–85 % de tu peso total. En cambio, la Masa Muscular Esquelética (SMM) mide únicamente los músculos voluntarios adheridos al esqueleto que puedes hipertrofiar entrenando, situándose normalmente entre el 35 % y el 48 % de tu peso.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 (Báscula Inteligente Bluetooth)",
+      "badge": "App Clara con Ambas Métricas",
+      "bestFor": "Seguir por separado la Masa Libre de Grasa (FFM) y la Masa Muscular Esquelética sin confusiones",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth (App Renpho Health)",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Desglose separado de Masa Muscular, Músculo Esquelético y Masa Libre de Grasa",
+        "Sincronización directa con Apple Salud, Google Fit y Samsung Health",
+        "Plataforma de vidrio templado con 4 electrodos de alta sensibilidad"
+      ],
+      "pros": [
+        "Interfaz intuitiva que explica cada indicador en español",
+        "Excelente relación calidad-precio"
+      ],
+      "cons": [
+        "Medición solo por pies (extrapola el tren superior)"
+      ],
+      "analysis": "Muchas aplicaciones de básculas baratas traducen mal 'Fat-Free Mass' como 'Músculo', generando cifras absurdas de 60 kg de músculo en una persona de 75 kg. Aplicaciones más cuidadas como Renpho Health o Zepp Life distinguen claramente entre masa muscular total, músculo esquelético y masa libre de grasa.",
+      "queryES": "Renpho bascula inteligente elis 1",
+      "queryUS": "Renpho smart scale body fat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-masa-libre-de-grasa-ffm",
+      "heading": "Qué incluye exactamente la Masa Libre de Grasa (FFM o Masa Magra)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando ves en la aplicación de tu báscula un valor sorprendentemente alto —por ejemplo, 58 kg en un hombre de 75 kg—, casi con seguridad estás mirando la Masa Libre de Grasa (FFM, por sus siglas en inglés Fat-Free Mass), aunque algunas apps mal traducidas la etiqueten simplemente como 'masa muscular'.",
+        "La FFM es una resta matemática directa: Peso Total menos Peso de Grasa Corporal. Dentro de esa bolsa entran el agua corporal total (intra y extracelular), los huesos, los órganos internos, la sangre, los tejidos conectivos y todos los tipos de músculo (esquelético, cardíaco y liso)."
+      ],
+      "table": {
+        "caption": "Comparativa de compartimentos corporales en un adulto de 75 kg con 20 % de grasa",
+        "headers": [
+          "Concepto en la App",
+          "Qué Incluye",
+          "Peso Típico (75 kg)",
+          "Porcentaje Habitual"
+        ],
+        "rows": [
+          [
+            "Grasa Corporal",
+            "Tejido adiposo subcutáneo y visceral",
+            "15.0 kg",
+            "20 %"
+          ],
+          [
+            "Masa Libre de Grasa (FFM)",
+            "Todo menos la grasa (agua, hueso, órganos, músculo)",
+            "60.0 kg",
+            "80 %"
+          ],
+          [
+            "Masa Muscular Total",
+            "Músculo esquelético + músculo liso + cardíaco + agua muscular",
+            "~42.0 – 55.0 kg",
+            "55 – 73 % (según marca)"
+          ],
+          [
+            "Masa Muscular Esquelética (SMM)",
+            "Solo músculos voluntarios unidos a los huesos",
+            "~30.0 – 34.0 kg",
+            "40 – 45 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-masa-muscular-esqueletica-smm",
+      "heading": "Qué es la Masa Muscular Esquelética (SMM) y por qué importa más al entrenar",
+      "level": 2,
+      "paragraphs": [
+        "La Masa Muscular Esquelética (SMM, Skeletal Muscle Mass) aísla únicamente los músculos que mueven tus articulaciones y responden al entrenamiento de fuerza: cuádriceps, pectorales, dorsales, bíceps, etc. No incluye el músculo liso del intestino ni el músculo cardíaco ni el peso mineral de los huesos.",
+        "Por eso su cifra es siempre notablemente inferior a la FFM (suele moverse entre 28 y 38 kg en hombres adultos y entre 18 y 26 kg en mujeres adultas). Es el indicador más honesto para evaluar si una rutina de gimnasio está generando hipertrofia real o si estás perdiendo músculo durante un déficit calórico."
+      ],
+      "callout": {
+        "label": "Clave de Interpretación",
+        "text": "Si bebes un litro de agua antes de pesarte, tu Masa Libre de Grasa (FFM) subirá ~1 kg de golpe porque el agua forma parte de la FFM. En cambio, la Masa Muscular Esquelética (SMM) debería mantenerse mucho más estable, aunque los algoritmos BIA también sufren ligeras variaciones por hidratación."
+      }
+    },
+    {
+      "id": "por-que-cambian-cifras-entre-marcas",
+      "heading": "Por qué Xiaomi, Renpho, Garmin y Tanita muestran números distintos",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única fórmula universal para convertir la impedancia eléctrica (ohmios) en kilogramos de músculo. Cada fabricante entrena sus algoritmos contra muestras poblacionales distintas (asiáticas, europeas o norteamericanas) medidas previamente con máquinas DEXA o resonancia magnética.",
+        "Además, marcas como Xiaomi o Tanita suelen reportar la 'Masa Muscular' incluyendo el agua intracelular ligada al músculo, mientras que otras apps muestran exclusivamente el músculo esquelético seco o calculan la SMM mediante ecuaciones específicas de Janssen. Comparar tu cifra de Renpho directamente con la de una máquina InBody de gimnasio siempre arrojará diferencias."
+      ],
+      "bullets": [
+        "Utiliza siempre la misma báscula y la misma aplicación para evaluar tu progreso.",
+        "No compares valores absolutos entre dos marcas distintas; compara la tendencia en tu propia gráfica.",
+        "Verifica en los ajustes de la app si tu perfil tiene marcado correctamente el sexo, la altura y el modo atleta."
+      ]
+    },
+    {
+      "id": "el-error-del-modo-atleta-en-basculas",
+      "heading": "Cuidado con activar el 'Modo Atleta' sin entrenar más de 10 horas semanales",
+      "level": 2,
+      "paragraphs": [
+        "Muchas básculas inteligentes incluyen un interruptor llamado 'Modo Atleta'. Al activarlo, el software cambia de fórmula matemática asumiendo que tienes una densidad muscular y un nivel de hidratación distintos, lo que suele reducir artificialmente el porcentaje de grasa corporal mostrado entre un 3 % y un 6 %.",
+        "Solo debes activarlo si entrenas de forma intensa y constante más de 10 horas semanales y tienes una frecuencia cardíaca en reposo muy baja. Para la mayoría de usuarios que entrenan 3 o 4 días en el gimnasio, el modo estándar ofrece tendencias más coherentes."
+      ]
+    },
+    {
+      "id": "como-evaluar-progreso-sin-obsesionarse",
+      "heading": "Cómo combinar peso, SMM y perímetros corporales",
+      "level": 2,
+      "paragraphs": [
+        "Dado que las básculas domésticas tienen un margen de error en bioimpedancia de ±2 a 4 %, nunca tomes decisiones drásticas de dieta por una lectura aislada de un martes cualquiera. Anota tu promedio semanal de peso y masa muscular esquelética en ayunas, y compleméntalo cada 15 días con una cinta métrica en cintura y cadera.",
+        "Si tu peso total baja ligeramente, tu perímetro de cintura disminuye y tu masa muscular esquelética se mantiene estable o sube, estás recomponiendo tu cuerpo en la dirección correcta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la ficha de una báscula inteligente antes de comprar",
+    "paragraphs": [
+      "Si tu objetivo principal es ganar masa muscular o controlar una etapa de definición, busca básculas cuya aplicación desglose claramente la Masa Muscular Esquelética (SMM) por separado de la Masa Libre de Grasa (FFM). Modelos como la Xiaomi S400 (con doble frecuencia) o la Renpho Elis 1 cumplen muy bien este requisito sin disparar el presupuesto.",
+      "Recuerda también pesarte siempre descalzo, en ayunas y sobre suelo duro: la consistencia de tu hábito matinal es el factor número uno para que los datos de composición corporal tengan valor real."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que mi masa muscular sea de 55 kg si peso 70 kg?",
+      "answer": "Lo más probable es que tu aplicación esté mostrando la Masa Libre de Grasa (FFM) mal traducida como 'masa muscular', ya que incluye huesos, órganos y agua corporal. La masa muscular esquelética real en una persona de 70 kg suele situarse entre 25 y 33 kg."
+    },
+    {
+      "question": "¿Qué porcentaje de masa muscular esquelética se considera saludable?",
+      "answer": "Como referencia general orientativa, en hombres adultos sanos la masa muscular esquelética suele representar entre el 38 % y el 45 % del peso total, mientras que en mujeres adultas sanas se sitúa habitualmente entre el 30 % y el 38 %."
+    },
+    {
+      "question": "¿Por qué baja mi masa muscular en la báscula después de hacer cardio?",
+      "answer": "No has perdido músculo en una hora de ejercicio; has perdido agua y glucógeno por el sudor. Al estar ligeramente deshidratado, aumenta la resistencia eléctrica medida por la báscula y el algoritmo interpreta erróneamente menos masa magra y más grasa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

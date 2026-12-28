@@ -1,0 +1,182 @@
+{
+  "id": 64,
+  "slug": "por-que-bascula-bioimpedancia-cambia-porcentaje-grasa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Por Qué tu Báscula de Bioimpedancia Cambia el % de Grasa Cada Día",
+  "metaDescription": "Cómo afecta tu nivel de hidratación a la conductividad eléctrica BIA y cómo interpretar tendencias mensuales sin obsesionarte con lecturas aisladas.",
+  "primaryKeyword": "por que varia tanto el porcentaje de grasa en la bascula",
+  "secondaryKeywords": [
+    "por que varia tanto el porcentaje de grasa en la bascula",
+    "por que varia tanto el porcentaje de grasa en la bascula guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Técnica Bioimpedancia (BIA)",
+    "maxCapacity": "180 kg",
+    "division": "50 g / 0,1 % grasa",
+    "calibrationOrLegal": "Conductividad eléctrica corporal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1205,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tu báscula de bioimpedancia no mide la grasa directamente: calcula el porcentaje de grasa estimando cuánta agua hay en tus tejidos mediante una microcorriente eléctrica. Por eso, beber medio litro de agua, cenar con más sal, entrenar intenso o pesarte tras la ducha altera la conductividad eléctrica de tus piernas y puede variar la lectura entre un 1 % y un 3 % en cuestión de horas.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Recomendada para Tendencias",
+      "bestFor": "Seguir medias semanales y mensuales de peso y composición en la app",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "3× AAA · Bluetooth",
+      "priceRange": "22–28 €/$",
+      "keySpecs": [
+        "Gráficas históricas por semana, mes y año en Renpho Health",
+        "División de 50 g para detectar variaciones reales de peso",
+        "Sincronización con Apple Health y Google Fit",
+        "Cuatro electrodos metálicos de contacto rápido"
+      ],
+      "pros": [
+        "Permite suavizar las fluctuaciones diarias viendo la curva mensual",
+        "Precio muy accesible para control doméstico",
+        "Buena repetibilidad en peso corporal"
+      ],
+      "cons": [
+        "Frecuencia única BIA sensible a cambios de hidratación",
+        "Solo mide el tren inferior y extrapola al resto del cuerpo"
+      ],
+      "analysis": "La clave para aprovechar una báscula BIA económica como la Renpho Elis 1 no está en obsesionarse con el dato aislado del martes, sino en usar sus gráficas de tendencia mensual pesándote siempre bajo las mismas condiciones fisiológicas.",
+      "queryES": "Renpho Elis 1 bascula bioimpedancia",
+      "queryUS": "Renpho smart scale ES-CS20M"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-impedancia-electrica",
+      "heading": "El principio físico de la BIA: agua, músculo y resistencia eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando te subes descalzo a una báscula inteligente, los electrodos metálicos o el recubrimiento conductor ITO envían una corriente alterna diminuta e imperceptible de una pierna a la otra. La física detrás del método es sencilla: el tejido muscular contiene alrededor de un 75 % de agua y electrolitos, por lo que conduce muy bien la electricidad; en cambio, el tejido adiposo (grasa) apenas contiene agua y actúa como un aislante eléctrico.",
+        "La báscula mide la impedancia (resistencia al paso de esa corriente) en ohmios y la introduce junto con tu peso, altura, edad y sexo en una ecuación matemática. Si tu cuerpo tiene menos agua hoy que ayer, la resistencia eléctrica sube y el algoritmo interpreta automáticamente que tienes más grasa corporal, aunque no hayas ganado ni un gramo de tejido adiposo real."
+      ],
+      "bullets": [
+        "Más agua corporal → menor resistencia eléctrica → la báscula muestra MENOS % de grasa.",
+        "Deshidratación leve → mayor resistencia eléctrica → la báscula muestra MÁS % de grasa.",
+        "En 24 horas es fisiológicamente imposible ganar o perder 1 kg de grasa pura (equivale a ~7.700 kcal)."
+      ]
+    },
+    {
+      "id": "factores-que-alteran-lectura-diaria",
+      "heading": "Cinco factores cotidianos que disparan la variación del % de grasa",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la hidratación general, existen situaciones diarias que modifican el reparto de fluidos en tus piernas —la zona por donde circula la corriente en las básculas domésticas de 4 electrodos— y alteran el resultado de la mañana a la noche."
+      ],
+      "table": {
+        "caption": "Impacto real de factores cotidianos en la lectura de grasa corporal BIA",
+        "headers": [
+          "Situación",
+          "Efecto en la lectura BIA",
+          "Motivo fisiológico"
+        ],
+        "rows": [
+          [
+            "Pesarse justo después de entrenar",
+            "Baja artificialmente (-1 % a -2,5 %)",
+            "Mayor flujo sanguíneo en piernas y sudor en plantas de los pies"
+          ],
+          [
+            "Beber 500 ml de agua antes de subir",
+            "Sube ligeramente (+0,3 % a +0,8 %)",
+            "Suma 0,5 kg de peso en el estómago sin haber pasado aún al torrente"
+          ],
+          [
+            "Deshidratación / noche tras alcohol",
+            "Sube notablemente (+1 % a +2 %)",
+            "Menor agua intracelular y mayor resistencia al paso eléctrico"
+          ],
+          [
+            "Pies fríos y secos vs recién duchado",
+            "Pies secos suben el % estimado",
+            "La piel seca aumenta la impedancia de contacto con el electrodo"
+          ],
+          [
+            "Retención de líquidos / ciclo menstrual",
+            "Fluctuación variable (±1 % a ±2 %)",
+            "Cambios hormonales en el agua extracelular"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si tus pies están muy secos al levantarte, pasa una toallita húmeda y sécalos ligeramente antes de subir a la báscula: una piel demasiado reseca aumenta la resistencia de contacto y falsea el cálculo."
+      }
+    },
+    {
+      "id": "bascua-4-electrodos-vs-8-electrodos",
+      "heading": "Limitación de las básculas de pie frente a las de 8 electrodos (con manillar)",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula convencional de cuarto de baño, la corriente entra por un pie, sube hasta la pelvis y baja por la otra pierna. Esto significa que el aparato nunca mide directamente tu torso ni tus brazos: estima tu composición corporal completa extrapolando los datos del tren inferior.",
+        "Por ese motivo, una persona con piernas muy musculosas y algo de grasa abdominal suele recibir un porcentaje de grasa más optimista que alguien con piernas delgadas y torso más ancho. Los modelos de doble frecuencia o de 8 electrodos con manillar retráctil (como la Xiaomi S400 o las Withings/Tanita segmentales) reducen esta desviación al cerrar el circuito también por las manos."
+      ]
+    },
+    {
+      "id": "protocolo-estandarizado-para-medir",
+      "heading": "Protocolo estandarizado para obtener lecturas comparables cada semana",
+      "level": 2,
+      "paragraphs": [
+        "Para que la bioimpedancia te sirva como brújula real de progreso y no como fuente de frustración, debes estandarizar el momento de la medición. El mejor horario es siempre recién levantado, en ayunas, después de ir al baño y antes de beber agua o ducharte.",
+        "Coloca la báscula siempre en el mismo punto del suelo firme (nunca sobre alfombrillas ni moviéndola cada día), sube descalzo con los muslos ligeramente separados para que no se toquen entre sí y evita hacer caso a variaciones puntuales de un solo día."
+      ]
+    },
+    {
+      "id": "como-interpretar-tendencias-mensuales",
+      "heading": "Cómo interpretar medias semanales y cuándo fiarte de tu progreso",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de comparar el porcentaje de grasa de hoy con el de ayer, calcula la media móvil de los últimos 7 días o observa la línea de tendencia mensual dentro de la aplicación. Si a lo largo de cuatro semanas tu peso total baja lentamente mientras el porcentaje de grasa desciende de forma sostenida (por ejemplo, de 22,4 % a 21,6 %) y tu fuerza en el entrenamiento se mantiene, vas por el buen camino.",
+        "Combina siempre la báscula con una cinta métrica en la cintura cada dos semanas: si pierdes centímetros de perímetro abdominal, sabes con certeza que estás perdiendo grasa aunque la bioimpedancia haya oscilado un 1 % por una cena salada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Conclusión práctica para usar tu báscula inteligente con criterio",
+    "paragraphs": [
+      "Las fluctuaciones diarias del porcentaje de grasa en una báscula de bioimpedancia son completamente normales y reflejan cambios de hidratación, temperatura y digestión, no ganancia ni pérdida instantánea de grasa corporal.",
+      "Pésate siempre en ayunas bajo las mismas condiciones, utiliza una aplicación con gráficas claras como la de la Renpho Elis 1 para evaluar medias mensuales y apóyate en la cinta métrica para confirmar tus avances reales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que el porcentaje de grasa cambie un 2 % de la mañana a la noche?",
+      "answer": "Sí, es totalmente normal. Durante el día comes, bebes líquidos, sudas y acumulas más fluido en las piernas por la gravedad. Como la bioimpedancia deduce la grasa a partir de la conductividad del agua corporal, la lectura nocturna casi siempre difiere de la lectura en ayunas."
+    },
+    {
+      "question": "¿Qué hago si mi báscula marca siempre 0 % de grasa o da error?",
+      "answer": "Asegúrate de estar completamente descalzo (sin calcetines), con las plantas de los pies limpias y ligeramente hidratadas, y tocando los cuatro electrodos metálicos o la superficie conductora. Si tienes marcapasos o dispositivos electrónicos implantados, no uses la función BIA."
+    },
+    {
+      "question": "¿Cuál es la diferencia frente a una medición DEXA o plicometría?",
+      "answer": "Un escáner DEXA clínico tiene mucha mayor exactitud absoluta porque analiza densidades por rayos X de baja dosis, mientras que la BIA doméstica es un método indirecto de estimación. Aun así, bien estandarizada, la BIA doméstica es muy útil para seguir tendencias a medio plazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

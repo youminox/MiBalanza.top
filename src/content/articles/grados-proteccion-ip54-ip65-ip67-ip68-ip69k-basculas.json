@@ -1,0 +1,183 @@
+{
+  "id": 54,
+  "slug": "grados-proteccion-ip54-ip65-ip67-ip68-ip69k-basculas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-industriales-paqueteria",
+  "title": "Grados IP en Básculas Industriales (IP54, IP65, IP67, IP68, IP69K)",
+  "metaDescription": "Qué significa cada dígito de protección frente a polvo y agua a presión para elegir la plataforma correcta en almacén seco, obrador o industria alimentaria.",
+  "primaryKeyword": "grados de proteccion ip65 ip67 ip68 en basculas industriales",
+  "secondaryKeywords": [
+    "grados de proteccion ip65 ip67 ip68 en basculas industriales",
+    "grados de proteccion ip65 ip67 ip68 en basculas industriales guia",
+    "calibracion y uso basculas industriales paqueteria"
+  ],
+  "amazonBrandsModels": [
+    "Báscula Industrial Inox IP65/IP67"
+  ],
+  "scaleSpecBadge": {
+    "category": "Protección Ambiental IEC 60529",
+    "maxCapacity": "15 kg – 600 kg",
+    "division": "5 g – 100 g",
+    "calibrationOrLegal": "Estanqueidad IP54 a IP69K"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1059,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El código IP (Ingress Protection, norma IEC 60529) indica mediante dos cifras el nivel de sellado de una báscula: el primer dígito (0–6) mide la protección contra polvo y sólidos, y el segundo (0–9K) la resistencia al agua. Para almacenes secos basta con IP54; para zonas con humedad o limpieza con paño húmedo hace falta IP65; para lavado con manguera o inmersión temporal se exige IP67/IP68; y para limpieza a alta presión con agua caliente, IP69K.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Báscula Industrial de Acero Inoxidable IP65/IP67 (ej. Baxtran / Gram / Adam)",
+      "badge": "Entornos Húmedos",
+      "bestFor": "Obradores, pescaderías, salas de despiece y naves con polvo fino",
+      "capacityMax": "60 kg / 150 kg",
+      "precisionDivision": "10 g / 20 g",
+      "platformSize": "40 × 50 cm (Acero inox AISI 304)",
+      "powerOrConnectivity": "Red + Batería interna sellada",
+      "priceRange": "180–340 €/$",
+      "keySpecs": [
+        "Célula de carga sellada herméticamente en silicona o láser (IP67)",
+        "Indicador de peso en carcasa de acero inoxidable IP65/IP67",
+        "Estructura tubular abierta fácil de baldear sin acumular residuos",
+        "Prensaestopas estancos en todas las entradas de cable"
+      ],
+      "pros": [
+        "Resiste salpicaduras continuas, hielo picado y lavado suave con manguera",
+        "Evita la corrosión prematura que destruye las básculas pintadas"
+      ],
+      "cons": [
+        "Precio notablemente superior a las plataformas de acero pintado IP54",
+        "No soporta chorro directo de hidrolimpiadora a 80 °C (eso exige IP69K)"
+      ],
+      "analysis": "En cuanto una báscula trabaja cerca de hielo, salmuera, harina en suspensión o lavados diarios, una plataforma estándar IP54 se oxida y sufre cortocircuitos en la célula de carga en pocos meses. Invertir en un conjunto con célula sellada IP67 y visor inoxidable protege la electrónica y multiplica por cinco la vida útil del equipo.",
+      "queryES": "bascula industrial acero inoxidable IP65 IP67",
+      "queryUS": "washdown stainless steel bench scale IP67"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-los-dos-digitos-ip",
+      "heading": "Cómo leer el código IP: primer dígito (polvo) y segundo dígito (agua)",
+      "level": 2,
+      "paragraphs": [
+        "La norma internacional IEC 60529 estandariza la resistencia de las envolventes electrónicas mediante las letras 'IP' seguidas de dos números. Es un error habitual pensar que un número mayor siempre engloba todos los anteriores de forma automática o que el mismo grado aplica a toda la báscula por igual.",
+        "El primer dígito va de 0 a 6 y define la protección frente a cuerpos sólidos: un '5' indica protección contra depósitos de polvo perjudiciales, mientras que un '6' garantiza estanqueidad total frente a polvo fino (como harina, cemento o serrín). El segundo dígito va de 0 a 9 (más la variante 9K) y mide la resistencia frente a agua dulce en gotas, chorros, inmersión o vapor a alta presión."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-ip54-ip65-ip67-ip68-ip69k",
+      "heading": "Comparativa de grados IP54, IP65, IP67, IP68 e IP69K en básculas",
+      "level": 2,
+      "paragraphs": [
+        "Elegir un grado IP insuficiente destruye la báscula en semanas, pero pagar por un grado IP68 o IP69K en un almacén de cajas de cartón seco supone duplicar o triplicar el presupuesto sin necesidad. Esta tabla resume qué aguanta cada nivel en el mundo real:"
+      ],
+      "table": {
+        "caption": "Guía de selección de grado IP según el entorno de trabajo",
+        "headers": [
+          "Grado IP",
+          "Protección contra sólidos",
+          "Protección contra agua",
+          "Entorno recomendado"
+        ],
+        "rows": [
+          [
+            "IP54",
+            "Polvo limitado (no entra en cantidad dañina)",
+            "Salpicaduras ligeras desde cualquier ángulo",
+            "Almacenes secos, paquetería ecommerce, oficinas"
+          ],
+          [
+            "IP65",
+            "Hermético al polvo (6)",
+            "Chorros de agua a baja presión (boquilla 6,3 mm)",
+            "Panaderías (harina), talleres, zonas húmedas con paño"
+          ],
+          [
+            "IP67",
+            "Hermético al polvo (6)",
+            "Inmersión temporal hasta 1 metro durante 30 min",
+            "Pescaderías, fruterías con agua, lavado con manguera suave"
+          ],
+          [
+            "IP68",
+            "Hermético al polvo (6)",
+            "Inmersión continua en profundidad > 1 metro",
+            "Salas de despiece, entornos con encharcamiento constante"
+          ],
+          [
+            "IP69K",
+            "Hermético al polvo (6)",
+            "Chorro a alta presión (80–100 bar) y agua caliente (80 °C)",
+            "Industria cárnica, láctea, farmacéutica con hidrolimpiadora"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trampa-celula-ip67-vs-indicador-ip54",
+      "heading": "La trampa del catálogo: distinguir el IP de la célula del IP del indicador",
+      "level": 2,
+      "paragraphs": [
+        "Muchas fichas técnicas anuncian en grande 'Báscula con protección IP67', pero si lees el desglose descubres que solo la célula de carga inferior tiene sellado IP67, mientras que el indicador digital (visor) es de plástico ABS con grado IP54.",
+        "Si limpias la plataforma con manguera y salpicas el visor o el conector del cable, el agua entrará por la pantalla aunque la célula de carga sea sumergible. Comprueba siempre que tanto la célula de carga como la carcasa del indicador y los conectores compartan el grado IP que necesita tu proceso de limpieza."
+      ],
+      "callout": {
+        "label": "Consejo de Compra",
+        "text": "Si trabajas en industria alimentaria o química, recuerda que el grado IP se ensaya con agua limpia. Los detergentes alcalinos, la salmuera y los ácidos atacan las juntas de goma si el chasis no es de acero inoxidable AISI 304 o AISI 316."
+      }
+    },
+    {
+      "id": "acero-pintado-vs-inoxidable-en-humedad",
+      "heading": "Acero pintado frente a acero inoxidable AISI 304/316",
+      "level": 2,
+      "paragraphs": [
+        "El grado IP mide la estanqueidad frente a entrada de agua, no la resistencia química frente al óxido. Una báscula de hierro pintado con epoxi puede tener una célula IP65, pero en cuanto un golpe de palé salte la pintura en un entorno húmedo, la corrosión avanzará por debajo del chasis.",
+        "Para entornos de alimentación, cámaras frigoríficas o muelles exteriores, elige estructura y plato en acero inoxidable AISI 304 (o AISI 316 si hay contacto directo con sal, pescados o productos ácidos)."
+      ]
+    },
+    {
+      "id": "mantenimiento-juntas-y-prensaestopas",
+      "heading": "Mantenimiento básico para no perder la estanqueidad IP",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una báscula IP68 pierde su sellado si se descuidan sus puntos débiles: la junta de goma del visor, los prensaestopas de entrada de cable y los tapones de los puertos RS232 o de carga.",
+        "Revisa cada seis meses que los tornillos traseros del indicador estén apretados por igual, no tires del cable de conexión para mover la plataforma y verifica que el tapón protector del conector de carga esté bien cerrado antes de lavar."
+      ],
+      "bullets": [
+        "Nunca dirijas una hidrolimpiadora a corta distancia sobre las juntas de una báscula IP65 o IP67.",
+        "Deja secar el equipo en posición horizontal tras el baldeo para evitar condensación interna por cambios bruscos de temperatura.",
+        "Sustituye cualquier membrana de teclado agrietada de inmediato para impedir filtraciones."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Una báscula IP67 soporta limpieza con hidrolimpiadora a presión?",
+      "answer": "No. El grado IP67 garantiza resistencia a inmersión accidental en agua estática, pero el chorro concentrado a alta presión y alta temperatura de una hidrolimpiadora puede vencer las juntas de goma. Para lavado a presión necesitas obligatoriamente certificación IP69K."
+    },
+    {
+      "question": "¿Qué grado IP necesito para una panadería o almacén con mucho polvo de harina?",
+      "answer": "El polvo fino de harina, cemento o almidón es muy penetrante. Necesitas un primer dígito '6' (hermético al polvo), por lo que un equipo IP65 es la elección mínima recomendable para evitar que el polvo entre en la electrónica y en las teclas."
+    },
+    {
+      "question": "¿Puedo usar una báscula IP54 en una cámara frigorífica?",
+      "answer": "Solo de forma puntual y sin humedad libre. Las cámaras frigoríficas generan condensación cada vez que se abren puertas o cambia el punto de rocío; en uso continuado conviene optar por inoxidable IP65 o IP67."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-industriales-plataforma-100-300-500-kg",
+    "mejores-basculas-paqueteria-envios-ecommerce",
+    "steinberg-systems-sbs-pf-300-analisis",
+    "peso-real-vs-peso-volumetrico-dhl-fedex-ups-correos"
+  ]
+}

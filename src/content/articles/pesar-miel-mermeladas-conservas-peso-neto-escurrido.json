@@ -1,0 +1,182 @@
+{
+  "id": 242,
+  "slug": "pesar-miel-mermeladas-conservas-peso-neto-escurrido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cocina-reposteria",
+  "title": "Peso Neto vs Peso Escurrido en Miel, Mermeladas y Conservas",
+  "metaDescription": "Cómo tarar frascos de vidrio con variaciones de fabricación y cumplir el peso neto declarado al envasar conservas artesanales para venta local.",
+  "primaryKeyword": "diferencia peso neto y peso escurrido conservas artesanales",
+  "secondaryKeywords": [
+    "diferencia peso neto y peso escurrido conservas artesanales",
+    "diferencia peso neto y peso escurrido conservas artesanales guia",
+    "calibracion y uso balanzas cocina reposteria"
+  ],
+  "amazonBrandsModels": [],
+  "scaleSpecBadge": {
+    "category": "Guía Envasado Artesanal",
+    "maxCapacity": "5 kg – 20 kg",
+    "division": "1 g",
+    "calibrationOrLegal": "Tolerancia de tarros / Peso neto legal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1191,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El peso neto es la masa total del alimento comestible dentro del envase (incluido el almíbar, aceite o salmuera), mientras que el peso escurrido mide únicamente el producto sólido tras retirar el líquido de cobertura. Al envasar miel o mermelada artesanal en tarros de vidrio, nunca uses una tara fija genérica: los frascos del mismo lote varían hasta ±12 g por fabricación, por lo que debes tarar cada bote individualmente antes de llenarlo.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Soehnle Page Profi 300",
+      "badge": "Recomendada para Conservas",
+      "bestFor": "Pesar tanto ollas grandes de fruta y azúcar (hasta 20 kg) como tarros individuales",
+      "capacityMax": "20 kg",
+      "precisionDivision": "1 g",
+      "platformSize": "27 × 20 cm",
+      "powerOrConnectivity": "3× AAA · Vidrio higiénico + Hold",
+      "priceRange": "35–45 €/$",
+      "keySpecs": [
+        "Capacidad de 20 kg × 1 g para preparar lotes grandes en olla",
+        "Superficie lisa de vidrio fácil de limpiar ante goteos de miel o almíbar",
+        "Plataforma amplia donde caben bandejas de varios tarros",
+        "División de 1 g fiable en el envasado de frascos de 250 g a 1 kg"
+      ],
+      "pros": [
+        "Sirve para todo el proceso: cocción de la fruta y envasado final",
+        "Se limpia en segundos con un paño húmedo tras salpicaduras pegajosas",
+        "Buena estabilidad sobre la mesa de trabajo"
+      ],
+      "cons": [
+        "No está homologada CE-M si vendes en comercio regulado por peso",
+        "Autoapagado que exige ritmo continuo al rellenar botes"
+      ],
+      "analysis": "Para pequeños productores de mermeladas caseras o apicultores aficionados, una báscula amplia de vidrio de 1 g como la Soehnle Page Profi 300 permite pesar la olla entera de fruta y azúcar y, acto seguido, tarar cada frasco individualmente con limpieza rápida.",
+      "queryES": "Soehnle Page Profi 300 bascula 20 kg",
+      "queryUS": "Soehnle Page Profi 300 kitchen scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peso-neto-vs-escurrido-vs-bruto",
+      "heading": "Diferencia exacta entre peso bruto, peso neto y peso neto escurrido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando etiquetas un tarro artesanal de melocotón en almíbar, pimientos asados o bonito en aceite de oliva, la normativa alimentaria distingue tres magnitudes muy concretas. El peso bruto es la suma de todo (frasco de vidrio + tapa metálica + etiqueta + líquido + alimento sólido). El peso neto corresponde a todo lo comestible dentro del envase (sólido + líquido de cobertura), excluyendo el tarro y la tapa.",
+        "Por su parte, el peso neto escurrido indica exclusivamente la masa del alimento sólido una vez drenado el líquido de cobertura (agua, salmuera, aceite o almíbar) sobre un tamiz durante el tiempo normalizado (generalmente 2 minutos). En productos homogéneos sin líquido libre —como la miel pura, la crema de frutos secos o las mermeladas— únicamente se declara el peso neto."
+      ],
+      "bullets": [
+        "Miel y mermelada: solo llevan Peso Neto (no tienen líquido de cobertura separable).",
+        "Frutas en almíbar, legumbres cocidas y encurtidos: obligatorios Peso Neto y Peso Escurrido.",
+        "Tapa y etiqueta: forman parte de la tara, nunca del peso neto."
+      ]
+    },
+    {
+      "id": "densidad-miel-vs-volumen-tarro",
+      "heading": "Por qué un tarro de 500 ml NO contiene 500 gramos de miel ni de mermelada",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más habituales entre principiantes de apicultura y conservas es comprar frascos etiquetados como '500 ml' o '370 ml' asumiendo que llenarlos equivale a 500 g o 370 g de producto. La densidad del agua es 1,00 g/ml, pero la miel madura tiene una densidad media de 1,42 g/ml (debido a su alta concentración de azúcares y baja humedad), y una mermelada estándar ronda los 1,25–1,30 g/ml.",
+        "Esto significa que en un frasco de 370 ml caben casi 500 gramos de miel, mientras que un tarro de 720 ml aloja alrededor de 1 kilogramo de miel. Por eso debes llenar siempre sobre la báscula en gramos, nunca por volumen visual ni usando el modo 'ml' de la balanza."
+      ],
+      "table": {
+        "caption": "Relación orientativa entre volumen de tarro y peso neto real según producto",
+        "headers": [
+          "Producto envasado",
+          "Densidad aproximada",
+          "Peso neto en tarro de 370 ml",
+          "Peso neto en tarro de 720 ml"
+        ],
+        "rows": [
+          [
+            "Agua / vinagre",
+            "1,00 g/ml",
+            "~360 g",
+            "~710 g"
+          ],
+          [
+            "Mermelada / confitura",
+            "1,28 g/ml",
+            "~450 g",
+            "~890 g"
+          ],
+          [
+            "Miel pura (17–18 % humedad)",
+            "1,42 g/ml",
+            "~500 g",
+            "~1.000 g"
+          ],
+          [
+            "Aceite de oliva virgen",
+            "0,92 g/ml",
+            "~330 g",
+            "~650 g"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Si llenas decenas de tarros de miel seguidos, evita usar una tara fija precalculada: pesa el bote vacío sobre la báscula, pulsa TARE (0 g), dosifica los 500 g exactos y repite con el siguiente tarro."
+      }
+    },
+    {
+      "id": "variacion-fabricacion-tarros-vidrio",
+      "heading": "El problema oculto de los tarros de vidrio: variaciones de ±12 g en vacío",
+      "level": 2,
+      "paragraphs": [
+        "Quien intenta agilizar el envasado pesando un solo bote vacío (por ejemplo, 210 g) y llenando los otros cincuenta hasta alcanzar 710 g de peso bruto se lleva una sorpresa desagradable en cualquier control de calidad. Los moldes industriales de vidrio soplado presentan tolerancias de fabricación habituales de entre ±5 g y ±15 g en un mismo palet de frascos idénticos.",
+        "Si un tarro pesa 198 g en lugar de 210 g y llenas hasta 710 g brutos, estás entregando producto de más; si el tarro pesa 222 g, estás vendiendo 12 g menos del peso neto declarado en la etiqueta. Tarar cada frasco individualmente en una báscula de respuesta rápida elimina ese error por completo."
+      ]
+    },
+    {
+      "id": "tolerancias-legales-y-sobrellenado",
+      "heading": "Mermas térmicas y margen de seguridad al etiquetar para venta local",
+      "level": 2,
+      "paragraphs": [
+        "En mermeladas y conservas envasadas en caliente, una mínima parte del vapor puede condensarse o escapar si cierras ligeramente tarde, y parte del producto queda adherido a las paredes del cazo o embudo. Además, las normativas de control de contenido efectivo (como la marca 'e' europea) establecen errores máximos tolerados por defecto muy estrictos.",
+        "Como buena práctica artesanal, envasa siempre con un pequeño margen positivo de +2 g a +5 g sobre el peso neto impreso en tu etiqueta (por ejemplo, 253 g en un tarro etiquetado como 250 g netos) para cubrir la tolerancia de tu báscula y evitar cualquier reclamación."
+      ]
+    },
+    {
+      "id": "homologacion-si-vendes-al-publico",
+      "heading": "Cuándo necesitas una balanza verificada para envasado comercial",
+      "level": 2,
+      "paragraphs": [
+        "Para autoconsumo o regalos familiares, cualquier báscula de cocina fiable de 1 g cumple perfectamente. Sin embargo, si das el salto a la venta legal en mercados locales, tiendas gourmet o venta directa con registro sanitario, la normativa exige que el instrumento utilizado para determinar el peso neto de venta cuente con verificación metrológica oficial (CE-M en Europa, NOM en México)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para envasar miel y conservas sin errores",
+    "paragraphs": [
+      "Trabaja siempre en gramos sobre la báscula (nunca confíes en marcas de mililitros del tarro por la mayor densidad de la miel y la mermelada), tara cada frasco de vidrio de forma individual para evitar las variaciones de fabricación del vidrio y añade un margen de +3 g sobre el peso declarado.",
+      "Una báscula de vidrio amplia de 1 g de división como la Soehnle Page Profi 300 te permite tanto pesar la olla entera de fruta como envasar tarro a tarro con limpieza rápida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La tapa del frasco se incluye dentro del peso neto?",
+      "answer": "No. Tanto el tarro de vidrio como la tapa metálica y la etiqueta forman parte del envase (tara). El peso neto es exclusivamente el contenido alimentario interior."
+    },
+    {
+      "question": "¿Cómo se calcula el peso escurrido de una conserva artesanal?",
+      "answer": "Se vierte el contenido del tarro sobre un colador o tamiz de malla abierta, se deja drenar el líquido de cobertura durante unos 2 minutos sin prensar el alimento y se pesa únicamente la fracción sólida resultante."
+    },
+    {
+      "question": "¿Por qué caben 500 g de miel en un tarro pequeño de 370 ml?",
+      "answer": "Porque la miel es mucho más densa que el agua (~1,42 g/ml frente a 1,00 g/ml). Multiplicando 370 ml × 1,42 g/ml se superan los 500 gramos dejando el espacio de cabeza adecuado bajo la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-basculas-cocina-digitales-calidad-precio",
+    "mejores-balanzas-panaderia-masa-madre-reposteria",
+    "etekcity-ek6015-analisis",
+    "myweigh-kd-8000-analisis"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 40,
+  "slug": "como-funciona-bascula-bioimpedancia-electrica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Cómo Funciona una Báscula de Bioimpedancia (BIA) y Qué Mide",
+  "metaDescription": "Explicación clara y científica de cómo una microcorriente imperceptible estima grasa corporal, masa muscular y agua, y de qué depende su fiabilidad.",
+  "primaryKeyword": "como funciona una bascula de bioimpedancia",
+  "secondaryKeywords": [
+    "como funciona una bascula de bioimpedancia",
+    "como funciona una bascula de bioimpedancia guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Xiaomi Body Composition Scale S400",
+    "Renpho Elis 1"
+  ],
+  "scaleSpecBadge": {
+    "category": "Composición Corporal BIA",
+    "maxCapacity": "180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Tecnología BIA Mono/Doble Frecuencia"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una báscula de bioimpedancia eléctrica (BIA) funciona enviando una microcorriente alterna imperceptible y segura a través de tus pies descalzos para medir la resistencia eléctrica (impedancia) de tus tejidos. Como el músculo y el agua conducen muy bien la electricidad y la grasa opone mucha resistencia, el algoritmo combina ese valor con tu altura, edad y sexo para estimar grasa corporal, masa muscular y agua total.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Referencia Doble Frecuencia Calidad-Precio",
+      "bestFor": "Usuarios que buscan mayor consistencia BIA midiendo agua intracelular y extracelular sin gastar más de 40 euros",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth",
+      "priceRange": "25–35 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "Medición de 25 indicadores de composición corporal",
+        "Electrodos amplios de acero inoxidable sobre vidrio templado"
+      ],
+      "pros": [
+        "La doble frecuencia reduce errores frente a básculas monofrecuencia básicas",
+        "Excelente relación prestaciones-precio"
+      ],
+      "cons": [
+        "Sigue midiendo solo el tren inferior al no tener electrodos de mano"
+      ],
+      "analysis": "La Xiaomi S400 da un paso técnico interesante frente a básculas inteligentes económicas al incorporar medición BIA de doble frecuencia (50 kHz y 250 kHz), lo que mejora la estimación del agua corporal y reduce parte del ruido habitual en mediciones domésticas.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-impedancia-tejidos",
+      "heading": "El principio físico: por qué la corriente distingue músculo de grasa",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo humano no es un bloque uniforme desde el punto de vista eléctrico. El tejido muscular, la sangre y los órganos contienen alrededor de un 70–75 % de agua rica en electrolitos disueltos, lo que los convierte en buenos conductores eléctricos con baja resistencia.",
+        "Por el contrario, el tejido adiposo (grasa corporal) apenas contiene agua y actúa como un aislante eléctrico que opone una resistencia mucho mayor al paso de la corriente. Al subir descalzo sobre los electrodos metálicos (o recubrimiento conductor ITO) de la báscula, el circuito emite una señal alterna de intensidad mínima —por debajo de 1 miliamperio, totalmente indolora— y mide la caída de voltaje entre una pierna y otra."
+      ],
+      "bullets": [
+        "A menor resistencia eléctrica medida, mayor proporción estimada de masa magra y agua.",
+        "A mayor impedancia, el algoritmo calcula un porcentaje más elevado de tejido graso.",
+        "La frecuencia estándar en básculas domésticas es de 50 kHz, mientras los modelos avanzados añaden 250 kHz."
+      ]
+    },
+    {
+      "id": "que-mide-realmente-y-que-estima",
+      "heading": "Qué mide directamente la báscula y qué calcula mediante fórmulas",
+      "level": 2,
+      "paragraphs": [
+        "Conviene entender una distinción científica fundamental: una báscula doméstica solo mide directamente dos magnitudes físicas: tu peso total (mediante las cuatro células de carga de las esquinas) y tu impedancia eléctrica (en ohmios).",
+        "Todo lo demás —porcentaje de grasa corporal, masa muscular esquelética, grasa visceral, masa ósea o tasa metabólica basal— son estimaciones calculadas por ecuaciones estadísticas en la aplicación móvil, cruzando tu impedancia con tu altura, sexo y edad."
+      ],
+      "table": {
+        "caption": "Qué mide directamente una báscula BIA y qué factores alteran cada métrica",
+        "headers": [
+          "Métrica en la App",
+          "Tipo de Medición",
+          "Fiabilidad Doméstica",
+          "Factor que Más la Altera"
+        ],
+        "rows": [
+          [
+            "Peso Corporal (kg)",
+            "Directa (células de carga)",
+            "Muy Alta (±0.1 kg)",
+            "Suelo blando o desnivelado"
+          ],
+          [
+            "Agua Corporal (%)",
+            "Estimación directa por BIA",
+            "Media-Alta (tendencias)",
+            "Hidratación previa, alcohol o sal"
+          ],
+          [
+            "Grasa Corporal (%)",
+            "Cálculo estadístico indirecto",
+            "Media (±2–4 % vs DEXA)",
+            "Cambios de hidratación y temperatura"
+          ],
+          [
+            "Masa Ósea / Visceral",
+            "Estimación algorítmica",
+            "Orientativa",
+            "Depende de fórmulas poblacionales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limitacion-bascualas-solo-pies-vs-8-electrodos",
+      "heading": "Básculas de 4 electrodos (solo pies) frente a 8 electrodos (pies y manos)",
+      "level": 2,
+      "paragraphs": [
+        "En una báscula de baño convencional con electrodos únicamente en la plataforma, la corriente entra por un pie, sube por esa pierna hasta la pelvis y desciende por la otra pierna. Es decir, la electricidad no atraviesa el torso ni los brazos; el algoritmo extrapola la composición de la parte superior del cuerpo asumiendo proporciones estándar.",
+        "Las básculas segmentales de 8 electrodos (que añaden un manillar retráctil con sensores para las manos, como las Tanita profesionales o la Withings Body Scan) envían corriente también por brazos y tronco, logrando una lectura mucho más fiel en personas con distribución muscular o grasa atípica."
+      ],
+      "callout": {
+        "label": "Dato Clínico Importante",
+        "text": "Si tienes un exceso de grasa concentrado en el abdomen pero piernas muy musculadas (o viceversa), una báscula BIA de solo pies puede subestimar o sobreestimar tu porcentaje de grasa real en varios puntos."
+      }
+    },
+    {
+      "id": "como-conseguir-mediciones-consistentes",
+      "heading": "Protocolo para que tu báscula de bioimpedancia sea fiable semana a semana",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una báscula BIA doméstica no sustituye a una densitometría DEXA clínica en valor absoluto, es una herramienta excelente para medir tendencias reales a lo largo de meses si estandarizas las condiciones de pesaje. Cualquier cambio brusco de hidratación engaña al sensor: si te pesas deshidratado tras correr, la corriente encuentra más resistencia y la app creerá que has ganado grasa.",
+        "Para obtener curvas limpias y comparables, pésate siempre en las mismas condiciones: por la mañana en ayunas, justo después de ir al baño y antes de beber agua o ducharte, con los pies limpios, secos y descalzos sobre suelo duro."
+      ],
+      "bullets": [
+        "Evita pesarte justo después de entrenar, darte un baño caliente o beber alcohol la noche anterior.",
+        "Mantén los muslos ligeramente separados al subir para que la corriente no haga cortocircuito directo entre las rodillas.",
+        "Evalúa promedios semanales o mensuales en lugar de obsesionarte con variaciones de un día para otro."
+      ]
+    },
+    {
+      "id": "contraindicaciones-marcapasos-y-embarazo",
+      "heading": "Quién NO debe usar el modo de bioimpedancia eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la microcorriente de una báscula BIA es inofensiva para la población general, existe una contraindicación médica absoluta: las personas portadoras de marcapasos, desfibriladores implantables u otros dispositivos electrónicos médicos activos deben evitar usar la función de bioimpedancia (pueden pesarse con calcetines o activar el modo solo peso/embarazo para desactivar la corriente).",
+        "Asimismo, durante el embarazo las básculas inteligentes pierden precisión en la estimación de grasa debido al aumento de líquido amniótico y volumen sanguíneo, por lo que marcas como Xiaomi, Renpho o Garmin recomiendan activar el modo específico de embarazo que deshabilita el pulso eléctrico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir una báscula de bioimpedancia sin dejarte engañar por el marketing",
+    "paragraphs": [
+      "No compres una báscula inteligente pensando que sus 25 métricas son diagnósticos médicos exactos: todas estiman a partir del peso y la impedancia. Lo que realmente aporta valor en modelos bien diseñados como la Xiaomi S400 o las Renpho es la repetibilidad y la integración cómoda con Apple Salud, Google Fit o Garmin.",
+      "Si quieres dar un salto real en precisión de composición corporal, busca modelos con BIA de doble frecuencia (como la Xiaomi S400) o con manillar de 8 electrodos si entrenas fuerza en serio. Y recuerda que la consistencia de tu rutina matinal importa mucho más que el precio de la báscula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se siente la corriente eléctrica al subir a una báscula de bioimpedancia?",
+      "answer": "No. La intensidad de la señal es inferior a 1 miliamperio y trabaja a alta frecuencia (50 kHz o más), muy por debajo del umbral de percepción humana. No produce cosquilleo ni molestia alguna."
+    },
+    {
+      "question": "¿Por qué mi porcentaje de grasa corporal cambia de la mañana a la noche?",
+      "answer": "Porque la bioimpedancia es muy sensible a los niveles de agua corporal y a los alimentos en el estómago. A lo largo del día la hidratación y la distribución de líquidos en las piernas cambian, alterando la resistencia eléctrica medida. Por eso conviene pesarse siempre a primera hora en ayunas."
+    },
+    {
+      "question": "¿Puedo usar una báscula de bioimpedancia si llevo calcetines?",
+      "answer": "Si subes con calcetines medirás tu peso corporal con total normalidad, pero el tejido textil bloqueará el paso de la microcorriente y la báscula no podrá calcular el porcentaje de grasa corporal ni la masa muscular."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

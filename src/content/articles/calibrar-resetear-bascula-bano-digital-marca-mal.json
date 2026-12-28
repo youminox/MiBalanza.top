@@ -1,0 +1,178 @@
+{
+  "id": 276,
+  "slug": "calibrar-resetear-bascula-bano-digital-marca-mal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Cómo Calibrar y Resetear una Báscula de Baño que Marca de Más",
+  "metaDescription": "Procedimiento de autocalibración 'step-on / step-off' tras mover la báscula o cambiar pilas y cómo comprobar si una de las 4 patas sensoras está dañada.",
+  "primaryKeyword": "como calibrar y resetear una bascula de bano digital",
+  "secondaryKeywords": [
+    "como calibrar y resetear una bascula de bano digital",
+    "como calibrar y resetear una bascula de bano digital guia",
+    "calibracion y uso basculas inteligentes bano"
+  ],
+  "amazonBrandsModels": [
+    "Renpho Elis 1",
+    "Withings Body Smart"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mantenimiento Básculas de Baño",
+    "maxCapacity": "150 kg – 180 kg",
+    "division": "50 g – 100 g",
+    "calibrationOrLegal": "Autocalibración Step-On / Step-Off"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1102,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu báscula de baño digital marca 1 o 2 kg de más o cambia de peso cada vez que te subes, casi siempre necesita una autocalibración 'step-on / step-off'. Colócala sobre una baldosa dura y plana, pisa suavemente el centro hasta que encienda y bájate de inmediato sin esperar a que pese: deja que muestre '0.0' o 'CAL' y se apague sola. Si persiste el fallo, revisa las 4 patas sensoras.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Renpho Elis 1 (Autocalibración Rápida)",
+      "badge": "Reemplazo Preciso y Económico",
+      "bestFor": "Sustituir básculas antiguas con una célula de carga fatigada o patas desniveladas",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "3× pilas AAA · Bluetooth",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Cuatro sensores de alta precisión con autocalibración instantánea",
+        "División fina de 50 gramos",
+        "Patas pivotantes que se adaptan a ligeras irregularidades del suelo"
+      ],
+      "pros": [
+        "Excelente repetibilidad si te pesas dos veces seguidas",
+        "Muy económica para renovar una báscula averiada"
+      ],
+      "cons": [
+        "Como todas, exige suelo duro (no moqueta)"
+      ],
+      "analysis": "Si tras resetear pilas y comprobar las cuatro esquinas tu báscula sigue dando diferencias de más de 1 kg entre dos pesadas consecutivas, uno de los cuatro sensores de esquina está dañado. Modelos modernos como la Renpho Elis 1 ofrecen gran repetibilidad por menos de 30 euros.",
+      "queryES": "Renpho Elis 1 bascula bano",
+      "queryUS": "Renpho smart bathroom scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-descalibra-bascula-bano",
+      "heading": "Por qué una báscula de baño empieza a marcar de más o de menos",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una balanza de cocina que se enciende con un botón en vacío, la mayoría de básculas de baño digitales modernas utilizan encendido automático al pisar (tecnología Step-On). Para ahorrar batería, guardan en memoria la tara de su propio vidrio templado y el punto cero del suelo donde estaban apoyadas.",
+        "En el momento en que la mueves de sitio para barrer, la apoyas de canto contra la pared o cambias las pilas, ese punto cero de referencia cambia. Si te subes directamente a pesarte sin resetearla, la báscula sumará o restará el peso del vidrio mal tarado, mostrando diferencias de 0.5 a 3 kg."
+      ]
+    },
+    {
+      "id": "metodo-step-on-step-off-paso-a-paso",
+      "heading": "Método paso a paso de autocalibración (Step-On / Step-Off)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pensar que has engordado dos kilos de golpe o que la báscula se ha estropeado, ejecuta este reinicio de cinco segundos cada vez que muevas la báscula de baldosa o sustituyas las baterías:",
+        "1) Coloca la báscula sobre un suelo duro y liso (azulejo, madera firme o mármol). 2) Presiona suavemente el centro del cristal con un pie hasta que aparezcan dígitos en la pantalla y retira el pie inmediatamente. 3) No te subas: deja que la pantalla baje a '0.0' (o muestre 'CAL') y se apague sola tras unos segundos. 4) Ahora sí, súbete normalmente para obtener tu peso real."
+      ],
+      "table": {
+        "caption": "Síntomas comunes en básculas de baño y su causa real",
+        "headers": [
+          "Síntoma al Pesarse",
+          "Causa Probable",
+          "Acción Correctora"
+        ],
+        "rows": [
+          [
+            "Marca 1–2 kg más que ayer tras moverla",
+            "Falta de tara de vacío (Step-Off)",
+            "Pisar suave, bajar y esperar a 0.0 / apagado"
+          ],
+          [
+            "Marca 5–10 kg menos de lo real",
+            "Apoyada sobre alfombra o junta profunda",
+            "Mover a baldosa dura y plana"
+          ],
+          [
+            "Cambia de peso según inclinas el cuerpo",
+            "Una pata cojea o sensor de esquina dañado",
+            "Probar en otra baldosa y revisar patas"
+          ],
+          [
+            "Muestra siempre el mismo peso exacto (sospechoso)",
+            "Memoria 'anti-variación' de básculas baratas",
+            "Pesar con una botella de agua de 1.5 L para forzar lectura real"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-de-la-memoria-falsa-en-basculas",
+      "heading": "El truco de la memoria 'anti-fluctuación' y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Un secreto poco conocido de muchas básculas de baño económicas es que incorporan un filtro de software que 'suaviza' la lectura: si detectan un peso dentro de ±300 gramos respecto a tu última pesada reciente, te muestran exactamente el mismo número para dar falsa sensación de precisión.",
+        "Si sospechas que tu báscula está bloqueada en un peso falso, súbete sujetando un libro pesado o una botella de agua de 1.5 litros, bájate, deja que se apague y vuelve a pesarte sin nada encima. Así obligas al microprocesador a realizar una lectura nueva real."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Nunca guardes tu báscula de baño apoyada en vertical contra la pared entre usos si quieres evitar errores. Aunque algunas lo toleran tras recalibrar, mantenerlas siempre en horizontal sobre la misma baldosa garantiza la máxima repetibilidad."
+      }
+    },
+    {
+      "id": "como-comprobar-las-4-patas-sensoras",
+      "heading": "Cómo comprobar si una de las 4 patas sensoras está dañada",
+      "level": 2,
+      "paragraphs": [
+        "Las básculas de baño digitales llevan cuatro galgas extensiométricas, una en cada pata o esquina. Para verificar que todas funcionan, coloca la báscula en una baldosa firme, enciéndela en vacío hasta '0.0' y presiona con la mano (o una pesa de gimnasio de 10 kg) sobre cada una de las cuatro esquinas por separado.",
+        "Si tres esquinas responden con fluidez y una apenas marca peso o dispara un error 'Err', el cable o el sensor de esa pata está roto."
+      ],
+      "bullets": [
+        "Revisa que no falte ningún taco de goma en la parte inferior de las patas.",
+        "Comprueba que las patas no caigan justo encima de la llaga o junta entre dos azulejos.",
+        "Usa siempre pilas alcalinas nuevas de 1.5V cuando el reset no funcione."
+      ]
+    },
+    {
+      "id": "diferencia-con-basculas-mecanicas",
+      "heading": "Cómo ajustar el cero en básculas de baño mecánicas de aguja",
+      "level": 2,
+      "paragraphs": [
+        "Si tu báscula no es digital sino mecánica tradicional de muelle, no requiere encendido previo ni pilas, pero el muelle metálico cede ligeramente con el uso.",
+        "En la parte frontal o inferior verás una pequeña rueda dentada de ajuste: gírala suavemente en vacío hasta que la aguja o la línea roja quede alineada exactamente sobre el '0' antes de subirte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo resetear basta y cuándo toca renovar tu báscula de baño",
+    "paragraphs": [
+      "En el 90 % de los casos, una báscula que marca mal solo necesita un reset de pilas, cambiarla de una baldosa irregular a una plana y ejecutar el procedimiento Step-On / Step-Off en vacío.",
+      "Si tras hacer esa comprobación y probar con una garrafa de agua de 5 litros sigue marcando desviaciones superiores a 500 gramos o varía según qué pie apoyes primero, el sensor de esquina ha perdido su calibración mecánica y conviene sustituirla por un modelo actual de cuatro galgas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi báscula de baño marca diferente si me peso dos veces seguidas?",
+      "answer": "Suele ocurrir si está apoyada sobre una superficie ligeramente blanda o desnivelada, si te subiste antes de que terminara el reinicio a 0.0 o si moviste el centro de gravedad hacia un lado mientras calculaba el peso."
+    },
+    {
+      "question": "¿Puedo usar una báscula de baño sobre suelo de tarima flotante o alfombra?",
+      "answer": "Sobre alfombra o moqueta nunca, porque absorbe parte de la fuerza y marcará varios kilos de menos. Sobre tarima flotante puede funcionar si está firme, pero siempre es más exacta sobre suelo rígido de baldosa o mármol."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que recalibrar una báscula de baño digital?",
+      "answer": "Basta hacer el reset rápido (pisar suave, bajar y esperar a 0.0) cada vez que la levantes del suelo para limpiar, la cambies de habitación o le pongas pilas nuevas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "renpho-elis-1-analisis-opiniones",
+    "xiaomi-body-composition-scale-s400-analisis"
+  ]
+}

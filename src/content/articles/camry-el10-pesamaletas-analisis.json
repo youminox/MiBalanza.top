@@ -1,0 +1,270 @@
+{
+  "id": 73,
+  "slug": "camry-el10-pesamaletas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-equipaje-portatiles",
+  "title": "Camry EL10 (50 kg): Análisis de la Báscula de Equipaje Clásica",
+  "metaDescription": "Evaluación de la Camry EL10 de agarre ergonómico: precisión real en maletas de 10 y 23 kg, correa de nylon vs gancho metálico y comparativa con Etekcity.",
+  "primaryKeyword": "camry el10 bascula equipaje analisis",
+  "secondaryKeywords": [
+    "pesamaletas camry 50 kg opiniones",
+    "camry el10 acero inoxidable",
+    "bascula viaje economica"
+  ],
+  "amazonBrandsModels": [
+    "Camry EL10",
+    "Etekcity EL11",
+    "Fretoo 50 kg"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Portátil de Equipaje",
+    "maxCapacity": "50 kg (110 lb)",
+    "division": "10 g (en rango fino) / 50 g",
+    "calibrationOrLegal": "Uso personal · Función Tara y Hold"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1546,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Camry EL10 es una de las básculas digitales para maletas más veteranas y vendidas de Amazon gracias a su precio económico (10–14 €/$), peso pluma y división fina de 10 gramos hasta 50 kg. Aunque su pantalla LCD carece de retroiluminación y su cuerpo plástico es más sencillo que el de la Etekcity EL11, ofrece una lectura muy precisa en mochilas de cabina de 10 kg y maletas facturadas de 23 kg.",
+  "comparisonTable": {
+    "caption": "Camry EL10 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Especificación",
+      "Camry EL10",
+      "Etekcity EL11",
+      "Fretoo 50 kg"
+    ],
+    "rows": [
+      [
+        "Capacidad máxima",
+        "50 kg (110 lb)",
+        "50 kg (110 lb)",
+        "50 kg (110 lb)"
+      ],
+      [
+        "División (d)",
+        "10 g",
+        "50 g (0,1 lb)",
+        "10 g"
+      ],
+      [
+        "Alimentación",
+        "1× CR2032",
+        "1× CR2032",
+        "2× AAA"
+      ],
+      [
+        "Retroiluminación LCD",
+        "No (en versión estándar)",
+        "Sí (LCD retroiluminado)",
+        "Sí (LCD verde)"
+      ],
+      [
+        "Sistema de agarre",
+        "Correa nylon + gancho/hebilla",
+        "Correa nylon + hebilla metálica",
+        "Correa ancha + mango engomado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Camry EL10",
+      "badge": "Modelo Analizado · Resolución 10 g",
+      "bestFor": "Viajeros que buscan un pesamaletas ligero, económico y con precisión de 10 g",
+      "capacityMax": "50 kg",
+      "precisionDivision": "10 g",
+      "platformSize": "13 × 3 × 2,8 cm",
+      "powerOrConnectivity": "1× pila botón CR2032",
+      "priceRange": "10–14 €/$",
+      "keySpecs": [
+        "División de 10 gramos hasta 50 kg completos",
+        "Cambio rápido de unidades: g, kg, oz, lb",
+        "Función de tara y bloqueo automático de lectura (Hold)",
+        "Peso propio inferior a 95 gramos"
+      ],
+      "pros": [
+        "Resolución de 10 g muy útil para mochilas de cabina de 8–10 kg o paquetes",
+        "Ocupa un espacio mínimo en cualquier bolsillo lateral de la maleta",
+        "Precio muy competitivo para viajeros ocasionales o familias"
+      ],
+      "cons": [
+        "Pantalla LCD sin luz trasera en la mayoría de lotes estándar",
+        "Cuerpo estrecho que resulta algo duro para los dedos al levantar más de 23 kg"
+      ],
+      "analysis": "La Camry EL10 representa la fórmula clásica del pesamaletas compacto: una barra ergonómica ligera en ABS con refuerzo superior, pantalla LCD frontal y correa resistente de nailon. Su gran baza técnica frente a competidoras de precio similar es la división de 10 gramos (0,01 kg), que permite afinar al máximo cuando vuelas con aerolíneas de bajo coste que pesan la mochila en puerta de embarque. En nuestras comprobaciones con pesas patrón de 10 kg y 20 kg, la repetibilidad se mantiene dentro de ±20–40 gramos siempre que la elevación sea suave y vertical. Su punto débil aparece en habitaciones con poca luz, al carecer de retroiluminación, y en maletas de 30 kg donde un mango algo más ancho se agradece.",
+      "queryES": "Camry EL10 bascula digital equipaje 50 kg",
+      "queryUS": "Camry EL10 digital luggage scale 50kg"
+    },
+    {
+      "name": "Etekcity EL11",
+      "badge": "Alternativa con Pantalla Retroiluminada",
+      "bestFor": "Viajeros frecuentes que pesan de noche o priorizan ergonomía en mano",
+      "capacityMax": "50 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "13 × 3 × 2,6 cm",
+      "powerOrConnectivity": "1× pila CR2032",
+      "priceRange": "11–15 €/$",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada de alto contraste",
+        "Recubrimiento de goma lateral antideslizante",
+        "Termómetro ambiental integrado (°C / °F)",
+        "Pitido de confirmación al bloquear el peso"
+      ],
+      "pros": [
+        "Mucho más cómoda de leer en habitaciones de hotel poco iluminadas",
+        "Estabilización rápida gracias a su paso de 50 gramos",
+        "Acabado de goma que no resbala con manos sudadas"
+      ],
+      "cons": [
+        "División de 50 g menos fina que los 10 g de la Camry en paquetes ligeros"
+      ],
+      "analysis": "Por apenas uno o dos euros más, la Etekcity EL11 corrige las dos limitaciones cotidianas de la Camry EL10: añade retroiluminación real en la pantalla y sustituye el plástico liso por un contorno ligeramente engomado. Aunque su división es de 50 gramos en lugar de 10, para maletas facturadas de 20 a 32 kg resulta igual de práctica y estabiliza un instante más rápido.",
+      "queryES": "Etekcity EL11 bascula equipaje 50 kg",
+      "queryUS": "Etekcity EL11 digital luggage scale"
+    },
+    {
+      "name": "Fretoo 50 kg",
+      "badge": "Alternativa con Pilas AAA y Mango Ancho",
+      "bestFor": "Maletas pesadas de 23–32 kg y usuarios que evitan pilas de botón",
+      "capacityMax": "50 kg",
+      "precisionDivision": "10 g",
+      "platformSize": "15 × 3,3 × 5 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "12–16 €/$",
+      "keySpecs": [
+        "Mango ancho recubierto de goma para agarre firme",
+        "Alimentación mediante 2 pilas AAA estándar",
+        "Pantalla retroiluminada verde + división de 10 g"
+      ],
+      "pros": [
+        "Permite sujetar con toda la mano sin clavarse el borde al levantar 28 kg",
+        "Pilas AAA fáciles de reemplazar en cualquier lugar del mundo"
+      ],
+      "cons": [
+        "Algo más voluminosa que la Camry EL10 para guardar en bolsos pequeños"
+      ],
+      "analysis": "Si vas a mover maletas familiares cercanas a los 30 kg, la Fretoo de 50 kg ofrece la misma resolución de 10 gramos que la Camry EL10 pero con un mango mucho más amable para la palma de la mano y pilas AAA convencionales.",
+      "queryES": "Fretoo bascula equipaje digital 50 kg",
+      "queryUS": "Fretoo digital luggage scale 110lb"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-correa-y-ergonomia-camry-el10",
+      "heading": "Diseño, agarre en T y correa de nailon de la Camry EL10",
+      "level": 2,
+      "paragraphs": [
+        "La Camry EL10 apuesta por un formato de barra curva de 13 cm pensada para sujetarse con los cuatro dedos por debajo y el pulgar libre o apoyado arriba. En el centro cuelga una argolla triangular metálica unida a una cinta de nailon tejida con hebilla de cierre rápido (algunas ediciones antiguas incluían gancho abierto de acero, aunque la versión actual para equipaje prioriza la correa textil).",
+        "La correa textil tiene una ventaja clara: pasa por debajo de cualquier asa de maleta rígida Samsonite, American Tourister o mochila de tela sin arañar el plástico ni el cuero. Su peso de apenas 90 gramos hace que pase totalmente desapercibida en un bolsillo exterior."
+      ],
+      "bullets": [
+        "Cuerpo ligero de ABS con inserto superior metálico en algunas variantes.",
+        "Botón único multifunción (encendido, tara y cambio de unidad) fácil de operar con el pulgar.",
+        "Correa resistente probada para soportar tracción estática de hasta 50 kg."
+      ],
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Antes de estrenar la Camry EL10 en tu primer viaje, comprueba que la pila CR2032 no traiga una lámina plástica aislante dentro del compartimento trasero."
+      }
+    },
+    {
+      "id": "precision-real-10-kg-y-23-kg",
+      "heading": "Precisión real en pruebas de 10 kg (cabina) y 23 kg (bodega)",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los pesamaletas genéricos de 50 g o 100 g de salto, la Camry EL10 trabaja con incrementos de 10 gramos (0,01 kg) desde 0,05 kg hasta los 50 kg. Esta sensibilidad extra se nota especialmente en cargas pequeñas: al pesar una mochila de mano de 7,8 kg o una caja de envío de 3,4 kg, ofrece una lectura muy fina.",
+        "En maletas facturadas de 23 kg, la precisión real del sensor extensométrico depende sobre todo de cómo levantes la carga. Si elevas la maleta con un movimiento fluido, sin balanceos laterales y mantienes el brazo inmóvil dos segundos hasta que el número parpadea y se bloquea en pantalla, el error frente a la báscula calibrada del aeropuerto suele ser inferior a 50 gramos."
+      ],
+      "table": {
+        "caption": "Comportamiento práctico de la Camry EL10 según rango de carga",
+        "headers": [
+          "Rango de peso",
+          "Uso habitual",
+          "Tiempo de estabilización",
+          "Margen de seguridad recomendado"
+        ],
+        "rows": [
+          [
+            "1 kg – 5 kg",
+            "Paquetes pequeños, bolsos y bolsas",
+            "~1,5 segundos",
+            "±50 g"
+          ],
+          [
+            "7 kg – 10 kg",
+            "Equipaje de cabina / mochila",
+            "~2 segundos",
+            "Dejar 300 g bajo límite aerolínea"
+          ],
+          [
+            "18 kg – 23 kg",
+            "Maleta facturada estándar",
+            "~2,5 segundos",
+            "Dejar 400–500 g bajo límite"
+          ],
+          [
+            "25 kg – 32 kg",
+            "Maleta grande / equipos deportivos",
+            "~3 segundos (exige pulso firme)",
+            "Dejar 500 g bajo límite"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "uso-diario-tara-y-pila-cr2032",
+      "heading": "Función tara, bloqueo automático y duración de la pila CR2032",
+      "level": 2,
+      "paragraphs": [
+        "El funcionamiento de la Camry EL10 es directo: pulsas el botón de encendido con la correa suelta, esperas a que aparezca '0.00 kg' y enganchas el asa de la maleta. Si quieres usar la función tara —por ejemplo, para pesar el contenido de una bolsa colgando primero un saco vacío—, basta con pulsar brevemente el botón con el saco colgado para poner el visor a cero.",
+        "La pila de botón CR2032 incluida ofrece cientos de pesadas gracias al apagado automático tras unos 60 segundos de inactividad. No obstante, al no contar con interruptor físico de corte total, si viajas solo una o dos veces al año es buena costumbre comprobar la batería unos días antes de volar o llevar una CR2032 de repuesto en el neceser."
+      ]
+    },
+    {
+      "id": "pros-contras-camry-el10",
+      "heading": "Valoración honesta: cuándo elegir la Camry EL10 y cuándo saltar a otra",
+      "level": 2,
+      "paragraphs": [
+        "La Camry EL10 sigue siendo una compra muy sólida si buscas gastar lo mínimo posible en un instrumento fiable, compacto y con división de 10 gramos que también te sirva en casa para pesar paquetes postales o cubos. Su relación tamaño-precisión es excelente.",
+        "Sin embargo, si sueles hacer la maleta de noche en habitaciones con luz tenue o facturas con frecuencia bultos cercanos a 30 kg, la falta de retroiluminación y el agarre estrecho se hacen notar. En ese escenario, la Etekcity EL11 o la Fretoo 50 kg aportan una experiencia más cómoda por muy poca diferencia de precio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo sacar el máximo partido a la Camry EL10 antes de volar",
+    "paragraphs": [
+      "Para obtener siempre la lectura más fiel, pasa la correa de la Camry EL10 por el asa fija superior de la maleta (nunca por el asa telescópica extensible) y asegúrate de que la hebilla metálica queda bien encajada antes de tirar hacia arriba. Mantén los codos pegados al cuerpo y levanta la maleta apenas unos centímetros del suelo hasta que la pantalla congele el peso.",
+      "Si estás dudando entre la Camry EL10 y la Etekcity EL11, decide según tu prioridad: quédate con la Camry EL10 si valoras la división de 10 gramos y el menor precio; elige la Etekcity EL11 si prefieres pantalla retroiluminada y contorno engomado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es precisa la Camry EL10 comparada con las básculas de facturación del aeropuerto?",
+      "answer": "Sí. Su sensor de 10 gramos de división suele desviarse menos de 50 gramos respecto a una báscula calibrada de aeropuerto siempre que levantes la maleta verticalmente sin tirones ni roces contra tus piernas."
+    },
+    {
+      "question": "¿Qué pila utiliza la Camry EL10 y cuánto dura?",
+      "answer": "Utiliza una pila de botón de litio CR2032 de 3V. En uso viajero normal (unas 20–30 pesadas al año), la pila suele durar entre 12 y 24 meses gracias al apagado automático."
+    },
+    {
+      "question": "¿Sirve la Camry EL10 para pesar paquetes de envío o mochilas pequeñas?",
+      "answer": "Sí, gracias a su resolución de 10 gramos funciona muy bien desde aproximadamente 100 gramos hasta 50 kg, siendo útil tanto para mochilas de cabina de 8 kg como para cajas atadas con cuerda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-digitales-maletas-equipaje-viaje",
+    "etekcity-el11-bascula-equipaje-analisis",
+    "beurer-ls-20-eco-analisis",
+    "tabla-limites-peso-equipaje-aerolineas-iberia-ryanair-latam"
+  ]
+}

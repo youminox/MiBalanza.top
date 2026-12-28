@@ -1,0 +1,177 @@
+{
+  "id": 148,
+  "slug": "mineralizar-agua-cafe-especialidad-pesando-sales-001g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "balanzas-cafe-barista",
+  "title": "Agua para Café de Especialidad: Pesar Sales al 0.01 g en Casa",
+  "metaDescription": "Cómo preparar concentrados de sulfato de magnesio (sal Epsom) y bicarbonato sódico con una balanza de 0.01 g para lograr la dureza y alcalinidad SCA.",
+  "primaryKeyword": "como remineralizar agua para cafe pesando sales 0.01g",
+  "secondaryKeywords": [
+    "como remineralizar agua para cafe pesando sales 0.01g",
+    "como remineralizar agua para cafe pesando sales 0.01g guia",
+    "calibracion y uso balanzas cafe barista"
+  ],
+  "amazonBrandsModels": [
+    "Fuzion 200g x 0.01g",
+    "Smart Weigh GEM20"
+  ],
+  "scaleSpecBadge": {
+    "category": "Química del Agua y Barismo",
+    "maxCapacity": "200 g – 500 g",
+    "division": "0.01 g",
+    "calibrationOrLegal": "Estándar SCA · Concentrados minerales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1203,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para remineralizar agua destilada o de ósmosis inversa para café de especialidad con una balanza de 0.01 g, el método más exacto consiste en preparar dos botellas concentradas madre (una de sulfato de magnesio heptahidratado o sal Epsom para la dureza, y otra de bicarbonato sódico para la alcalinidad). Así pesas gramos cómodos (por ejemplo 24.5 g y 1.68 g por litro de concentrado) y luego dosificas en mililitros sobre tu jarra de café.",
+  "comparisonTable": null,
+  "products": [
+    {
+      "name": "Fuzion 200g x 0.01g (Balanza de Precisión)",
+      "badge": "Herramienta Ideal para Sales de Agua",
+      "bestFor": "Pesar sulfato de magnesio, bicarbonato sódico y cloruro cálcico al 0.01 g para recetas de agua SCA",
+      "capacityMax": "200 g",
+      "precisionDivision": "0.01 g",
+      "platformSize": "5.5 × 5.0 cm",
+      "powerOrConnectivity": "2× pilas AAA",
+      "priceRange": "15–22 €/$",
+      "keySpecs": [
+        "Resolución de 0.01 g perfecta para concentrados minerales de 1 a 30 g",
+        "Capacidad de 200 g suficiente para tarar vasos pequeños",
+        "Tapa protectora y tamaño compacto para guardar en el cajón del café"
+      ],
+      "pros": [
+        "Diez veces más precisa que una balanza de café estándar de 0.1 g",
+        "Muy económica para una tarea que solo haces una vez al mes"
+      ],
+      "cons": [
+        "No sustituye a tu balanza principal de vertido de 2000 g"
+      ],
+      "analysis": "Una balanza barista normal de 0.1 g redondea demasiado al pesar 1.68 gramos de bicarbonato sódico. Tener una sencilla báscula auxiliar de 0.01 g como la Fuzion de 200 g permite preparar botellas concentradas de agua con precisión de laboratorio por apenas 15 euros.",
+      "queryES": "Fuzion balanza precision 200g 0.01g",
+      "queryUS": "Fuzion pocket scale 200g 0.01g"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-dureza-y-alcalinidad-sca",
+      "heading": "Por qué el agua define el 98 % de tu taza: dureza (GH) frente a alcalinidad (KH)",
+      "level": 2,
+      "paragraphs": [
+        "El café filtrado es aproximadamente un 98.5 % agua y un 1.5 % sólidos disueltos extraídos del grano. Si usas agua excesivamente blanda (o destilada pura), la extracción carecerá de cuerpo y resultará agria; si usas agua muy dura y alcalina del grifo, los carbonatos neutralizarán los ácidos frutales del café y obtendrás tazas planas, terrosas y con cal en la cafetera.",
+        "La Specialty Coffee Association (SCA) recomienda trabajar en torno a 50–85 ppm de dureza total (magnesio y calcio, que ayudan a extraer aromas y dulzor) y 35–45 ppm de alcalinidad o tampón (bicarbonato, que modula la acidez sin apagarla)."
+      ],
+      "table": {
+        "caption": "Parámetros objetivo recomendados (SCA) y su función en la extracción",
+        "headers": [
+          "Parámetro Químico",
+          "Sal Habitual en Casa",
+          "Rango Objetivo (ppm CaCO3)",
+          "Efecto Sensorial en Taza"
+        ],
+        "rows": [
+          [
+            "Dureza (GH - Magnesio)",
+            "Sulfato de Magnesio (Sal Epsom)",
+            "50 – 85 ppm",
+            "Potencia dulzor, cuerpo y notas frutales"
+          ],
+          [
+            "Alcalinidad (KH - Tampón)",
+            "Bicarbonato Sódico (NaHCO3)",
+            "35 – 45 ppm",
+            "Equilibra la acidez sin dejarla plana"
+          ],
+          [
+            "Sodio / Cal",
+            "Aportado por bicarbonato",
+            "< 15 ppm Na",
+            "Evita incrustaciones en máquinas espresso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-hacer-concentrados-en-lugar-de-pesar-directo",
+      "heading": "Por qué preparar botellas concentradas en vez de pesar sales para 1 litro",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas mineralizar directamente una botella de 1 litro de agua destilada, necesitarías pesar apenas 0.067 gramos de bicarbonato sódico y 0.170 gramos de sal Epsom. Con esas cantidades minúsculas, cualquier error de ±0.02 g en tu báscula altera la química del agua en más de un 25 %.",
+        "El método de concentrados madre (popularizado por Barista Hustle) resuelve el problema multiplicando la dosis por 100 o por 1000 en dos botellas de vidrio de 500 ml o 1 litro. Al pesar 24.50 g o 1.68 g con una balanza de 0.01 g, el error relativo se vuelve despreciable."
+      ],
+      "callout": {
+        "label": "Regla Química Obligatoria",
+        "text": "Nunca mezcles la sal Epsom (magnesio) y el bicarbonato sódico juntos en una misma botella concentrada: a alta concentración reaccionan y precipitan formando carbonato de magnesio insoluble en el fondo. Prepáralos siempre en dos botellas separadas."
+      }
+    },
+    {
+      "id": "receta-paso-a-paso-concentrados-001g",
+      "heading": "Receta paso a paso para preparar tus dos concentrados al 0.01 g",
+      "level": 2,
+      "paragraphs": [
+        "Consigue agua destilada o de ósmosis inversa (con TDS cercano a 0 ppm), sulfato de magnesio heptahidratado de grado alimentario (sal Epsom pura, sin perfumes ni aditivos) y bicarbonato sódico puro.",
+        "Botella A (Concentrado de Dureza / Magnesio): tara un vasito limpio en tu balanza de 0.01 g, pesa exactamente 24.50 gramos de sal Epsom y disuélvelos en 1000 gramos (1 litro) de agua destilada. Botella B (Concentrado de Alcalinidad / Tampón): pesa exactamente 1.68 gramos de bicarbonato sódico (o 3.36 g para mayor facilidad y ajusta la dosis a la mitad) y disuélvelos en otro litro de agua destilada."
+      ],
+      "bullets": [
+        "Cada 1 gramo (1 ml) del concentrado de Magnesio añade 10 ppm de dureza (GH) a 1 litro de agua destilada.",
+        "Cada 1 gramo (1 ml) del concentrado de Bicarbonato (a 1.68 g/L) añade 1 ppm de alcalinidad (KH) a 1 litro de agua destilada.",
+        "Para lograr una receta equilibrada estilo SCA (70 ppm GH / 40 ppm KH) en 1 litro de agua destilada: añade 7.0 g de la Botella A y 40.0 g de la Botella B."
+      ]
+    },
+    {
+      "id": "adaptar-receta-para-espresso-vs-filtro",
+      "heading": "Cómo ajustar las proporciones para café de filtro o máquina espresso",
+      "level": 2,
+      "paragraphs": [
+        "La ventaja de tener dos concentrados separados es que puedes diseñar el agua a medida según el tueste y el método de preparación. Para cafés de filtro muy claros con acidez brillante (como un Kenia o Etiopía lavado), subir ligeramente la alcalinidad a 40–45 ppm suaviza los picos cítricos sin apagar el aroma.",
+        "Para espresso de tueste medio o máquinas con caldera de cobre/latón, conviene mantener una dureza moderada (50–60 ppm) usando principalmente magnesio en lugar de calcio, ya que el magnesio no genera incrustaciones duras de cal en las resistencias y válvulas."
+      ]
+    },
+    {
+      "id": "conservacion-y-seguridad-de-los-concentrados",
+      "heading": "Conservación, higiene y estabilidad de las botellas madre",
+      "level": 2,
+      "paragraphs": [
+        "Etiqueta claramente ambas botellas con rotulador permanente ('GH Magnesio' y 'KH Bicarbonato') y guárdalas en un armario fresco y oscuro, alejadas de la luz solar directa. Como son soluciones minerales inorgánicas preparadas con agua destilada pura, se conservan estables durante meses sin estropearse.",
+        "Agita suavemente cada botella antes de dosificar y utiliza tu balanza de 0.1 g habitual para medir los gramos de concentrado que añades a la garrafa de 1 litro o 5 litros de agua destilada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué balanza necesitas para empezar a formular tu propia agua de café",
+    "paragraphs": [
+      "No necesitas comprar una balanza analítica de laboratorio de 300 euros para remineralizar agua en casa. Basta combinar tu balanza de café habitual (0.1 g hasta 2000 g, para pesar los litros de agua destilada y los mililitros de concentrado) con una pequeña balanza auxiliar de 0.01 g de unos 15–20 euros (como la Fuzion 200 g × 0.01 g) para pesar con exactitud los 1.68 g de bicarbonato y 24.50 g de sal Epsom.",
+      "Verifica la calibración de la báscula de 0.01 g antes de preparar tus lotes semestrales y asegúrate de usar siempre sales puras de grado alimentario o USP."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar sal Epsom de farmacia o para baños en el agua del café?",
+      "answer": "Solo si en la etiqueta indica expresamente 'Sulfato de Magnesio Heptahidratado 100 % puro de grado alimentario o USP/FCC' sin perfumes, aceites esenciales ni antiaglomerantes."
+    },
+    {
+      "question": "¿Sirve una balanza de 0.1 g para pesar el bicarbonato sódico?",
+      "answer": "Si preparas 1 litro de concentrado madre (1.68 g de bicarbonato), una balanza de 0.1 g redondeará a 1.7 g, lo cual supone apenas un 1 % de error, bastante aceptable. Aun así, una balanza de 0.01 g aporta mucha más precisión y tranquilidad."
+    },
+    {
+      "question": "¿El agua mineralizada con magnesio genera cal en la máquina de espresso?",
+      "answer": "El magnesio no forma depósitos duros de sarro blanco tan fácilmente como el calcio, pero a concentraciones elevadas puede dejar ligeros residuos si la caldera hierve constantemente. Manteniendo el GH por debajo de 60–70 ppm y el KH en 35–40 ppm cuidarás tu máquina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}

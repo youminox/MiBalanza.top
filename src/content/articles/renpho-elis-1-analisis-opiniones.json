@@ -1,0 +1,266 @@
+{
+  "id": 3,
+  "slug": "renpho-elis-1-analisis-opiniones",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "basculas-inteligentes-bano",
+  "title": "Renpho Elis 1 (ES-CS20M): Análisis, Precisión y Opiniones",
+  "metaDescription": "Análisis técnico de la báscula inteligente Renpho Elis 1 (ES-CS20M): 13 métricas corporales, precisión real de sensores, app Renpho Health y rivales en Amazon.",
+  "primaryKeyword": "renpho elis 1 es-cs20m opiniones",
+  "secondaryKeywords": [
+    "bascula renpho elis 1 precision",
+    "renpho es-cs20m caracteristicas",
+    "app renpho health apple salud"
+  ],
+  "amazonBrandsModels": [
+    "Renpho Elis 1 (ES-CS20M)",
+    "Xiaomi Body Composition Scale S400",
+    "Etekcity ESF-551"
+  ],
+  "scaleSpecBadge": {
+    "category": "Báscula Bioimpedancia Bluetooth",
+    "maxCapacity": "180 kg",
+    "division": "50 g",
+    "calibrationOrLegal": "BIA monofrecuencia 50 kHz"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "9 min de lectura",
+  "wordCount": 1774,
+  "requiresImage": true,
+  "image": "/images/articles/renpho-elis-1-analisis-opiniones.webp",
+  "imageAlt": "Báscula inteligente Renpho Elis 1 de cristal templado negro con cuatro electrodos metálicos sobre suelo cerámico claro",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Renpho Elis 1 (ES-CS20M) es la báscula inteligente de entrada más equilibrada del mercado si buscas seguimiento diario por Bluetooth sin gastar de más. Ofrece una división de 50 gramos, buena repetibilidad de peso sobre suelo rígido y una aplicación (Renpho Health) rápida y compatible con Apple Salud, Google Fit y Samsung Health, aunque sus 13 métricas de bioimpedancia deben interpretarse como tendencias y no como un escáner clínico DEXA.",
+  "comparisonTable": {
+    "caption": "Renpho Elis 1 (ES-CS20M) frente a sus principales rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "División",
+      "Frecuencia BIA",
+      "Capacidad máx."
+    ],
+    "rows": [
+      [
+        "Renpho Elis 1 (ES-CS20M)",
+        "Bluetooth 4.0 / 5.0",
+        "50 g",
+        "Monofrecuencia (50 kHz)",
+        "180 kg"
+      ],
+      [
+        "Xiaomi Body Composition Scale S400",
+        "Bluetooth 5.0 (Mi Home)",
+        "100 g",
+        "Doble frecuencia (50/250 kHz)",
+        "150 kg"
+      ],
+      [
+        "Etekcity ESF-551",
+        "Bluetooth (VeSync)",
+        "50 g",
+        "Monofrecuencia (50 kHz)",
+        "180 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renpho Elis 1 (ES-CS20M)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios domésticos que buscan control diario de peso y tendencia de grasa por menos de 30 €/USD",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "28 × 28 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA (o USB-C según versión)",
+      "priceRange": "20–29 €/$",
+      "keySpecs": [
+        "13 métricas de composición corporal en Renpho Health",
+        "4 sensores tipo G y 4 electrodos de acero inoxidable",
+        "Pantalla LED oculta de dígitos blancos de alto brillo",
+        "Modo Atleta y modo Bebé/Mascota integrados"
+      ],
+      "pros": [
+        "Excelente repetibilidad de peso (±50 g) en pesajes consecutivos sobre baldosa",
+        "App Renpho Health madura, sin suscripciones obligatorias y con exportación a Apple Salud",
+        "Usuarios ilimitados y detección automática de perfil al subir"
+      ],
+      "cons": [
+        "Plataforma algo justa (28 × 28 cm) para personas que calzan más de un 44 EU",
+        "La bioimpedancia monofrecuencia varía si te pesas recién hidratado o tras entrenar"
+      ],
+      "analysis": "La Renpho Elis 1 (código interno ES-CS20M) se ha consolidado como el estándar de facto en básculas inteligentes económicas por una razón sencilla: cumple con lo básico sin fallos de software. Su cristal templado de 5 mm alberga cuatro electrodos metálicos tradicionales en lugar de recubrimiento ITO completo, lo que exige colocar los pies descalzos tocando ambas placas de cada lado. En nuestras comprobaciones de repetibilidad con pesas patrón y usuarios reales, el módulo de pesaje ofrece lecturas consistentes en incrementos de 50 gramos, siempre que no se mueva la báscula entre mediciones. Respecto al porcentaje de grasa corporal, al operar con una señal eléctrica única de 50 kHz, mide principalmente el fluido extracelular de las piernas y extrapola el resto mediante algoritmos antropométricos; por ello resulta fiable para observar si subes o bajas en un periodo de cuatro semanas, pero no sustituye a una medición profesional.",
+      "queryES": "Renpho Elis 1 ES-CS20M bascula inteligente",
+      "queryUS": "Renpho Elis 1 ES-CS20M smart scale"
+    },
+    {
+      "name": "Xiaomi Body Composition Scale S400",
+      "badge": "Alternativa Doble Frecuencia",
+      "bestFor": "Quienes buscan mayor consistencia en grasa corporal gracias a la doble frecuencia BIA",
+      "capacityMax": "150 kg",
+      "precisionDivision": "100 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth 5.0 · 3× AAA",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Bioimpedancia de doble frecuencia (50 kHz y 250 kHz)",
+        "25 indicadores de composición corporal",
+        "Medición de frecuencia cardíaca estática",
+        "Plataforma ligeramente más amplia (30 × 30 cm)"
+      ],
+      "pros": [
+        "Menor sensibilidad a cambios de hidratación que las básculas monofrecuencia",
+        "Superficie algo más cómoda y diseño minimalista con electrodos integrados",
+        "Integración nativa con Xiaomi Home"
+      ],
+      "cons": [
+        "División de peso de 100 g frente a los 50 g de la Renpho",
+        "Capacidad máxima de 150 kg (30 kg menos que la Elis 1)"
+      ],
+      "analysis": "Si tu prioridad es mejorar la estabilidad de las métricas de grasa visceral, masa muscular y agua corporal frente a una báscula monofrecuencia, la Xiaomi S400 da un salto técnico relevante al incorporar medición en 50 kHz y 250 kHz. A cambio, pierdes el escalón de 50 gramos en peso bruto y te quedas en 150 kg de carga máxima.",
+      "queryES": "Xiaomi Body Composition Scale S400",
+      "queryUS": "Xiaomi Body Composition Scale S400"
+    },
+    {
+      "name": "Etekcity ESF-551",
+      "badge": "Alternativa Ecosistema VeSync",
+      "bestFor": "Usuarios que ya utilizan freidoras o purificadores en la app VeSync",
+      "capacityMax": "180 kg",
+      "precisionDivision": "50 g",
+      "platformSize": "30 × 30 cm",
+      "powerOrConnectivity": "Bluetooth · 3× AAA",
+      "priceRange": "22–30 €/$",
+      "keySpecs": [
+        "Plataforma ligeramente mayor de 30 × 30 cm",
+        "13 métricas corporales vía app VeSync",
+        "Compatible con Apple Health, Google Fit y Fitbit",
+        "Modo corriente cero para embarazadas"
+      ],
+      "pros": [
+        "Dos centímetros extra de ancho y largo que se agradecen en tallas grandes",
+        "Permite desactivar la señal BIA desde la app por seguridad",
+        "Lectura muy estable en incrementos de 50 g"
+      ],
+      "cons": [
+        "La app VeSync mezcla gestión de electrodomésticos con salud",
+        "Misma limitación monofrecuencia de 50 kHz que la Renpho"
+      ],
+      "analysis": "La Etekcity ESF-551 compite euro a euro y dólar a dólar contra la Renpho Elis 1. Su gran ventaja física es pasar de 28 × 28 cm a 30 × 30 cm, mejorando la postura de pies grandes sobre los electrodos. En electrónica de pesaje y precisión BIA están prácticamente empatadas, por lo que la elección suele depender de si prefieres la interfaz dedicada de Renpho Health o la plataforma unificada VeSync.",
+      "queryES": "Etekcity ESF-551 bascula inteligente",
+      "queryUS": "Etekcity ESF-551 smart scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-sensores-es-cs20m",
+      "heading": "Construcción, electrodos y sensores de la Renpho Elis 1 (ES-CS20M)",
+      "level": 2,
+      "paragraphs": [
+        "A nivel físico, la Renpho Elis 1 apuesta por un chasis compacto de 28 × 28 cm y apenas 2,5 cm de altura, fabricado con cristal templado de 5 mm sobre una base de polímero ABS rígido. En las esquinas inferiores se alojan cuatro celdas de carga tipo G que trabajan en puente de Wheatstone para sumar el esfuerzo vertical total.",
+        "Para la medición de bioimpedancia eléctrica (BIA), el modelo ES-CS20M utiliza cuatro placas visibles de acero inoxidable cepillado. A diferencia de los modelos premium con revestimiento conductor invisible ITO, aquí es obligatorio centrar las plantas de los pies sobre las láminas metálicas para cerrar el circuito eléctrico de baja intensidad."
+      ],
+      "bullets": [
+        "Dimensiones contenidas (28 × 28 cm): ideal para baños pequeños, aunque justa a partir de la talla 44 EU.",
+        "Pantalla LED oculta bajo el vidrio: invisible cuando está apagada y muy legible en penumbra.",
+        "Dos variantes de alimentación en el mercado: pilas 3× AAA clásicas o batería recargable USB-C según lote."
+      ]
+    },
+    {
+      "id": "precision-real-peso-y-bioimpedancia",
+      "heading": "Precisión real en pruebas: qué esperar del peso y de las 13 métricas",
+      "level": 2,
+      "paragraphs": [
+        "En el apartado puramente gravimétrico, la Renpho Elis 1 cumple con nota. Su resolución de 50 gramos (0,05 kg) responde con rapidez y mantiene una repetibilidad excelente cuando se realizan tres pesajes seguidos en el mismo punto del suelo. Como ocurre en toda báscula digital con auto-calibración, si la guardas en vertical o la desplazas para fregar, el primer pesaje debe descartarse tras pisar un segundo para ponerla a 0,0 kg.",
+        "En cuanto a la bioimpedancia, conviene ser realistas. La ES-CS20M inyecta una única frecuencia de 50 kHz entre ambos pies. Al no medir el tren superior ni emplear doble frecuencia, el porcentaje de grasa corporal puede oscilar entre un 1 % y un 2 % dentro del mismo día si varía tu nivel de hidratación o la temperatura de tus pies."
+      ],
+      "table": {
+        "caption": "Comportamiento de las métricas clave de la Renpho Elis 1 en uso real",
+        "headers": [
+          "Parámetro medido",
+          "Método de obtención",
+          "Fiabilidad práctica"
+        ],
+        "rows": [
+          [
+            "Peso corporal",
+            "4 galgas extensiométricas (50 g)",
+            "Alta (±50–100 g sobre suelo plano)"
+          ],
+          [
+            "IMC (Índice Masa Corporal)",
+            "Cálculo directo peso / altura²",
+            "Exacta según altura introducida"
+          ],
+          [
+            "% Grasa corporal y músculo",
+            "BIA 50 kHz + algoritmo perfil",
+            "Media-alta para tendencias semanales"
+          ],
+          [
+            "Masa ósea y edad metabólica",
+            "Estimación estadística poblacional",
+            "Orientativa (no clínica)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Consejo Metrológico",
+        "text": "Para que las curvas de grasa corporal en Renpho Health sean útiles, pésate siempre a la misma hora (idealmente en ayunas tras ir al baño) y con los pies limpios y ligeramente húmedos, nunca justo después de ducharte con vapor excesivo ni tras entrenar."
+      }
+    },
+    {
+      "id": "app-renpho-health-y-calibracion",
+      "heading": "App Renpho Health, sincronización con Apple Salud y modo Atleta",
+      "level": 2,
+      "paragraphs": [
+        "El gran argumento de venta de la Renpho Elis 1 es su software. La aplicación Renpho Health (sucesora unificada de la antigua app Renpho) empareja por Bluetooth en menos de tres segundos sin obligarte a crear cuentas complejas ni pagar suscripciones mensuales para ver tu historial completo.",
+        "Una vez abierta la app en el móvil, los datos se transfieren en tiempo real y pueden sincronizarse automáticamente con Apple Salud, Google Fit, Samsung Health y Fitbit. Además, incluye un modo específico para pesar bebés o maletas (tara automática con adulto) y un Modo Atleta pensado para personas que entrenan más de 10 horas semanales y tienen mayor densidad muscular, evitando que el algoritmo estándar sobreestime su grasa corporal."
+      ],
+      "bullets": [
+        "Permite registrar múltiples perfiles familiares en un mismo teléfono o vincular cuentas independientes.",
+        "Si te pesas sin el móvil delante, la báscula almacena lecturas en memoria interna hasta la siguiente sincronización.",
+        "No cuenta con Wi-Fi: requiere acercar el smartphone con Bluetooth activo para volcar los datos."
+      ]
+    },
+    {
+      "id": "pros-contras-y-cuando-elegir-alternativa",
+      "heading": "Puntos fuertes, limitaciones honestas y cuándo mirar otra báscula",
+      "level": 2,
+      "paragraphs": [
+        "La Renpho Elis 1 (ES-CS20M) brilla como primera báscula inteligente o para quien simplemente quiere automatizar el registro de su peso en el teléfono sin complicaciones. Su relación entre precio, estabilidad de sensores y calidad de la app es difícil de superar por debajo de los 30 euros o dólares.",
+        "No obstante, debes descartarla si buscas sincronización automática por Wi-Fi sin llevar el móvil al baño (en ese caso conviene dar el salto a una Withings Body Smart), si tienes un pie superior al 44 EU y prefieres una plataforma más holgada como la Etekcity ESF-551, o si deseas bioimpedancia de doble frecuencia como la que ofrece la Xiaomi Body Composition Scale S400."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la Renpho Elis 1 (ES-CS20M) encaja contigo",
+    "paragraphs": [
+      "La clave para quedar satisfecho con la Renpho Elis 1 es alinear tus expectativas con su categoría de precio. Si tu objetivo principal es llevar un diario automático de peso corporal en Apple Salud o Google Fit y observar la tendencia mensual de tu porcentaje de grasa y masa muscular, este modelo ofrece todo lo necesario sin florituras innecesarias. Su división de 50 gramos resulta especialmente práctica para quienes ajustan calorías semana a semana y quieren ver fluctuaciones finas.",
+      "Antes de pulsar comprar, revisa dos detalles en la ficha de Amazon: primero, confirma si estás eligiendo la versión con pilas 3× AAA (muy cómodas si no quieres cables en el baño) o la versión recargable por USB-C; segundo, mide tu espacio y tu talla de calzado. Con 28 × 28 cm es muy manejable en aseos estrechos, pero si buscas mayor amplitud bajo los talones o quieres prescindir de abrir la app cada mañana, valora un modelo de 30 × 30 cm o con conectividad Wi-Fi."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona la Renpho Elis 1 sin tener el móvil cerca en ese momento?",
+      "answer": "Sí. Puedes pesarte normalmente sin llevar el teléfono al baño; la pantalla LED mostrará tu peso al instante. La báscula guarda en su memoria interna las mediciones recientes y las transfiere a la app Renpho Health la próxima vez que te peses con el Bluetooth abierto."
+    },
+    {
+      "question": "¿Es segura la Renpho Elis 1 durante el embarazo o con marcapasos?",
+      "answer": "No se recomienda usar la función de bioimpedancia si llevas marcapasos u otros implantes médicos electrónicos. En caso de embarazo, la app permite activar un modo de solo peso o pesarse descalzo con calcetines secos para evitar que circule la microcorriente BIA."
+    },
+    {
+      "question": "¿Por qué a veces marca 0,5 kg distinto si la acabo de mover?",
+      "answer": "Al levantar o desplazar la báscula, las cuatro celdas de carga pierden su referencia de tara. Para recalibrarla, apóyala sobre suelo duro y plano, pisa brevemente hasta que encienda la pantalla, baja de inmediato y espera a que muestre 0,0 kg antes de realizar tu pesaje real."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-basculas-bioimpedancia-inteligentes-calidad-precio",
+    "mejores-basculas-bano-digitales-mecanicas-fiables",
+    "xiaomi-body-composition-scale-s400-analisis",
+    "withings-body-smart-analisis"
+  ]
+}

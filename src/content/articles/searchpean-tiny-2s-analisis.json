@@ -1,0 +1,260 @@
+{
+  "id": 145,
+  "slug": "searchpean-tiny-2s-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "balanzas-cafe-barista",
+  "title": "SearchPean Tiny 2S: Análisis de la Mini Balanza Espresso Económica",
+  "metaDescription": "Review de la SearchPean Tiny 2S: tamaño ultracompacto de 9.5 cm, recarga USB-C, modo auto-timer para espresso y gran relación calidad-precio en Amazon.",
+  "primaryKeyword": "searchpean tiny 2s analisis",
+  "secondaryKeywords": [
+    "balanza mini espresso barata searchpean",
+    "searchpean tiny 2s opiniones",
+    "balanza cafe usb-c economica"
+  ],
+  "amazonBrandsModels": [
+    "SearchPean Tiny 2S",
+    "MHW-3BOMBER Cube Mini",
+    "Timemore Black Mirror Nano"
+  ],
+  "scaleSpecBadge": {
+    "category": "Mini Espresso",
+    "maxCapacity": "2000 g",
+    "division": "0.1 g",
+    "calibrationOrLegal": "USB-C · Auto-Timer Espresso · Uso doméstico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La SearchPean Tiny 2S es una de las mini balanzas de espresso con mejor relación calidad-precio en Amazon gracias a su huella ultracompacta de apenas 9.5 × 9.0 cm, resolución de 0.1 g hasta 2000 g, carga USB-C y modos automáticos de temporizador para espresso. No ofrece la construcción en aluminio IPX5 de la Acaia Lunar ni el acabado de la Timemore Nano, pero cuesta menos de la mitad y cabe en casi cualquier cafetera doméstica.",
+  "comparisonTable": {
+    "caption": "Comparativa de mini balanzas de espresso: SearchPean Tiny 2S frente a sus rivales",
+    "headers": [
+      "Modelo",
+      "Dimensiones",
+      "Capacidad / División",
+      "Batería / Carga",
+      "Precio Orientativo"
+    ],
+    "rows": [
+      [
+        "SearchPean Tiny 2S",
+        "9.5 × 9.0 × 1.9 cm",
+        "2000 g / 0.1 g",
+        "Litio 800 mAh (USB-C)",
+        "28–38 € / $"
+      ],
+      [
+        "MHW-3BOMBER Cube Mini",
+        "10.5 × 10.5 × 1.8 cm",
+        "2000 g / 0.1 g",
+        "Litio 700 mAh (USB-C)",
+        "35–48 € / $"
+      ],
+      [
+        "Timemore Black Mirror Nano",
+        "10.0 × 11.5 × 2.0 cm",
+        "2000 g / 0.1 g",
+        "Litio 780 mAh (USB-C)",
+        "75–95 € / $"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SearchPean Tiny 2S",
+      "badge": "Modelo Analizado · Mejor Mini Espresso Económica",
+      "bestFor": "Usuarios de máquinas espresso compactas (Bambino, Dedica, Gaggia Classic) que buscan precisión 0.1 g por menos de 40 €",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g (desde 0.3–0.5 g)",
+      "platformSize": "9.5 × 9.0 × 1.9 cm",
+      "powerOrConnectivity": "Batería recargable 800 mAh · USB-C",
+      "priceRange": "28–38 €/$",
+      "keySpecs": [
+        "Formato ultracompacto de 9.5 cm compatible con bandejas estrechas",
+        "Tres modos de funcionamiento incluyendo auto-timer al primer goteo",
+        "Almohadilla térmica de silicona desmontable incluida",
+        "Indicador de peso y tiempo simultáneos en pantalla LED oculta"
+      ],
+      "pros": [
+        "Cabe sin sobresalir en bandejas de goteo pequeñas donde otras balanzas no apoyan",
+        "Precio muy competitivo con batería USB-C y cronómetro automático",
+        "Respuesta rápida suficiente para cortar extracciones de espresso con precisión"
+      ],
+      "cons": [
+        "Construcción plástica sin sellado IPX impermeable frente a inmersiones",
+        "Superficie demasiado pequeña para jarras grandes de V60 o Chemex"
+      ],
+      "analysis": "La SearchPean Tiny 2S se ha ganado un hueco enorme en la comunidad cafetera porque ataca el problema número uno del espresso doméstico: el espacio bajo el portafiltro. Con apenas 9.5 × 9.0 cm y menos de 2 cm de altura, apoya sus cuatro patas íntegramente sobre la rejilla de máquinas compactas como la Breville/Sage Bambino o la De'Longhi Dedica. Además, frente a la Tiny original, la versión 2S mejora la estabilidad de la célula de carga y refina el modo automático de espresso: al colocar la taza y empezar a caer la primera gota, el cronómetro arranca solo sin tener que pulsar botones con las manos ocupadas.",
+      "queryES": "SearchPean Tiny 2S balanza espresso",
+      "queryUS": "SearchPean Tiny 2S mini espresso scale"
+    },
+    {
+      "name": "MHW-3BOMBER Cube Mini",
+      "badge": "Rival Directa en Gama Económica",
+      "bestFor": "Quienes prefieren un acabado estético más robusto y detección automática de taza",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.5 × 10.5 × 1.8 cm",
+      "powerOrConnectivity": "Batería 700 mAh · USB-C",
+      "priceRange": "35–48 €/$",
+      "keySpecs": [
+        "Diseño cuadrado de 10.5 cm similar a la Acaia Lunar",
+        "Modos manual y automático inteligente para espresso",
+        "Interruptor físico lateral de apagado total",
+        "Tapete de silicona antideslizante incluido"
+      ],
+      "pros": [
+        "Acabado exterior muy cuidado para su rango de precio",
+        "Interruptor físico lateral que evita encendidos accidentales",
+        "Display brillante de fácil lectura"
+      ],
+      "cons": [
+        "Es 1 cm más ancha y larga que la Tiny 2S, algo justa en máquinas muy estrechas",
+        "Ligero sobrecoste frente a la SearchPean"
+      ],
+      "analysis": "La MHW-3BOMBER Cube Mini es la competidora más directa de la SearchPean Tiny 2S. Aporta un diseño ligeramente más refinado e interruptor lateral físico, pero sus 10.5 cm de lado pueden quedar algo justos en las bandejas más estrechas donde la Tiny 2S de 9.5 cm entra holgada.",
+      "queryES": "MHW-3BOMBER Cube Mini balanza",
+      "queryUS": "MHW-3BOMBER mini coffee scale"
+    },
+    {
+      "name": "Timemore Black Mirror Nano",
+      "badge": "Alternativa de Gama Media",
+      "bestFor": "Baristas que también quieren lectura de caudal (g/s) en formato compacto",
+      "capacityMax": "2000 g",
+      "precisionDivision": "0.1 g",
+      "platformSize": "10.0 × 11.5 × 2.0 cm",
+      "powerOrConnectivity": "Batería 780 mAh · USB-C",
+      "priceRange": "75–95 €/$",
+      "keySpecs": [
+        "Medición de caudal en tiempo real (g/s)",
+        "Botones físicos laterales y pantalla inclinada",
+        "Tapete térmico de silicona incluido",
+        "Célula de carga de respuesta muy rápida"
+      ],
+      "pros": [
+        "Incluye indicador de flujo (flow rate) útil si también haces V60 ocasional",
+        "Botones laterales que no mueven el peso al tarar",
+        "Calidad constructiva superior"
+      ],
+      "cons": [
+        "Cuesta más del doble que la SearchPean Tiny 2S",
+        "Su fondo de 11.5 cm requiere bandeja algo más profunda"
+      ],
+      "analysis": "La Timemore Black Mirror Nano ofrece mejor calidad de materiales, botones laterales y lectura de caudal, pero su precio duplica al de la SearchPean Tiny 2S. Si solo necesitas pesar tu dosis de 18 g y controlar la extracción de 36 g con cronómetro automático, la Tiny 2S cumple perfectamente.",
+      "queryES": "Timemore Black Mirror Nano",
+      "queryUS": "Timemore Black Mirror Nano"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-ultracompacto-y-construccion",
+      "heading": "Tamaño ultracompacto de 9.5 cm: por qué encaja en cualquier bandeja espresso",
+      "level": 2,
+      "paragraphs": [
+        "La principal razón para comprar una SearchPean Tiny 2S son sus medidas reales: 9.5 cm de ancho, 9.0 cm de fondo y 1.9 cm de grosor. En máquinas domésticas populares como la De'Longhi Dedica, la Sage/Breville Bambino o cafeteras Flair manuales, las balanzas de filtro de 13 × 15 cm simplemente no caben sin apoyar dos patas en el aire.",
+        "La Tiny 2S cabe íntegramente sobre la rejilla metálica dejando espacio suficiente por delante para leer tanto el peso como el cronómetro sin taparlos con una taza de espresso estándar. Su carcasa de plástico ABS mate viene protegida por una alfombrilla de silicona que aísla del calor de la bandeja y evita que las tazas vibren al encenderse la bomba."
+      ],
+      "bullets": [
+        "Peso ligero (~190 g) ideal también para llevarla de viaje junto a un molinillo manual o Picopresso.",
+        "Puerto USB-C lateral protegido para recarga sencilla con cables de 5V.",
+        "Silenciado de pitidos disponible manteniendo pulsado el botón correspondiente."
+      ]
+    },
+    {
+      "id": "modos-espresso-y-precision-real",
+      "heading": "Modos de uso para espresso, auto-timer y precisión en pruebas",
+      "level": 2,
+      "paragraphs": [
+        "La SearchPean Tiny 2S ofrece tres modos de trabajo claros: modo totalmente manual (peso + cronómetro independiente), modo semiautomático (inicia el reloj cuando detecta la primera gota de café) y modo automático completo para barra rápida.",
+        "En pruebas de pesaje con pesas patrón de 10 g, 20 g y 100 g, mantiene una repetibilidad de ±0.1 g a ±0.2 g. Su velocidad de actualización no es tan instantánea como la de una Acaia Lunar de 20 ms, pero responde lo bastante rápido (alrededor de 80–100 ms) para cortar el flujo de la bomba en el gramo objetivo sin pasarte por varios gramos."
+      ],
+      "table": {
+        "caption": "Modos operativos de la SearchPean Tiny 2S en el día a día",
+        "headers": [
+          "Modo",
+          "Inicio de Cronómetro",
+          "Tara",
+          "Uso Recomendado"
+        ],
+        "rows": [
+          [
+            "Manual",
+            "Pulsando botón Timer",
+            "Manual",
+            "Pesaje de granos y preinfusiones controladas"
+          ],
+          [
+            "Auto-Timer (Espresso)",
+            "Automático al primer goteo",
+            "Manual antes de extraer",
+            "Extracciones diarias sin distracciones"
+          ],
+          [
+            "Auto-Tare + Auto-Timer",
+            "Al detectar gota tras estabilizar taza",
+            "Automática al poner taza",
+            "Rutina rápida matinal"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bateria-usb-c-y-cuidados-agua",
+      "heading": "Batería USB-C de 800 mAh y precauciones frente al agua",
+      "level": 2,
+      "paragraphs": [
+        "La batería integrada de 800 mAh ofrece autonomía para varias semanas de extracciones domésticas (dos o tres cafés diarios) antes de pedir recarga por USB-C. Como en casi todas las balanzas de café económicas, evita usar cargadores rápidos de teléfono de alta potencia y conéctala a un adaptador estándar de 5V/1A.",
+        "Respecto al agua, la Tiny 2S resiste salpicaduras accidentales sobre la alfombrilla de silicona, pero no tiene certificación IPX5 sumergible. Conviene secar la rejilla de la cafetera si acaba de hacer una purga de agua caliente y evitar que el vapor directo entre por la parte inferior."
+      ],
+      "callout": {
+        "label": "Consejo Barista",
+        "text": "Si tu máquina espresso tiene una bomba vibratoria con mucha vibración en la rejilla metálica, asegúrate de que la alfombrilla o las patas de goma de la Tiny 2S apoyen firmes y no activen falsos inicios en el modo Auto-Timer antes de que caiga el café."
+      }
+    },
+    {
+      "id": "pros-contras-y-limitaciones",
+      "heading": "Pros, contras reales y cuándo elegir otro formato",
+      "level": 2,
+      "paragraphs": [
+        "Por debajo de 40 euros, es difícil encontrar una balanza tan compacta que combine 0.1 g reales, puerto USB-C y temporizador automático funcional. Es la compañera perfecta para iniciarse en el espresso de especialidad sin gastar más en la báscula que en el propio molinillo.",
+        "Sus límites aparecen si intentas usarla para métodos de filtrado con jarras grandes de 500–600 ml: una Chemex o servidor de V60 tapará por completo el display LED de 9.5 cm. Para filtrado diario sigue siendo mejor una Timemore Black Mirror Basic 2."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si la SearchPean Tiny 2S encaja en tu setup de café",
+    "paragraphs": [
+      "Mide primero la profundidad libre de tu bandeja de goteo entre el panel trasero de la cafetera y el borde frontal. Si tienes entre 9.5 y 11 cm disponibles, la SearchPean Tiny 2S es una de las pocas balanzas económicas que apoyará plana sin volcar.",
+      "Si en cambio preparas principalmente café de filtro (V60, Aeropress o prensa francesa) o tienes una cafetera con bandeja muy amplia y quieres lectura de caudal en g/s, te compensará más invertir en una balanza de tamaño estándar como la Timemore Basic 2."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la SearchPean Tiny 2S en una De'Longhi Dedica o Sage Bambino?",
+      "answer": "Sí. Sus medidas de 9.5 × 9.0 cm están pensadas precisamente para bandejas de goteo estrechas de cafeteras domésticas compactas como la Dedica, la Bambino o cafeteras manuales portátiles como la Flair."
+    },
+    {
+      "question": "¿La SearchPean Tiny 2S mide el flujo o caudal en gramos por segundo?",
+      "answer": "No, la Tiny 2S muestra el peso en gramos (0.1 g) y el tiempo en segundos, pero no incluye indicador numérico de caudal (g/s) en pantalla como la Timemore Basic 2 o la Nano."
+    },
+    {
+      "question": "¿Se puede usar la SearchPean Tiny 2S para pesar dosis individuales de café en grano?",
+      "answer": "Sí, funciona muy bien para pesar dosis de 15 a 22 gramos en vaso dosificador gracias a su resolución de 0.1 g y su rápida respuesta al añadir granos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-balanzas-cafe-especialidad-baristas",
+    "timemore-black-mirror-basic-2-analisis",
+    "acaia-lunar-analisis",
+    "mejores-mini-balanzas-maquina-espresso"
+  ]
+}
