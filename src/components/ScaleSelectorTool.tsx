@@ -270,7 +270,7 @@ export default function ScaleSelectorTool({
                         {item.brand}
                       </span>
                       <span className="rounded-full bg-[#ece0d8] px-2.5 py-0.5 font-mono text-[11px] font-bold text-[#100d0c]">
-                        {item.priceBand}
+                        {item.capacityLabel} · {item.divisionLabel}
                       </span>
                     </div>
 

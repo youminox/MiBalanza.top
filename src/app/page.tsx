@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelScaleScrollFilm from "@/components/home/RavelScaleScrollFilm";
 import RavelScaleShowcaseSection from "@/components/home/RavelScaleShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import ScaleSelectorTool from "@/components/ScaleSelectorTool";
 import WeightUnitConverter from "@/components/WeightUnitConverter";
 
@@ -97,6 +98,9 @@ export default function HomePage() {
 
       {/* 2. Ravel-Style 2-Row Showcase + Self-Drawing Continuous Crimson Balance Thread */}
       <RavelScaleShowcaseSection />
+
+      {/* 2b. Live Amazon Creators ES Flagship Scales Showcase (Strict Hybrid Mode) */}
+      <AmazonHomeShowcase />
 
       {/* 3. Interactive Scale & Balance Selector */}
       <ScaleSelectorTool publishedSlugs={publishedSlugs} />
